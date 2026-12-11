@@ -1,0 +1,199 @@
+{
+  "upstream_snapshot_sha256": "682cc16134b40c1909f6240ff5031e05416c697918d63a8a0fc93ba0220a6846",
+  "frozen_index_sha256": "051fe7a547596618dda8d596e3e7f603ab347f395cdd5aaf5c29b16406d6239f",
+  "local_generation_scripts_sha256": {
+    "fetch_books.py": "cd3abcb050012855e4b63ad21fcb28f7d03fd8b9a0131340068f249cd2880fae",
+    "build_classic_index.py": "e4875ea6b32c22c0ed376f303bef12a738c09fc4d220926e235864ed62588c82",
+    "classic_search.py": "175f68c12ee28c90e260753b535a8fe6b0e27349a64b76b4f29cfc9fc0c6325a"
+  },
+  "texts": [
+    {
+      "title": "三命通会_卷01",
+      "source_file": "backend/data/books/三命通会_卷01.txt",
+      "doc_id": "50bf6c478f1a",
+      "file_sha256": "50bf6c478f1a92589ba4d317a42f7bf48d0c8f5ef4483889e6d6f61ba5d0e721",
+      "source_bytes": 105386,
+      "indexed_passages": 78,
+      "wikisource": {
+        "title": "三命通會 (四庫全書本)/卷01",
+        "oldid": 657365,
+        "timestamp": "2016-10-15T11:19:00Z",
+        "wikitext_sha256": "9b9f86a4f1f859dc9da60db672a00b37a5956c3ea141132f6f879c3a1a172c07",
+        "clean_lf_sha256": "d002d7003ea575dc559f38d7481127407ebf010bb9c45efadcb836d92e15f625",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=657365",
+        "history": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B701?action=history"
+      },
+      "file_in_zip": "三命通会_卷01.txt"
+    },
+    {
+      "title": "三命通会_卷02",
+      "source_file": "backend/data/books/三命通会_卷02.txt",
+      "doc_id": "16c088b3badc",
+      "file_sha256": "16c088b3badc44c81154339f209693e50486862e78e35885914fccb79055527a",
+      "source_bytes": 109957,
+      "indexed_passages": 71,
+      "wikisource": {
+        "title": "三命通會 (四庫全書本)/卷02",
+        "oldid": 761691,
+        "timestamp": "2016-10-24T13:12:21Z",
+        "wikitext_sha256": "748da85cc60441c0e0ffe783644db152b70b4320b134650d80a086bb27987273",
+        "clean_lf_sha256": "628772ec8eef50fd8c31df27cbfeb68a0ae10956098b6d7f693db19aa7a49c21",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=761691",
+        "history": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B702?action=history"
+      },
+      "file_in_zip": "三命通会_卷02.txt"
+    },
+    {
+      "title": "三命通会_卷03",
+      "source_file": "backend/data/books/三命通会_卷03.txt",
+      "doc_id": "96267c26657c",
+      "file_sha256": "96267c26657c2660c05970a2d338b5ec7473d4ac6f59e07a7d354a9d75c10825",
+      "source_bytes": 92106,
+      "indexed_passages": 59,
+      "wikisource": {
+        "title": "三命通會 (四庫全書本)/卷03",
+        "oldid": 657369,
+        "timestamp": "2016-10-15T11:19:00Z",
+        "wikitext_sha256": "a3fed515e8167657e7fbc2be7bf95dbb5d356d18b608c9bd260e006a66fd6ebe",
+        "clean_lf_sha256": "0aaf4a9ed9c65ee8d44323790ac3c80ea59c9622f74e5954ae0d3078200fff35",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=657369",
+        "history": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B703?action=history"
+      },
+      "file_in_zip": "三命通会_卷03.txt"
+    },
+    {
+      "title": "三命通会_卷04",
+      "source_file": "backend/data/books/三命通会_卷04.txt",
+      "doc_id": "c17c7d8efed9",
+      "file_sha256": "c17c7d8efed9ebf9b44192011f9470452c659c2551686be91f9c8af118353b9e",
+      "source_bytes": 56513,
+      "indexed_passages": 39,
+      "wikisource": {
+        "title": "三命通會 (四庫全書本)/卷04",
+        "oldid": 657371,
+        "timestamp": "2016-10-15T11:19:01Z",
+        "wikitext_sha256": "8919d99f6d48b0c420b0c885534b3988c5039a296acc0ad056723c8255387d76",
+        "clean_lf_sha256": "9d3603388697fd3a2de5be258d3159ef098619682484a6e6f834a989815b0e27",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=657371",
+        "history": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B704?action=history"
+      },
+      "file_in_zip": "三命通会_卷04.txt"
+    },
+    {
+      "title": "三命通会_卷05",
+      "source_file": "backend/data/books/三命通会_卷05.txt",
+      "doc_id": "0358e05d7e79",
+      "file_sha256": "0358e05d7e796c7328080a470c53342b6d046a355cba5c0a48ef435862e5ac51",
+      "source_bytes": 106311,
+      "indexed_passages": 74,
+      "wikisource": {
+        "title": "三命通會 (四庫全書本)/卷05",
+        "oldid": 2082207,
+        "timestamp": "2021-10-11T09:03:34Z",
+        "wikitext_sha256": "1268b6c220a88d06d49e8b8709b94cf19c2fdceef87ac897e7621af202d58f00",
+        "clean_lf_sha256": "edda300ce6074fbdd2a37ae473e2c2af76fc8de66fc3f0b4b6531fa40816dd9b",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2082207",
+        "history": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B705?action=history"
+      },
+      "file_in_zip": "三命通会_卷05.txt"
+    },
+    {
+      "title": "三命通会_卷06",
+      "source_file": "backend/data/books/三命通会_卷06.txt",
+      "doc_id": "46ab9844c9e1",
+      "file_sha256": "46ab9844c9e143dbe9ba06c1b16fb87bb6d5b14c00a831dd3fdd6646842b5b3a",
+      "source_bytes": 107708,
+      "indexed_passages": 77,
+      "wikisource": {
+        "title": "三命通會 (四庫全書本)/卷06",
+        "oldid": 657375,
+        "timestamp": "2016-10-15T11:19:03Z",
+        "wikitext_sha256": "af1c6faccc1e42d224b86e2216a130eadfd2510abd8da46f47f6cb36450acf0c",
+        "clean_lf_sha256": "5845ae4c24668c7d152da4e7033e71c048627cc829109cc3e859673c7315c2d8",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=657375",
+        "history": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B706?action=history"
+      },
+      "file_in_zip": "三命通会_卷06.txt"
+    },
+    {
+      "title": "三命通会_卷07",
+      "source_file": "backend/data/books/三命通会_卷07.txt",
+      "doc_id": "4743771830b6",
+      "file_sha256": "4743771830b696e03c9881d33b1e41b7dcb86c8039aaf892dc64efb10fa200cb",
+      "source_bytes": 88085,
+      "indexed_passages": 61,
+      "wikisource": {
+        "title": "三命通會 (四庫全書本)/卷07",
+        "oldid": 2082208,
+        "timestamp": "2021-10-11T09:03:36Z",
+        "wikitext_sha256": "df2002e56bf3f96b43b8ce3e6972863682948207cea0cb4aa680efee3d543372",
+        "clean_lf_sha256": "a3d403a662152c8d9407d7af62281e01153ed9bdd6b797b3d6d31b57e9b3c076",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2082208",
+        "history": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707?action=history"
+      },
+      "file_in_zip": "三命通会_卷07.txt"
+    },
+    {
+      "title": "正宗紫微斗数全书_全书",
+      "source_file": "backend/data/books/正宗紫微斗数全书_全书.txt",
+      "doc_id": "dd251d9dc967",
+      "file_sha256": "dd251d9dc967ce6ed29674ef0d5d56aa0f24b81d545cd8a7c16f50d5a7a9c168",
+      "source_bytes": 200176,
+      "indexed_passages": 130,
+      "local_pdf": {
+        "title": "正宗紫微斗数全书【原版全文】",
+        "transcriber": "小三爷",
+        "edition": "底本刊年、刊刻者与馆藏号未载",
+        "pages": 78,
+        "bytes": 909609,
+        "sha256": "37219d797bc394b462485039194b0ee6c98e80efb8b2835fedadb5e1547d39df",
+        "verified_extraction": "PyMuPDF page.get_text(), join pages with one LF, convert LF to CRLF, encode UTF-8; exact original TXT bytes."
+      }
+    },
+    {
+      "title": "神峰通考_全书",
+      "source_file": "backend/data/books/神峰通考_全书.txt",
+      "doc_id": "dde7664a7a7c",
+      "file_sha256": "dde7664a7a7c9f04d67f218f0606b3ed562df1cd3c4d96f55a01dc7d2681a475",
+      "source_bytes": 457001,
+      "indexed_passages": 329,
+      "wikisource": {
+        "title": "神峰通考",
+        "oldid": 1378606,
+        "timestamp": "2018-03-02T11:40:43Z",
+        "wikitext_sha256": "c24b81c59991bcb7a9d3c7e1b4fdd14eeb483b84347777bd2e5ac39d50f0539c",
+        "clean_lf_sha256": "9335bf98aa6d18e8cc6acccf1401d33aa88e015d798b89c864d01d92539c7f64",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=1378606",
+        "history": "https://zh.wikisource.org/wiki/%E7%A5%9E%E5%B3%B0%E9%80%9A%E8%80%83?action=history"
+      },
+      "file_in_zip": "神峰通考_全书.txt"
+    },
+    {
+      "title": "渊海子平_全书",
+      "source_file": "backend/data/books/渊海子平_全书.txt",
+      "doc_id": "2e9de7cb1c1e",
+      "file_sha256": "2e9de7cb1c1e4a9a0c28558028f721ec120161c24c073f0155c64d16f3d643dc",
+      "source_bytes": 176559,
+      "indexed_passages": 118,
+      "wikisource": {
+        "title": "淵海子平",
+        "oldid": 2593607,
+        "timestamp": "2025-08-24T18:41:12Z",
+        "wikitext_sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+        "clean_lf_sha256": "8ca6967cb80fb92b1d6248f18ef2cac51a30e4ba1239ffabb326f4f3472817cd",
+        "exact_after_line_endings": true,
+        "permalink": "https://zh.wikisource.org/w/index.php?oldid=2593607",
+        "history": "https://zh.wikisource.org/wiki/%E6%B7%B5%E6%B5%B7%E5%AD%90%E5%B9%B3?action=history"
+      },
+      "file_in_zip": "渊海子平_全书.txt"
+    }
+  ]
+}

@@ -7,8 +7,9 @@
 | 香港赛题来自哪一届，哪些答案有勘误 | [赛事、转写与使用范围](../docs/provenance-and-rights.md) · [555 道题的参考选项](raw/baziqa/reference_options.jsonl) · [取得固定版原卷的方法](raw/baziqa/README.md) |
 | 真人交过什么答案，模型能和哪些人比较 | [香港及国内赛事原始记录](raw/domestic-contests/) · [伦敦原刊题图和赛果](raw/london-reader-contests/) · [哪些年份有整届、分盘或逐题成绩](../docs/human-baselines.md) |
 | 同一批百题，原作者的 GPT-6 与我们的模型各选了什么 | [原作者三轮逐题选项](raw/baziqa/champion100_gpt6_bazi_thick.csv) · [本项目逐题选择](raw/model-runs/answers.jsonl) · [工具调用记录](raw/model-runs/tool-calls.jsonl) · [成绩比较](../docs/results-100.md) |
+| 自研 CLI 实际检索了哪些古籍，模型收到了哪几段 | [四部书的版本和许可](classic-rag/README.md) · [九份实际入库的转录](classic-rag/wikisource-texts.zip) · [真实查询、段号与摘录位置](classic-rag/c006-query.json) |
 | 同一个 Step-5 通过 Step Code、Codex 和 DSH 答题，成绩是否改变 | [三种客户端的 300 个首答题位](step-hosts/first.csv) · [三方都交回选项的题](step-hosts/common-first.csv) · [独立判分和输入条件](../docs/step.md) |
-| 如何在不改选项的情况下估计盲猜得分 | [固定题组](protocols/joint-guessing.json) · [各组命中清单](sources/champion100-group-results.json) · [计分方法](../docs/chance-control.md) |
+| 如何在不改选项的情况下估计盲猜得分 | [各字母和模型在相同原题上的成绩](sources/champion100-position-baselines.json) · [固定题组](protocols/joint-guessing.json) · [各组命中清单](sources/champion100-group-results.json) · [计分方法](../docs/chance-control.md) |
 | 同一个模型读八字、紫微、七政四余或人类图，有多少题答得不一样 | [香港六例逐题作答](sources/step-hk30-six-case-items.csv) · [各条件六盘成绩](../docs/step-hk30-six-case-results.md) |
 | 七政四余、人类图和四种生日输入怎样与当届冠军比较 | [各卷题数、最终首答和分开的技术补测](step-champion/README.md) · [六组的逐题选择和弃答](step-champion/20261211-183407/逐题首答.csv) |
 | AI 能不能从给定的出生时地正确排盘 | [FateSign 授权公开的 12 道原题和参考四柱](ai-chart-comparison/fatesign-1.0.0/cases.json) · [排盘实测数据](ai-chart-comparison/) · [历法、星位和宫头的评分方法](../docs/ai-chart-comparison.md) |

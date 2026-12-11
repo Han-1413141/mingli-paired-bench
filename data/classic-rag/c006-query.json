@@ -1,0 +1,245 @@
+{
+  "case": "C006",
+  "query": "安文昌文曲",
+  "tool": "rag_search",
+  "call_id": "call_ccd0add62e3f4b8ea3a04d434ffd7dba",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "bigrams": [
+    "安文",
+    "文昌",
+    "昌文",
+    "文曲"
+  ],
+  "origin_round": "r1-04",
+  "tool_output_round": "r1-05",
+  "tool_output_json_utf8_sha256": "2fe4639647d4ba84779a8bdfcbac51cc7815315a45056ef5732843d696317988",
+  "origin_response_id": "resp_0bb6df497d3c8b89016b1b9479808487d0b793fc76df1d1971",
+  "next_response_id": "resp_0bb6df497d3c8b89016b1b953790fc87d082f74f4bde704b8e",
+  "next_http": 200,
+  "next_status": "completed",
+  "verified_private_files_sha256": {
+    "r1-04.receipt.json": "a8e7ee6f8fea534210ab1023b3cde341aa395022291d134abea4c2b24ae5fff9",
+    "r1-04.sse": "39479313490340b665d99756d20821bf275f81b02f833e7644969a8241fbd906",
+    "r1-05.request.json": "a6e3364369b14ea7d822ab91a1b067da7ff896b5449cd3c5eab6d930a7e4857d",
+    "r1-05.receipt.json": "bd309be7a64c83c48dffd0ca87f1a28f8cfefe382a40266031757f5276841732",
+    "retrieval_log.json": "b674483935acc499af2316dd0b11beccba5a472950d764eb14d4732e43c1e109",
+    "C006.validation.json": "443487388a5fb4f8a2eb903af15c1cf7dd65398895964d6874399a63e6dfb097"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "passage": 28230,
+      "book": "正宗紫微斗数全书_全书",
+      "section": null,
+      "seq": 47,
+      "bm25": -22.211405705613707,
+      "passage_length": 368,
+      "passage_sha256": "3c3b290db71cd1fff3a745e4db1aad52ef0b5841a1a1fd92df65c87729c9619d",
+      "excerpt_range": [
+        0,
+        360
+      ],
+      "excerpt_sha256": "c09d19199f00d5b5d62785fee6dd8308752e6967b952038fa1af815ebfb32ac4",
+      "excerpt_pdf_pages": [
+        26,
+        26
+      ],
+      "passage_prefix": "《正宗紫微斗数全书_全书》\n",
+      "copy_from_nfkc_lf_transcription": [
+        {
+          "copy": [
+            23619,
+            23658
+          ]
+        },
+        {
+          "copy": [
+            23659,
+            23692
+          ]
+        },
+        {
+          "copy": [
+            23693,
+            23737
+          ]
+        },
+        {
+          "copy": [
+            23738,
+            23764
+          ]
+        },
+        {
+          "copy": [
+            23765,
+            23801
+          ]
+        },
+        {
+          "copy": [
+            23802,
+            23846
+          ]
+        },
+        {
+          "copy": [
+            23847,
+            23902
+          ]
+        },
+        {
+          "copy": [
+            23903,
+            23951
+          ]
+        },
+        {
+          "copy": [
+            23952,
+            23971
+          ]
+        },
+        {
+          "copy": [
+            23972,
+            23982
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "passage": 28183,
+      "book": "正宗紫微斗数全书_全书",
+      "section": null,
+      "seq": 0,
+      "bm25": -17.326819956172457,
+      "passage_length": 488,
+      "passage_sha256": "f9be8570a8ec25ccb7f55364b98d8d0f47875a324a74c875cdc89d017fafc75c",
+      "excerpt_range": [
+        0,
+        360
+      ],
+      "excerpt_sha256": "7354e176ba354dbd3151bc70d3da10c7c0ce2a0bd19b5590a23971be0215a699",
+      "excerpt_pdf_pages": [
+        1,
+        2
+      ],
+      "passage_prefix": "《正宗紫微斗数全书_全书》\n",
+      "copy_from_nfkc_lf_transcription": [
+        {
+          "copy": [
+            0,
+            32
+          ]
+        },
+        {
+          "copy": [
+            35,
+            169
+          ]
+        },
+        {
+          "copy": [
+            173,
+            481
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "passage": 28225,
+      "book": "正宗紫微斗数全书_全书",
+      "section": null,
+      "seq": 42,
+      "bm25": -16.735384812060584,
+      "passage_length": 608,
+      "passage_sha256": "41f66d801a0ec86e01d7cdbd94cbc0d0e4ccaace5f88e07de77f01844369bbc7",
+      "excerpt_range": [
+        0,
+        360
+      ],
+      "excerpt_sha256": "375e99de86866e41d19d86283864f9b915fe3b1e1da687c18bddd2b0b1db4980",
+      "excerpt_pdf_pages": [
+        23,
+        23
+      ],
+      "passage_prefix": "《正宗紫微斗数全书_全书》\n",
+      "copy_from_nfkc_lf_transcription": [
+        {
+          "copy": [
+            20521,
+            20563
+          ]
+        },
+        {
+          "copy": [
+            20564,
+            20976
+          ]
+        },
+        {
+          "copy": [
+            20977,
+            21012
+          ]
+        },
+        {
+          "copy": [
+            21013,
+            21048
+          ]
+        },
+        {
+          "copy": [
+            21049,
+            21084
+          ]
+        },
+        {
+          "copy": [
+            21085,
+            21120
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "passage": 28305,
+      "book": "正宗紫微斗数全书_全书",
+      "section": null,
+      "seq": 122,
+      "bm25": -16.508738697878446,
+      "passage_length": 841,
+      "passage_sha256": "67aaa4b49c249a0857ded99833df1c83632084ed1352aafc0e664d43738e1abd",
+      "excerpt_range": [
+        200,
+        560
+      ],
+      "excerpt_sha256": "027d26afd5b4d8ce991b42a60c6e27bb4b9a114ed47976b8939c0722ca9a89a0",
+      "excerpt_pdf_pages": [
+        71,
+        71
+      ],
+      "passage_prefix": "《正宗紫微斗数全书_全书》\n",
+      "copy_from_nfkc_lf_transcription": [
+        {
+          "copy": [
+            66143,
+            66223
+          ]
+        },
+        {
+          "copy": [
+            66224,
+            66971
+          ]
+        }
+      ]
+    }
+  ]
+}
