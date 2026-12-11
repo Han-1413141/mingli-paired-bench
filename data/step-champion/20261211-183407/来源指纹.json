@@ -1,0 +1,17 @@
+{
+  "birth85": {
+    "registration_sha256": "b4577aed27d099cdae95e40096cc12373a19413b29ef2a146dbbf91d51c56976",
+    "score_sha256": "e165527c4c36b152e379e011777b6c73eae5d81e130e6155de5a6a7f8c9339ad"
+  },
+  "birth85_followup": {
+    "registration_sha256": "6cef5e8dbbf575480a344616ff77988998196e67cc6fab704b9a994a66c95d5b",
+    "score_sha256": "add39177058329a1d69363d131b6232a74ee78cef2ebb018710bb39f5a687974"
+  },
+  "date100": {
+    "registration_sha256": "6c9e1448dffeb685a5528605b14712dcc9254e2801fa1eaaa5a6a7c0505aaea6",
+    "score_sha256": "a93c4422787017679353229507bdbe0529b28f032b831da81547a037baf70f66"
+  },
+  "2015_champion_items": {
+    "file_sha256": "169ecb1a4190414ec00f67c20b44be6ed99c58700d0dd2e5d44f1c4116685ecb"
+  }
+}

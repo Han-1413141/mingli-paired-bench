@@ -10,7 +10,7 @@
 | 同一个 Step-5 通过 Step Code、Codex 和 DSH 答题，成绩是否改变 | [三种客户端的 300 个首答题位](step-hosts/first.csv) · [三方都交回选项的题](step-hosts/common-first.csv) · [独立判分和输入条件](../docs/step.md) |
 | 如何在不改选项的情况下估计盲猜得分 | [固定题组](protocols/joint-guessing.json) · [各组命中清单](sources/champion100-group-results.json) · [计分方法](../docs/chance-control.md) |
 | 同一个模型读八字、紫微、七政四余或人类图，有多少题答得不一样 | [香港六例逐题作答](sources/step-hk30-six-case-items.csv) · [各条件六盘成绩](../docs/step-hk30-six-case-results.md) |
-| 七政四余、人类图和四种生日输入怎样与当届冠军比较 | [各卷题数、最新答卷和历次收件](step-champion/README.md) · [两种盘面完成首轮派发时的逐题选择](step-champion/20261211-181346/逐题首答.csv) |
+| 七政四余、人类图和四种生日输入怎样与当届冠军比较 | [各卷题数、最终首答和分开的技术补测](step-champion/README.md) · [六组的逐题选择和弃答](step-champion/20261211-183407/逐题首答.csv) |
 | AI 能不能从给定的出生时地正确排盘 | [FateSign 授权公开的 12 道原题和参考四柱](ai-chart-comparison/fatesign-1.0.0/cases.json) · [排盘实测数据](ai-chart-comparison/) · [历法、星位和宫头的评分方法](../docs/ai-chart-comparison.md) |
 
 [原始数据归档版及下载](https://github.com/Han-1413141/mingli-paired-bench/releases/tag/data-2026-12-11)保留当时发布的材料。后续收回的答卷与新增来源放在本页对应的目录里，原下载包保持原样。每个来源分别注明原件、转录、去标识字段及许可。含个人生辰和生平的完整比赛卷按原出处取得。认证信息不随模型记录发布。
