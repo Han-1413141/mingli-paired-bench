@@ -1,0 +1,380 @@
+{
+  "schema": "champion-human-design/1",
+  "case_count": 17,
+  "question_count": 85,
+  "selected_form": "human_paired_strict85",
+  "ordered_item_ids": [
+    "Q010",
+    "Q011",
+    "Q012",
+    "Q013",
+    "Q014",
+    "Q015",
+    "Q016",
+    "Q017",
+    "Q018",
+    "Q019",
+    "Q020",
+    "Q021",
+    "Q022",
+    "Q023",
+    "Q024",
+    "Q091",
+    "Q092",
+    "Q093",
+    "Q094",
+    "Q095",
+    "Q096",
+    "Q097",
+    "Q098",
+    "Q099",
+    "Q100",
+    "Q101",
+    "Q102",
+    "Q103",
+    "Q104",
+    "Q105",
+    "Q106",
+    "Q107",
+    "Q108",
+    "Q109",
+    "Q110",
+    "Q111",
+    "Q112",
+    "Q113",
+    "Q114",
+    "Q115",
+    "Q116",
+    "Q117",
+    "Q118",
+    "Q119",
+    "Q120",
+    "Q121",
+    "Q122",
+    "Q123",
+    "Q124",
+    "Q125",
+    "Q126",
+    "Q127",
+    "Q128",
+    "Q129",
+    "Q130",
+    "Q131",
+    "Q132",
+    "Q133",
+    "Q134",
+    "Q135",
+    "Q136",
+    "Q137",
+    "Q138",
+    "Q139",
+    "Q140",
+    "Q141",
+    "Q142",
+    "Q143",
+    "Q144",
+    "Q145",
+    "Q146",
+    "Q147",
+    "Q148",
+    "Q149",
+    "Q150",
+    "Q151",
+    "Q152",
+    "Q153",
+    "Q154",
+    "Q155",
+    "Q156",
+    "Q157",
+    "Q158",
+    "Q159",
+    "Q160"
+  ],
+  "human_baseline_by_year": [
+    {
+      "year": 2011,
+      "hits": 8,
+      "questions": 15
+    },
+    {
+      "year": 2015,
+      "hits": 15,
+      "questions": 35
+    },
+    {
+      "year": 2016,
+      "hits": 23,
+      "questions": 35
+    }
+  ],
+  "same_form_champion_raw_hits": 46,
+  "human_design_practitioner_same_form_score": null,
+  "complete_2012_input_cases": 0,
+  "clock_precision": {
+    "named_double_hour": 15,
+    "reported_whole_hour": 2
+  },
+  "local_manifest_sha256": "ed01130f90af24de107935703f3b5dd95fb8226cc2086c96328a75c4baa0a56e",
+  "canonical_hash": "sha256(utf8(json.dumps(obj, ensure_ascii=False,sort_keys=True,separators=(',',':')))); no trailing newline",
+  "shared_sha256_by_case": {
+    "C004": "845dfc990b7ae6ffc78f2ab3fe4d5ce5f18d1fc6fa52eff511fa26edf1c6a829",
+    "C005": "0c9e36f7837868878a5591d4b556b663193ce6d642c988841272d3fe31466c9a",
+    "C006": "1ee09c368cce4bfccc73f2788be2bde636b63b318ba356912feaeeb570ffbda1",
+    "C021": "708652e552280100cb910d0459d3e7ae724789d59857c12599dc6af91d85ff9d",
+    "C022": "2ed82aca8e4abe7ff3a25dd547a204f5d1e20a9112293c0e742c2d6b4874a9e3",
+    "C023": "214991de469d7ce6aafbe30c594944e33766ec0eeca86b9b8be21bc8467cd3e9",
+    "C024": "d983bf9088583edaf090031994382c5827bb218552d3c5103882b4d5c2175a24",
+    "C025": "0a8f5d8abbd1cd82f8a95343b0cc248d90878d19c5378deb20ae33a3ba0478c8",
+    "C026": "8b7ddb07cdd7c0856318b966b087d9d1347ad8f482ed1f2cba738078a7b0aea6",
+    "C027": "4d294366512efe446580997c8725f1abdcc9b303151bda3117f0dc5ac07768f5",
+    "C028": "6208668c630788f59b172d74f24becf02f005b467f920dc54bc67099ea560c11",
+    "C029": "37b716135d9ddbf651eacc054870477cafe7c0b205de9dfd4e8ee2260a5f4e04",
+    "C030": "32f9f00a228ead21ba47038d22e36ccc763853f49ce945ee9aaf68df8c0b3176",
+    "C031": "6b7b59eaf8125bbbfb0f13f57e3a6d1d0c6ad747a260996acb76acb1a95f3182",
+    "C032": "ac78e8f011fd04f7fba48bd37d86949c1a29ce09f037af11a3d841b13abb0b43",
+    "C033": "f291a99aa72c261c828b104dd5ed44f1395b1ba95921ae88cb412a3001d106bc",
+    "C034": "e93fd439bd7ca47c0fb491b48ac7b1242b5b9519c24dd96f740dab8810a6c3cd"
+  },
+  "ordered_shared_hash_sha256": "70e80dc78d12fe47ddc5c694e75c3f53253f1fb8810e774e952930547e6101f6",
+  "packet_file_sha256": {
+    "C004": "971d8bbe61c449ec089436624c673ecb2d4e2d96eb98418dbb0ffa851cc1e728",
+    "C005": "9d8ef4f46142c57ce022692ee294a0c8e60e2e1ee21582e5e9d0fd470a83c973",
+    "C006": "22367774ee25815d3e129316e405ec02d2003ab970a3c9a3e620f1a81772f401",
+    "C021": "1b035f48405944af3c5d0eb5db18e26d804093c4443e49b8be28c8c62508726c",
+    "C022": "6c70bd250afda50292a38723104d599dfe6cf6860d8313608b001c02f9a1f7d6",
+    "C023": "91b2fb5d7cf60620e601c0604d4e1605ead7b870b9db5362f435ebe0b828970f",
+    "C024": "2f42a5bbf999c58f39a1a3ab7dc8dda96211b14c062257e7f2e6ab46050ad5b4",
+    "C025": "99e54cfb46ba5e0bc7685272251922d42da7ecbfd5ca67d3aa36a4ef5f7f767b",
+    "C026": "bf6d3781b4acad06f31ade12d930a5495a850f16dabb35f2aa6109e8c38eef98",
+    "C027": "758a9faf18d31d598885d6ad8ecb112955c95779991c957c2a121a43932457cb",
+    "C028": "15269f43efa2ff2e4214d91f2e6135d5c2a7ffa03adc33817205d492fd75470f",
+    "C029": "9408f35936190bba50e7e177c939d3ab792f5d0ffe6ce51f25d929f79b5ade61",
+    "C030": "a95e42e55bf0b43475b95c4ebb69186017cb5807fb1352fe72a0f380e0dcbedf",
+    "C031": "eb8b0486469205ea6a38cc0aa85f3df7f0fa926f675137007986f4c8e056fa9f",
+    "C032": "b486418c90053a1235db76fe2ff284a81dda42ec07296ac4a542f450a596d9ba",
+    "C033": "ca5ae6172a9f45c22a1f4e518f8f7b2c22fe61a0d9eada9261b26826ccef09b8",
+    "C034": "21e29053c6e6c2c37dfddea7a228380ad852137b0b96a96ac9e3340095a99a29"
+  },
+  "method_code_lf_sha256": {
+    "build_champion_bodygraph.py": "066555ee267fa4d9fba3e51d45fbb9bf2f6cd3f23ebab837675d91b5f11fd9f6",
+    "bodygraph.py": "7f8faee796469cb19a5f7458efc27ed3bb45aea74dbbf0cc4d1f2342a271b237",
+    "bodygraph_reference.py": "60cab32295b56d7b7fec549268fa5d7ec5e826c331272088f4502d27d52ffedb"
+  },
+  "dependency_versions": {
+    "tzdata": "2025.2",
+    "astronomy-engine": "2.1.19",
+    "pyswisseph": "2.10.3.2"
+  },
+  "n_activations": 442,
+  "fixed_gate_and_line": 394,
+  "fixed_gate": 433,
+  "case_stability": [
+    {
+      "case_id": "C004",
+      "year": 2011,
+      "questions": 5,
+      "input_time": "巳时",
+      "fixed_gate_lines": 22,
+      "fixed_gates": 26,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C005",
+      "year": 2011,
+      "questions": 5,
+      "input_time": "戌时",
+      "fixed_gate_lines": 23,
+      "fixed_gates": 25,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C006",
+      "year": 2011,
+      "questions": 5,
+      "input_time": "丑时",
+      "fixed_gate_lines": 24,
+      "fixed_gates": 26,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C021",
+      "year": 2015,
+      "questions": 5,
+      "input_time": "酉时",
+      "fixed_gate_lines": 24,
+      "fixed_gates": 26,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C022",
+      "year": 2015,
+      "questions": 5,
+      "input_time": "午时",
+      "fixed_gate_lines": 24,
+      "fixed_gates": 26,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C023",
+      "year": 2015,
+      "questions": 5,
+      "input_time": "午时",
+      "fixed_gate_lines": 24,
+      "fixed_gates": 26,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C024",
+      "year": 2015,
+      "questions": 5,
+      "input_time": "戌时",
+      "fixed_gate_lines": 23,
+      "fixed_gates": 26,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C025",
+      "year": 2015,
+      "questions": 5,
+      "input_time": "戌时",
+      "fixed_gate_lines": 23,
+      "fixed_gates": 24,
+      "uncertain_structure": [
+        "通道",
+        "已定义中心"
+      ]
+    },
+    {
+      "case_id": "C026",
+      "year": 2015,
+      "questions": 5,
+      "input_time": "08:00",
+      "fixed_gate_lines": 23,
+      "fixed_gates": 26,
+      "uncertain_structure": [
+        "人生角色"
+      ]
+    },
+    {
+      "case_id": "C027",
+      "year": 2015,
+      "questions": 5,
+      "input_time": "亥时",
+      "fixed_gate_lines": 21,
+      "fixed_gates": 25,
+      "uncertain_structure": [
+        "人生角色"
+      ]
+    },
+    {
+      "case_id": "C028",
+      "year": 2016,
+      "questions": 5,
+      "input_time": "寅时",
+      "fixed_gate_lines": 24,
+      "fixed_gates": 25,
+      "uncertain_structure": [
+        "通道"
+      ]
+    },
+    {
+      "case_id": "C029",
+      "year": 2016,
+      "questions": 5,
+      "input_time": "18:00",
+      "fixed_gate_lines": 25,
+      "fixed_gates": 26,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C030",
+      "year": 2016,
+      "questions": 5,
+      "input_time": "寅时",
+      "fixed_gate_lines": 23,
+      "fixed_gates": 25,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C031",
+      "year": 2016,
+      "questions": 5,
+      "input_time": "午时",
+      "fixed_gate_lines": 22,
+      "fixed_gates": 25,
+      "uncertain_structure": [
+        "通道",
+        "已定义中心"
+      ]
+    },
+    {
+      "case_id": "C032",
+      "year": 2016,
+      "questions": 5,
+      "input_time": "卯时",
+      "fixed_gate_lines": 22,
+      "fixed_gates": 25,
+      "uncertain_structure": [
+        "通道",
+        "类型"
+      ]
+    },
+    {
+      "case_id": "C033",
+      "year": 2016,
+      "questions": 5,
+      "input_time": "寅时",
+      "fixed_gate_lines": 24,
+      "fixed_gates": 26,
+      "uncertain_structure": []
+    },
+    {
+      "case_id": "C034",
+      "year": 2016,
+      "questions": 5,
+      "input_time": "戌时",
+      "fixed_gate_lines": 23,
+      "fixed_gates": 25,
+      "uncertain_structure": []
+    }
+  ],
+  "all_26_activations_fixed_cases": 0,
+  "structure_stable_subset": {
+    "case_ids": [
+      "C004",
+      "C005",
+      "C006",
+      "C021",
+      "C022",
+      "C023",
+      "C024",
+      "C029",
+      "C030",
+      "C033",
+      "C034"
+    ],
+    "items": 55,
+    "human_hits_on_all_items": null,
+    "same_form_comparable_cases": [
+      "C004",
+      "C005",
+      "C006",
+      "C021",
+      "C022",
+      "C023",
+      "C024"
+    ],
+    "comparable_2011_complete_form": [
+      8,
+      15
+    ],
+    "comparable_2015_items": [
+      7,
+      20
+    ],
+    "comparable_raw_hits": [
+      15,
+      35
+    ]
+  }
+}

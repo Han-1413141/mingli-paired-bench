@@ -1,0 +1,43 @@
+{
+  "case": "C011",
+  "model": "step-5",
+  "effort": "max",
+  "questions": 5,
+  "counts": {
+    "both_correct": 0,
+    "qizheng_only": 1,
+    "human_design_only": 1,
+    "both_wrong": 3,
+    "same_option_meaning": 1
+  },
+  "attempts": {
+    "qizheng_first": {
+      "state": "stream_interrupted",
+      "correct": null,
+      "http": 200,
+      "provider_done": false,
+      "end_utc": "2026-12-11T07:25:43.115543+00:00",
+      "response_bytes": 2631204,
+      "receipt_sha256": "18ca124db6ddf1b647b04b253cb26b8124df2dfa15aebb05bbe595f820a51755"
+    },
+    "qizheng_technical_makeup": {
+      "state": "complete",
+      "correct": 1,
+      "http": 200,
+      "provider_done": true,
+      "end_utc": "2026-12-11T08:07:56.147724+00:00",
+      "response_bytes": 5531962,
+      "receipt_sha256": "687cd2a0527314781f6a511408161f650eaaf97e20b328823fd8bc412c016699"
+    },
+    "human_design_first": {
+      "state": "complete",
+      "correct": 1,
+      "http": 200,
+      "provider_done": true,
+      "end_utc": "2026-12-11T07:37:53.951525+00:00",
+      "response_bytes": 8032786,
+      "receipt_sha256": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
+    }
+  },
+  "paired_evidence_sha256": "17f4ce9b763550cf498dabc51d79fa20f4fe7f2a248784ba8a87a5b91d13543a"
+}

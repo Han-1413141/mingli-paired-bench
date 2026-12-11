@@ -103,3 +103,8 @@ python scripts/check_archive_qizheng.py --local-root LOCAL --output-pack LOCAL/a
 ```
 
 同一集合的两份卷面分别存放在 `paired/集合名/qizheng_moira/questions.jsonl` 和 `paired/集合名/human_design/questions.jsonl`。三个集合名为 `matched_nominal`、`both_discrete_structure_stable`、`both_including_all_human_design_activations_stable`。[公开汇总与文件指纹](../data/protocols/archive-qizheng-v1.1.json)只含数量、方法和摘要。逐题钟时记录、实际盘面及子集编号表保留在本地。
+## 模型在香港首盘答对几题
+
+阶跃 Step-5（max）读 C011 七政四余盘时，首次请求取得 HTTP 200 并收到了 2,631,204 字节的流式响应，连接在模型交出答案前中断。技术补测沿用相同请求，2026 年 12 月 11 日 16:07 收齐五个有效选项，答对 **1/5**。首次请求仍登记为技术失收。
+
+同一模型读人类图的原首答也答对 **1/5**。逐题对应后，只有七政组答对的有 1 题，只有人类图组答对的有 1 题，另 3 题两组均错。两组只在 1 题上选择了相同的选项内容。该比较涉及同一个人的五道题，两组所用的作答轮次也分别保留。[配对计数与三份原始回执的指纹](../data/sources/qizheng-human-design-c011.json) · [人类图及其他盘面的首答](human-design.md)

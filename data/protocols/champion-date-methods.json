@@ -1,0 +1,118 @@
+{
+  "schema": "champion-date-methods-protocol/1",
+  "as_of": "2026-12-11",
+  "subset": "human_paired100",
+  "scope": "四届冠军完整原卷。各组均提供相同的当地公历生日、原有共同背景和原题，仅增减预先计算的字段。",
+  "tracks": [
+    "date_no_chart",
+    "modern_life_path",
+    "modern_cardology",
+    "modern_ladini"
+  ],
+  "inputs": {
+    "source_commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+    "cases_sha256": "97d17bd0f034338681ab1312577ae9270bdc5f93e88a03cdc346be50079bd370",
+    "source_files": {
+      "2011.html": "abbd63644a47fc004afb1a1bbdbda31f4f76dafa1d33928847410938e37c51f5",
+      "2012.html": "4933c193fcc616cd5a2e384a794d0e0e4bc07e5bd510388b7a4f415470b1ba3b",
+      "2015.html": "0bb6cba896ac87aae0f8c864ab2356f48f6e31722be3c69aab9f5351382efe42",
+      "2016.html": "c7215562f1ecc6981b65e4a6b041fed9bf481f9a0a1818d79988c222799f0886",
+      "T1952e.txt": "5057b9bb396ae371a4cfa63b840f94c0b6e62d4e5ded2b271c386eb49732e3e5",
+      "T1963e.txt": "c0a890cae9be9daecba0ea771cdf9f3202ee62095e5420cc702f97d629ce53cf",
+      "T1972e.txt": "f17f1d9bf0a18d00f9981b1e4dd171125232256f5254c919b4c52ea051f398e9",
+      "T1981e.txt": "4abcd2db41145b84f2e165262d05c14bfee38d06afd795c495929dcfbfbf005a",
+      "T1994e.txt": "4ce5e8e79ded798239d747ae7c7e4f64db114eacfaa6f9e16e51e0e5373f39c7"
+    },
+    "form_file_sha256": {
+      "bazi": "b862eac7961447593ccaf791ee5e7f8568bc20d16991d5ff6df759ed72faef4e",
+      "ziwei": "fb60ea0497ed5f299290301c9e17bdf8dfc1ec34c666482e35c3268a5aef84ea"
+    },
+    "source_questions_sha256": "94712104753abcc40c4a899686cb1dca2877ccad27c04d6e64081931c28d52ab",
+    "ordered_questions_sha256": "2001e6e2b56bf22a25df921a9d14badd6053bbba882823cdc7382653db7dd0ea"
+  },
+  "source_references": [
+    {
+      "year": 2011,
+      "role": "协会原网页",
+      "url": "https://hkjfma.org/?p=124"
+    },
+    {
+      "year": 2012,
+      "role": "协会原网页",
+      "url": "https://hkjfma.org/?p=131"
+    },
+    {
+      "year": 2015,
+      "role": "2015年比赛题面转载",
+      "url": "http://www.feiyuntiegui.com/?id=2488"
+    },
+    {
+      "year": 2016,
+      "role": "协会论坛2016年原题的网页存档",
+      "url": "https://web.archive.org/web/20190923160006/http://www.forum.hkjfma.org/discuz/forum.php?mod=viewthread&tid=33126"
+    },
+    {
+      "role": "香港天文台公历与农历年度表；用月日双载核对",
+      "url": "https://www.hko.gov.hk/en/gts/time/conversion1_text.htm"
+    },
+    {
+      "role": "冻结版BaziQA各届题源目录",
+      "url": "https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/sources/README.md"
+    }
+  ],
+  "date_rules": "按各赛事题面明列的当地公历日，民用午夜换日；不校真太阳时、不扣夏令时、不将时支的假定中点当出生时分。数字串的有效双解须由原文另一历法或无歧义写法确定。来源不足或子时确实跨日而无法裁定则暂停该盘，不按经历补生日。",
+  "verified_counts": {
+    "editions": [
+      2011,
+      2012,
+      2015,
+      2016
+    ],
+    "people": 20,
+    "questions": 100,
+    "gregorian_explicit": 20,
+    "gregorian_lunar_cross_checked": 5,
+    "lunar_only": 0,
+    "unresolved_midnight_or_zi": 0,
+    "unresolved_dates": 0,
+    "missing_birthplace": 3,
+    "prior_hong_kong_six_common_people": 0
+  },
+  "human_reference": {
+    "per_edition_raw": [
+      [
+        2011,
+        8,
+        15
+      ],
+      [
+        2012,
+        8,
+        15
+      ],
+      [
+        2015,
+        15,
+        35
+      ],
+      [
+        2016,
+        23,
+        35
+      ]
+    ],
+    "pooled_raw": [
+      54,
+      100
+    ],
+    "pooled_by_contest_rules": [
+      45,
+      80
+    ],
+    "scope": "同一批题上原赛事冠军的原始分。不等于冠军使用这三个现代算法、看到同样材料或与模型同场作答。"
+  },
+  "method_protocol": "modern-birth-methods.json",
+  "inference": "估计在已给相同出生日期的条件下，附上一种算法的计算结果对答题有无帮助。参试者仍可自行计算其他体系。",
+  "grading": "四组沿用母卷原题和选项 ID，不新增金标。未回答或不合法的输出分别保留状态，整卷成绩的分母固定100；另报有效题与技术问题，不用一组的缺项删除另一组题位。",
+  "rights": "公开登记仅储存来源、摘要、规则和计数。出生信息、题面、原件及个案日期核查表放在本地题库。"
+}
