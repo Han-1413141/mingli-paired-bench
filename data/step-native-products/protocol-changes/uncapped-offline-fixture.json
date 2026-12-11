@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "fixture": true,
+  "scored": false,
+  "real_remote_requests": 0,
+  "formal_cases": 0,
+  "synthetic_provider_rounds": {
+    "1": 14,
+    "2": 13
+  },
+  "native_host_rounds": {
+    "1": 13,
+    "2": 13
+  },
+  "ledger_v2_complete": 27,
+  "first_batch_suggestions": 43,
+  "first_batch_executed": 41,
+  "real_native_tool_callbacks": 64,
+  "registered_read_skill_success": 64,
+  "rejected_without_execution": {
+    "fixture_unknown_in_mixed": "unsupported_tool",
+    "fixture_bad_arguments_in_mixed": "invalid_arguments",
+    "fixture_unknown_only": "unsupported_tool"
+  },
+  "both_raw_finals_verified": true,
+  "choices": "DECAB",
+  "raw_stdio": {
+    "stdin": {
+      "bytes": 196687,
+      "sha256": "f29f3cd1c050c33ce8632e607f7ed07dfea5316859c84dd27730e682095d107f"
+    },
+    "stdout": {
+      "bytes": 590576,
+      "sha256": "18cda722b76f63904cd27b0855ef077b95d7c9024bb74557ce49d34e9e716f66"
+    },
+    "stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "source_hashes": {
+    "reliability_wire.py": "397dab72aebf503d921925ac7de1fb4810370479444a96b90e3597273c66fb8f",
+    "reliability_worker.py": "37b602a6cfc2c432799f34882f6030a8076afe4c3fa82c8098b658814cb392ac",
+    "reliability_ledger.py": "e396b8b1ba62aa09a71d92e94a1f3363f7351b3a109b37c9d4b5ccbb4946fae4",
+    "reliability_runtime.py": "8c9460ad3f87c3aff5c4f90530ef4537ca8e1e218f6fe1033cbb54406c5f6787",
+    "runtime-registration.json": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+    "reliability_intake.py": "c18dd84e276d2a3486c0bab859fb5eb41c9dddffb8287ef64cea461e6665d9bc"
+  },
+  "fixture_sha256": "c5619c2eba0aa41ba66d7faf92af5bd9b5162351d2b3c9f2d2a4f18003e7aead",
+  "independent_verifier_sha256": "41867205b23a204a65e12cdf3dd559b1d9ceb31fba70d83cbff1056606ec85fc"
+}

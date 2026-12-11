@@ -7,5 +7,7 @@ data/step-hosts/*.csv -text !eol
 data/step-hosts/makeup-v2/*.csv -text !eol
 data/step-hosts/makeup-v2/finals/** -text !eol
 data/step-native-products/analysis-registration.json -text !eol
+data/step-native-products/protocol-changes/uncapped-offline-fixture.json -text !eol
+data/step-native-products/protocol-changes/uncapped-fixture-binding.json -text !eol
 data/classic-rag/c006-ranking-input.csv -text !eol
 data/ai-chart-comparison/fatesign-1.0.0/** -text !eol

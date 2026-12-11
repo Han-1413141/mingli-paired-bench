@@ -1,16 +1,19 @@
 # Step-5 七组工具的同盘首答
 
-这是当前试测的动态快照，七组首试均已结束的命例才列入。同一研究的归档版本以发布时的快照为准。每组计划参加四届赛事的 20 盘、100 道题。目前有 4 盘的七组首试均已结束，命例编号为 C004、C005、C006、C007。
+这是当前试测的动态快照，七组首试均已结束的命例才列入。同一研究的归档版本以发布时的快照为准。每组计划参加四届赛事的 20 盘、100 道题。目前有 5 盘的七组首试均已结束，命例编号为 C004、C005、C006、C007、C008。
 
-| 工具组 | 已结束首试盘 | 收到有效选项 | 答对 | 未收到终答的盘 |
-|---|---:|---:|---:|---:|
-| [Cantian bazi-mcp 0.1.0](https://github.com/cantian-ai/bazi-mcp) | 4 | 20/20 | 3 | 0 |
-| [bazi-pai-pan（八字排盘）](https://github.com/jinchenma94/bazi-skill/tree/112a5d84cd1a001a0038cafca3be68d93e4c0cc9) | 4 | 15/20 | 2 | 1 |
-| [mingli-skills（奇门模块）](https://github.com/weizeW/mingli-skills/tree/c16eca0964ec79268aa20415c09a9ce242b8c009) | 4 | 20/20 | 5 | 0 |
-| [taibu-divination（八字模块）](https://github.com/hhszzzz/taibu/tree/4b2a51a97390179ebe219ecbfb6646047b8aaba4) | 4 | 20/20 | 4 | 0 |
-| [bazi-ziwei（八字、紫微合盘）](https://github.com/dzcmemory-web/bazi-ziwei-skills/tree/2cde65c2b289666dec5924a3086f3c86386bcbc3) | 4 | 10/20 | 1 | 2 |
-| [mingyu-mcp 0.4.3](https://github.com/Brhiza/mingyu) | 4 | 15/20 | 1 | 1 |
-| 自研命理 CLI | 4 | 0/20 | — | 4 |
+模型和题卷保持原登记。第一版每盘最多调用工具 40 次，每阶段最多请求模型 12 次。旧版已领取的 41 个首试保留原件。后续版本撤销这两类次数上限，按实际收件分列。
+
+| 运行版本 | 工具组 | 已结束首试盘 | 收到有效选项 | 答对 | 未收到终答的盘 |
+|---|---|---:|---:|---:|---:|
+| 第一版 | [Cantian bazi-mcp 0.1.0](https://github.com/cantian-ai/bazi-mcp) | 5 | 25/25 | 4 | 0 |
+| 第一版 | [bazi-pai-pan（八字排盘）](https://github.com/jinchenma94/bazi-skill/tree/112a5d84cd1a001a0038cafca3be68d93e4c0cc9) | 5 | 20/25 | 4 | 1 |
+| 第一版 | [mingli-skills（奇门模块）](https://github.com/weizeW/mingli-skills/tree/c16eca0964ec79268aa20415c09a9ce242b8c009) | 5 | 25/25 | 8 | 0 |
+| 第一版 | [taibu-divination（八字模块）](https://github.com/hhszzzz/taibu/tree/4b2a51a97390179ebe219ecbfb6646047b8aaba4) | 5 | 25/25 | 5 | 0 |
+| 第一版 | [bazi-ziwei（八字、紫微合盘）](https://github.com/dzcmemory-web/bazi-ziwei-skills/tree/2cde65c2b289666dec5924a3086f3c86386bcbc3) | 5 | 10/25 | 1 | 2 |
+| 第一版 | [mingyu-mcp 0.4.3](https://github.com/Brhiza/mingyu) | 5 | 20/25 | 2 | 1 |
+| 第一版 | 自研命理 CLI | 4 | 0/20 | — | 4 |
+| 无次数上限版 | 自研命理 CLI | 1 | 0/5 | — | 1 |
 
 ### 已有原件可核对的未交卷情况
 
@@ -18,6 +21,8 @@
 - C005 自研 CLI。本回合请求了菜单外的 `ziwei_view`。 Step 原生回合已完整返回工具请求和用量，客户端验证失败，未交第二阶段终答。
 - C006 自研 CLI。本回合请求了菜单外的 `ziwei_view`。 Step 原生回合已完整返回工具请求和用量，客户端验证失败，未交第二阶段终答。
 - C007 自研 CLI。此前已有 25 次工具调用，当前回合又提出 16 个，超过 40 次上限。 Step 原生回合已完整返回工具请求和用量，客户端验证失败，未交第二阶段终答。
+
+自研 C004、C007 的原始工具回合超过第一版上限，未产生终答。用户已授权在 140 个首试结束后按新规约各补答一次，补答另列，不覆盖首试。配对表按产品和自研对照各自的版本分列，跨版本行单独标明。
 
 七组使用同一原生 Codex 宿主、相同的两轮提示和 StepThesis 官方接口。模型自行决定是否调用本组工具。未知回执及技术中断保留原始状态，未给出有效选项的题不进入配对比较。C007、C008、C009 的原题没有时区，六款外部产品无法排盘，自研 CLI 仍可按原卷所给时刻运行。这 15 题与其他 85 题分列。
 

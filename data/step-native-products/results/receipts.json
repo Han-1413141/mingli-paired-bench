@@ -9,7 +9,8 @@
     "C004",
     "C005",
     "C006",
-    "C007"
+    "C007",
+    "C008"
   ],
   "source": {
     "reference_options_sha256": "9fd6100b06e4af7e444fdef6b70d93126814c713c13835f9b314a9dd9947228b",
@@ -50,6 +51,7 @@
     {
       "case_id": "C004",
       "arm": "mcp_cantian",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -127,6 +129,7 @@
     {
       "case_id": "C004",
       "arm": "skill_bazi_paipan",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -266,6 +269,7 @@
     {
       "case_id": "C004",
       "arm": "skill_mingli",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -533,6 +537,7 @@
     {
       "case_id": "C004",
       "arm": "skill_taibu",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -848,6 +853,7 @@
     {
       "case_id": "C004",
       "arm": "skill_bazi_ziwei",
+      "protocol_version": "v1_limited",
       "status": "unknown_held",
       "tool_outcome": {
         "status": "executed",
@@ -909,6 +915,7 @@
     {
       "case_id": "C004",
       "arm": "mcp_mingyu",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -1104,6 +1111,7 @@
     {
       "case_id": "C004",
       "arm": "self_cli",
+      "protocol_version": "v1_limited",
       "status": "unknown_held",
       "tool_outcome": {
         "status": "executed",
@@ -1546,6 +1554,7 @@
     {
       "case_id": "C005",
       "arm": "mcp_cantian",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -1645,6 +1654,7 @@
     {
       "case_id": "C005",
       "arm": "skill_bazi_paipan",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -1822,6 +1832,7 @@
     {
       "case_id": "C005",
       "arm": "skill_mingli",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -2075,6 +2086,7 @@
     {
       "case_id": "C005",
       "arm": "skill_taibu",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -2438,6 +2450,7 @@
     {
       "case_id": "C005",
       "arm": "skill_bazi_ziwei",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -2607,6 +2620,7 @@
     {
       "case_id": "C005",
       "arm": "mcp_mingyu",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -2714,6 +2728,7 @@
     {
       "case_id": "C005",
       "arm": "self_cli",
+      "protocol_version": "v1_limited",
       "status": "unknown_held",
       "tool_outcome": {
         "status": "not_invoked",
@@ -2782,6 +2797,7 @@
     {
       "case_id": "C006",
       "arm": "mcp_cantian",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -2881,6 +2897,7 @@
     {
       "case_id": "C006",
       "arm": "skill_bazi_paipan",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -3064,6 +3081,7 @@
     {
       "case_id": "C006",
       "arm": "skill_mingli",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -3317,6 +3335,7 @@
     {
       "case_id": "C006",
       "arm": "skill_taibu",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -3560,6 +3579,7 @@
     {
       "case_id": "C006",
       "arm": "skill_bazi_ziwei",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -3737,6 +3757,7 @@
     {
       "case_id": "C006",
       "arm": "mcp_mingyu",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "executed",
@@ -3822,6 +3843,7 @@
     {
       "case_id": "C006",
       "arm": "self_cli",
+      "protocol_version": "v1_limited",
       "status": "unknown_held",
       "tool_outcome": {
         "status": "executed",
@@ -4001,6 +4023,7 @@
     {
       "case_id": "C007",
       "arm": "mcp_cantian",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "unavailable",
@@ -4122,6 +4145,7 @@
     {
       "case_id": "C007",
       "arm": "skill_bazi_paipan",
+      "protocol_version": "v1_limited",
       "status": "unknown_held",
       "tool_outcome": {
         "status": "unavailable",
@@ -4443,6 +4467,7 @@
     {
       "case_id": "C007",
       "arm": "skill_mingli",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "unavailable",
@@ -4834,6 +4859,7 @@
     {
       "case_id": "C007",
       "arm": "skill_taibu",
+      "protocol_version": "v1_limited",
       "status": "completed",
       "tool_outcome": {
         "status": "unavailable",
@@ -5071,6 +5097,7 @@
     {
       "case_id": "C007",
       "arm": "skill_bazi_ziwei",
+      "protocol_version": "v1_limited",
       "status": "unknown_held",
       "tool_outcome": {
         "status": "unavailable",
@@ -5340,6 +5367,7 @@
     {
       "case_id": "C007",
       "arm": "mcp_mingyu",
+      "protocol_version": "v1_limited",
       "status": "unknown_held",
       "tool_outcome": {
         "status": "unavailable",
@@ -5467,6 +5495,7 @@
     {
       "case_id": "C007",
       "arm": "self_cli",
+      "protocol_version": "v1_limited",
       "status": "unknown_held",
       "tool_outcome": {
         "status": "executed",
@@ -5759,6 +5788,1673 @@
         "automatic_makeup_as_network_failure": false,
         "response_sha256": "ba5a96cdfa77618e1afab8576c9727f0c7083d6e879e77c01942cb4f34e33442"
       }
+    },
+    {
+      "case_id": "C008",
+      "arm": "mcp_cantian",
+      "protocol_version": "v1_limited",
+      "status": "completed",
+      "tool_outcome": {
+        "status": "unavailable",
+        "product_invoked": true,
+        "skill_read": false,
+        "calls": [
+          {
+            "sequence": 1,
+            "stage": 1,
+            "name": "cantian_bazi",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "91f7266713267f5ebfbd92771b17bd2bc8b39f1639b1606917680e349d4a716b"
+          },
+          {
+            "sequence": 2,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "a18124d9edddcfbeadb6cc091ab879cf9a2ec72aa9172ac22f5228b3cf7e0345"
+          },
+          {
+            "sequence": 3,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "9c5cb3aa80d3b48173923b3188d1caa6a5ead813a60f15ca6c9869741aad499e"
+          }
+        ]
+      },
+      "native_usage": [
+        {
+          "stage": 1,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 821,
+          "completion_tokens": 141,
+          "total_tokens": 962
+        },
+        {
+          "stage": 1,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 1017,
+          "completion_tokens": 1138,
+          "total_tokens": 2155
+        },
+        {
+          "stage": 1,
+          "step": 3,
+          "status": "completed",
+          "prompt_tokens": 2224,
+          "completion_tokens": 552,
+          "total_tokens": 2776
+        },
+        {
+          "stage": 1,
+          "step": 4,
+          "status": "completed",
+          "prompt_tokens": 2840,
+          "completion_tokens": 9584,
+          "total_tokens": 12424
+        },
+        {
+          "stage": 2,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 4111,
+          "completion_tokens": 4534,
+          "total_tokens": 8645
+        }
+      ],
+      "sealed_sha256": "606e34458d253f2f8a757bc42bd360d87b0657e580b0d54aab1b83df3627e084",
+      "source_hashes": {
+        "grant": "0c5a8778730e2d6d579fa11850f8e1ef73d9cb41a82a26bb1d0b5d4e303bbb7c",
+        "reaped": "1b676e9d8baf0bfcb18bfa56b8030b23f16fd2ac8e2ddea73873e5ab86be087f",
+        "outcome": "e45cb7e2697d3ac95829048ec6a559e5d95dddd77ca679d9d86535da647e8307",
+        "evidence": "a03f4b2b7515794b29ab939155b9e87341472bdac27cd7e1cf4967db12274755",
+        "final": "b410c0e405d8859d8f5beecbe00f62884da9915a2b0ad68136fd6a2a72f3018b",
+        "step": [
+          {
+            "stage": 1,
+            "step": 1,
+            "request": "6c00245711d3083e84a11efcf8aa799c495ea4aab0c50d83d76d28b3fb059231",
+            "response": "bbfea2a87f902a97ff40cde40070d6343c34a15ef8068dbd28fe842a9f8f945d"
+          },
+          {
+            "stage": 1,
+            "step": 2,
+            "request": "6ea395e7c490ee5fc4ab5107b5caabac1c6f38fc5e220a79e87f1054d2e451c5",
+            "response": "a3d4030c27d2fc34c3f32dfdb047c06672ff2208db84733e9e9585477faeab05"
+          },
+          {
+            "stage": 1,
+            "step": 3,
+            "request": "4d68c247d61e76e564fef1b520ee04d596d463223bde7f7f46f8052998fed64d",
+            "response": "c882c5f8db8db8e2db17d6c2d7489332f2397b31e2a876778b3f10c2501e932b"
+          },
+          {
+            "stage": 1,
+            "step": 4,
+            "request": "616d9a20bbfcac01b8b3c32c286ecc7eb10c27fdf9912f04e633b31a5e45360f",
+            "response": "7b2b90366dafb503f6d8b8c96763361a6812c00530b81db1d8ee1c1e164d5370"
+          },
+          {
+            "stage": 2,
+            "step": 1,
+            "request": "831dadbac4566dc7cceefcde0f1baacc521d2bcff920254fd61901dfc60833eb",
+            "response": "509f9d97f2c5e2dc0924f070dd00f7112161642a2244c22c0b57cdda1a255cc9"
+          }
+        ],
+        "result": "116d90b145e72012b15ff782ebb815769a4a4fd36d10d188da38550911f24846",
+        "turn": "5446b9a5325b536261ca0e2a188800ad7e4b738077ef71a3a016e5ddcfeb4398",
+        "parser": "825eca58af0d282ae63eaf2c473868d248978cd9e225a68378dd64bcab583546"
+      }
+    },
+    {
+      "case_id": "C008",
+      "arm": "skill_bazi_paipan",
+      "protocol_version": "v1_limited",
+      "status": "completed",
+      "tool_outcome": {
+        "status": "unavailable",
+        "product_invoked": true,
+        "skill_read": true,
+        "calls": [
+          {
+            "sequence": 1,
+            "stage": 1,
+            "name": "skill_bazi",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "d7c93330258bad10404924a60bda1ffed2d17ca45f2bd052e6c47aa9ff8ae111"
+          },
+          {
+            "sequence": 2,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "835c5b0aa5c1aa1b73c14715f1f1f8e268d11fb298cad3675d53e307ca129326"
+          },
+          {
+            "sequence": 3,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "96c32d8400476849f4848855fab84ba44d0c96339f5d5a01e0d9ba01a844561f"
+          },
+          {
+            "sequence": 4,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "dddee1fd80eb828f42d245b112bc3190ec396848932c9fadcde325adb0e40ffd"
+          },
+          {
+            "sequence": 5,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "d52cf7996caf5795b3fa9bf7fc51a7d9527f0fbe1d5aa88c2b3ca7b1a01033fc"
+          },
+          {
+            "sequence": 6,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "7191ea3de2c3b26100ee37d9c2e2042055c7fa7f2735255b26468479c156a99a"
+          },
+          {
+            "sequence": 7,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "d82b6834ffe26ab3134e9b620971d024e2db03ed0649180784397a96b37be992"
+          },
+          {
+            "sequence": 8,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "ec66009ad314880556d761ee51ae5a4d869af244af56335cc28fec87e9d055cc"
+          },
+          {
+            "sequence": 9,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "73b64138e720fe3ba0d4ac480788afd9fdffc2b822cef9b77058dff226216cf5"
+          },
+          {
+            "sequence": 10,
+            "stage": 1,
+            "name": "skill_bazi",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "d7c93330258bad10404924a60bda1ffed2d17ca45f2bd052e6c47aa9ff8ae111"
+          },
+          {
+            "sequence": 11,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "da5e7de37d5a53b6c0b684b1c94df58ed2eb631abaa41fd4e2133139c1146488"
+          },
+          {
+            "sequence": 12,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "fe16b44b23a8d242355d370a813b6349d1a71e2ae72a3a84bdaee1df296761e4"
+          }
+        ]
+      },
+      "native_usage": [
+        {
+          "stage": 1,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 1098,
+          "completion_tokens": 220,
+          "total_tokens": 1318
+        },
+        {
+          "stage": 1,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 1372,
+          "completion_tokens": 408,
+          "total_tokens": 1780
+        },
+        {
+          "stage": 1,
+          "step": 3,
+          "status": "completed",
+          "prompt_tokens": 15510,
+          "completion_tokens": 3957,
+          "total_tokens": 19467
+        },
+        {
+          "stage": 1,
+          "step": 4,
+          "status": "completed",
+          "prompt_tokens": 19618,
+          "completion_tokens": 8197,
+          "total_tokens": 27815
+        },
+        {
+          "stage": 1,
+          "step": 5,
+          "status": "completed",
+          "prompt_tokens": 28603,
+          "completion_tokens": 342,
+          "total_tokens": 28945
+        },
+        {
+          "stage": 1,
+          "step": 6,
+          "status": "completed",
+          "prompt_tokens": 28999,
+          "completion_tokens": 14510,
+          "total_tokens": 43509
+        },
+        {
+          "stage": 1,
+          "step": 7,
+          "status": "completed",
+          "prompt_tokens": 43685,
+          "completion_tokens": 8445,
+          "total_tokens": 52130
+        },
+        {
+          "stage": 1,
+          "step": 8,
+          "status": "completed",
+          "prompt_tokens": 52231,
+          "completion_tokens": 2811,
+          "total_tokens": 55042
+        },
+        {
+          "stage": 2,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 53416,
+          "completion_tokens": 11604,
+          "total_tokens": 65020
+        }
+      ],
+      "sealed_sha256": "7429c04ce7f537cc9b5e2591e0da68222d18fad9c423bd0adc1a46ab3d30ae8b",
+      "source_hashes": {
+        "grant": "0df826556116cdcc858d0efe6b8c32e640587fa6aed573d4c48614879eb7a968",
+        "reaped": "7c8491315c55642020202e372a70a691b82b88e221ba7fc8b9cc5c2b319cc3c8",
+        "outcome": "371ba58ecad40c61eb01b482321548a92252c556d2a2ece11c8605bd79b37c46",
+        "evidence": "d2a71409045534fa88d99a4ad7317b0ec91bae7afa6363777c6de04082ef9875",
+        "final": "2bb2d1159c6666550137e3c45dc37d57dac5ba38547bfac0b225c42efaf1e84d",
+        "step": [
+          {
+            "stage": 1,
+            "step": 1,
+            "request": "1f9caebb9064c539b58c72ec1285ce556322b117d6407d839dc41c4cc89b1e1b",
+            "response": "e69677ec2df2242f592f984457a62135eb586f696da335de34a59461cd7594fb"
+          },
+          {
+            "stage": 1,
+            "step": 2,
+            "request": "fbb690ab41ad22bbe1a1143bf8293f171fd9083ceadfbdd2ae05d509055a6097",
+            "response": "1a7fe9f5753f3111220e022b8b0025259e4f52da3a602ff75213c8ec87f8fe38"
+          },
+          {
+            "stage": 1,
+            "step": 3,
+            "request": "2582473f2743e064ae4f8b61a629771535dbcbd087b137fc53ef48f78b8602cd",
+            "response": "2ff5b59b71cc95589a06ae263bfda3c160eb881345c45f361d29fe1504f22f53"
+          },
+          {
+            "stage": 1,
+            "step": 4,
+            "request": "6fb9bb2eb89cf82865aa904e74552592ec42289e0e26ee084e25ba2e7073d612",
+            "response": "94b4fafc609836b45e6299ad5cb915bc59900fd1e35c5b4017ce0a387ea8a699"
+          },
+          {
+            "stage": 1,
+            "step": 5,
+            "request": "9c2f547a3a270f5e832d430f30013b2f330e5bc271409699b4a731fd409e83b9",
+            "response": "eb49b75a4abdec3c6013ee52e9988d4b02aa0d0986e4c601029a3f2efcbcc254"
+          },
+          {
+            "stage": 1,
+            "step": 6,
+            "request": "696c48f857af4f827871c23ab75c286be82c22b08d616fb20f03eaab6c38cefe",
+            "response": "5cd91815762bdafcea88a932fa3e8d1c578d07f2781c8b862828346a197285cf"
+          },
+          {
+            "stage": 1,
+            "step": 7,
+            "request": "210b788d60b3263393720206967fbbcd582c32c2f704b1e3b16f266dcd579362",
+            "response": "78446da0934f4abe0c8c64bf3c5b455ecf09123ea746f380a23232b60c9a3956"
+          },
+          {
+            "stage": 1,
+            "step": 8,
+            "request": "a00a0c4435cc87fd3f760ab187968e0e1eacc869fa293afef50799fc0e6421ea",
+            "response": "f2df294ddab605becf76a8d04f12ad5671a969fe20da2355034e5ae7de463184"
+          },
+          {
+            "stage": 2,
+            "step": 1,
+            "request": "29e7af941690b0d05199a19d6e310c0c8ab4c52ea7f7c918fe448e2f745be62a",
+            "response": "ec2a97f54362bd20ffd9127cb26d31bcd5b141635c0dadd776172ff1754d81bd"
+          }
+        ],
+        "result": "ef985e064432a79c3c5cfd73e4eb7fd5c6d1c2b2d4aa77e5b316d5a5f9ef47f1",
+        "turn": "3bba99631f23ee28e2f2acea9d66d102794ab4aa53bc1473588ca42f41ed304e",
+        "parser": "825eca58af0d282ae63eaf2c473868d248978cd9e225a68378dd64bcab583546"
+      }
+    },
+    {
+      "case_id": "C008",
+      "arm": "skill_mingli",
+      "protocol_version": "v1_limited",
+      "status": "completed",
+      "tool_outcome": {
+        "status": "unavailable",
+        "product_invoked": true,
+        "skill_read": true,
+        "calls": [
+          {
+            "sequence": 1,
+            "stage": 1,
+            "name": "skill_qimen",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "f6905fbe8e6e6b769dd665ec5fa8e0cb0bf3212538e74d8521d7bdb167775cc8"
+          },
+          {
+            "sequence": 2,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "5f8bbaff3383d2c8315c7ec2e64a5daf74e011a70bf0c71c8ba6b8558d4bce6e"
+          },
+          {
+            "sequence": 3,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "32edfc3e5cebe2b6213f88cc85d3a4171cebaca603ae2516bf2b3c71b7b3b1ca"
+          },
+          {
+            "sequence": 4,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "046efa41071412f6eaa5ce783d4aac0a4bdb5a45f930f40fd126e81de33e9384"
+          },
+          {
+            "sequence": 5,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "5a9ac90f801211feb7c411c0423cef8b169d490d0bbdabe80fea3775627e9058"
+          },
+          {
+            "sequence": 6,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "1cc4ebcc79874a84faca5f176df006c6f7ed28ca1f6ed0486c87311e8f31eec9"
+          },
+          {
+            "sequence": 7,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "f94647fc938bc08ec304a6def69fc6b655e9cd1379c2f83c8be6a0721f78ed0c"
+          },
+          {
+            "sequence": 8,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "b691afdbc17676c236a0ceaea22840dd0adddf910b1b2a6cf1b68595d136b39b"
+          },
+          {
+            "sequence": 9,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "b10e2a4a340d97dcf1651d96b33235571a9ae4437fe5aec1dee939336b49bf06"
+          },
+          {
+            "sequence": 10,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "92d22ebc330fa09c660ccc2d638118e9de290d3351a4971d7fb2ef24256e14ea"
+          },
+          {
+            "sequence": 11,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "48060aa59728f57141633511677a6e9c0c5612e5e21e27a2fb4a4631dc305e33"
+          },
+          {
+            "sequence": 12,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "07aeca16ad2aafa7b532825e7d5a86f9035763a4d6f8f91c6133acd4e77e1bab"
+          },
+          {
+            "sequence": 13,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "b375980440080d3699243d79f17e92db82bdfc55307cd2cbf21fb63d8f1a402c"
+          },
+          {
+            "sequence": 14,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "f8e620fabc0cf83b91d358260ef3dd75de1ecc664195fa31de1529fcba355244"
+          },
+          {
+            "sequence": 15,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "bf3b8dc9e9e050905bc0e0762db40e204c2eec7b3d4c63b0be9ff0f046c630ca"
+          },
+          {
+            "sequence": 16,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "e1910e0be338eaa78bc5a25796c2c4df8779278e7616721c8fb01f5464d28a10"
+          },
+          {
+            "sequence": 17,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "c947ae392f427f1a025c1360ba984205da0cd779ae759eaf25da91b996a9e99b"
+          },
+          {
+            "sequence": 18,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "3b89ef324949d518d3b9fcd30bf99beb93c33131630a3b94dc4bf50d6e750a75"
+          },
+          {
+            "sequence": 19,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "793abe808d2fc4772a1b5870b5808e3b6d5c2b35a9210db21f3b897c9081476a"
+          },
+          {
+            "sequence": 20,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "8edee77cc4b76e4a359bae3d5b5ab7278106f12e88e93542cf87f07999c8f58f"
+          },
+          {
+            "sequence": 21,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "a00381fbf6576eed6c790e1fabd7e06e49e04ac570680ee910a77c9275e7e7e8"
+          },
+          {
+            "sequence": 22,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "7b2e5237356298562ff811439524518764fd9afc0d0c57b9433e291f9fd4ec0c"
+          }
+        ]
+      },
+      "native_usage": [
+        {
+          "stage": 1,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 1035,
+          "completion_tokens": 316,
+          "total_tokens": 1351
+        },
+        {
+          "stage": 1,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 4592,
+          "completion_tokens": 1024,
+          "total_tokens": 5616
+        },
+        {
+          "stage": 1,
+          "step": 3,
+          "status": "completed",
+          "prompt_tokens": 21349,
+          "completion_tokens": 2480,
+          "total_tokens": 23829
+        },
+        {
+          "stage": 1,
+          "step": 4,
+          "status": "completed",
+          "prompt_tokens": 23972,
+          "completion_tokens": 2816,
+          "total_tokens": 26788
+        },
+        {
+          "stage": 1,
+          "step": 5,
+          "status": "completed",
+          "prompt_tokens": 26897,
+          "completion_tokens": 9231,
+          "total_tokens": 36128
+        },
+        {
+          "stage": 1,
+          "step": 6,
+          "status": "completed",
+          "prompt_tokens": 39165,
+          "completion_tokens": 435,
+          "total_tokens": 39600
+        },
+        {
+          "stage": 1,
+          "step": 7,
+          "status": "completed",
+          "prompt_tokens": 54144,
+          "completion_tokens": 5382,
+          "total_tokens": 59526
+        },
+        {
+          "stage": 1,
+          "step": 8,
+          "status": "completed",
+          "prompt_tokens": 59852,
+          "completion_tokens": 1248,
+          "total_tokens": 61100
+        },
+        {
+          "stage": 1,
+          "step": 9,
+          "status": "completed",
+          "prompt_tokens": 61238,
+          "completion_tokens": 4340,
+          "total_tokens": 65578
+        },
+        {
+          "stage": 1,
+          "step": 10,
+          "status": "completed",
+          "prompt_tokens": 67117,
+          "completion_tokens": 1519,
+          "total_tokens": 68636
+        },
+        {
+          "stage": 1,
+          "step": 11,
+          "status": "completed",
+          "prompt_tokens": 70175,
+          "completion_tokens": 5199,
+          "total_tokens": 75374
+        },
+        {
+          "stage": 1,
+          "step": 12,
+          "status": "completed",
+          "prompt_tokens": 75688,
+          "completion_tokens": 5695,
+          "total_tokens": 81383
+        },
+        {
+          "stage": 2,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 77331,
+          "completion_tokens": 7714,
+          "total_tokens": 85045
+        }
+      ],
+      "sealed_sha256": "ad4210d8725eac94ee3c67602d4e9a1b09252122bbb4654f2a37b20d110580f4",
+      "source_hashes": {
+        "grant": "e9ccf75528afa053ad7cbf99154f6f4b518f02b4ab09c73e69199ff915b0754f",
+        "reaped": "2f5d569760c3f2d280f999c336d1a5d3b463d26483a67d254448ca4de777b299",
+        "outcome": "446816f8b1ff2ff1bd3b7fa4bbe3e56e8e0959a19d04061c509d24556c5bf51a",
+        "evidence": "46ccc662c10281c2d8a2a0d7bfacd7dae98e3d1656174d770e67c83f16797828",
+        "final": "07ab9734c1599d69235b7a5d4f9f1c4ab432aa8f027183e48e7304a5e1f315bf",
+        "step": [
+          {
+            "stage": 1,
+            "step": 1,
+            "request": "5df826c6d5808e2ee60b17c28485a5b9a2b4992718c12b966556a67aebd85fcf",
+            "response": "91d652ed36d9b063581d2ccf20b46ed548875722c79246575db1cdcd53d645a6"
+          },
+          {
+            "stage": 1,
+            "step": 2,
+            "request": "e23ce57f22fe24e8a6d8e22dfb4a76a0dd23c2d6373dc192b0cd6b333abb4e70",
+            "response": "fae6c1c6186725f6352ce0d7ef7f7cccc699d99cb63fd741ffd21afbb6833ed5"
+          },
+          {
+            "stage": 1,
+            "step": 3,
+            "request": "11dc91b59311888a244771b5614108d345a0998be84a5ed199ddd5255b3a32e3",
+            "response": "54c7a1648ec0c3864fcc51a9dc35eba4c9331e3add327a156e778c24599311b8"
+          },
+          {
+            "stage": 1,
+            "step": 4,
+            "request": "c1afa83859dd6853b9203c4d78b90c793241214dfb2584ee014106cbb3cd433a",
+            "response": "7c776c5a6fcc8ba1010fa820dc02db1adf1dd3af1922a57002b6f631d6913e8e"
+          },
+          {
+            "stage": 1,
+            "step": 5,
+            "request": "52aedf5828bae7a854291afadeef12092a36ed7380e1fc91d164ce8caecd3af2",
+            "response": "f5e504d0b3f4e4dd4807afe658913b3534eb69fba8959971c0d6ae6187d4c2b1"
+          },
+          {
+            "stage": 1,
+            "step": 6,
+            "request": "da3934297ebcd396f7ab9c39bb56130f70fbe3d2c5c2d0be13fadb36aa640c9d",
+            "response": "c505caa2542cdb6c48515f3f1f1c2db9c76943a41ea30fac1df09541724188ff"
+          },
+          {
+            "stage": 1,
+            "step": 7,
+            "request": "637887436df8666e870e9350c47888391758cb7972bc248fa90b3ef67dc9e9d6",
+            "response": "78623fdcf2bf4d9b4990791bb57a66124bb6aaea9ea8b93d812786a2dc36d7b9"
+          },
+          {
+            "stage": 1,
+            "step": 8,
+            "request": "a9276c2142be2bf435361da8c5fa59f5fdfff510ff458d52d23b3bca2ebcf460",
+            "response": "b9bec2f4d282bea3c37b94ff5d977c3bf18ad8078a11422063bf73906ea0a317"
+          },
+          {
+            "stage": 1,
+            "step": 9,
+            "request": "be573129be58671983ef26e0c3ee90418a522d859f34f8d0afb15730ba2726a0",
+            "response": "a1e9c742056ac06a7c9b37b7ab30d49ac2f4b055c78c5d70ebd24676aaa4c173"
+          },
+          {
+            "stage": 1,
+            "step": 10,
+            "request": "c51900f2fbebb7a6417cc459e61141b582197804e3eff4d8b1bb6eb954f3c85e",
+            "response": "aaf2bb93d984b2fab06c02930e01d651de5742b495037b7b2685774fa7850242"
+          },
+          {
+            "stage": 1,
+            "step": 11,
+            "request": "fabe8a4caf2172854555c03981391eff299b0287ee956006c22c5f4b9ca15d1e",
+            "response": "60d6c44e205924de4c5760628d2965abe48328a2d12291722d14880d04fed203"
+          },
+          {
+            "stage": 1,
+            "step": 12,
+            "request": "a5693cf5e36de5e6adb629948827e114150fad88668cc54830d6453160aeb253",
+            "response": "6e77c878eb466ca357791acc5a2d34621fe3d34efb04cd88fc6324769a5fafbb"
+          },
+          {
+            "stage": 2,
+            "step": 1,
+            "request": "043b06534a09c48468fe931bf8f5443b618577652fb967e3dcafbcd46485da8f",
+            "response": "114584e31d313f6fdb687dbe266bb3ea1b46cf2dbdae7900880cf2f8b71ea880"
+          }
+        ],
+        "result": "5fe9dfcb7eecbc0e2e3882adf0c5d5148332f90334d5869423bc7325f15e218b",
+        "turn": "aa15e2a77da147a1dae75a3be8e1e2b01220acda8b68ac4ac535fb9cc956e942",
+        "parser": "825eca58af0d282ae63eaf2c473868d248978cd9e225a68378dd64bcab583546"
+      }
+    },
+    {
+      "case_id": "C008",
+      "arm": "skill_taibu",
+      "protocol_version": "v1_limited",
+      "status": "completed",
+      "tool_outcome": {
+        "status": "unavailable",
+        "product_invoked": true,
+        "skill_read": true,
+        "calls": [
+          {
+            "sequence": 1,
+            "stage": 1,
+            "name": "taibu_bazi",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "fa312856f5d186100ec9db899065d62b49962626aedf89e5574e2022b0cc3dd7"
+          },
+          {
+            "sequence": 2,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "f2a003eb0899eba36073a374caf475f284ae7786978bd7bdd01b260b7f41d535"
+          },
+          {
+            "sequence": 3,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "bc8a26e3b97640c647cb898f775266c1ddd4d8be6b2da62e3cb83bc611e9e999"
+          },
+          {
+            "sequence": 4,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "2d3c5dc6228dc71c10b07cb8a11913dc40e4c4b2f0706fee985d3d6592e6b2d9"
+          },
+          {
+            "sequence": 5,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "4a380dbb07105b6b5f168aa06a3a7aff31ae44c6728811b99ad653f251f8e279"
+          },
+          {
+            "sequence": 6,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "c202993cdf575c419b9231e7ba1358164118ce949af1906c4bad2b6b241b2037"
+          },
+          {
+            "sequence": 7,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "a327dc5d3f26bf9f6e97feaff4bf23e5b1c925fc098f1e44348a3bb312529ff3"
+          },
+          {
+            "sequence": 8,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "ece4adf3e83f24a4f70a79e3b77ceb69d852bd9d009938f2bf3fb329fde72b40"
+          },
+          {
+            "sequence": 9,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "18549cb0977d191c3b29b31906640e0dc95807452982f3d2d00579d554ac8187"
+          },
+          {
+            "sequence": 10,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "d092f69efeaaced0fb33986e246bca7c70fa1d7715fd786eab30ff4604f464da"
+          },
+          {
+            "sequence": 11,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "ca4f0708ee9c8a12562d72be48c0188b1adc7ed21080b51a8f645d5b12ea40d3"
+          },
+          {
+            "sequence": 12,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "5d63dae91dde3e8302f5f690593c336f30f3ca48443e4268e58fdf76cb174eb0"
+          },
+          {
+            "sequence": 13,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "fda6dbbcf206dd1e0d0bc16fb8883791537a2eff9f40bc4b076339332d272110"
+          },
+          {
+            "sequence": 14,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "a8417ff7a42ae2362726c490ce4bac9f4961366c46776f466786ad3b4f414e09"
+          },
+          {
+            "sequence": 15,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "bdec5fac8c1dfb2110513f74c642593d21238e5a54d16806bae08c923bfe82f9"
+          },
+          {
+            "sequence": 16,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "0007ee4c2dc7dc7945ac17a411a828038c493ed4f5aef4352711b10502b3e932"
+          },
+          {
+            "sequence": 17,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "dfd68533b24aaa18a5f04c8e948bb572e024469578d91bd8390561a7cf716403"
+          },
+          {
+            "sequence": 18,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "6a467c6da99a749b7217650a1f864cae81ae393e3247eda858fcfd50f525478a"
+          }
+        ]
+      },
+      "native_usage": [
+        {
+          "stage": 1,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 1045,
+          "completion_tokens": 587,
+          "total_tokens": 1632
+        },
+        {
+          "stage": 1,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 7467,
+          "completion_tokens": 1719,
+          "total_tokens": 9186
+        },
+        {
+          "stage": 1,
+          "step": 3,
+          "status": "completed",
+          "prompt_tokens": 9315,
+          "completion_tokens": 2549,
+          "total_tokens": 11864
+        },
+        {
+          "stage": 1,
+          "step": 4,
+          "status": "completed",
+          "prompt_tokens": 19352,
+          "completion_tokens": 5449,
+          "total_tokens": 24801
+        },
+        {
+          "stage": 1,
+          "step": 5,
+          "status": "completed",
+          "prompt_tokens": 26936,
+          "completion_tokens": 12465,
+          "total_tokens": 39401
+        },
+        {
+          "stage": 2,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 27846,
+          "completion_tokens": 1710,
+          "total_tokens": 29556
+        },
+        {
+          "stage": 2,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 29753,
+          "completion_tokens": 682,
+          "total_tokens": 30435
+        },
+        {
+          "stage": 2,
+          "step": 3,
+          "status": "completed",
+          "prompt_tokens": 30657,
+          "completion_tokens": 1308,
+          "total_tokens": 31965
+        },
+        {
+          "stage": 2,
+          "step": 4,
+          "status": "completed",
+          "prompt_tokens": 32151,
+          "completion_tokens": 888,
+          "total_tokens": 33039
+        },
+        {
+          "stage": 2,
+          "step": 5,
+          "status": "completed",
+          "prompt_tokens": 34854,
+          "completion_tokens": 1512,
+          "total_tokens": 36366
+        },
+        {
+          "stage": 2,
+          "step": 6,
+          "status": "completed",
+          "prompt_tokens": 37841,
+          "completion_tokens": 14575,
+          "total_tokens": 52416
+        },
+        {
+          "stage": 2,
+          "step": 7,
+          "status": "completed",
+          "prompt_tokens": 52745,
+          "completion_tokens": 304,
+          "total_tokens": 53049
+        },
+        {
+          "stage": 2,
+          "step": 8,
+          "status": "completed",
+          "prompt_tokens": 53280,
+          "completion_tokens": 1744,
+          "total_tokens": 55024
+        }
+      ],
+      "sealed_sha256": "c4e8b54fdd90e0c9f0fe33d083c58fbf278e63b10aeefbac82827755547cce1a",
+      "source_hashes": {
+        "grant": "19f504d1ac1d9b2e4548b0c1249abaee91873df0582e82ed09cb8bba38d0fb33",
+        "reaped": "2df8d5223db4ac05312990d43f91d2e5d2b9af78822fb4399e3c29fcd2b55d8b",
+        "outcome": "4c5b00344e995084bf9a853d33d3d77eb5e7e186966c3db5c93695d0fe2e71dd",
+        "evidence": "e9a9b3d62e374a0d0813015c2fabc3262d0f53f8d0febf8a7abeaafbd2006f47",
+        "final": "76cca85508c4125681d21eccf65b80428ed472035b41fc927c642fd76d043f50",
+        "step": [
+          {
+            "stage": 1,
+            "step": 1,
+            "request": "24d6952e9cf2d103ef5e5ea6a2e71204edbfa29b6cccdc3dab72bb9605ed1db9",
+            "response": "7cfddac4fe87e1c8980cbd40f8078ae6c7cf01490d99123301b6e1f0be3594d3"
+          },
+          {
+            "stage": 1,
+            "step": 2,
+            "request": "4a7991106d3b76ce849650b1e9927b65319ff2b5fcef3a939ee4f9437f63b230",
+            "response": "07af2a0dff94fd138c480b9b2dff0f0b13702c6f01c768d6e2924e630b9c8177"
+          },
+          {
+            "stage": 1,
+            "step": 3,
+            "request": "ae73ba15c30ff321fc094e0a42414d638ca5d3abb7021e557e2e5d29e5d20b0e",
+            "response": "3263f71559f23f2407a8a5b70cd8455686f33eabae4f36ccc9b6299e4f82f67e"
+          },
+          {
+            "stage": 1,
+            "step": 4,
+            "request": "20ba96e0886febfb7a6bbce976a93f549f6205d545ba0f3e6d02cdc00da4b28f",
+            "response": "ac695ef2ea67ad804000fba770c543268e0e764eca798bc90ef55b50d6db57d8"
+          },
+          {
+            "stage": 1,
+            "step": 5,
+            "request": "b585f1eb82a1e6715eb46fee8296d030289260e6c309b5c231faf0547b1da426",
+            "response": "9694b325cf69d2fd6392c65827c847086302d6a7b71c0c91ef322a0bb2dba237"
+          },
+          {
+            "stage": 2,
+            "step": 1,
+            "request": "22f0bf2bfe5258711c23527dc0724ef2128feedae7917447c06cbce5414d9478",
+            "response": "e2ffb36a2e4c08d2e76a063c3ef060d46de19251c45fe8adde30256b7703a4d4"
+          },
+          {
+            "stage": 2,
+            "step": 2,
+            "request": "b94951fef328391fee8436f45e179d3729f4e3679928d394744adb531d5d7d53",
+            "response": "aca57771b43c091572872ce3c574fe9b400c1dba7af25e7e59f7d28f08b00a25"
+          },
+          {
+            "stage": 2,
+            "step": 3,
+            "request": "06fb1f179c01968fd879e307a3a7e822d3bd4c68ebeb0cc9a986665a36ecc851",
+            "response": "a726a09c5b5801d52c883e932ab821a00ca270c597502ba077043cb9d62e5b0f"
+          },
+          {
+            "stage": 2,
+            "step": 4,
+            "request": "ca157c2c8e9b5896495b773a13f32bebb31f3696f87e9cc70f31fc9a890e18c5",
+            "response": "467060e323dae91e73f8ec53308b0e6b0b71651adcdf9f5e435aee37b8771dba"
+          },
+          {
+            "stage": 2,
+            "step": 5,
+            "request": "016b4781c60b32912daac770e446419feeaafff55da16d9e6f6cc97cf15176aa",
+            "response": "72bd39c86fe789a03c3bf14f15c6495e82213e098fab58fd9ab94f9d7e092be7"
+          },
+          {
+            "stage": 2,
+            "step": 6,
+            "request": "75d257dd587fad6b74d664f998fc1704ca0773615375c7a7eb9a33321a24a372",
+            "response": "76355edef45f725886a9d328770e8e4dd59bb32f77564e0893690ffefbd88b08"
+          },
+          {
+            "stage": 2,
+            "step": 7,
+            "request": "e0c193efbfad68b51564641b65fe8136554e79000239e9e511950c5e5b12c358",
+            "response": "a88146f94673b8849eb2b8b9afbba3ac2ee38c2fbe2e97587b5134da94897bd2"
+          },
+          {
+            "stage": 2,
+            "step": 8,
+            "request": "b9d13c23d569a2a8a4bc9b0707087f538589e12d407c4e70709d198e6256fd65",
+            "response": "be427f48d57aff66f9e89e4007af5839d930b93c0d9dce8daead6f36f62a0677"
+          }
+        ],
+        "result": "5f390683871fba7474c8328f5629b93328a62e0fd54fa6e29c2725b275483b4b",
+        "turn": "654bb38de87fa0e24eede54cac2aa6e3ccd83d2e5134f9568633b367d0d45b25",
+        "parser": "825eca58af0d282ae63eaf2c473868d248978cd9e225a68378dd64bcab583546"
+      }
+    },
+    {
+      "case_id": "C008",
+      "arm": "skill_bazi_ziwei",
+      "protocol_version": "v1_limited",
+      "status": "completed",
+      "tool_outcome": {
+        "status": "unavailable",
+        "product_invoked": true,
+        "skill_read": true,
+        "calls": [
+          {
+            "sequence": 1,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "598a245f005cfff78650ca4d1383d7553aebde7a8e826666619f54cd9265ebe6"
+          },
+          {
+            "sequence": 2,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "28843d49a6d4748822d63ef1af83444bf3c49ee691f017e6c379561635156df1"
+          },
+          {
+            "sequence": 3,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "b56d6deaddb9be72e999129271f2d74e5776096a5e077d48135e571d3cf9b746"
+          },
+          {
+            "sequence": 4,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "734d06eeb526c39b621f56ad631ea601e9c2d408dab947e617318f3079cfd405"
+          },
+          {
+            "sequence": 5,
+            "stage": 1,
+            "name": "read_skill",
+            "result_type": "skill_read",
+            "backend_calls": 1,
+            "result_sha256": "311d91012368c2141ba46716f243a3bc6d316aa37aa235d3671d0d453b7299cc"
+          },
+          {
+            "sequence": 6,
+            "stage": 1,
+            "name": "joint_chart",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "1cbc9acec2352394fb86b89be30212fef9a38bd55474da64bb2b21b89eb6dc5e"
+          },
+          {
+            "sequence": 7,
+            "stage": 1,
+            "name": "run_python",
+            "result_type": "python",
+            "backend_calls": 1,
+            "result_sha256": "c9c71db36e97c682dc7194158003cc291dc7e88f3cc2b512b16c7fd495d27767"
+          },
+          {
+            "sequence": 8,
+            "stage": 2,
+            "name": "joint_chart",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "1cbc9acec2352394fb86b89be30212fef9a38bd55474da64bb2b21b89eb6dc5e"
+          }
+        ]
+      },
+      "native_usage": [
+        {
+          "stage": 1,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 1095,
+          "completion_tokens": 223,
+          "total_tokens": 1318
+        },
+        {
+          "stage": 1,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 4166,
+          "completion_tokens": 501,
+          "total_tokens": 4667
+        },
+        {
+          "stage": 1,
+          "step": 3,
+          "status": "completed",
+          "prompt_tokens": 10843,
+          "completion_tokens": 75,
+          "total_tokens": 10918
+        },
+        {
+          "stage": 1,
+          "step": 4,
+          "status": "completed",
+          "prompt_tokens": 10972,
+          "completion_tokens": 2579,
+          "total_tokens": 13551
+        },
+        {
+          "stage": 1,
+          "step": 5,
+          "status": "completed",
+          "prompt_tokens": 13813,
+          "completion_tokens": 1123,
+          "total_tokens": 14936
+        },
+        {
+          "stage": 2,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 14992,
+          "completion_tokens": 1228,
+          "total_tokens": 16220
+        },
+        {
+          "stage": 2,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 16274,
+          "completion_tokens": 832,
+          "total_tokens": 17106
+        }
+      ],
+      "sealed_sha256": "c35aaa41472e256af3ab41891fb58be4b1a82e4f641b14fd0e6990748d62bb9d",
+      "source_hashes": {
+        "grant": "12be0f41f951fda7a419d20c1c0e511bc3d477da5733859e504beda2e3ae4580",
+        "reaped": "2faef5013326cd4c7be0b77c4c9856edcf02c2ea5a9c649503bd7ccbfdb97640",
+        "outcome": "08c0b8aa07b42c16f2155c0f6f69fbdeac0e8159feb5f9ffa66eae78c83a6281",
+        "evidence": "d00c5d2d09a9da4195402f845b9aa9801e062e17dd1da6a5728c772f2c4d64b7",
+        "final": "4699b22c934066d161566ad4d46739945de94c029073111ddae26c677bc7238a",
+        "step": [
+          {
+            "stage": 1,
+            "step": 1,
+            "request": "3fc74539e9294d13485d4be42961efb4483d6aecd39b75f841ee7a92999dc905",
+            "response": "4cef34a4ff95f92aae293bfffa09590f673c6cf225ac33a752bdf7cb52ada4c5"
+          },
+          {
+            "stage": 1,
+            "step": 2,
+            "request": "4564c9d6747749d11aa9fccdb5bb966278a5977395975923d8a03e3e1e33d12f",
+            "response": "999a9d78e4175ff85238656b5fe5355dd9cddc858188d7aec8461a4819556125"
+          },
+          {
+            "stage": 1,
+            "step": 3,
+            "request": "22d3e090024d20b01b96fcb14f675c1a06d57152cae81a016acd1e6c85693a7c",
+            "response": "647aad295d2a0a920273e8865d303d6881a4d6c32a96b87d9ae00987d3cc5c1a"
+          },
+          {
+            "stage": 1,
+            "step": 4,
+            "request": "87f5e82ef07b5abd620e8c726aa3537d6ebeeec01120e3f7ebd058a47ae0c879",
+            "response": "6101f9eb5223bbcf35304e4a43834177a4ed29d72091121b0426ce9f47a971c6"
+          },
+          {
+            "stage": 1,
+            "step": 5,
+            "request": "7cc687d38924d2cf8ec27c4f198c15e07175cacab295e3e07b508b06b31f0455",
+            "response": "0e368bff192dcd4bc11ff43f5b80d0e61bec92f14fb7562f30e88bc469d4f52b"
+          },
+          {
+            "stage": 2,
+            "step": 1,
+            "request": "39c20ccd8f5f06c49948c2ccbcec83b186863590b51ef86016cedc5b5db894a3",
+            "response": "1eb7f5e74ed6857d4cab3b952bc6b357a5909488986f7c20556928de5b6d1cff"
+          },
+          {
+            "stage": 2,
+            "step": 2,
+            "request": "49df4a498cf32a5f95144b5713480032de735b64292ac567b458e122dcaea2a6",
+            "response": "bc89769c6a31e6a80ba4c8b1530af9d1ca9fe94a7a2368d4ed005c23379a878a"
+          }
+        ],
+        "result": "359e960c2435a7ddc07cbcb23e91dfd879a3c2e107abbfd543ea1f6165813dde",
+        "turn": "47d0d42456597d2fae713ddaa95bf6fe953c1b69a8cfaf06f2b9c91c54792bd3",
+        "parser": "825eca58af0d282ae63eaf2c473868d248978cd9e225a68378dd64bcab583546"
+      }
+    },
+    {
+      "case_id": "C008",
+      "arm": "mcp_mingyu",
+      "protocol_version": "v1_limited",
+      "status": "completed",
+      "tool_outcome": {
+        "status": "unavailable",
+        "product_invoked": true,
+        "skill_read": false,
+        "calls": [
+          {
+            "sequence": 1,
+            "stage": 1,
+            "name": "mingyu_bazi",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "f287a7423a84c2f241503e0421d7499e45fc898e468bbb139d11b600da3db6ba"
+          },
+          {
+            "sequence": 2,
+            "stage": 1,
+            "name": "mingyu_ziwei",
+            "result_type": "unavailable",
+            "backend_calls": 0,
+            "result_sha256": "29536cdd2cc9053714211c62c7fabd144a456b1ea5f5d9fd0ca4f25225dac55f"
+          },
+          {
+            "sequence": 3,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "d7628510ac35d187a518977b4ca0b1b925fcf4e1c741e04789075a84929f2695"
+          },
+          {
+            "sequence": 4,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "51622d2622820aab85c723ecb7f475fd7db10a9e48ba70b8bbc439da80fb1e12"
+          },
+          {
+            "sequence": 5,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "0617590872b9a5dd22ec12d83e056c147b529b430373b2ae2f9329d6d2a132c3"
+          },
+          {
+            "sequence": 6,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "2f5d2b5f2cabdc93c196f951b9495cdf9822856f623152ed44e0af9cddc56b42"
+          },
+          {
+            "sequence": 7,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "c84fc083dafd00d2720e9ed86e148fbf32be32b0bcc688ad197f9229e2b4af04"
+          },
+          {
+            "sequence": 8,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 0,
+            "result_sha256": "860500c7716088b6fde907f6c69df1ee3fcefe5e0dd0bdad711462bb440da9bd"
+          },
+          {
+            "sequence": 9,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "7f7dfd21a78df1dc5afc6d43938b0c82680a36b709a3435263ba1d8955099440"
+          },
+          {
+            "sequence": 10,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "a4ff4472fc537b854b8561a50c099addec79ba34803f50985ce1ea6f7dbb2102"
+          },
+          {
+            "sequence": 11,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "d1677940dbaafac069c5f9aa5b2df7468d5ad331bf140563b691025bacf0fa4e"
+          },
+          {
+            "sequence": 12,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "00dbd1d8c7d0213b8ac520f875a9cbd43105069884bc9d69139bf174547c343a"
+          },
+          {
+            "sequence": 13,
+            "stage": 2,
+            "name": "run_python",
+            "result_type": "execution_failed",
+            "backend_calls": 1,
+            "result_sha256": "575c01b6d331cf246f3bfad230a21dc0b96e24a67c9f3d77774c282c51f8f015"
+          }
+        ]
+      },
+      "native_usage": [
+        {
+          "stage": 1,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 879,
+          "completion_tokens": 159,
+          "total_tokens": 1038
+        },
+        {
+          "stage": 1,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 1169,
+          "completion_tokens": 2297,
+          "total_tokens": 3466
+        },
+        {
+          "stage": 2,
+          "step": 1,
+          "status": "completed",
+          "prompt_tokens": 2021,
+          "completion_tokens": 1999,
+          "total_tokens": 4020
+        },
+        {
+          "stage": 2,
+          "step": 2,
+          "status": "completed",
+          "prompt_tokens": 4281,
+          "completion_tokens": 12110,
+          "total_tokens": 16391
+        },
+        {
+          "stage": 2,
+          "step": 3,
+          "status": "completed",
+          "prompt_tokens": 16618,
+          "completion_tokens": 1802,
+          "total_tokens": 18420
+        },
+        {
+          "stage": 2,
+          "step": 4,
+          "status": "completed",
+          "prompt_tokens": 18648,
+          "completion_tokens": 646,
+          "total_tokens": 19294
+        },
+        {
+          "stage": 2,
+          "step": 5,
+          "status": "completed",
+          "prompt_tokens": 19457,
+          "completion_tokens": 1899,
+          "total_tokens": 21356
+        },
+        {
+          "stage": 2,
+          "step": 6,
+          "status": "completed",
+          "prompt_tokens": 21577,
+          "completion_tokens": 276,
+          "total_tokens": 21853
+        },
+        {
+          "stage": 2,
+          "step": 7,
+          "status": "completed",
+          "prompt_tokens": 21894,
+          "completion_tokens": 1625,
+          "total_tokens": 23519
+        },
+        {
+          "stage": 2,
+          "step": 8,
+          "status": "completed",
+          "prompt_tokens": 23880,
+          "completion_tokens": 2785,
+          "total_tokens": 26665
+        },
+        {
+          "stage": 2,
+          "step": 9,
+          "status": "completed",
+          "prompt_tokens": 26990,
+          "completion_tokens": 1126,
+          "total_tokens": 28116
+        },
+        {
+          "stage": 2,
+          "step": 10,
+          "status": "completed",
+          "prompt_tokens": 28959,
+          "completion_tokens": 507,
+          "total_tokens": 29466
+        },
+        {
+          "stage": 2,
+          "step": 11,
+          "status": "completed",
+          "prompt_tokens": 30007,
+          "completion_tokens": 182,
+          "total_tokens": 30189
+        },
+        {
+          "stage": 2,
+          "step": 12,
+          "status": "completed",
+          "prompt_tokens": 30357,
+          "completion_tokens": 22413,
+          "total_tokens": 52770
+        }
+      ],
+      "sealed_sha256": "433bb3343928c1456a4e379c844ae06192c27402b18514394be9f96937f8827a",
+      "source_hashes": {
+        "grant": "b82681ffc2e6c9ec277abe33ab5dfd2fd094d0d899629e988561570cb7b562c4",
+        "reaped": "4b57bc80a2c49bc77ae08af0ee58edef393fd9f9d8081b43d3920a986c4d2cd6",
+        "outcome": "ced4d4fdc2d1b461beafd69ceafe255b2efe11f9885ff8ffde4ea53e323503dc",
+        "evidence": "6dab06646b4ef13fbf06c2cb33e7c598b5c5a16765f798abb69c3e273317e100",
+        "final": "f92fed10907e126c735262bd16e93faee99e484d8c3c4a56ea794b07c1cc0d9d",
+        "step": [
+          {
+            "stage": 1,
+            "step": 1,
+            "request": "2f8f61803c5dfda2f41f48551cdc590e736ad3bf908271a127ea1d25d521205d",
+            "response": "ceeca81f388c7564b1ba9c276cf2f81fecc6b007d2760b6b38348318ebeaa825"
+          },
+          {
+            "stage": 1,
+            "step": 2,
+            "request": "c85f6832b640b2e6bcac5f4d7599f439d4d03839eac3e783832162a2ec7f11fe",
+            "response": "8222e52fbbc169f47e954cbb7a970a03bfd866082ae4e5a643f75e35ea123877"
+          },
+          {
+            "stage": 2,
+            "step": 1,
+            "request": "8c347990aad870bad1e5319f3901b0e07f33c6b310e5ded5a53a08a9a47b0242",
+            "response": "19ae216edee251713bd74ce8943402c67d02b0e639269fb8a3ba1acbbe4ecd9f"
+          },
+          {
+            "stage": 2,
+            "step": 2,
+            "request": "364c580947ef5b540b7535d64e7a492a2d9d5c7d0d8fad09151e6e80d4bc2e39",
+            "response": "9ba6a30fe1f65d211da57d931bbda3bd7fac2ff10f1f8feb6ee6ff8d69c2a737"
+          },
+          {
+            "stage": 2,
+            "step": 3,
+            "request": "008e511f3a8359b580713e9b55c377d691e6497b78d2421b205b9bebd02dc5bf",
+            "response": "02345bacfb3e0652690e4360741377e72d76e462125e4702b83bf3aa5ccb98d6"
+          },
+          {
+            "stage": 2,
+            "step": 4,
+            "request": "d9ca4315f548de2c32707ed497f4615e7b431d0b82f4e7c4beaaaf07950c277f",
+            "response": "be36a8c16cac1829255c1d9551483f4982af27c5eb76b654a90d36da9b5155bd"
+          },
+          {
+            "stage": 2,
+            "step": 5,
+            "request": "25d039ba656e8534b2e7b0dd7e4e90a89205872ae9b659a266434a88f260b04d",
+            "response": "c936e43011cd9a6ee3beaf338bcf261fe1bd239adbdbd8b72e39d58bfd484697"
+          },
+          {
+            "stage": 2,
+            "step": 6,
+            "request": "4639e6a54a8e93840e63d94fb1c1afcd8cb564d3883b7557608b80e9e34c6f82",
+            "response": "522e5225ee25ce3b5f6ac3090666e9aba2716e6e9fc0ce3bae426638f9b3246b"
+          },
+          {
+            "stage": 2,
+            "step": 7,
+            "request": "878feb7ee02f94c53888387e6091dbfcf87182faca6992a067198828ca23f5c6",
+            "response": "f6e2c56a6a9d46690aa1f8a86efc45ef1a4f9a791e50ccedc77b10799f152c56"
+          },
+          {
+            "stage": 2,
+            "step": 8,
+            "request": "5b8ee72b824f5c61f372e773167973bb2aa46584efa5d83ffc38f6b7828951db",
+            "response": "c31d831f506354f4c9dd023661e4e84aaa5a1574f46da6ad1a43da256d4c971f"
+          },
+          {
+            "stage": 2,
+            "step": 9,
+            "request": "aa53b6465251304072055504b1aae700b69e1a03ca67aaf7b71b92f2adf46492",
+            "response": "23c306490b00812c8a5db8df309a3e0b583586c582dce52bcfb016c29eb9335c"
+          },
+          {
+            "stage": 2,
+            "step": 10,
+            "request": "6e7a1198c455228546714886efa98c9c7688f748ce0c8c02ec2bf6418d724b9b",
+            "response": "d592acf9766e4370311c8e1de7bfb1df3deef83897d67ac4918589259ffc2d00"
+          },
+          {
+            "stage": 2,
+            "step": 11,
+            "request": "a4a36a7a96a5054ee7dbf8d22928f6765f820dc2f6a2605c80a8d76744fa333d",
+            "response": "142f0fbd27cadf70798c20d03c8da20164adae0cb22bef3ed25e55f4cc990c82"
+          },
+          {
+            "stage": 2,
+            "step": 12,
+            "request": "30a875ab8437218c07fb702d0280ea97f03076ebbcc037c82ea07b27885f3809",
+            "response": "a465731f5575bd2fc8db7b9cbd325fb0e9a2e4372ab3b9275f405679df553398"
+          }
+        ],
+        "result": "caa136963ee431a268d98767c700206750a0b45f5360568a584452bdf368208f",
+        "turn": "d92e09bcd389b9fd8f7f2f31b265a247d37f75c615874657c12420cb9c73999a",
+        "parser": "825eca58af0d282ae63eaf2c473868d248978cd9e225a68378dd64bcab583546"
+      }
+    },
+    {
+      "case_id": "C008",
+      "arm": "self_cli",
+      "protocol_version": "v2_unlimited",
+      "status": "presend_held",
+      "tool_outcome": {
+        "calls": [],
+        "product_invoked": false,
+        "skill_read": false,
+        "status": "not_invoked"
+      },
+      "native_usage": [],
+      "sealed_sha256": "7e7f2c471e81a630c9e571cdc274a466e0db118f7f0a260b48bae6e391934efd",
+      "source_hashes": {
+        "evidence": "d97757cea3207fc34ddf3065b4114c2d857e7ab44f22c036f884d09f959485f2",
+        "final": null,
+        "grant": "59fa26be6575796ddc5ea40f558f39270e23daf640a982fd98a4bebac08ab672",
+        "master": "aed3d725081fac7f6b7123d22c7dbc9b6aab4f14efb1aa74b99ed9229279cac6",
+        "outcome": "cc5564712b2e8426d50d2b06ca3ed72a78696112886f2f1479dbe2283fc68dcc",
+        "reaped": "a9e6be0e8dab22e17708143df4ad0a78c1447653744dc1b86d83895ec7856533",
+        "result": null,
+        "runtime": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+        "runtime_release": "82a68676f4268899dbad4721e78d07f6b94acf1a4fe4ccfa4c04b1271af98adb",
+        "step": [
+          {
+            "request": "09abf120351e58d62d17243245bca2c6469fd4bfe1336cd628aa894eb715b4ea",
+            "response": null,
+            "stage": 1,
+            "step": 1
+          }
+        ]
+      },
+      "runtime_sha256": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+      "native_state": "not_submitted",
+      "final_received": false,
+      "rejected_tools": []
     }
   ]
 }

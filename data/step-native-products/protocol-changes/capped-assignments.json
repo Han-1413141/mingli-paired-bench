@@ -1,0 +1,216 @@
+{
+  "schema": "step-native-products-original-assignments/1",
+  "closed_to_new_assignments_utc": "2026-12-11T11:06:25.8219970+00:00",
+  "registered_sha256": "aed3d725081fac7f6b7123d22c7dbc9b6aab4f14efb1aa74b99ed9229279cac6",
+  "cutover_receipt_sha256": "e9bcade0c2eed7bf6edfb19c7b4d4039a748b23c7ba06d744209f2d39df594f3",
+  "original_tools_per_case": 40,
+  "original_model_requests_per_stage": 12,
+  "scope": "Issued under the original protocol, regardless of completion or whether the limit was reached",
+  "issued": [
+    {
+      "arm": "mcp_cantian",
+      "case_id": "C004",
+      "grant_sha256": "1b84f7aab345157ef29b339c29ed792e13b8a99fcf96ab0fc177a4ea32ceac65"
+    },
+    {
+      "arm": "mcp_mingyu",
+      "case_id": "C004",
+      "grant_sha256": "c81bfaa1528b454d2982549cacc93f097fac12c813ea0c8bcffc57a9375067e8"
+    },
+    {
+      "arm": "self_cli",
+      "case_id": "C004",
+      "grant_sha256": "3ea0e682bc2824e252d255fd4aa4f825c5a520e9fd9bdf50d8a0d271477cf744"
+    },
+    {
+      "arm": "skill_bazi_paipan",
+      "case_id": "C004",
+      "grant_sha256": "75ec3dbf950de132c6b4e03bf4ee48442d9a20f415baee9d21894e5b8627e868"
+    },
+    {
+      "arm": "skill_bazi_ziwei",
+      "case_id": "C004",
+      "grant_sha256": "5f5dfe1181160280595faa1e81c0223309b4a44c66a055ac1b3ef50c90647b7b"
+    },
+    {
+      "arm": "skill_mingli",
+      "case_id": "C004",
+      "grant_sha256": "b1aa1f618a5cc11df3708a879cc975485b5e673df58140878ffdea26e1e31a21"
+    },
+    {
+      "arm": "skill_taibu",
+      "case_id": "C004",
+      "grant_sha256": "06638f4d6221ad8de46dbbf69be31c3c3af54195ae26f895e44107e9c3fe13e0"
+    },
+    {
+      "arm": "mcp_cantian",
+      "case_id": "C005",
+      "grant_sha256": "90c32313923670da89fdce2909a13c2e2b48abfcc980c32290077583a184c438"
+    },
+    {
+      "arm": "mcp_mingyu",
+      "case_id": "C005",
+      "grant_sha256": "b140c0c58af8e4213d4fabd33edd1aae2054c1ac9101824d8f1c90634966db56"
+    },
+    {
+      "arm": "self_cli",
+      "case_id": "C005",
+      "grant_sha256": "c632ae414635bb0792baf454c739d42d069e50af35be08bb9325bf6f32239296"
+    },
+    {
+      "arm": "skill_bazi_paipan",
+      "case_id": "C005",
+      "grant_sha256": "11ef0c5d87232f7569e2f6b4a19dee3250343d801ef968b794616a96b8a91f67"
+    },
+    {
+      "arm": "skill_bazi_ziwei",
+      "case_id": "C005",
+      "grant_sha256": "3dae295ec3e5afaa5c49cc5da2ebabbcc652404211b96f5a47835c998ad1c579"
+    },
+    {
+      "arm": "skill_mingli",
+      "case_id": "C005",
+      "grant_sha256": "aafa6f0200715cb4a88cdc0c49c8c879e39d02a2fbdb9bfa91be0c600f5c6cf8"
+    },
+    {
+      "arm": "skill_taibu",
+      "case_id": "C005",
+      "grant_sha256": "daaa88a2bc7c1d29e0c57c66ed23e23c20c78e1a6f12f8e6c4df63d84f15f4bb"
+    },
+    {
+      "arm": "mcp_cantian",
+      "case_id": "C006",
+      "grant_sha256": "53f8c07e1708cfdc2e7ba3011918a218c512a018d0e14e2ea49cf8b51aa8ac7c"
+    },
+    {
+      "arm": "mcp_mingyu",
+      "case_id": "C006",
+      "grant_sha256": "c034751fb84c07afe562e3bb194c9b551922cb6030bbf20681f719b5beaf0023"
+    },
+    {
+      "arm": "self_cli",
+      "case_id": "C006",
+      "grant_sha256": "4085f11dc5d222d545b8694ededdc694d203b70dc242982c89ec831207b44b45"
+    },
+    {
+      "arm": "skill_bazi_paipan",
+      "case_id": "C006",
+      "grant_sha256": "c41dc33cb82173880626ec42f904bf905bbb25541085e1987460811096c8c61a"
+    },
+    {
+      "arm": "skill_bazi_ziwei",
+      "case_id": "C006",
+      "grant_sha256": "8fa28b9c99d679d25a9a85e5a68e8c7a835a758b2c9c60bbbceae6e788690685"
+    },
+    {
+      "arm": "skill_mingli",
+      "case_id": "C006",
+      "grant_sha256": "bfd00c962458d666092344fd457d100af3df3850be167f845a6b44f680c99b1b"
+    },
+    {
+      "arm": "skill_taibu",
+      "case_id": "C006",
+      "grant_sha256": "190dd74b61448e6d5e25509e9d3978619ac680ea3eeb180316d288ca6aabadd0"
+    },
+    {
+      "arm": "mcp_cantian",
+      "case_id": "C007",
+      "grant_sha256": "e0d1f17fb9cc4c5a1e331dfdffe848097bd8dbbc2ede012d2fb4f64fad10d350"
+    },
+    {
+      "arm": "mcp_mingyu",
+      "case_id": "C007",
+      "grant_sha256": "f78b5be5d00e135c21a13c8f479bca04beca770893043ce2b2fe347c5a7de029"
+    },
+    {
+      "arm": "self_cli",
+      "case_id": "C007",
+      "grant_sha256": "c504a610d5e17267cee22f8779152879772344f70e9beadfbff70a0a57a666b2"
+    },
+    {
+      "arm": "skill_bazi_paipan",
+      "case_id": "C007",
+      "grant_sha256": "cefaadeb7f3e7e5e5ad688624a60c4e1ad7f26cb8a2522cfab5ea21567512c7c"
+    },
+    {
+      "arm": "skill_bazi_ziwei",
+      "case_id": "C007",
+      "grant_sha256": "c97808a25e06f4fb758fb04f502a2b7eac7c64b45d0823dcd0ff23fd85bd2fed"
+    },
+    {
+      "arm": "skill_mingli",
+      "case_id": "C007",
+      "grant_sha256": "a99e44b217ec6cd7c3cd5b2b044b3f5016ae7baa98ce223f3dbd3b1852d4b425"
+    },
+    {
+      "arm": "skill_taibu",
+      "case_id": "C007",
+      "grant_sha256": "eaabdc6a09649fb8b94b3c2ed830bff45f4ccb8daa1fd343f47eb9f6855bc984"
+    },
+    {
+      "arm": "mcp_cantian",
+      "case_id": "C008",
+      "grant_sha256": "0c5a8778730e2d6d579fa11850f8e1ef73d9cb41a82a26bb1d0b5d4e303bbb7c"
+    },
+    {
+      "arm": "mcp_mingyu",
+      "case_id": "C008",
+      "grant_sha256": "b82681ffc2e6c9ec277abe33ab5dfd2fd094d0d899629e988561570cb7b562c4"
+    },
+    {
+      "arm": "skill_bazi_paipan",
+      "case_id": "C008",
+      "grant_sha256": "0df826556116cdcc858d0efe6b8c32e640587fa6aed573d4c48614879eb7a968"
+    },
+    {
+      "arm": "skill_bazi_ziwei",
+      "case_id": "C008",
+      "grant_sha256": "12be0f41f951fda7a419d20c1c0e511bc3d477da5733859e504beda2e3ae4580"
+    },
+    {
+      "arm": "skill_mingli",
+      "case_id": "C008",
+      "grant_sha256": "e9ccf75528afa053ad7cbf99154f6f4b518f02b4ab09c73e69199ff915b0754f"
+    },
+    {
+      "arm": "skill_taibu",
+      "case_id": "C008",
+      "grant_sha256": "19f504d1ac1d9b2e4548b0c1249abaee91873df0582e82ed09cb8bba38d0fb33"
+    },
+    {
+      "arm": "mcp_cantian",
+      "case_id": "C009",
+      "grant_sha256": "4b8076a2b902e4ceb472ac04a9eee9a0ec519227c62b22279145e4b41be8137d"
+    },
+    {
+      "arm": "mcp_mingyu",
+      "case_id": "C009",
+      "grant_sha256": "fb240166a0566c6d641790b86fe935816df4368ea0cb3f747820dc8f40bccef8"
+    },
+    {
+      "arm": "skill_bazi_paipan",
+      "case_id": "C009",
+      "grant_sha256": "776af62717c29e9cfdeacc6a6361ab15c8313e4f44c1b275def6864e97f37860"
+    },
+    {
+      "arm": "skill_bazi_ziwei",
+      "case_id": "C009",
+      "grant_sha256": "1a9a56c638bf7a42bb7bde01b082560d41f913a5d9868ef208bfb92a47c1d218"
+    },
+    {
+      "arm": "skill_mingli",
+      "case_id": "C009",
+      "grant_sha256": "eedda95b4e4c794b2d8376af47e71a464e13a755ec06d6495b23b0f8ee84b690"
+    },
+    {
+      "arm": "skill_taibu",
+      "case_id": "C009",
+      "grant_sha256": "ea2e6137560c2302888c3d87a3b072bda918bcd5d74847faa11faa6c49bbf341"
+    },
+    {
+      "arm": "mcp_cantian",
+      "case_id": "C021",
+      "grant_sha256": "7c7bae430c1a28e8b7a55428b6089ccc1a123428bf7c1be300c431495196201d"
+    }
+  ]
+}

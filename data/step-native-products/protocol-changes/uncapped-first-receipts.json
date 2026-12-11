@@ -1,0 +1,56 @@
+{
+  "schema": "step-native-products/uncapped-first-receipts/1",
+  "runtime_sha256": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+  "release_sha256": "82a68676f4268899dbad4721e78d07f6b94acf1a4fe4ccfa4c04b1271af98adb",
+  "first_grant": {
+    "arm": "self_cli",
+    "case_id": "C008",
+    "status": "presend_held",
+    "submitted_rounds": 0,
+    "usage_observed_rounds": 0,
+    "final_received": false,
+    "grant_sha256": "59fa26be6575796ddc5ea40f558f39270e23daf640a982fd98a4bebac08ab672",
+    "outcome_sha256": "cc5564712b2e8426d50d2b06ca3ed72a78696112886f2f1479dbe2283fc68dcc"
+  },
+  "first_submitted": {
+    "arm": "self_cli",
+    "case_id": "C009",
+    "grant_sha256": "526df31ad4c4af3fafd56cda4b7b02a07a44ee13d7ccc854cfbb32cd6178e1d2",
+    "first_two_rounds": [
+      {
+        "stage": 1,
+        "step": 1,
+        "model": "step-5",
+        "http": 200,
+        "finish_reason": "tool_calls",
+        "done": true,
+        "request_sha256": "9e08ed8897a8440b58562401f8f4a359010b4c22bc70270748a2a7512866d4b7",
+        "response_sha256": "76152ec2b12132d90034f680319b62e295e09d01dabff06aea0d1825ede26c34",
+        "http_at": "2026-12-11T11:29:13.913241+00:00",
+        "response_bytes": 79089,
+        "usage": {
+          "prompt_tokens": 3629,
+          "completion_tokens": 467,
+          "total_tokens": 4096
+        }
+      },
+      {
+        "stage": 1,
+        "step": 2,
+        "model": "step-5",
+        "http": 200,
+        "finish_reason": "tool_calls",
+        "done": true,
+        "request_sha256": "e395fa183f39d9179a1af02f408b507112fbdb13fa0f1c46633e021e3078d9fe",
+        "response_sha256": "0b5de93d0614ec4c608039de5e64d1a1ccd58e9f261ca1af61acc02f37f5ff99",
+        "http_at": "2026-12-11T11:29:23.209929+00:00",
+        "response_bytes": 485503,
+        "usage": {
+          "prompt_tokens": 13689,
+          "completion_tokens": 2234,
+          "total_tokens": 15923
+        }
+      }
+    ]
+  }
+}

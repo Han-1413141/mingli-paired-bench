@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "all_eight_registered_files_verified": true,
+  "manifest_sha256": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+  "independent_intake_sha256": "403db140f619eb28ecca75995685c0b279dbbf90505136b4e158eb51b1022e7c",
+  "runtime_sources": {
+    "reliability_runtime.py": "8c9460ad3f87c3aff5c4f90530ef4537ca8e1e218f6fe1033cbb54406c5f6787",
+    "reliability_ledger.py": "e396b8b1ba62aa09a71d92e94a1f3363f7351b3a109b37c9d4b5ccbb4946fae4",
+    "reliability_bridge.py": "615e8629419f09b98272799663ad546244c8241205b6a03ad0a57171631a096b",
+    "reliability_worker.py": "37b602a6cfc2c432799f34882f6030a8076afe4c3fa82c8098b658814cb392ac",
+    "reliability_wire.py": "397dab72aebf503d921925ac7de1fb4810370479444a96b90e3597273c66fb8f",
+    "reliability_intake.py": "c18dd84e276d2a3486c0bab859fb5eb41c9dddffb8287ef64cea461e6665d9bc",
+    "check_reliability.py": "ad3a58367d0f48709a3bd97f4cc24373ddb51c271545863b388e433939e19143",
+    "runtime_status.py": "498a0835813a83370d3774dd6b826d4822e9c315dfad2f763a0ccde4c54d2a72"
+  },
+  "native_stage_rounds": {
+    "1": 13,
+    "2": 13
+  },
+  "valid_tool_callbacks": 64,
+  "synthetic_provider_rounds": {
+    "1": 14,
+    "2": 13
+  },
+  "ledger_complete": 27,
+  "fixture": true,
+  "paid_requests": 0
+}
