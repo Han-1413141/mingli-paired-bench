@@ -37,3 +37,6 @@ python scripts/build_thousand_exam.py build --root LOCAL --spec data/sources/cat
 python scripts/build_thousand_exam.py score --bundle EXAM_11 --answers ANSWERS.jsonl --out RESULT.json
 python scripts/build_archive_revision_map.py --old-exam EXAM_V1 --new-exam EXAM_11 --old-archive ARCHIVE_V1 --new-archive ARCHIVE_11 --out CONCORDANCE
 ```
+## 已经查到出生登记原页的案例
+
+冻结试卷后，我们从原库 304 位待核出生证明的人物中选取了 5 位能在巴黎市档案馆定位到民事登记原页的人物。5 份原件所记的出生日期和小时均与转录相符。原件都只写到小时，另记的申报日期晚于生日 1 至 3 天。其他 299 位尚未经过这项原页核对。[查阅范围和原件记录](birth-certificate-pilot.md)
