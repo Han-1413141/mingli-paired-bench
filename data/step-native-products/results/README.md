@@ -43,4 +43,6 @@ C021 的四个已派工具组在第一阶段遇到本地数据库错误，没有
 
 七组使用同一原生 Codex 宿主、相同的两轮提示和 StepThesis 官方接口。模型自行决定是否调用本组工具。未知回执及技术中断保留原始状态，未给出有效选项的题不进入配对比较。C007、C008、C009 的原题没有时区，六款外部产品无法排盘，自研 CLI 仍可按原卷所给时刻运行。这 15 题与其他 85 题分列。
 
+23 份技术补测均已封存。14 份完整交卷、9 份缺终答，共 70 个有效选择、28 个正确。所有未完成题位保留空白选择，原首试数据未改。[补测逐盘状态](technical-supplement-public.csv) · [补测逐题选择](technical-supplement-choices.csv) · [补测文件指纹和用量](technical-supplement-public.json)
+
 [逐题原始选择](choices.csv) · [产品与自研 CLI 的同题比较](paired.csv) · [收件状态和原件摘要](receipts.json) · [主办方来源与参考选项](../../raw/baziqa/README.md)

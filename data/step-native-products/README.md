@@ -13,6 +13,9 @@
 | [逐盘收件依据](results/receipts.json) | 原生用量、实际的工具使用情况、独立收件指纹、题源与产品版本 |
 | [140 份首试核验](results/first-attempt-verification.json) | 终态、失收原因、发送与用量统计、已核原件指纹 |
 | [首试成绩与配对明细](results/first-attempt-summary.json) | 每组首试成绩、七组共同题、同版配对、分差与按命盘计算的区间 |
+| [23 份技术补测](results/technical-supplement-public.csv) | 每盘的独立收件、用量和材料指纹 |
+| [补测逐题选择](results/technical-supplement-choices.csv) | 115 个题位及认可答案，未交卷位置保留空白 |
+| [官方 API 独立复核](protocol-changes/paired-direct-review.json) | 同题配对的 Step-5/max 官方回执、核对结论和数据指纹 |
 
 例如，一盘因工具报错而没有终答时，五个原题号仍在逐题表中，模型的选择留空。一个工具交了卷、另一个没有交卷时，两者在这一盘没有可配对的分数。完整实验说明和旧版五十题的成绩见[六款工具测试](../../docs/six-native-products.md)。
 

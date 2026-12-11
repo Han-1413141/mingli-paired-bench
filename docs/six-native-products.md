@@ -49,6 +49,10 @@ Step-5/max 也参加这项比较。六个产品各占一组，自研命理 CLI �
 
 自研 CLI 的 C004 和 C007 分别于 22:13、22:22 发出一次独立补测。两份均在第一轮提交后连接重置，未收到 HTTP 状态、答卷或用量。原首试记录保留。另有 21 份因首试在首次 POST 前停止进入单独的补测批次。首批在 C028 分别使用参天、八字排盘和太卜，三份均在第一轮提交后失收。C007 和这三份 C028 曾登记为经 CONNECT 隧道发送。实际连接原件显示，适配器误用了直接连接。四次请求均已封存。[C004 补测回执](../data/step-native-products/results/technical-followup-c004.json) · [C007 连接勘误及回执](../data/step-native-products/results/technical-followup-c007.json) · [C028 三份补测的连接勘误及回执](../data/step-native-products/results/technical-followup-c028-first-three.json)
 
+23 份技术补测现已全部封存，14 份完整交卷、9 份没有终答。70 个有效选择中有 28 个正确。适配器修复后，余下 18 份各轮提交前都验证了实际 CONNECT 状态和官方 TLS 证书。这批收齐 14 盘，另 4 盘缺终答。
+
+补测共发出 88 轮请求，81 轮收到完整官方回执，记录用量为 2,049,052 token，另 7 轮用量和费用未知。后续补测于 22:40 放行。账本采样曾同时记录 7 份已领取的试卷。[全部补测逐盘状态](../data/step-native-products/results/technical-supplement-public.csv) · [115 个补测题位](../data/step-native-products/results/technical-supplement-choices.csv) · [原件指纹和用量](../data/step-native-products/results/technical-supplement-public.json)
+
 ## OpenAI 模型的工具实测
 
 六款产品保留此前实测的版本与入口。GitHub REST API 的星数查于 2026 年 12 月 11 日北京时间 13:37。旧批使用原生 Codex 和 gpt-6-luna/max，每组 10 盘、50 题。“有效”指提交了可判的选项，“缺项”包括回执未知或不完整的题位。
