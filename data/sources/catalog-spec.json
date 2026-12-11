@@ -1,0 +1,248 @@
+{
+  "schema": "mingli-source-catalog-spec/1",
+  "sources": [
+    {
+      "namespace": "hkjfma",
+      "path": ".",
+      "event_field": "year",
+      "item_defaults": {
+        "weight": 1
+      },
+      "events": {
+        "2010": {
+          "questions": 9,
+          "official_max": 9,
+          "official_unit": "counted_answers",
+          "official_rule": "raw"
+        },
+        "2011": {
+          "questions": 15,
+          "official_max": 15,
+          "official_unit": "counted_answers",
+          "official_rule": "raw"
+        },
+        "2012": {
+          "questions": 15,
+          "official_max": 15,
+          "official_unit": "counted_answers",
+          "official_rule": "raw"
+        },
+        "2013": {
+          "questions": 16,
+          "official_max": null,
+          "official_unit": "counted_answers",
+          "official_rule": "unknown"
+        },
+        "2014": {
+          "questions": 35,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest"
+        },
+        "2015": {
+          "questions": 35,
+          "official_max": 25,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2016": {
+          "questions": 35,
+          "official_max": 25,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2017": {
+          "questions": 35,
+          "official_max": 25,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2018": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2019": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2020": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2021": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2022": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2023": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2024": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2025": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        },
+        "2026": {
+          "questions": 40,
+          "official_max": 30,
+          "official_unit": "counted_answers",
+          "official_rule": "drop_highest_lowest"
+        }
+      },
+      "evidence": "data/human/editions.csv"
+    },
+    {
+      "namespace": "ziweicn",
+      "path": "external/built",
+      "event_field": "case_id",
+      "events": {
+        "ZW2022-03": {
+          "questions": 6,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "sum_published_weights"
+        },
+        "ZW2022-04": {
+          "questions": 6,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "sum_published_weights"
+        },
+        "ZW2022-08": {
+          "questions": 6,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "sum_published_weights"
+        },
+        "ZW2022-09": {
+          "questions": 6,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "sum_published_weights"
+        },
+        "ZW2022-10": {
+          "questions": 6,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "sum_published_weights"
+        },
+        "ZW2022-11": {
+          "questions": 5,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "sum_published_weights"
+        },
+        "ZW2025-01": {
+          "questions": 6,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "sum_published_weights"
+        }
+      },
+      "sidecars": [
+        {
+          "file": "excluded.jsonl",
+          "defaults": {
+            "case_id": "ZW2025-01",
+            "catalog_status": "excluded",
+            "weight": 10
+          }
+        }
+      ],
+      "evidence": "data/sources/ziweicn-lock.json"
+    },
+    {
+      "namespace": "shusquare-2009-r3",
+      "path": "external/shusquare-2009-round3",
+      "supplement": [
+        {
+          "case_id": "C801",
+          "item_id": "SHU2009R3-20",
+          "response_format": "written",
+          "weight": 1
+        }
+      ],
+      "events": {
+        "all": {
+          "questions": 20,
+          "official_max": 20,
+          "official_unit": "credited_answers",
+          "official_rule": "organizer_marked_whole_paper"
+        }
+      },
+      "evidence": "data/sources/external-audit.json#shusquare_2009_round3"
+    },
+    {
+      "namespace": "qian64-2015-r1",
+      "path": "external/qian64-2015-round1",
+      "supplement": [
+        {
+          "case_id": "C802",
+          "item_id": "QIAN2015R1-10",
+          "response_format": "written",
+          "weight": 14
+        },
+        {
+          "case_id": "C802",
+          "item_id": "QIAN2015R1-11",
+          "response_format": "written",
+          "weight": 14
+        }
+      ],
+      "events": {
+        "all": {
+          "questions": 11,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "choice_8_written_14"
+        }
+      },
+      "evidence": "data/sources/external-audit.json#qian64_2015_round1"
+    },
+    {
+      "namespace": "qianyi-2005",
+      "path": "external/built",
+      "items": "qianyi_open.jsonl",
+      "keys": null,
+      "cases": null,
+      "declared_case_ids": [
+        "QY2005-01"
+      ],
+      "item_defaults": {
+        "response_format": "written"
+      },
+      "events": {
+        "all": {
+          "questions": 10,
+          "official_max": null,
+          "official_unit": null,
+          "official_rule": "published_selected_answers_no_numeric_rubric"
+        }
+      },
+      "evidence": "data/sources/external-audit.json#qianyi_2005"
+    }
+  ]
+}

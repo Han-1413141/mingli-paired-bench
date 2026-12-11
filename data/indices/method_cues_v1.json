@@ -1,0 +1,93 @@
+{
+  "version": "source-text-v1",
+  "categories": {
+    "named_ziwei": "题面明确写出紫微斗数",
+    "daxian": "以大限描述命盘上的时间区间",
+    "palace_stars": "宫位星曜的结构性用语",
+    "ganzhi_luck_period": "以干支标出运段，或列出大运对应的干支组合",
+    "unnamed_dayun": "明确写大运，但未用干支标出运段",
+    "day_master_or_ten_gods": "以日主、月令、比劫或食神等分析命盘",
+    "chart_branches": "原题标出命盘的干支组合或四个地支",
+    "natal_clash_combination": "以原局冲合分析命盘"
+  },
+  "items_by_category": {
+    "named_ziwei": [
+      "Q103"
+    ],
+    "daxian": [
+      "Q126",
+      "Q127",
+      "Q129",
+      "Q133",
+      "Q134",
+      "Q208",
+      "Q337",
+      "Q503"
+    ],
+    "palace_stars": [
+      "Q546"
+    ],
+    "ganzhi_luck_period": [
+      "Q035",
+      "Q039",
+      "Q109",
+      "Q112",
+      "Q114",
+      "Q115",
+      "Q143",
+      "Q144",
+      "Q145",
+      "Q150",
+      "Q160",
+      "Q163",
+      "Q191",
+      "Q194",
+      "Q209",
+      "Q251",
+      "Q253",
+      "Q298",
+      "Q312",
+      "Q319",
+      "Q320",
+      "Q333",
+      "Q346",
+      "Q354",
+      "Q435"
+    ],
+    "unnamed_dayun": [
+      "Q162",
+      "Q268"
+    ],
+    "day_master_or_ten_gods": [
+      "Q335",
+      "Q551"
+    ],
+    "chart_branches": [
+      "Q220",
+      "Q546"
+    ],
+    "natal_clash_combination": [
+      "Q547"
+    ]
+  },
+  "general_language_only": [
+    "Q027",
+    "Q081",
+    "Q087",
+    "Q099",
+    "Q224",
+    "Q287",
+    "Q289",
+    "Q316",
+    "Q345",
+    "Q400",
+    "Q408",
+    "Q430",
+    "Q445",
+    "Q446",
+    "Q479",
+    "Q483",
+    "Q513",
+    "Q548"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schema": "additional-source-evidence/1",
+  "checked_on": "2026-12-11",
+  "limits": "此处的无或未见限于所列原页。未向第三方请求授权、原卷或成绩。",
+  "external_tracks": [
+    "ziweicn",
+    "qianyi",
+    "shusquare"
+  ],
+  "evidence_files": [
+    "ziweicn-lock.json",
+    "external-audit.json"
+  ],
+  "sources": [
+    {
+      "id": "ziweicn",
+      "region": "中国大陆",
+      "name": "紫微斗数学堂 · 紫微斗数案例擂台赛",
+      "source_type": "网络学堂自行组织的专赛",
+      "urls": [
+        "https://www.ziweicn.com/sitemap.html",
+        "https://www.ziweicn.com/mingpanjiexie/3942.html",
+        "https://www.ziweicn.com/mingpanjiexie/3943.html",
+        "https://www.ziweicn.com/mingpanjiexie/3944.html",
+        "https://www.ziweicn.com/mingpanjiexie/3945.html",
+        "https://www.ziweicn.com/mingpanjiexie/3952.html",
+        "https://www.ziweicn.com/mingpanjiexie/3955.html",
+        "https://www.ziweicn.com/mingpanjiexie/3970.html",
+        "https://www.ziweicn.com/mingpanjiexie/3971.html",
+        "https://www.ziweicn.com/mingpanjiexie/3979.html",
+        "https://www.ziweicn.com/mingpanjiexie/3987.html",
+        "https://www.ziweicn.com/mingpanjiexie/3993.html",
+        "https://www.ziweicn.com/mingpanjiexie/4243.html",
+        "https://www.ziweicn.com/mingpanjiexie/4243_2.html"
+      ],
+      "questions": "七卷共41道单选，40道具有唯一可评分选项。",
+      "birth_data": "七例都有盘图；两例可在盘图核验完整公历时分，其余精度分期记录于锁文件。",
+      "event_answers": "主办方逐题给键，含现实事件及其他判断题。",
+      "human_results": "第3、4、10、11期给冠军分；第9、10、11期公布逐题正确率。",
+      "item_alignment": "期次、题号、选项次序与分值；仅给总分的结果不还原个人逐题答案。",
+      "redistribution": "网站称其原创可注明来源及页面链接转载；没有对第三方截图、参赛证书作全面转授权。",
+      "disposition": "本地重建，公开元数据、事实成绩与链接"
+    },
+    {
+      "id": "qianyi",
+      "region": "中国大陆",
+      "name": "海口市乾易国学研究院（原东方河洛研究中心）2005年八字擂台",
+      "source_type": "研究院报刊征卷活动",
+      "urls": [
+        "https://www.qy36588.com/news/id/8102/"
+      ],
+      "questions": "机构重刊1例10道开放题。",
+      "birth_data": "公历年月日、整小时及男性；分钟与出生地未载。",
+      "event_answers": "主办方逐题反馈。",
+      "human_results": "公布乙棚首科状元王先生的逐题答卷，未载数值成绩及评分标准。",
+      "item_alignment": "十问、十条反馈、入选者十段文字可匹配。",
+      "redistribution": "原页称供学习研究，未列再分发许可。",
+      "disposition": "仅本地取用，公开链接和事实"
+    },
+    {
+      "id": "shusquare",
+      "region": "中文论坛",
+      "name": "術數縱橫 2009 年第三期八字擂台",
+      "source_type": "论坛主办活动",
+      "urls": [
+        "https://forum.shusquare.com/forum.php?mod=viewthread&tid=82921&extra=&page=1#pid747500"
+      ],
+      "questions": "19道单选和1道简答。",
+      "birth_data": "见 external-audit.json。",
+      "event_answers": "主办账户公布。",
+      "human_results": "结果见获奖公告与获奖者逐题答卷。",
+      "item_alignment": "见 external-audit.json 中的原始帖号。",
+      "redistribution": "按该来源独立声明。",
+      "disposition": "单列；不并入紫微分册"
+    },
+    {
+      "id": "destinynet",
+      "region": "中国台湾",
+      "name": "DestinyNet 命理师竞技场",
+      "source_type": "网站在线竞技服务",
+      "urls": [
+        "https://ai.destiny.to/arena",
+        "https://destiny.to/ubbthreads/topic/263911"
+      ],
+      "questions": "平台展示例题、动态出题及登录规则。",
+      "birth_data": "系统排盘，答题时隐藏姓名与出生时地。",
+      "event_answers": "平台说明交卷后揭示。",
+      "human_results": "匿名或署名 Elo 榜；未核得固定卷同题正确数。",
+      "item_alignment": "未核得可导出的逐题/逐人固定赛卷及成绩对应。",
+      "redistribution": "公开页面未给出整库再分发许可。",
+      "disposition": "线索，不计入固定题库"
+    },
+    {
+      "id": "cier",
+      "region": "中国台湾",
+      "name": "中华易学教育研究院协会",
+      "source_type": "行业协会专业证照与出版物",
+      "urls": [
+        "https://www.cier.com.tw/證照篇/專業證照實施辦法",
+        "https://www.chuliu.com.tw/product/detail/I22071233211061"
+      ],
+      "questions": "出版社目录列四柱八字、紫微斗数题库。",
+      "birth_data": "所查证照及商品页未提供成套个人生日。",
+      "event_answers": "未见逐题事件反馈。",
+      "human_results": "考证制度非固定场次的公开成绩表。",
+      "item_alignment": "未核得。",
+      "redistribution": "未见试题开放许可。",
+      "disposition": "线索，不计入"
+    },
+    {
+      "id": "lam",
+      "region": "中国香港",
+      "name": "林赞孙 · 斗数试题库",
+      "source_type": "作者个人教学试题",
+      "urls": [
+        "https://jdmedicalcare.com/category/紫微斗數/斗數試題庫/"
+      ],
+      "questions": "作者发布的带回家作答试题。",
+      "birth_data": "有个案题，非统一赛卷资料。",
+      "event_answers": "部分讨论题目或可接受解法。",
+      "human_results": "未见统一赛卷和选手成绩。",
+      "item_alignment": "缺赛事结果。",
+      "redistribution": "所查栏目未见开放再分发许可。",
+      "disposition": "教学来源，不计入赛事"
+    },
+    {
+      "id": "masteryau",
+      "region": "中国香港",
+      "name": "丘师傅门生第六届成绩文",
+      "source_type": "参赛者教学机构自述",
+      "urls": [
+        "https://www.masteryau.hk/第六屆全球算命師比賽兩名學生奪得季軍/"
+      ],
+      "questions": "复述2015年第六届全球算命师比赛。",
+      "birth_data": "本页无独立新盘。",
+      "event_answers": "非独立题键。",
+      "human_results": "提及两学生获季军。",
+      "item_alignment": "与BaziQA相同赛事。",
+      "redistribution": "未见新题许可。",
+      "disposition": "同赛复核，不计入"
+    },
+    {
+      "id": "nanyang",
+      "region": "马来西亚",
+      "name": "南洋术数家学会 · 2019 南洋风水大会",
+      "source_type": "主办团队活动介绍",
+      "urls": [
+        "https://www.etongwen.com/blogsdetail/20"
+      ],
+      "questions": "讲座及现场咨询，无公开命题。",
+      "birth_data": "无。",
+      "event_answers": "无。",
+      "human_results": "提及全球算命师大赛冠亚季军，与本次大会活动不同。",
+      "item_alignment": "无。",
+      "redistribution": "网页标明保留权利。",
+      "disposition": "不计入"
+    },
+    {
+      "id": "ifsa",
+      "region": "新加坡／国际",
+      "name": "International Feng Shui Association · Master Accreditation",
+      "source_type": "行业协会资格认证",
+      "urls": [
+        "https://intfsa.org/Web/Web/PD/Master-Accreditation.aspx"
+      ],
+      "questions": "提交客户风水评估报告。",
+      "birth_data": "不属于出生排盘同题赛。",
+      "event_answers": "无本任务所需事件键。",
+      "human_results": "资格认证非同题分数。",
+      "item_alignment": "无。",
+      "redistribution": "未列可用于本基准的题目授权。",
+      "disposition": "不计入"
+    }
+  ]
+}

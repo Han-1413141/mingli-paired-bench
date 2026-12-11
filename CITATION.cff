@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this software and the original source dataset or contest for the track used."
+title: "Mingli Paired Bench: BaZi and Zi Wei Dou Shu with human contest references"
+type: software
+authors:
+  - name: "Mingli Paired Bench contributors"
+version: "0.1.0"
+date-released: 2026-12-11
+repository-code: "https://github.com/Han-1413141/mingli-paired-bench"
+url: "https://github.com/Han-1413141/mingli-paired-bench"

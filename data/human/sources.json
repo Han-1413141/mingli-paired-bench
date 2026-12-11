@@ -1,0 +1,335 @@
+[
+  {
+    "source_id": "award-2010",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2010_hkjfma_official.txt",
+    "sha256": "49a2abbb5e9c57c0e2cf32b271422a0a1fc9fbee458a265272ab7f8f9649fe03",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2010",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2010.json",
+    "sha256": "68907802eca37af9a1bde17ca4f92f7dba7db8c21d4b8c6df8ebca45932a3055",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2011",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2011_winners_hkjfma.txt",
+    "sha256": "3ac7d6c14dd0369a0e8890f31a158e7b82de7226264b3d53e7359f0c64d7cfda",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2011",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2011.json",
+    "sha256": "f4a7465088f0eeb4661d0f87d277b246cc8bf51635e8bdbfd81f892b4c36df68",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2012",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2012_winners_hkjfma.txt",
+    "sha256": "39fbf8c128657b3c46583f2201f207101fe154382f3a23a04c5a2fa55cf430d8",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2012",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2012.json",
+    "sha256": "9bd8bbf703a54d8a1558451ff11f2b3562bef2f1fa4565f231e8c3f57ba036d5",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "report-2013",
+    "kind": "upstream_report_no_score",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/results/v2.3.0/technical_report.md",
+    "sha256": "1cc1423d4832850773cb355290173578c7ca14e859a6586b1f021547650087ac",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2013",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2013.json",
+    "sha256": "143de78794f2b2642a817450c92d6a20280a793c465e3d49bd8762d522792885",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "report-2014",
+    "kind": "upstream_report_no_score",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/results/v2.3.0/technical_report.md",
+    "sha256": "1cc1423d4832850773cb355290173578c7ca14e859a6586b1f021547650087ac",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2014",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2014.json",
+    "sha256": "69ea67c7a7d5f29cf59b2148edd3cb915a4d2a620f28bf86c404e871b256a3ea",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2015",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2015_winners_forum_tid32958.txt",
+    "sha256": "0596464ebd898126774988522148ddac9fecae110943dcc8249e362fcf0bb2aa",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "五段含七个逐命例成绩的获奖记录；其余获奖者只有名次。"
+  },
+  {
+    "source_id": "paper-2015",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2015.json",
+    "sha256": "31f2b51fd72d02f73e547339348ab13c7118439eb5e4e90090df3c19b87de855",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2016",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2016_winners_hkjfma.txt",
+    "sha256": "55bef8e00fa8aa8d9f0064aecef1e4fa7940ef819b86a185feaf8a1953db809e",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2016",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2016.json",
+    "sha256": "3c15a005a745cb92867f42c409d53c2131eb017effd1bb0047eea872d79c0dcb",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2017",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2017_winners_hkjfma.txt",
+    "sha256": "835542fc5b720fd059624d3bd4b00040e010f1e631fcb1661f575ceabbf8ab95",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2017",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2017.json",
+    "sha256": "1f800dcc02b307f66eeb0037503015180aebdfea888052b034231a6ceca3eef2",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2018",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/images/2018_winners.jpg",
+    "sha256": "6d73ae1e821e97f106b6bdeab0348548e3b21d91b215124bd4ef675d458d2fd1",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2018",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2018.json",
+    "sha256": "739c4e6433c4add96100256c8b45ebb8eb3cee2298729b65b9bc679ff99df337",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2019",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/images/2019_winners.jpg",
+    "sha256": "36d7bdcf15a6106cd2fd47ce4096a486d14cb1e984babf14ea386ee0554cad19",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2019",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2019.json",
+    "sha256": "a2caa7115e5ad915aaeb28282951f2f346049b5b8b9e0ef10e5bab05ddd0e597",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2020",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/images/2020_winners_2.jpg",
+    "sha256": "6da337781e9029059e5a1f5ab25ce16cd74c7bdf0a9417111bb07e534d2be39d",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2020",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/hkjfma_2020.json",
+    "sha256": "d9e9d9a65db9102f2644518d978530473d1c2c725a2a7b271dd4b6ba22991a3e",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "report-2021",
+    "kind": "upstream_report_no_score",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/results/v2.3.0/technical_report.md",
+    "sha256": "1cc1423d4832850773cb355290173578c7ca14e859a6586b1f021547650087ac",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2021",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/contest8_2021.json",
+    "sha256": "ca2173a2f598407f8e60dfca6e16b40089ff729f53b5753feff7460735485c57",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2022",
+    "kind": "organizer",
+    "url": "https://hkjfma.org/wp-content/uploads/2022/08/2022壬寅年第十三屆全球算命師大賽得獎名單.jpg",
+    "sha256": "387ced39fcd9d9481dee61d20db81258690a3f06697a5c9010f751b31c1003c1",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": ""
+  },
+  {
+    "source_id": "paper-2022",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/contest8_2022.json",
+    "sha256": "f966d11b6e1752200e877bf583779625f6a85c694a033dce88a1acb4d0bfb1d8",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2023",
+    "kind": "organizer",
+    "url": "https://hkjfma.org/wp-content/uploads/2023/09/367708265_10227006713327386_8653851229976436861_n-1.jpg",
+    "sha256": "270baef68ff7282af696ad6454346e17f5279899c3a1edc8e6e31983400e45a9",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "冠军表七行；编号1为0分信息栏，编号2至9依次对应八个命例。"
+  },
+  {
+    "source_id": "paper-2023",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/contest8_2023.json",
+    "sha256": "04c51196ca9ac69e00e1eb372cb95a53ed2a09ff7af5f2ec4fc1ccde8818f44a",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2024",
+    "kind": "organizer",
+    "url": "https://hkjfma.org/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-09-at-23.58.12.jpeg",
+    "sha256": "e66f44f046d22d8ae88bc4dfbb65e89af526c03e7c93ea8549dac82b13170cec",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "第4行为冠军；标为2至9的八项依次对应命例一至八。"
+  },
+  {
+    "source_id": "paper-2024",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/contest8_2024.json",
+    "sha256": "64e01fc7b572cb81afc788e1b9685b38232ed8832074239f4cba2ef9d977620e",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2025",
+    "kind": "organizer_booklet",
+    "url": "https://flipbookstud-jnc7rmvw.manus.space/manus-storage/flipbooks/1/90001/pages/page-013_71f96552.png",
+    "sha256": "998f8493a752fe8ddc181c4e4bf6f291c74701a771c9ccf517b94f9ae7c531f1",
+    "official_page": "https://hkjfma.org/?p=13600",
+    "corroborating_url": null,
+    "locator": "颁奖场刊第13页"
+  },
+  {
+    "source_id": "paper-2025",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/contest8_2025.json",
+    "sha256": "e10cd870ef10b71ce1b91d6b8e1dd1fac4b39ba6908d99bc192e8437c7487736",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2026",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/images/2026_winners.jpg",
+    "sha256": "b51129c50322885cbc73e4180906a17de4c685e6d8629fa8066a2fa81b25018d",
+    "official_page": "https://hkjfma.org/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-10-at-14.34.30.jpeg",
+    "corroborating_url": "https://www.sina.cn/news/detail/5330383013151889.html",
+    "locator": "表中第3、4行。最后一列分数用同届命题人发布的完整成绩行核对。"
+  },
+  {
+    "source_id": "paper-2026",
+    "kind": "upstream_transcription",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/data/contest8_2026.json",
+    "sha256": "bab40d87ad7021964c33b8292c40d5d01aa6ec8edad19078775b4d67019905a2",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "每盘 setter.method、顺序及年度 scoring；未标注的方法留空。"
+  },
+  {
+    "source_id": "award-2020-count",
+    "kind": "archived_organizer",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/images/2020_winners_1.jpg",
+    "sha256": "9e786d18814596f33f6b0af28b52393971051df1fa1b725c1722ef72f09bd4ca",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "季军名单页脚的人数，与冠军页列出的行数不同。"
+  },
+  {
+    "source_id": "award-2026-complete-row",
+    "kind": "setter_republication",
+    "url": "https://www.sina.cn/news/detail/5330383013151889.html",
+    "sha256": "487f4add836ea3a25c9c528e307cd509bbbc77ef6f117fa32b449e42fc0e89a5",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "两位并列冠军的八个计分组。SHA-256 对应本版查阅时的网页响应字节。"
+  },
+  {
+    "source_id": "rules-2025",
+    "kind": "organizer",
+    "url": "https://hkjfma.org/wp-content/uploads/2025/06/2025年第16屆全球算命師大賽.jpg",
+    "sha256": "20241be3a6bb9550e63f4f92907860adc158e20d7633011e01b25469ea4b9042",
+    "official_page": null,
+    "corroborating_url": null,
+    "locator": "协会比赛须知的计分方式一段。"
+  }
+]

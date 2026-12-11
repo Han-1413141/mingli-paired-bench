@@ -1,0 +1,282 @@
+{
+  "schema": "external-evidence/1",
+  "verified_on": "2026-12-11",
+  "shusquare_2009_round3": {
+    "posts": {
+      "questions": {
+        "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=82921&extra=&page=1#pid747500",
+        "post_id": 747500,
+        "snapshot_filename": "shu-1.html",
+        "visible_post_sha256": "f15bcc6b77e08b870d1e5a2ec1f527a9ba55a03b1fdb37b20259e01f9780b639"
+      },
+      "key": {
+        "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=82921&extra=&page=8#pid750571",
+        "post_id": 750571,
+        "snapshot_filename": "shu-8.html",
+        "visible_post_sha256": "38ee13a0a7a768a70acabef47951058904eec575f54a9ea66ffbb26bbd310586"
+      },
+      "pgup": {
+        "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=82921&extra=&page=6#pid748689",
+        "post_id": 748689,
+        "snapshot_filename": "shu-6.html",
+        "visible_post_sha256": "43cac04ef7c6383b1fa1587364dda6dd88f37ca5ebcf94b8d1399c1e49ee4556"
+      },
+      "yonghong": {
+        "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=82921&extra=&page=4#pid747807",
+        "post_id": 747807,
+        "snapshot_filename": "shu-4.html",
+        "visible_post_sha256": "45e92418cfd21bcae46ebfb257be48b44687b46847d840261b7fffc43202b3e0"
+      },
+      "award": {
+        "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=82921&extra=&page=14#pid751214",
+        "post_id": 751214,
+        "snapshot_filename": "shu-14.html",
+        "visible_post_sha256": "8829836c7ef5f3ff69b040f10fb5a52de0599945e13b45900a9ab136221fdf46"
+      }
+    },
+    "extracted_data_sha256": "1ed395b94872320abeb08586e987a98a1741c26975967f9f9be3b63f0d8f3e4b",
+    "publisher": "術數縱橫",
+    "publisher_type": "forum",
+    "organizer_account": "董鬼谷",
+    "year": 2009,
+    "case_count": 1,
+    "single_choice_items": 19,
+    "written_items": 1,
+    "multiple_choice_items_allowing_multiple_selections": 0,
+    "official_award_announcement": {
+      "named_participant": "pgup",
+      "credited_answers": 18,
+      "out_of": 20
+    },
+    "second_annotated_paper": {
+      "screen_name": "永鴻",
+      "credited_answers": 18,
+      "out_of": 20,
+      "named_in_award_announcement": false
+    },
+    "strict_letter_score_out_of_19": {
+      "pgup": 15,
+      "yonghong": 16
+    },
+    "scale": "严格字母一致每题记1，二十题原赛包含一道简答，使用主持人实际批改。",
+    "birth_precision": "原题明示公历、出生时分及四柱，未说明出生地点和夏令时。",
+    "loader": "scripts/build_shusquare.py",
+    "rights": "没有在原帖找到开放数据许可。索引不分发论坛原题、答卷正文或图。",
+    "complete_original_pillars": true
+  },
+  "ziweicn": {
+    "publisher": "紫微斗数学堂",
+    "publisher_type": "teaching_site",
+    "rounds": [
+      {
+        "round": 3,
+        "question_url": "https://www.ziweicn.com/mingpanjiexie/3942.html",
+        "answer_url": "https://www.ziweicn.com/mingpanjiexie/3943.html",
+        "case_count": 1,
+        "single_choice_items": 6,
+        "option_counts": [
+          2,
+          2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "weights": [
+          10,
+          10,
+          20,
+          20,
+          20,
+          20
+        ],
+        "complete_day_pillar_visible": false,
+        "valid_submissions": 162,
+        "source_table_score_counts": {
+          "100": 1,
+          "90": 2,
+          "80": 17
+        },
+        "prose_score_counts": {
+          "100": 1,
+          "90": 2,
+          "80": 17
+        },
+        "result_evidence": [
+          "3943_4.png"
+        ]
+      },
+      {
+        "round": 4,
+        "question_url": "https://www.ziweicn.com/mingpanjiexie/3944.html",
+        "answer_url": "https://www.ziweicn.com/mingpanjiexie/3945.html",
+        "case_count": 1,
+        "single_choice_items": 6,
+        "option_counts": [
+          2,
+          2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "weights": [
+          10,
+          10,
+          20,
+          20,
+          20,
+          20
+        ],
+        "complete_day_pillar_visible": false,
+        "valid_submissions": null,
+        "source_table_score_counts": {
+          "100": 3,
+          "90": 2,
+          "80": 17
+        },
+        "prose_score_counts": {
+          "100": 3,
+          "90": 2,
+          "80": 14
+        },
+        "result_evidence": [
+          "3945_3.png"
+        ]
+      }
+    ],
+    "licensing_note": "页尾提到盘图、文章转载须注明出处并保留链接。未见给图像单列开放许可证。第四期截图显示文墨天机。",
+    "labels_note": "两期成绩页都把90分档也标作冠军，按分数和人数记。"
+  },
+  "qianyi_2005": {
+    "publisher": "海口市乾易国学研究院",
+    "publisher_type": "institute",
+    "source_type": "主办方事后选刊",
+    "url": "https://www.qy36588.com/news/id/8102/",
+    "event_year": 2005,
+    "post_date": "2022-03-16",
+    "case_count": 1,
+    "written_items": 10,
+    "published_feedback_entries": 10,
+    "published_selected_response_entries": 10,
+    "numeric_winner_score": null,
+    "weights": null,
+    "entrant_count": null,
+    "full_mark_count": null,
+    "birth_precision": "正文给出公元出生年月日和6时，原文没有出生地、经度和真太阳时说明。",
+    "rights": "网站保留所有权利；本索引不分发原图、原文或选手答卷。"
+  },
+  "additional_leads": [
+    {
+      "title": "龙行天下风水论坛2014春季八字命理擂台赛",
+      "url": "https://www.ok2009ok.com/read.php?fid=7&tid=70521&u=",
+      "status": "发现原发试卷及选手跟帖，复核时原站返回502，未确认主持人正式成绩。"
+    },
+    {
+      "title": "独步中原网上八字比赛例题选（一）",
+      "url": "https://dubuzhongyuan.wordpress.com/2025/12/01/独步中原网上八字比赛例题选（一）/",
+      "status": "作者自刊三例十二题，附标准答案，未列参赛者成绩。"
+    }
+  ],
+  "qian64_2015_round1": {
+    "original_url": "http://www.qian64.com/thread-21721-1-1.html",
+    "publisher": "乾网论坛",
+    "publisher_type": "forum",
+    "opening_post": 184512,
+    "organizer_account": "邓国语-寅一",
+    "case_count": 1,
+    "single_choice_items": 9,
+    "written_items": 2,
+    "weights": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      14,
+      14
+    ],
+    "full_points": 100,
+    "reported_top_ten_scores": [
+      47,
+      44,
+      39,
+      34,
+      32,
+      32,
+      18,
+      18,
+      16,
+      8
+    ],
+    "birth_precision": "原文给公历年月日、时分、出生县及农历时辰，盘列完整四柱。",
+    "finalists": {
+      "first": {
+        "screen_name": "刘晓雅",
+        "paper_page": 2,
+        "paper_post": 184625,
+        "grade_page": 5,
+        "grade_post": 192738,
+        "single_choice_correct": 5,
+        "written_points": 7,
+        "official_score": 47
+      },
+      "second": {
+        "screen_name": "猫爷",
+        "paper_page": 3,
+        "paper_post": 185473,
+        "grade_page": 4,
+        "grade_post": 192736,
+        "single_choice_correct": 5,
+        "written_points": 4,
+        "official_score": 44
+      },
+      "third": {
+        "screen_name": "雪圣宝藏",
+        "paper_page": 4,
+        "paper_post": 191624,
+        "grade_page": 4,
+        "grade_post": 192732,
+        "single_choice_correct": 4,
+        "written_points": 7,
+        "official_score": 39
+      }
+    },
+    "loader": "scripts/build_qian64.py",
+    "rights": "原站旧帖由 Internet Archive 保存，未见试题、答卷或图像的开放许可证。",
+    "archives": {
+      "1": {
+        "archive_url": "https://web.archive.org/web/20160422213416/http://www.qian64.com/thread-21721-1-1.html",
+        "raw_archive_url": "https://web.archive.org/web/20160422213416id_/http://www.qian64.com/thread-21721-1-1.html",
+        "snapshot_filename": "qian2015.html"
+      },
+      "2": {
+        "archive_url": "https://web.archive.org/web/20160422100129/http://www.qian64.com/thread-21721-2-1.html",
+        "raw_archive_url": "https://web.archive.org/web/20160422100129id_/http://www.qian64.com/thread-21721-2-1.html",
+        "snapshot_filename": "qian-2.html"
+      },
+      "3": {
+        "archive_url": "https://web.archive.org/web/20160422100347/http://www.qian64.com/thread-21721-3-1.html",
+        "raw_archive_url": "https://web.archive.org/web/20160422100347id_/http://www.qian64.com/thread-21721-3-1.html",
+        "snapshot_filename": "qian-3.html"
+      },
+      "4": {
+        "archive_url": "https://web.archive.org/web/20160422201051/http://www.qian64.com/thread-21721-4-1.html",
+        "raw_archive_url": "https://web.archive.org/web/20160422201051id_/http://www.qian64.com/thread-21721-4-1.html",
+        "snapshot_filename": "qian-4.html"
+      },
+      "5": {
+        "archive_url": "https://web.archive.org/web/20160422200713/http://www.qian64.com/thread-21721-5-1.html",
+        "raw_archive_url": "https://web.archive.org/web/20160422200713id_/http://www.qian64.com/thread-21721-5-1.html",
+        "snapshot_filename": "qian-5.html"
+      }
+    },
+    "publisher_format_confirmation": "https://web.archive.org/web/20160422102337/http://www.qian64.com/thread-21721-6-1.html#pid192981",
+    "extracted_data_sha256": "31c810e76c7e2a5440daf860f684f73dd8849301ae6ec06c18aa8583dfda8150",
+    "complete_original_pillars": true
+  }
+}

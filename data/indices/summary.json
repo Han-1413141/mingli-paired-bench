@@ -1,0 +1,68 @@
+{
+  "method_cues_version": "source-text-v1",
+  "source_repository": "ChenJiangxi/BaziQA",
+  "source_commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+  "records": 555,
+  "cases": 117,
+  "official_groups": 113,
+  "split_clusters": 113,
+  "subset_counts": {
+    "all555": 555,
+    "champion100": 100,
+    "raw_champion389": 389,
+    "raw_champion429": 429,
+    "native_bazi": 290,
+    "native_ziwei": 130,
+    "native_qimen": 11,
+    "native_unspecified": 124,
+    "paired_strict": 511,
+    "paired_strict_exact_clock": 167,
+    "paired_strict_without_known_text_error": 509,
+    "original_without_known_text_error": 553,
+    "native_bazi_paired_strict": 285,
+    "native_ziwei_paired_strict": 125,
+    "all555_without_explicit_method_cues": 514,
+    "champion100_without_explicit_method_cues": 83,
+    "native_bazi_without_explicit_method_cues": 270,
+    "native_ziwei_without_explicit_method_cues": 114,
+    "paired_strict_without_explicit_method_cues": 473,
+    "native_bazi_paired_strict_without_explicit_method_cues": 265,
+    "native_ziwei_paired_strict_without_explicit_method_cues": 109
+  },
+  "options": {
+    "4": 526,
+    "5": 29
+  },
+  "answer_sources": {
+    "official": 365,
+    "secondary": 190
+  },
+  "accepted_answer_count": {
+    "1": 554,
+    "2": 1
+  },
+  "paired_exclusions": {
+    "missing_birthplace": 33,
+    "missing_or_invalid_time": 1,
+    "missing_timezone_or_offset": 39,
+    "two_people_one_source_profile": 5
+  },
+  "option_order_locked": [
+    "Q080",
+    "Q274",
+    "Q428",
+    "Q551"
+  ],
+  "known_reversed_year_intervals": [
+    "Q191",
+    "Q194"
+  ],
+  "same_normalized_text_different_birth": [
+    [
+      "Q191",
+      "Q194"
+    ]
+  ],
+  "duplicate_source_ids": 0,
+  "duplicates_removed": 0
+}

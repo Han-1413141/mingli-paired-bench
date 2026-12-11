@@ -1,0 +1,6 @@
+{"item_id":"T01","case_id":"C901","year":2088,"official_group":"2088-C901","question_no":1,"question":"为演示界面选择一种虚构标记。","options":{"A":"云纹","B":"水纹","C":"山纹","D":"叶纹"},"option_order_locked":false}
+{"item_id":"T02","case_id":"C901","year":2088,"official_group":"2088-C901","question_no":2,"question":"演示记录中的第二面旗是什么颜色？","options":{"A":"蓝","B":"绿","C":"红","D":"紫","E":"黄"},"option_order_locked":false}
+{"item_id":"T03","case_id":"C901","year":2088,"official_group":"2088-C901","question_no":3,"question":"在演示目录中，哪项描述完整？","options":{"A":"有方形卡","B":"有圆形卡","C":"有菱形卡","D":"以上三项均有"},"option_order_locked":true}
+{"item_id":"T04","case_id":"C902","year":2088,"official_group":"2088-C902","question_no":1,"question":"演示用棋盘设置了哪个起点？","options":{"A":"松林","B":"竹林","C":"石径","D":"木桥"},"option_order_locked":false}
+{"item_id":"T05","case_id":"C902","year":2088,"official_group":"2088-C902","question_no":2,"question":"哪种标记印在虚构棋盘的终点？","options":{"A":"风铃","B":"音叉","C":"汽笛","D":"水滴"},"option_order_locked":false}
+{"item_id":"T06","case_id":"C902","year":2088,"official_group":"2088-C902","question_no":3,"question":"演示卡采用哪种折法？","options":{"A":"对折","B":"三折","C":"卷起","D":"平放"},"option_order_locked":false}

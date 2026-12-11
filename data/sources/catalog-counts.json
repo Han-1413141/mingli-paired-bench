@@ -1,0 +1,528 @@
+{
+  "candidate_birth_date_groups": 0,
+  "candidate_wording_groups": 0,
+  "confirmed_alias_groups": 0,
+  "distinct_by_status": {
+    "excluded": 1,
+    "keyed_choice": 623,
+    "mixed": 0,
+    "no_metric": 0,
+    "open": 13
+  },
+  "distinct_original_questions": 637,
+  "schema": "mingli-source-catalog/1",
+  "source_case_records": 127,
+  "source_questions": 637,
+  "sources": {
+    "hkjfma": {
+      "case_records": 117,
+      "events": {
+        "2010": {
+          "case_records": 3,
+          "excluded": 0,
+          "keyed_choice": 9,
+          "keyed_possible_points": 9,
+          "keyed_weight_counts": {
+            "1": 9
+          },
+          "materialized_stems": 9,
+          "no_metric": 0,
+          "official_max": 9,
+          "official_rule": "raw",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 9
+        },
+        "2011": {
+          "case_records": 3,
+          "excluded": 0,
+          "keyed_choice": 15,
+          "keyed_possible_points": 15,
+          "keyed_weight_counts": {
+            "1": 15
+          },
+          "materialized_stems": 15,
+          "no_metric": 0,
+          "official_max": 15,
+          "official_rule": "raw",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 15
+        },
+        "2012": {
+          "case_records": 3,
+          "excluded": 0,
+          "keyed_choice": 15,
+          "keyed_possible_points": 15,
+          "keyed_weight_counts": {
+            "1": 15
+          },
+          "materialized_stems": 15,
+          "no_metric": 0,
+          "official_max": 15,
+          "official_rule": "raw",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 15
+        },
+        "2013": {
+          "case_records": 4,
+          "excluded": 0,
+          "keyed_choice": 16,
+          "keyed_possible_points": 16,
+          "keyed_weight_counts": {
+            "1": 16
+          },
+          "materialized_stems": 16,
+          "no_metric": 0,
+          "official_max": null,
+          "official_rule": "unknown",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 16
+        },
+        "2014": {
+          "case_records": 7,
+          "excluded": 0,
+          "keyed_choice": 35,
+          "keyed_possible_points": 35,
+          "keyed_weight_counts": {
+            "1": 35
+          },
+          "materialized_stems": 35,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 35
+        },
+        "2015": {
+          "case_records": 7,
+          "excluded": 0,
+          "keyed_choice": 35,
+          "keyed_possible_points": 35,
+          "keyed_weight_counts": {
+            "1": 35
+          },
+          "materialized_stems": 35,
+          "no_metric": 0,
+          "official_max": 25,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 35
+        },
+        "2016": {
+          "case_records": 7,
+          "excluded": 0,
+          "keyed_choice": 35,
+          "keyed_possible_points": 35,
+          "keyed_weight_counts": {
+            "1": 35
+          },
+          "materialized_stems": 35,
+          "no_metric": 0,
+          "official_max": 25,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 35
+        },
+        "2017": {
+          "case_records": 8,
+          "excluded": 0,
+          "keyed_choice": 35,
+          "keyed_possible_points": 35,
+          "keyed_weight_counts": {
+            "1": 35
+          },
+          "materialized_stems": 35,
+          "no_metric": 0,
+          "official_max": 25,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 35
+        },
+        "2018": {
+          "case_records": 9,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        },
+        "2019": {
+          "case_records": 8,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        },
+        "2020": {
+          "case_records": 9,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        },
+        "2021": {
+          "case_records": 9,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        },
+        "2022": {
+          "case_records": 8,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        },
+        "2023": {
+          "case_records": 8,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        },
+        "2024": {
+          "case_records": 8,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        },
+        "2025": {
+          "case_records": 8,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        },
+        "2026": {
+          "case_records": 8,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": 40,
+          "keyed_weight_counts": {
+            "1": 40
+          },
+          "materialized_stems": 40,
+          "no_metric": 0,
+          "official_max": 30,
+          "official_rule": "drop_highest_lowest",
+          "official_unit": "counted_answers",
+          "open": 0,
+          "original_questions": 40
+        }
+      },
+      "excluded": 0,
+      "keyed_choice": 555,
+      "keyed_possible_points": 555,
+      "keyed_weight_counts": {
+        "1": 555
+      },
+      "materialized_stems": 555,
+      "no_metric": 0,
+      "open": 0,
+      "original_questions": 555
+    },
+    "qian64-2015-r1": {
+      "case_records": 1,
+      "events": {
+        "all": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 9,
+          "keyed_possible_points": 72,
+          "keyed_weight_counts": {
+            "8": 9
+          },
+          "materialized_stems": 9,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "choice_8_written_14",
+          "official_unit": "points",
+          "open": 2,
+          "original_questions": 11
+        }
+      },
+      "excluded": 0,
+      "keyed_choice": 9,
+      "keyed_possible_points": 72,
+      "keyed_weight_counts": {
+        "8": 9
+      },
+      "materialized_stems": 9,
+      "no_metric": 0,
+      "open": 2,
+      "original_questions": 11
+    },
+    "qianyi-2005": {
+      "case_records": 1,
+      "events": {
+        "all": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 0,
+          "keyed_possible_points": null,
+          "keyed_weight_counts": {},
+          "materialized_stems": 10,
+          "no_metric": 0,
+          "official_max": null,
+          "official_rule": "published_selected_answers_no_numeric_rubric",
+          "official_unit": null,
+          "open": 10,
+          "original_questions": 10
+        }
+      },
+      "excluded": 0,
+      "keyed_choice": 0,
+      "keyed_possible_points": null,
+      "keyed_weight_counts": {},
+      "materialized_stems": 10,
+      "no_metric": 0,
+      "open": 10,
+      "original_questions": 10
+    },
+    "shusquare-2009-r3": {
+      "case_records": 1,
+      "events": {
+        "all": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 19,
+          "keyed_possible_points": 19,
+          "keyed_weight_counts": {
+            "1": 19
+          },
+          "materialized_stems": 19,
+          "no_metric": 0,
+          "official_max": 20,
+          "official_rule": "organizer_marked_whole_paper",
+          "official_unit": "credited_answers",
+          "open": 1,
+          "original_questions": 20
+        }
+      },
+      "excluded": 0,
+      "keyed_choice": 19,
+      "keyed_possible_points": 19,
+      "keyed_weight_counts": {
+        "1": 19
+      },
+      "materialized_stems": 19,
+      "no_metric": 0,
+      "open": 1,
+      "original_questions": 20
+    },
+    "ziweicn": {
+      "case_records": 7,
+      "events": {
+        "ZW2022-03": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 6,
+          "keyed_possible_points": 100,
+          "keyed_weight_counts": {
+            "10": 2,
+            "20": 4
+          },
+          "materialized_stems": 6,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "sum_published_weights",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 6
+        },
+        "ZW2022-04": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 6,
+          "keyed_possible_points": 100,
+          "keyed_weight_counts": {
+            "10": 2,
+            "20": 4
+          },
+          "materialized_stems": 6,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "sum_published_weights",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 6
+        },
+        "ZW2022-08": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 6,
+          "keyed_possible_points": 100,
+          "keyed_weight_counts": {
+            "10": 2,
+            "20": 4
+          },
+          "materialized_stems": 6,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "sum_published_weights",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 6
+        },
+        "ZW2022-09": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 6,
+          "keyed_possible_points": 100,
+          "keyed_weight_counts": {
+            "10": 2,
+            "20": 4
+          },
+          "materialized_stems": 6,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "sum_published_weights",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 6
+        },
+        "ZW2022-10": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 6,
+          "keyed_possible_points": 100,
+          "keyed_weight_counts": {
+            "10": 2,
+            "20": 4
+          },
+          "materialized_stems": 6,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "sum_published_weights",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 6
+        },
+        "ZW2022-11": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 5,
+          "keyed_possible_points": 100,
+          "keyed_weight_counts": {
+            "20": 5
+          },
+          "materialized_stems": 5,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "sum_published_weights",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 5
+        },
+        "ZW2025-01": {
+          "case_records": 1,
+          "excluded": 1,
+          "keyed_choice": 5,
+          "keyed_possible_points": 90,
+          "keyed_weight_counts": {
+            "10": 1,
+            "20": 4
+          },
+          "materialized_stems": 5,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "sum_published_weights",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 6
+        }
+      },
+      "excluded": 1,
+      "keyed_choice": 40,
+      "keyed_possible_points": 690,
+      "keyed_weight_counts": {
+        "10": 11,
+        "20": 29
+      },
+      "materialized_stems": 40,
+      "no_metric": 0,
+      "open": 0,
+      "original_questions": 41
+    }
+  }
+}

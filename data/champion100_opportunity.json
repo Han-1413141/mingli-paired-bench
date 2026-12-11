@@ -1,0 +1,48 @@
+{
+  "uniform_expected_points_exact": "49/2",
+  "points_possible": 100,
+  "schema": "mingli-paired-opportunity-baseline/1",
+  "subset": "champion100",
+  "form": "original",
+  "planned": 100,
+  "cases": 20,
+  "uniform_expected_hits": 24.5,
+  "uniform_expected_hits_exact": "49/2",
+  "uniform_expected_accuracy": 0.245,
+  "fixed_A": {
+    "hits": 17,
+    "planned": 100,
+    "points_earned": 17,
+    "accuracy": 0.17,
+    "contest": {
+      "years": {
+        "2011": {
+          "raw_hits": 3,
+          "planned": 15,
+          "contest_points": 3,
+          "contest_max": 15
+        },
+        "2012": {
+          "raw_hits": 3,
+          "planned": 15,
+          "contest_points": 3,
+          "contest_max": 15
+        },
+        "2015": {
+          "raw_hits": 2,
+          "planned": 35,
+          "contest_points": 1,
+          "contest_max": 25
+        },
+        "2016": {
+          "raw_hits": 9,
+          "planned": 35,
+          "contest_points": 7,
+          "contest_max": 25
+        }
+      },
+      "contest_points": 14,
+      "contest_max": 80
+    }
+  }
+}

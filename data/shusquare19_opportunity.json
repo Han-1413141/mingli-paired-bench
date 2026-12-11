@@ -1,0 +1,18 @@
+{
+  "uniform_expected_points_exact": "94/15",
+  "points_possible": 19,
+  "schema": "mingli-paired-opportunity-baseline/1",
+  "subset": "shusquare19",
+  "form": "original",
+  "planned": 19,
+  "cases": 1,
+  "uniform_expected_hits": 6.266666666666667,
+  "uniform_expected_hits_exact": "94/15",
+  "uniform_expected_accuracy": 0.3298245614035088,
+  "fixed_A": {
+    "hits": 7,
+    "planned": 19,
+    "points_earned": 7,
+    "accuracy": 0.3684210526315789
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "schema": "mingli_paired.human_direct_sets.v1",
+  "selection_rule": "highest_whole_paper_raw_among_official_champions_then_source_row",
+  "sets": {
+    "bazi": {
+      "item_ids": [
+        "Q091",
+        "Q092",
+        "Q093",
+        "Q094",
+        "Q095",
+        "Q106",
+        "Q107",
+        "Q108",
+        "Q109",
+        "Q110",
+        "Q111",
+        "Q112",
+        "Q113",
+        "Q114",
+        "Q115",
+        "Q116",
+        "Q117",
+        "Q118",
+        "Q119",
+        "Q120",
+        "Q121",
+        "Q122",
+        "Q123",
+        "Q124",
+        "Q125",
+        "Q396",
+        "Q397",
+        "Q398",
+        "Q399",
+        "Q400",
+        "Q406",
+        "Q407",
+        "Q408",
+        "Q409",
+        "Q410",
+        "Q426",
+        "Q427",
+        "Q428",
+        "Q429",
+        "Q430",
+        "Q431",
+        "Q432",
+        "Q433",
+        "Q434",
+        "Q435",
+        "Q451",
+        "Q452",
+        "Q453",
+        "Q454",
+        "Q455",
+        "Q456",
+        "Q457",
+        "Q458",
+        "Q459",
+        "Q460",
+        "Q471",
+        "Q472",
+        "Q473",
+        "Q474",
+        "Q475",
+        "Q516",
+        "Q517",
+        "Q518",
+        "Q519",
+        "Q520",
+        "Q521",
+        "Q522",
+        "Q523",
+        "Q524",
+        "Q525",
+        "Q526",
+        "Q527",
+        "Q528",
+        "Q529",
+        "Q530",
+        "Q531",
+        "Q532",
+        "Q533",
+        "Q534",
+        "Q535"
+      ],
+      "questions": 80,
+      "reference_hits": 46,
+      "by_year": [
+        {
+          "year": 2015,
+          "item_ids": [
+            "Q091",
+            "Q092",
+            "Q093",
+            "Q094",
+            "Q095",
+            "Q106",
+            "Q107",
+            "Q108",
+            "Q109",
+            "Q110",
+            "Q111",
+            "Q112",
+            "Q113",
+            "Q114",
+            "Q115",
+            "Q116",
+            "Q117",
+            "Q118",
+            "Q119",
+            "Q120",
+            "Q121",
+            "Q122",
+            "Q123",
+            "Q124",
+            "Q125"
+          ],
+          "case_ids": [
+            "C021",
+            "C024",
+            "C025",
+            "C026",
+            "C027"
+          ],
+          "official_groups": [
+            "2015-G1",
+            "2015-G4",
+            "2015-G5",
+            "2015-G6",
+            "2015-G7"
+          ],
+          "questions": 25,
+          "reference_entry_id": "2015-R01",
+          "reference_hits": 11,
+          "entrants": [
+            {
+              "entry_id": "2015-R01",
+              "rank": 1,
+              "hits": 11,
+              "questions": 25
+            },
+            {
+              "entry_id": "2015-R02",
+              "rank": 2,
+              "hits": 9,
+              "questions": 25
+            },
+            {
+              "entry_id": "2015-R03",
+              "rank": 2,
+              "hits": 10,
+              "questions": 25
+            },
+            {
+              "entry_id": "2015-R04",
+              "rank": 2,
+              "hits": 11,
+              "questions": 25
+            },
+            {
+              "entry_id": "2015-R05",
+              "rank": 3,
+              "hits": 9,
+              "questions": 25
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "item_ids": [
+            "Q396",
+            "Q397",
+            "Q398",
+            "Q399",
+            "Q400",
+            "Q406",
+            "Q407",
+            "Q408",
+            "Q409",
+            "Q410",
+            "Q426",
+            "Q427",
+            "Q428",
+            "Q429",
+            "Q430",
+            "Q431",
+            "Q432",
+            "Q433",
+            "Q434",
+            "Q435"
+          ],
+          "case_ids": [
+            "C086",
+            "C088",
+            "C092",
+            "C093"
+          ],
+          "official_groups": [
+            "2023-G1",
+            "2023-G3",
+            "2023-G7",
+            "2023-G8"
+          ],
+          "questions": 20,
+          "reference_entry_id": "2023-R01",
+          "reference_hits": 11,
+          "entrants": [
+            {
+              "entry_id": "2023-R01",
+              "rank": 1,
+              "hits": 11,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R02",
+              "rank": 1,
+              "hits": 10,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R03",
+              "rank": 1,
+              "hits": 10,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R04",
+              "rank": 1,
+              "hits": 8,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R05",
+              "rank": 1,
+              "hits": 9,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R06",
+              "rank": 1,
+              "hits": 9,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R07",
+              "rank": 1,
+              "hits": 8,
+              "questions": 20
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "item_ids": [
+            "Q451",
+            "Q452",
+            "Q453",
+            "Q454",
+            "Q455",
+            "Q456",
+            "Q457",
+            "Q458",
+            "Q459",
+            "Q460",
+            "Q471",
+            "Q472",
+            "Q473",
+            "Q474",
+            "Q475"
+          ],
+          "case_ids": [
+            "C097",
+            "C098",
+            "C101"
+          ],
+          "official_groups": [
+            "2024-G4",
+            "2024-G5",
+            "2024-G8"
+          ],
+          "questions": 15,
+          "reference_entry_id": "2024-R01",
+          "reference_hits": 8,
+          "entrants": [
+            {
+              "entry_id": "2024-R01",
+              "rank": 1,
+              "hits": 8,
+              "questions": 15
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "item_ids": [
+            "Q516",
+            "Q517",
+            "Q518",
+            "Q519",
+            "Q520",
+            "Q521",
+            "Q522",
+            "Q523",
+            "Q524",
+            "Q525",
+            "Q526",
+            "Q527",
+            "Q528",
+            "Q529",
+            "Q530",
+            "Q531",
+            "Q532",
+            "Q533",
+            "Q534",
+            "Q535"
+          ],
+          "case_ids": [
+            "C110",
+            "C111",
+            "C112",
+            "C113"
+          ],
+          "official_groups": [
+            "2026-G1",
+            "2026-G2",
+            "2026-G3",
+            "2026-G4"
+          ],
+          "questions": 20,
+          "reference_entry_id": "2026-R01",
+          "reference_hits": 16,
+          "entrants": [
+            {
+              "entry_id": "2026-R01",
+              "rank": 1,
+              "hits": 16,
+              "questions": 20
+            },
+            {
+              "entry_id": "2026-R02",
+              "rank": 1,
+              "hits": 16,
+              "questions": 20
+            }
+          ]
+        }
+      ]
+    },
+    "ziwei": {
+      "item_ids": [
+        "Q096",
+        "Q097",
+        "Q098",
+        "Q099",
+        "Q100",
+        "Q101",
+        "Q102",
+        "Q103",
+        "Q104",
+        "Q105",
+        "Q401",
+        "Q402",
+        "Q403",
+        "Q404",
+        "Q405",
+        "Q411",
+        "Q412",
+        "Q413",
+        "Q414",
+        "Q415",
+        "Q416",
+        "Q417",
+        "Q418",
+        "Q419",
+        "Q420",
+        "Q421",
+        "Q422",
+        "Q423",
+        "Q424",
+        "Q425",
+        "Q441",
+        "Q442",
+        "Q443",
+        "Q444",
+        "Q445",
+        "Q461",
+        "Q462",
+        "Q463",
+        "Q464",
+        "Q465",
+        "Q541",
+        "Q542",
+        "Q543",
+        "Q544",
+        "Q545"
+      ],
+      "questions": 45,
+      "reference_hits": 25,
+      "by_year": [
+        {
+          "year": 2015,
+          "item_ids": [
+            "Q096",
+            "Q097",
+            "Q098",
+            "Q099",
+            "Q100",
+            "Q101",
+            "Q102",
+            "Q103",
+            "Q104",
+            "Q105"
+          ],
+          "case_ids": [
+            "C022",
+            "C023"
+          ],
+          "official_groups": [
+            "2015-G2",
+            "2015-G3"
+          ],
+          "questions": 10,
+          "reference_entry_id": "2015-R01",
+          "reference_hits": 4,
+          "entrants": [
+            {
+              "entry_id": "2015-R01",
+              "rank": 1,
+              "hits": 4,
+              "questions": 10
+            },
+            {
+              "entry_id": "2015-R02",
+              "rank": 2,
+              "hits": 7,
+              "questions": 10
+            },
+            {
+              "entry_id": "2015-R03",
+              "rank": 2,
+              "hits": 6,
+              "questions": 10
+            },
+            {
+              "entry_id": "2015-R04",
+              "rank": 2,
+              "hits": 4,
+              "questions": 10
+            },
+            {
+              "entry_id": "2015-R05",
+              "rank": 3,
+              "hits": 6,
+              "questions": 10
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "item_ids": [
+            "Q401",
+            "Q402",
+            "Q403",
+            "Q404",
+            "Q405",
+            "Q411",
+            "Q412",
+            "Q413",
+            "Q414",
+            "Q415",
+            "Q416",
+            "Q417",
+            "Q418",
+            "Q419",
+            "Q420",
+            "Q421",
+            "Q422",
+            "Q423",
+            "Q424",
+            "Q425"
+          ],
+          "case_ids": [
+            "C087",
+            "C089",
+            "C090",
+            "C091"
+          ],
+          "official_groups": [
+            "2023-G2",
+            "2023-G4",
+            "2023-G5",
+            "2023-G6"
+          ],
+          "questions": 20,
+          "reference_entry_id": "2023-R01",
+          "reference_hits": 10,
+          "entrants": [
+            {
+              "entry_id": "2023-R01",
+              "rank": 1,
+              "hits": 10,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R02",
+              "rank": 1,
+              "hits": 10,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R03",
+              "rank": 1,
+              "hits": 9,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R04",
+              "rank": 1,
+              "hits": 11,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R05",
+              "rank": 1,
+              "hits": 10,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R06",
+              "rank": 1,
+              "hits": 9,
+              "questions": 20
+            },
+            {
+              "entry_id": "2023-R07",
+              "rank": 1,
+              "hits": 10,
+              "questions": 20
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "item_ids": [
+            "Q441",
+            "Q442",
+            "Q443",
+            "Q444",
+            "Q445",
+            "Q461",
+            "Q462",
+            "Q463",
+            "Q464",
+            "Q465"
+          ],
+          "case_ids": [
+            "C095",
+            "C099"
+          ],
+          "official_groups": [
+            "2024-G2",
+            "2024-G6"
+          ],
+          "questions": 10,
+          "reference_entry_id": "2024-R01",
+          "reference_hits": 8,
+          "entrants": [
+            {
+              "entry_id": "2024-R01",
+              "rank": 1,
+              "hits": 8,
+              "questions": 10
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "item_ids": [
+            "Q541",
+            "Q542",
+            "Q543",
+            "Q544",
+            "Q545"
+          ],
+          "case_ids": [
+            "C115"
+          ],
+          "official_groups": [
+            "2026-G6"
+          ],
+          "questions": 5,
+          "reference_entry_id": "2026-R01",
+          "reference_hits": 3,
+          "entrants": [
+            {
+              "entry_id": "2026-R01",
+              "rank": 1,
+              "hits": 3,
+              "questions": 5
+            },
+            {
+              "entry_id": "2026-R02",
+              "rank": 1,
+              "hits": 3,
+              "questions": 5
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

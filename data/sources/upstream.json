@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-11",
+  "upstream_repository": "https://github.com/ChenJiangxi/BaziQA",
+  "data_version": {
+    "tag": "v2.3.0",
+    "tag_commit": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "experiment_and_report_commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+    "year_files_count": 17,
+    "year_files_identical_at_both_commits": true,
+    "year_file_git_blob_manifest": "../indices/source_lock.json"
+  },
+  "historical_paper": {
+    "authors": [
+      "Jiangxi Chen",
+      "Qian Liu"
+    ],
+    "title": "BaziQA-Benchmark: Evaluating Symbolic and Temporally Compositional Reasoning in Large Language Models",
+    "version_url": "https://arxiv.org/abs/2602.12889v1",
+    "doi": "10.48550/arXiv.2602.12889",
+    "tag": "v1.0.0",
+    "tag_commit": "8ea8222f8bd8ef8a6f1a5fb012344935a66e7686",
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "questions": 200,
+    "report": "https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/benchmark_report.md"
+  },
+  "v2_technical_report": {
+    "publisher": "ChenJiangxi/BaziQA",
+    "date": "2026-12-10",
+    "url": "https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/results/v2.3.0/technical_report.md",
+    "git_blob": "78ac1cc60e867541da6779b0d59730752771f4c3",
+    "editions": 17,
+    "cases": 117,
+    "questions": 555,
+    "conditions": 12,
+    "runs_per_condition": 3
+  },
+  "contest": {
+    "organizer": "香港青年術數家協會",
+    "name": "全球算命師大賽",
+    "authorship": "协会与各届命题者，逐题署名见上游。",
+    "yearly_source_catalog": "https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/sources/README.md"
+  },
+  "four_edition_subset": {
+    "years": [
+      2011,
+      2012,
+      2015,
+      2016
+    ],
+    "cases": 20,
+    "questions": 100,
+    "organizer_pages": {
+      "2011": "https://hkjfma.org/?p=124",
+      "2012": "https://hkjfma.org/?p=131"
+    },
+    "source_details": {
+      "2015": "转载题面，协会论坛答案存档",
+      "2016": "协会论坛题面及答案存档"
+    },
+    "champion_source_files": {
+      "2011": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2011_winners_hkjfma.txt",
+      "2012": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2012_winners_hkjfma.txt",
+      "2015": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2015_winners_forum_tid32958.txt",
+      "2016": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2016_winners_hkjfma.txt"
+    }
+  },
+  "rights": {
+    "license_url": "https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/LICENSE",
+    "license_git_blob": "64cc9f62ea0d8b98dc30b18462e1821119d8987e",
+    "copyright_notice": "Copyright (c) 2025 Jiangxi Chen",
+    "upstream_mit_scope": [
+      "transcription",
+      "metadata",
+      "code"
+    ],
+    "contest_questions_covered_by_upstream_mit": false,
+    "separate_blanket_permission_to_redistribute_contest_originals_verified": false,
+    "case_subject_redistribution_consent_verified": false,
+    "in_this_release": "Public source coordinates, hashes, aggregate facts and original evaluation tooling. No question text, choice text, chart originals, case birth records, raw predictions or full answer keys."
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "pages": {
+    "3939": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3939.html",
+      "raw_sha256": "1f12e3fbeb51b4bb45820daa062dc02124b4221f0821f2c1a06dad6af07cdd81",
+      "text_sha256": "bb34d3ed75fc4c3f8eca07eebf25ae5177f06ec8dd8b5998d2e2d79c294b99a6"
+    },
+    "3940": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3940.html",
+      "raw_sha256": "fed95e9e85204ae8521b57aa08d591539fef6fed45ca7879fd20a3f6d27d0aa1",
+      "text_sha256": "45df785fdaa57b3aa1496a19cb2840a5ad79c0ed31e8661a4219263be2662212"
+    },
+    "3941": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3941.html",
+      "raw_sha256": "132ebef283d6e6adfef82fdddc892b7d6fa72d5efbaa425216bdb08b57f10779",
+      "text_sha256": "d5973baa52bfd184376dd19978afd445c31105e5b3a8887a285c990487c4c0ad"
+    },
+    "3942": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3942.html",
+      "raw_sha256": "2fae1b6c145d4e95a3d7887499209c55c5b8eb2370f85185b3a38acabb6db947",
+      "text_sha256": "18a45bbcf6ed6a33a0b32daea375101428575afc620bc1ac8541797fa492ed7b"
+    },
+    "3943": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3943.html",
+      "raw_sha256": "4101d6eb76920b9af1982d0138c21e120f52ab5acb0ae692be02c8ec851c5581",
+      "text_sha256": "b759ed061f341c1d94dd3189477b64eceac1e263178583131bb27f382e3dc5e8"
+    },
+    "3944": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3944.html",
+      "raw_sha256": "40f2da2736b68edcb106a8f0899da89653db4fef9076213964cd9f448852dbc1",
+      "text_sha256": "9742c261b4c3a03a267c970e09c5dd82bda78be6c41a0923bc2bbe7c9da1fbdf"
+    },
+    "3945": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3945.html",
+      "raw_sha256": "277c53c9e839882d421eb509db77aa51ec5a65dd36b3ccb106887e9d7d5898e6",
+      "text_sha256": "b81f7d8554604489d41c53d533b544944e4d3201e945017c23fc1bfd914bb6ee"
+    },
+    "3946": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3946.html",
+      "raw_sha256": "9e16e59aade31425bbdeadcde3897026612e971400ca2da0823611df35aacb20",
+      "text_sha256": "ea6c5deeaa1f1c2e154b3b8b5a2e7fe6d7a6236b2a59beed37430c332d18158b"
+    },
+    "3952": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3952.html",
+      "raw_sha256": "1082c33b36812fb95a4b898d99a5cd1713eca0b9f43a07a1ddccb860bd8bb7f4",
+      "text_sha256": "6888012e9863f2b11453cc25f32fd5c893edb8afd253579347e0f927d35b4610"
+    },
+    "3955": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3955.html",
+      "raw_sha256": "8c80d273812ab03292f900ae3275be0436c0c44fb1cd9ea6fefcbf04f2cc269d",
+      "text_sha256": "7d8cb9d75021a4f68720ccc347b17cd97ecccda9a386f977f2706c2a483fe85c"
+    },
+    "3970": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3970.html",
+      "raw_sha256": "e7ab8e8840219f9ea54bc729c82b403f62ad3a62445cf1629873ec1dcdbeb73a",
+      "text_sha256": "c421ba0c05ffb838ebae1d12501d0fdcaaa33b8b7eefeceb43b757ceb3679025"
+    },
+    "3971": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3971.html",
+      "raw_sha256": "485df3916a77036354ec0132a12ce6ccf60ce650ac33e4ce350be6a169684089",
+      "text_sha256": "c6dbe809c5bc6321ee98baf7003a65c187881ec12888209945d48bc5f1854da8"
+    },
+    "3979": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3979.html",
+      "raw_sha256": "e7ef64e5eca0fba8385148233be8490a1e4aa30cd90478f462ee1c9d1b7bc01b",
+      "text_sha256": "8c77875f46405fee74d7a561ca9faf5135ba5c0b3bd4a3e750e4f01d41a7b76a"
+    },
+    "3987": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3987.html",
+      "raw_sha256": "12112476eb42d6537dcd292b964ae55a922927f946947f38c1f5cff31399a7de",
+      "text_sha256": "9b8c298871bf3a4c3f73672ba21b388ca456bea99d7cddc96088ec814d5c1732"
+    },
+    "3993": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3993.html",
+      "raw_sha256": "0b343de2b855599da91c15644d7ad7d2918cfcba6b3e12856edad3eaada4541f",
+      "text_sha256": "02d7da5908e86eeb9dcb9eb69d5f082176b8cc1f701b83971f33dbfd2fd6cbc4"
+    },
+    "3994": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3994.html",
+      "raw_sha256": "299c4c51afd47d6d4d6c5eab243f7b5060857a739d3e7b16d22d06d6d6af2cce",
+      "text_sha256": "c86fbad1f1aab83832c148d012dffadbb6d4e42fb61d04cbdd60a6425bae32e1"
+    },
+    "4055": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/4055.html",
+      "raw_sha256": "ed84288be0f5c1576a9ff5b5b7e7270c4341e1e38061838cfde4c2d08b2355c9",
+      "text_sha256": "255101c5a33d068ddcd06a3f2e896b1c2db22b873201b18be8ecac6a390e313d"
+    },
+    "4243": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/4243.html",
+      "raw_sha256": "c2dbba5ac9249bcaa539076418a63b42942826df25c0a98570a56426857e60c3",
+      "text_sha256": "615f5754b1b63af20f8e07078b74d3adecf0a487e8489fc8ba30cd4274f5314f"
+    },
+    "4243_2": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/4243_2.html",
+      "raw_sha256": "b3ae8decfb14528b29c4e9159ffdd467cb0f0947fbb36486084cb07fb6038b2a",
+      "text_sha256": "cc017a580f296bbfdd0b6802aa917f7f6a5f9a03d89ceae8de5e84e3a8f3e9df"
+    },
+    "qy1": {
+      "url": "https://www.qy36588.com/news/id/8102/",
+      "raw_sha256": "c9f64d609eeacbdd44324b9582bf60409d609f7dc01daf64dd069e40bdf3b40e",
+      "text_sha256": "eaa56e21f476f5fc56fc92cda09b992d35f7bd31dff633d28dc49ced97434b39"
+    }
+  },
+  "images": {
+    "3942_1.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20220611/72770de7122a09b5277532a835c8c56a.png",
+      "sha256": "bf7006ab927d31eb201fc2874ef440853d309f179f5b2743218fcd3f9b2f3325"
+    },
+    "3942_2.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20220611/916ff2b6392c85878aef4650069f65f1.png",
+      "sha256": "c78e2959b6ac53aa1d311c2e573d9961b24c333fb59aba1010c35e56f58c1729"
+    },
+    "3942_3.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20220611/4e1f29933c1ad9ce5131c58e2aa8d213.png",
+      "sha256": "d0b77fdcc8cb68ec8d155c2d7c3a600bde38b5ce2d03fd1c020a79a8aa2a9692"
+    },
+    "3942_4.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20220611/6fc5813813ed6ed37e22ca86590fe6a8.png",
+      "sha256": "8bba6090efd173b025711347ef3590ca638743d4569a1dd358c420a31df2aab2"
+    },
+    "3944_1.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/40dWC4Gqg30wTW5ZsNxK3Sv13jMGTaLX0iaOLGRjCPDTKVuT8N8P9lonzBGGzXZU5coR1mgLlwLHfVwJRicbsdLw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "41e4e9bfda0221b7a510f30b5b4b29effd5313f6fd61edb37bfd961854a17740"
+    },
+    "3944_2.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/40dWC4Gqg30wTW5ZsNxK3Sv13jMGTaLXlXv3aOV0ny9bsoKHazQZqv3xTib6IQv4GbhciaBTnaSugNy58xy7QicHw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "e029c2f656330aec967d1c63bdd48868446e91a044a595810073dad06cd52cb3"
+    },
+    "3944_3.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/40dWC4Gqg30wTW5ZsNxK3Sv13jMGTaLXYm4Py5aXPqFveiam0gcjYxozb9uiaMmjLstKchuch3gkv0LPsmZCO4lQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "723a4cb845361e550edbee834cf37487a0ebd283eee33f39acd2e79eb7591a63"
+    },
+    "3952_1.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20220901/40346901f194bd519aa91c4a4d2c4084.png",
+      "sha256": "544266a417b3601f37b3dae1a3919c8745a3c0371ec7636235da5835a967e9a8"
+    },
+    "3952_2.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20220901/9a09903d0adf3bf6edb19fd26d2f80d2.png",
+      "sha256": "05386e37399f3d56e745953cdc68421078921290ec0a034556764e3fc4d114bb"
+    },
+    "3952_3.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20220901/b796560fe8a3edca34d1490e70f51bb7.png",
+      "sha256": "9425b1a28faa167620d3984a548660bfbdccb71e993d41c305bad5fa4374db35"
+    },
+    "3952_4.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20220901/591bdc50e6172f4095ec406ee1c64082.png",
+      "sha256": "f08801e94b520466a90ea487a3a3793d8212c851d555ca04d64587693220bdde"
+    },
+    "3970_1.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221026/509d1e0b4c84143fcbf6bc566804a5f0.png",
+      "sha256": "d38d767401ef74b3627a5f06452eff7fb4a3b7bf9dc144311f9a246a47ca3a27"
+    },
+    "3970_2.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221026/447f850e43c1564ff591932ea0726dbf.png",
+      "sha256": "49c5d710fb8a3aad971fcb275ac7162743b1f490ba6c2ceb891d7df0fb09ac12"
+    },
+    "3970_3.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221026/d37cb974c9f695410f876acc8f64700e.png",
+      "sha256": "368c41f3d08cee2a85fb910270844721d9e31a0a6cef00378874cfc9ea352d1c"
+    },
+    "3970_4.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221026/aec2019aac45befcf29bd0447fa323ba.png",
+      "sha256": "0aecdf3b0dc172484b7ed65c5d088279f3ce66bece9570da75ddddd4f47c12fd"
+    },
+    "3979_1.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221113/d9bf8d2682de5ab0ef2b15ecf390cf03.png",
+      "sha256": "9c2c4a3d431396f623899a1d140b3830056e2e0bbe3f841f49bab1faae148ee4"
+    },
+    "3979_2.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221113/ebf9bf7483f3ef65adbd44b1610c2d8d.png",
+      "sha256": "45f94e4d0ace18a3df3f075eeee2a7b3a757082d1e1657a972e443f44254fe13"
+    },
+    "3979_3.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221113/b630c099c7c57180abfa3a233a4071c3.png",
+      "sha256": "34b741fd2fa4c0fa8f88804a7adcfb9196b83214ef5ca8b4392ec9b10a7caf2e"
+    },
+    "3979_4.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221113/a70f2a844b5fd6a4084937bdff16acb4.png",
+      "sha256": "784cfbc86886c3fe6cbad76cca08fc7db9f41be830f523849f03f23802422ed0"
+    },
+    "3993_0.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221216/f272c8d51dc5096d7eeb4bba4ca778e7.png",
+      "sha256": "ee1d69437e1d529c73b60c705f3254fa2aeb9e3354bf7467ab28a32bb4b49b50"
+    },
+    "3993_1.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221216/de9db9a43f17aae4722955fd64423e33.png",
+      "sha256": "c09711e4c73f505af74b044a380eb0599eba59a4718c13929d038fb92c838aac"
+    },
+    "3993_2.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221216/4645f260c0545d3b136ae6ce3de2be63.png",
+      "sha256": "eaf2762a2b4e4b0e5ae92a87ca1f03a116f01cabb8f987b7169b9e2a95fd0a21"
+    },
+    "3993_3.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221216/6f2cd0302121f92e793aa15f61eb2b41.png",
+      "sha256": "6c05d016bbb2e75573f1830aebd564663df851ee5fad05cb5dcf1b77cab69bff"
+    },
+    "3993_4.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221216/486eaceaad49562035b6cda83e347022.png",
+      "sha256": "ce9159279a7a70d842ea9b171d1559c38c187684fd6215797f4b28f8dc316007"
+    },
+    "3993_5.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221216/cf7078589a5ae0abe3990ee32333613f.png",
+      "sha256": "4896a507c2bba7b336c639c9c68e993964530fabda0ce2d7e98f2df94cdb4f54"
+    },
+    "3987_0.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221116/e0babf2557e475cafea45869bc3e483e.png",
+      "sha256": "09973042187ebe8242066c0f4f939db2d3075feb5cb63c3cdeb47f5602b2b952"
+    },
+    "3987_5.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221116/1cd06264eee146ae8f0c118716498fe4.png",
+      "sha256": "ea83b8c42f388c4f48d4226cb424159e05093af5a37f98361a05ed6f6b662f95"
+    },
+    "3971_0.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20221029/ebe29b0b1dd5525f53f261c77129f8d6.png",
+      "sha256": "93b074b04f31423aec2017d79b1d19aee8f878d82e3ed72853c2d4cdaf90a08a"
+    },
+    "4243_0.png": {
+      "url": "https://www.ziweicn.com/d/file/p/20250227/7b244cef934fb4cd4b19165b7aa51c1d.png",
+      "sha256": "9d2343a31f23fdd91fd7f1477dcf6ef555fc1256ec17ce1913dad5ffb48b7a5c"
+    },
+    "3943_4.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/dPNL2p4aC70oWDuANJAzmr0jTzmoKZriarlN9ZKLT3kLMw31WibmyC82mm9Rguf8I51Qibuk4kAxQL14atUqA7oXA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "7f1f8fc1b7c5034a4f7f31b9e59655934a3d72964a792451a399ca345f3db000"
+    },
+    "3945_3.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/40dWC4Gqg31HjqKAh4S750vH2ibPQ4zo8TSrLIvHvGBnZuo3iaPZcD9hDUpd3iapb8Fl7JqtFBYmgeUQuR3vMmSwA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "2786c183ba78b233846202efaad980f529078d080cd968427b593923d4a1d3c3"
+    }
+  },
+  "rounds": [
+    {
+      "case_id": "ZW2022-03",
+      "question_page": "3942",
+      "answer_page": "3943",
+      "option_counts": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "weights": [
+        10,
+        10,
+        20,
+        20,
+        20,
+        20
+      ],
+      "charts": [
+        "3942_1.png",
+        "3942_2.png",
+        "3942_3.png",
+        "3942_4.png"
+      ],
+      "birth_precision": "原图日柱遮去，仅见年、月、时柱及盘面。",
+      "human": {
+        "valid_submissions": 162,
+        "top_score": 100,
+        "max_score": 100,
+        "score_counts": {
+          "100": 1,
+          "90": 2,
+          "80": 17
+        },
+        "source_images": [
+          "3943_4.png"
+        ],
+        "annotation": "同页正文把90分档写成冠军，排名图两人并列第二。"
+      },
+      "excluded_questions": {},
+      "identity_evidence_images": [
+        "3942_1.png"
+      ]
+    },
+    {
+      "case_id": "ZW2022-04",
+      "question_page": "3944",
+      "answer_page": "3945",
+      "option_counts": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "weights": [
+        10,
+        10,
+        20,
+        20,
+        20,
+        20
+      ],
+      "charts": [
+        "3944_1.png",
+        "3944_2.png",
+        "3944_3.png"
+      ],
+      "birth_precision": "原图日柱遮去，仅见年、月、时柱及盘面。",
+      "human": {
+        "valid_submissions": null,
+        "top_score": 100,
+        "max_score": 100,
+        "score_counts": {
+          "100": 3,
+          "90": 2,
+          "80": 17
+        },
+        "prose_score_counts": {
+          "100": 3,
+          "90": 2,
+          "80": 14
+        },
+        "source_images": [
+          "3945_3.png"
+        ],
+        "annotation": "原始分数表列有17份80分。正文与分数表人数不一致；同页证书可见旧期次模板。"
+      },
+      "excluded_questions": {},
+      "identity_evidence_images": [
+        "3944_1.png"
+      ]
+    },
+    {
+      "case_id": "ZW2022-08",
+      "question_page": "3952",
+      "answer_page": "3955",
+      "option_counts": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "weights": [
+        10,
+        10,
+        20,
+        20,
+        20,
+        20
+      ],
+      "charts": [
+        "3952_1.png",
+        "3952_2.png",
+        "3952_3.png",
+        "3952_4.png"
+      ],
+      "birth_precision": "盘中省去出生年月日时。",
+      "human": {},
+      "excluded_questions": {},
+      "identity_evidence_images": [
+        "3952_1.png"
+      ]
+    },
+    {
+      "case_id": "ZW2022-09",
+      "question_page": "3970",
+      "answer_page": "3971",
+      "option_counts": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "weights": [
+        10,
+        10,
+        20,
+        20,
+        20,
+        20
+      ],
+      "charts": [
+        "3970_1.png",
+        "3970_2.png",
+        "3970_3.png",
+        "3970_4.png"
+      ],
+      "birth_precision": "本命盘中心遮去，未见完整出生年月日时。",
+      "human": {
+        "valid_submissions": null,
+        "item_correct_pct": [
+          68.9,
+          32.68,
+          25.2,
+          34.25,
+          28.35,
+          31.5
+        ],
+        "source_images": [
+          "3971_0.png"
+        ],
+        "annotation": "统计图将各题均标5分，解析按10/10/20/20/20/20。本期仅用逐题正确率比较，不据此还原选手总分。"
+      },
+      "excluded_questions": {},
+      "identity_evidence_images": [
+        "3970_1.png"
+      ]
+    },
+    {
+      "case_id": "ZW2022-10",
+      "question_page": "3979",
+      "answer_page": "3987",
+      "option_counts": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "weights": [
+        10,
+        10,
+        20,
+        20,
+        20,
+        20
+      ],
+      "charts": [
+        "3979_1.png",
+        "3979_2.png",
+        "3979_3.png",
+        "3979_4.png"
+      ],
+      "birth_precision": "本命盘隐去出生信息，官方第2张流年盘保留公历时分。",
+      "human": {
+        "valid_submissions": null,
+        "top_score": 100,
+        "max_score": 100,
+        "score_counts": {
+          "100": 1,
+          "90": 1,
+          "80": 10
+        },
+        "item_correct_pct": [
+          65.73,
+          41.01,
+          11.8,
+          41.01,
+          38.76,
+          28.09
+        ],
+        "source_images": [
+          "3987_0.png",
+          "3987_5.png"
+        ]
+      },
+      "excluded_questions": {},
+      "identity_evidence_images": [
+        "3979_1.png",
+        "3979_2.png"
+      ]
+    },
+    {
+      "case_id": "ZW2022-11",
+      "question_page": "3993",
+      "answer_page": "3993",
+      "option_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "weights": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "charts": [
+        "3993_1.png",
+        "3993_2.png",
+        "3993_3.png",
+        "3993_4.png"
+      ],
+      "birth_precision": "本命盘中心遮去，未见完整出生年月日时。",
+      "human": {
+        "valid_submissions": null,
+        "top_score": 100,
+        "max_score": 100,
+        "score_counts": {
+          "100": 1,
+          "80": 3,
+          "60": 17
+        },
+        "item_correct_pct": [
+          39.84,
+          65.62,
+          12.5,
+          19.53,
+          23.44
+        ],
+        "source_images": [
+          "3993_0.png",
+          "3993_5.png"
+        ],
+        "annotation": "统计图按问卷编号Q2–Q6排列，题干对应正文第1–5题。"
+      },
+      "excluded_questions": {},
+      "identity_evidence_images": [
+        "3993_1.png"
+      ]
+    },
+    {
+      "case_id": "ZW2025-01",
+      "question_page": "4243",
+      "answer_page": "4243_2",
+      "option_counts": [
+        2,
+        4,
+        3,
+        2,
+        4,
+        4
+      ],
+      "weights": [
+        10,
+        20,
+        20,
+        10,
+        20,
+        20
+      ],
+      "charts": [
+        "4243_0.png"
+      ],
+      "birth_precision": "原盘写有公历时分，图中带第三方排盘软件署名。",
+      "human": {},
+      "excluded_questions": {
+        "4": "原题两个选项都标A，原答案为A，无法唯一确定选项序号。"
+      },
+      "identity_evidence_images": [
+        "4243_0.png"
+      ]
+    }
+  ]
+}

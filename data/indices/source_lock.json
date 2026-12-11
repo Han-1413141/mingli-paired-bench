@@ -1,0 +1,25 @@
+{
+  "repository": "ChenJiangxi/BaziQA",
+  "commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+  "tag": "v2.3.0",
+  "tag_commit": "c62ca451ef53e1e2599f515864625e6df532c698",
+  "git_blobs": {
+    "data/contest8_2021.json": "3d33f0756b8e1949ad10e27b223928d678d33da8",
+    "data/contest8_2022.json": "16220fa842f1f86ef3b48bae164ac694b65cc361",
+    "data/contest8_2023.json": "a347660fcb7918be5ba2d6c2948cde5e4995d2ad",
+    "data/contest8_2024.json": "82ac7f20e5b699fbe811b12ee11cfb8e86c75604",
+    "data/contest8_2025.json": "10c688523b7c274c296e5211ce706e48ad1514dc",
+    "data/contest8_2026.json": "157469fdb04462132852dc9ae13fc8019bcd4c31",
+    "data/hkjfma_2010.json": "68ae36d6d99e74254cac1c2b3c30d77652414a68",
+    "data/hkjfma_2011.json": "3406e62c32f4306705d6d0d79f850a4fa62b36d8",
+    "data/hkjfma_2012.json": "972f56e6547ca373a600445bbef9e81619215e78",
+    "data/hkjfma_2013.json": "2bdc18379ddf9b6da81e002e8f2fc81bb526aa19",
+    "data/hkjfma_2014.json": "6114b4378c3db8a901cb944f13989862f62b49ad",
+    "data/hkjfma_2015.json": "174dbfd2ce2868ec5c0f4487c23510cc4055f9c8",
+    "data/hkjfma_2016.json": "b4ba546ae19dc84e28e009f8cd0dc430aa53c9dd",
+    "data/hkjfma_2017.json": "d897bac4a0c1fefd3a95fb6c25bbd6137426644f",
+    "data/hkjfma_2018.json": "ef50df0dcf308b61b3c99a0a07031dc5b8789e15",
+    "data/hkjfma_2019.json": "20e9b0a44bf7f0e5daf9007b61f1e512e36df1c1",
+    "data/hkjfma_2020.json": "466f88be22db869b33fe82671285b95be1cae3cc"
+  }
+}

@@ -1,0 +1,45 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e . pytest
+      - run: python -m pytest -q
+
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: python -m pip install -e ".[charts]" pytest
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Fetch the 17 pinned upstream files and verify their Git blob IDs
+        run: python scripts/fetch_upstream.py --output "$RUNNER_TEMP/source"
+      - name: Rebuild locally, validate counts and render the two human reference forms
+        run: |
+          set -eu
+          export BAZIQA_SOURCE="$RUNNER_TEMP/source"
+          export MINGLI_LOCAL_DATA="$RUNNER_TEMP/generated"
+          export MINGLI_TEST_NODE_DIR="$GITHUB_WORKSPACE"
+          python -m mingli_paired.build --source "$BAZIQA_SOURCE" --output "$MINGLI_LOCAL_DATA"
+          python -m mingli_paired.charts --cases "$MINGLI_LOCAL_DATA/cases.jsonl" --output "$MINGLI_LOCAL_DATA/charts" --node-dir .
+          python -m mingli_paired.tracks --install "$MINGLI_LOCAL_DATA"
+          python -m mingli_paired.views prepare --root "$MINGLI_LOCAL_DATA" --out "$RUNNER_TEMP/bazi80" --subset human_native_bazi --track bazi --form original
+          python -m mingli_paired.views prepare --root "$MINGLI_LOCAL_DATA" --out "$RUNNER_TEMP/ziwei45" --subset human_native_ziwei --track ziwei --form original
+          python -m pytest -q
