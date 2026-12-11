@@ -1,0 +1,77 @@
+{
+  "schema": "step-native-products/network-change/1",
+  "incident": {
+    "records_sha256": "446bae9f753c4fd23172f52703a4bbec75cc44a1431d4fdf2c94374356863d3d",
+    "records": 23,
+    "first_attempt_before_http_post": 18,
+    "submitted_later_interrupted": 5
+  },
+  "connection_checks": {
+    "step-no-auth-direct-20261211-211106.json": "dadf1b528b0a4bba6d80c1c15bd7ba7e3c2302992a0fb241620d68f1a9a9d869",
+    "direct-http-control-20261211-211321.json": "30004b036a7e9ef684ff5f1cc2004dd516d9369bfc2062864ad99b20695c5f60"
+  },
+  "cutover_record_sha256": "a22aefbad3bb6f1611b64047780e326105dd70cdbb7f6689ee140836e2d6b81a",
+  "effective_study_revision": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+  "effective_operations_revision": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+  "first_complete_live_case": {
+    "case_id": "C031",
+    "arm": "skill_bazi_paipan",
+    "model": "step-5",
+    "effort": "max",
+    "tool_count": 7,
+    "status": "completed",
+    "at": "2026-12-11T13:24:15.862299+00:00",
+    "final_choices_received": 5,
+    "outcome_sha256": "91601304d456c778c9037766e9ae628ad03c6f7dd1b5c37bce6b6b2db65dbf04",
+    "blind_seal_sha256": "941bf6eabd652492345d21085b80f7cbc08d174bd7276909ef8885c35d2ed7ec",
+    "native_rounds": [
+      {
+        "stage": 1,
+        "step": 1,
+        "http": 200,
+        "request_sha256": "e7777075a0cd7c03b78a1963ab6d47e2b40945b697ffcfcd590047b62d02dc76",
+        "response_sha256": "3a79651c9783ff6daa6297cd0610b43e1706885c3af0b8f9c0b93e4d50cbc9f5",
+        "at": "2026-12-11T13:19:26.923897+00:00",
+        "connection_trace_sha256": "7d7ddd05a01cb1916d0460c41c3314f6d612c202da7f69b6fc86b8eacbfebea0"
+      },
+      {
+        "stage": 1,
+        "step": 2,
+        "http": 200,
+        "request_sha256": "dc63f2d828cdf5c15e8e7f2a3b2081a17903951b518bd55f81d6cee13d3e225a",
+        "response_sha256": "4f03887ebc8cf386d3fc9e8c694a4c2014e6fb73a8811710b0134d2e29bf28ea",
+        "at": "2026-12-11T13:19:55.213528+00:00",
+        "connection_trace_sha256": "aa792b5b3efdbb5ca0ab1ae217dead9c17c0b1989b61ff912b2f34ffd12be705"
+      },
+      {
+        "stage": 1,
+        "step": 3,
+        "http": 200,
+        "request_sha256": "d97f528b796995a562f74acd9824a0a7f5f93c62be5b8b9fd1213481bf3929a0",
+        "response_sha256": "9033cf548c2a9f34fc7d81bfb195809cf5cdfc8221d68d232df1410926fa2020",
+        "at": "2026-12-11T13:20:10.846049+00:00",
+        "connection_trace_sha256": "2c736b1cc6e739ff7fbd8c3a4d1a899720cc0a30a06b6d0c38a486802ec7b4b7"
+      },
+      {
+        "stage": 1,
+        "step": 4,
+        "http": 200,
+        "request_sha256": "12f1c37e524d2490bf7b295d09680bca59c847ab85f5ea0d86efdd878289fd3e",
+        "response_sha256": "da65235758d3547b1282081dc88f105cc1e25b21c16904e1dee181429b6dd362",
+        "at": "2026-12-11T13:22:46.214644+00:00",
+        "connection_trace_sha256": "6bba94cf1a03ee8c80a03ba8f15e952c4f9cc8b8413beb85a78a4cb9a93293d3"
+      },
+      {
+        "stage": 2,
+        "step": 1,
+        "http": 200,
+        "request_sha256": "e08665e05ebe90470fb758b60bda84b628a4606c6bdc10b9c3b2e7be5d92f58b",
+        "response_sha256": "5c2548422317d367f92029f01300eb4061637a04634f191ab5f0e25e809cb78f",
+        "at": "2026-12-11T13:23:32.535393+00:00",
+        "connection_trace_sha256": "e6bbf0fabea119fa4b2f276d90763abc83575660824f6338f6d3a6bc0fd970ab"
+      }
+    ]
+  },
+  "reopened_unclaimed_primary_cells": 26,
+  "pilot_series_release_sha256": "27949a3ce995fe8f91a071a104d2ba1bf4afc54a12bc5811aa6238d702ab0869"
+}
