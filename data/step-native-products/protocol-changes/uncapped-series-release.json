@@ -1,0 +1,50 @@
+{
+  "schema": "step-native-research/uncapped-release-summary/1",
+  "runtime_sha256": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+  "issued_for_remaining_primary_cases": 97,
+  "release_record_sha256": "fe1cbb5ee5be85e96b4258bf39f4e51df3263e036796e84ad7aed658c471d570",
+  "released_at": "2026-12-11T11:35:30.425964+00:00",
+  "first_complete": {
+    "arm": "self_cli",
+    "case_id": "C009",
+    "model": "step-5",
+    "effort": "max",
+    "status": "completed",
+    "tool_count": 21,
+    "native_completed_rounds": 5,
+    "final_received": true
+  },
+  "native_outcome_sha256": "9a85704c721ad9a1eea248f441142a215c2110826874064c3484ebd573736ae4",
+  "blind_receipt_sha256": "3325c71ce36adf0f13c6a7b8e8c158add1de437ab4fe70c861b5d3512b3bdfcc",
+  "final_sha256": "17c69776315078f5602e8e824d060580a3ff72d12291d4ef1137c4165a504947",
+  "companion_studies_offline": {
+    "rag": {
+      "study_registration_sha256": "463533176ed3fe1e28c932c71bdd6a9eb933f8cdf3e170bed6b1d45909d5abe9",
+      "independent_receipt_sha256": "cf0c66b4e5e0c1fb453bc3b170eb119536598c8bf97fff2126853aac84634868",
+      "remote_requests": 0,
+      "native_host_rounds": [
+        13,
+        13
+      ],
+      "synthetic_provider_rounds": [
+        14,
+        13
+      ],
+      "executed_local_tools": 64
+    },
+    "order": {
+      "study_registration_sha256": "1f638e48cc3c9d6e45a1a92ad47d80b84dcdd01cd4368a53ccc3fdf66cd15efa",
+      "independent_receipt_sha256": "1ec457d6467ca2fae0bafb686409023dd9ec9e9f4c053976c5ead3d877953924",
+      "remote_requests": 0,
+      "native_host_rounds": [
+        13,
+        13
+      ],
+      "synthetic_provider_rounds": [
+        14,
+        13
+      ],
+      "executed_local_tools": 64
+    }
+  }
+}

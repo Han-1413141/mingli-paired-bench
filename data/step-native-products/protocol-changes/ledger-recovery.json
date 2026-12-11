@@ -1,0 +1,36 @@
+{
+  "schema": "step-native-products/ledger-recovery-summary/1",
+  "released_at": "2026-12-11T12:04:50.939997+00:00",
+  "operations_sha256": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+  "runtime_sha256": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+  "production_release_sha256": "1f02d70fd1f43ab2c63ba3a8800cd8cb71c61610f0dc62f2eec633977ee5bbbc",
+  "independent_audit_sha256": "af2b8d71680c6f50eb5e3e7ab13cc02f2140ec904a81d0941a02d2b27d62e410",
+  "local_validation": {
+    "fixture": true,
+    "paid_requests": 0,
+    "concurrent_contenders": 8,
+    "unique_winners": 1,
+    "observed_sql_transactions": 17,
+    "lock_held_ms": {
+      "median": 7.418,
+      "max": 10.439
+    },
+    "external_file_events_or_fsync_inside_write": [],
+    "replayed_receipt_without_post": true
+  },
+  "first_live_round_after_resume": {
+    "case_id": "C021",
+    "arm": "mcp_mingyu",
+    "issued": "2026-12-11T12:04:56.343715+00:00",
+    "model": "step-5",
+    "effort": "max",
+    "stage": 1,
+    "step": 1,
+    "http": 200,
+    "request_sha256": "84133936192eff5519700a5b373c3726dabadd47a72ae835faebc316d2e11cf5",
+    "response_sha256": "45af030b3c103f0dd94818580c0d2f8be29e08373dd4b431d4badce15f00a226",
+    "done": true,
+    "http_at": "2026-12-11T12:05:14.823458+00:00",
+    "grant_sha256": "3221fd0754a45daee529cad5e63449493058bc89fa3879ca38012db6f8972f20"
+  }
+}
