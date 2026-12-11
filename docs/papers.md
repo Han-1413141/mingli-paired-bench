@@ -15,7 +15,7 @@
 
 - [术数纵横 2009 年八字擂台原题](https://forum.shusquare.com/forum.php?mod=viewthread&tid=82921&page=1#pid747500)保留了一整盘的 19 道选择题、1 道简答题，以及选手答卷。原赛有送分和酌情判对，程序会把按标准选项算的得分另列出来。
 - [乾网 2015 年八字擂台原帖存档](https://web.archive.org/web/20160422213416/http://www.qian64.com/thread-21721-1-1.html)可对到前三名选手在同一份卷上的作答与批分。
-- [紫微斗数学堂第三期](https://www.ziweicn.com/mingpanjiexie/3943.html)有题目、答案和实际参赛成绩。各期有的能比较冠军，有的还公布了逐题正确率。这项活动是网络学堂的擂台赛，与香港协会的大赛分别记录。
+- [紫微斗数学堂第三期](https://www.ziweicn.com/mingpanjiexie/3943.html)有题目、答案和实际参赛成绩。各期有的能比较冠军，有的还公布了逐题正确率。这项活动是网络学堂的擂台赛，与香港协会的大赛分别记录。第一、二期的答案由老师在录像里讲出，[每道题附了对应的播放时间](../data/sources/ziweicn-lectures.json)。
 - [海口市乾易国学研究院公布的八字擂台](https://www.qy36588.com/news/id/8102/)有十道开放题，能读到题主反馈和获选者原答。没有公开分值，适合研究答题内容。
 
 [开始出卷](quickstart.md)　·　[回到首页](../README.md)

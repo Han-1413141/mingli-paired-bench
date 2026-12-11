@@ -1,5 +1,5 @@
 {
-  "schema": "mingli-source-catalog-spec/1",
+  "schema": "mingli-source-catalog-spec/2",
   "sources": [
     {
       "namespace": "hkjfma",
@@ -112,7 +112,11 @@
           "official_rule": "drop_highest_lowest"
         }
       },
-      "evidence": "data/human/editions.csv"
+      "evidence": "data/human/editions.csv",
+      "source_family": "hkjfma",
+      "batch_version": "1",
+      "answer_evidence": "official_and_secondary_transcription",
+      "weight_basis": "raw_hits_before_contest_rules"
     },
     {
       "namespace": "ziweicn",
@@ -172,7 +176,44 @@
           }
         }
       ],
-      "evidence": "data/sources/ziweicn-lock.json"
+      "evidence": "data/sources/ziweicn-lock.json",
+      "source_family": "ziweicn",
+      "batch_version": "1",
+      "answer_evidence": "organizer_written_solution",
+      "weight_basis": "published_per_item_points"
+    },
+    {
+      "namespace": "ziweicn-lectures",
+      "path": "external/lecture-built",
+      "source_family": "ziweicn",
+      "batch_version": "1",
+      "answer_evidence": "organizer_oral_solution_with_timestamps",
+      "weight_basis": "correct_count_only",
+      "evidence": "data/sources/ziweicn-lectures.json",
+      "event_field": "case_id",
+      "events": {
+        "ZW2022-01": {
+          "questions": 6,
+          "official_max": null,
+          "official_unit": null,
+          "official_rule": "per_item_weights_unknown"
+        },
+        "ZW2022-02": {
+          "questions": 6,
+          "official_max": 85,
+          "official_unit": "points",
+          "official_rule": "per_item_weights_unknown",
+          "reported_aggregate": {
+            "unit": "points",
+            "counts_by_score": {
+              "85": 2,
+              "65": 2,
+              "60": 1
+            },
+            "total_entrants": null
+          }
+        }
+      }
     },
     {
       "namespace": "shusquare-2009-r3",
@@ -193,7 +234,11 @@
           "official_rule": "organizer_marked_whole_paper"
         }
       },
-      "evidence": "data/sources/external-audit.json#shusquare_2009_round3"
+      "evidence": "data/sources/external-audit.json#shusquare_2009_round3",
+      "source_family": "shusquare",
+      "batch_version": "1",
+      "answer_evidence": "organizer_forum_answer_post",
+      "weight_basis": "strict_letter_match_count"
     },
     {
       "namespace": "qian64-2015-r1",
@@ -220,7 +265,11 @@
           "official_rule": "choice_8_written_14"
         }
       },
-      "evidence": "data/sources/external-audit.json#qian64_2015_round1"
+      "evidence": "data/sources/external-audit.json#qian64_2015_round1",
+      "source_family": "qian64",
+      "batch_version": "1",
+      "answer_evidence": "organizer_forum_answer_post",
+      "weight_basis": "published_per_item_points"
     },
     {
       "namespace": "qianyi-2005",
@@ -242,7 +291,12 @@
           "official_rule": "published_selected_answers_no_numeric_rubric"
         }
       },
-      "evidence": "data/sources/external-audit.json#qianyi_2005"
+      "evidence": "data/sources/external-audit.json#qianyi_2005",
+      "source_family": "qianyi",
+      "batch_version": "1",
+      "answer_evidence": "organizer_retrospective_selected_responses",
+      "weight_basis": "unknown"
     }
-  ]
+  ],
+  "version": "2"
 }

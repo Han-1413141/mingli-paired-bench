@@ -5,11 +5,13 @@
   "external_tracks": [
     "ziweicn",
     "qianyi",
-    "shusquare"
+    "shusquare",
+    "qian64"
   ],
   "evidence_files": [
     "ziweicn-lock.json",
-    "external-audit.json"
+    "external-audit.json",
+    "ziweicn-lectures.json"
   ],
   "sources": [
     {
@@ -31,12 +33,15 @@
         "https://www.ziweicn.com/mingpanjiexie/3987.html",
         "https://www.ziweicn.com/mingpanjiexie/3993.html",
         "https://www.ziweicn.com/mingpanjiexie/4243.html",
-        "https://www.ziweicn.com/mingpanjiexie/4243_2.html"
+        "https://www.ziweicn.com/mingpanjiexie/4243_2.html",
+        "https://www.ziweicn.com/mingpanjiexie/3939.html",
+        "https://www.ziweicn.com/mingpanjiexie/3940.html",
+        "https://www.ziweicn.com/mingpanjiexie/3941.html"
       ],
-      "questions": "七卷共41道单选，40道具有唯一可评分选项。",
-      "birth_data": "七例都有盘图；两例可在盘图核验完整公历时分，其余精度分期记录于锁文件。",
-      "event_answers": "主办方逐题给键，含现实事件及其他判断题。",
-      "human_results": "第3、4、10、11期给冠军分；第9、10、11期公布逐题正确率。",
+      "questions": "九份原卷共53道单选，其中网页答案覆盖41题、正式讲解录像覆盖12题。52题可按单选判断，另1题标签冲突。",
+      "birth_data": "九例均有盘图。部分省去日期或遮住日柱；出生资料未置于公开库。",
+      "event_answers": "七卷由主办方网页给键，两卷由现场讲解给出题目对应情况。",
+      "human_results": "第3、4、10、11期给冠军分；第9、10、11期给逐题正确率。第2期讲师另报85分满分2人、65分2人、60分1人，逐题权重未知。",
       "item_alignment": "期次、题号、选项次序与分值；仅给总分的结果不还原个人逐题答案。",
       "redistribution": "网站称其原创可注明来源及页面链接转载；没有对第三方截图、参赛证书作全面转授权。",
       "disposition": "本地重建，公开元数据、事实成绩与链接"
@@ -72,6 +77,22 @@
       "item_alignment": "见 external-audit.json 中的原始帖号。",
       "redistribution": "按该来源独立声明。",
       "disposition": "单列；不并入紫微分册"
+    },
+    {
+      "id": "qian64",
+      "region": "中文论坛",
+      "name": "乾网 2015 年第一期八字擂台",
+      "source_type": "论坛主办活动；原帖经互联网档案馆保存",
+      "urls": [
+        "https://web.archive.org/web/20160422213416/http://www.qian64.com/thread-21721-1-1.html#pid184512"
+      ],
+      "questions": "9道单选、2道分析。",
+      "birth_data": "原帖给出生年月日、时分、地点及四柱。",
+      "event_answers": "主持人列客观题答案，另有分析题人工批卷。",
+      "human_results": "冠亚军客观题均5/9，季军4/9。原赛总分依次47/100、44/100、39/100。",
+      "item_alignment": "九道单选的答卷可与公布答案逐题对应。",
+      "redistribution": "原帖与批卷未随仓库分发。",
+      "disposition": "按独立赛卷重建；见 external-audit.json。"
     },
     {
       "id": "destinynet",

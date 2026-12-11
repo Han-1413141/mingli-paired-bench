@@ -1,20 +1,25 @@
 {
   "candidate_birth_date_groups": 0,
   "candidate_wording_groups": 0,
+  "catalog_version": "2",
   "confirmed_alias_groups": 0,
   "distinct_by_status": {
     "excluded": 1,
-    "keyed_choice": 623,
+    "keyed_choice": 635,
     "mixed": 0,
     "no_metric": 0,
     "open": 13
   },
-  "distinct_original_questions": 637,
-  "schema": "mingli-source-catalog/1",
-  "source_case_records": 127,
-  "source_questions": 637,
+  "distinct_original_questions": 649,
+  "schema": "mingli-source-catalog/2",
+  "source_batches": 6,
+  "source_case_records": 129,
+  "source_families": 5,
+  "source_questions": 649,
   "sources": {
     "hkjfma": {
+      "answer_evidence": "official_and_secondary_transcription",
+      "batch_version": "1",
       "case_records": 117,
       "events": {
         "2010": {
@@ -290,6 +295,7 @@
           "original_questions": 40
         }
       },
+      "evidence": "data/human/editions.csv",
       "excluded": 0,
       "keyed_choice": 555,
       "keyed_possible_points": 555,
@@ -299,9 +305,13 @@
       "materialized_stems": 555,
       "no_metric": 0,
       "open": 0,
-      "original_questions": 555
+      "original_questions": 555,
+      "source_family": "hkjfma",
+      "weight_basis": "raw_hits_before_contest_rules"
     },
     "qian64-2015-r1": {
+      "answer_evidence": "organizer_forum_answer_post",
+      "batch_version": "1",
       "case_records": 1,
       "events": {
         "all": {
@@ -321,6 +331,7 @@
           "original_questions": 11
         }
       },
+      "evidence": "data/sources/external-audit.json#qian64_2015_round1",
       "excluded": 0,
       "keyed_choice": 9,
       "keyed_possible_points": 72,
@@ -330,9 +341,13 @@
       "materialized_stems": 9,
       "no_metric": 0,
       "open": 2,
-      "original_questions": 11
+      "original_questions": 11,
+      "source_family": "qian64",
+      "weight_basis": "published_per_item_points"
     },
     "qianyi-2005": {
+      "answer_evidence": "organizer_retrospective_selected_responses",
+      "batch_version": "1",
       "case_records": 1,
       "events": {
         "all": {
@@ -350,6 +365,7 @@
           "original_questions": 10
         }
       },
+      "evidence": "data/sources/external-audit.json#qianyi_2005",
       "excluded": 0,
       "keyed_choice": 0,
       "keyed_possible_points": null,
@@ -357,9 +373,13 @@
       "materialized_stems": 10,
       "no_metric": 0,
       "open": 10,
-      "original_questions": 10
+      "original_questions": 10,
+      "source_family": "qianyi",
+      "weight_basis": "unknown"
     },
     "shusquare-2009-r3": {
+      "answer_evidence": "organizer_forum_answer_post",
+      "batch_version": "1",
       "case_records": 1,
       "events": {
         "all": {
@@ -379,6 +399,7 @@
           "original_questions": 20
         }
       },
+      "evidence": "data/sources/external-audit.json#shusquare_2009_round3",
       "excluded": 0,
       "keyed_choice": 19,
       "keyed_possible_points": 19,
@@ -388,9 +409,13 @@
       "materialized_stems": 19,
       "no_metric": 0,
       "open": 1,
-      "original_questions": 20
+      "original_questions": 20,
+      "source_family": "shusquare",
+      "weight_basis": "strict_letter_match_count"
     },
     "ziweicn": {
+      "answer_evidence": "organizer_written_solution",
+      "batch_version": "1",
       "case_records": 7,
       "events": {
         "ZW2022-03": {
@@ -512,6 +537,7 @@
           "original_questions": 6
         }
       },
+      "evidence": "data/sources/ziweicn-lock.json",
       "excluded": 1,
       "keyed_choice": 40,
       "keyed_possible_points": 690,
@@ -522,7 +548,70 @@
       "materialized_stems": 40,
       "no_metric": 0,
       "open": 0,
-      "original_questions": 41
+      "original_questions": 41,
+      "source_family": "ziweicn",
+      "weight_basis": "published_per_item_points"
+    },
+    "ziweicn-lectures": {
+      "answer_evidence": "organizer_oral_solution_with_timestamps",
+      "batch_version": "1",
+      "case_records": 2,
+      "events": {
+        "ZW2022-01": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 6,
+          "keyed_possible_points": null,
+          "keyed_weight_counts": {
+            "unknown": 6
+          },
+          "materialized_stems": 6,
+          "no_metric": 0,
+          "official_max": null,
+          "official_rule": "per_item_weights_unknown",
+          "official_unit": null,
+          "open": 0,
+          "original_questions": 6
+        },
+        "ZW2022-02": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 6,
+          "keyed_possible_points": null,
+          "keyed_weight_counts": {
+            "unknown": 6
+          },
+          "materialized_stems": 6,
+          "no_metric": 0,
+          "official_max": 85,
+          "official_rule": "per_item_weights_unknown",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 6,
+          "reported_aggregate": {
+            "counts_by_score": {
+              "60": 1,
+              "65": 2,
+              "85": 2
+            },
+            "total_entrants": null,
+            "unit": "points"
+          }
+        }
+      },
+      "evidence": "data/sources/ziweicn-lectures.json",
+      "excluded": 0,
+      "keyed_choice": 12,
+      "keyed_possible_points": null,
+      "keyed_weight_counts": {
+        "unknown": 12
+      },
+      "materialized_stems": 12,
+      "no_metric": 0,
+      "open": 0,
+      "original_questions": 12,
+      "source_family": "ziweicn",
+      "weight_basis": "correct_count_only"
     }
   }
 }

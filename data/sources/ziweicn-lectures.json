@@ -1,0 +1,163 @@
+{
+  "schema": "ziweicn-lecture/1",
+  "checked_on": "2026-12-11",
+  "html_source_lock": "ziweicn-lock.json",
+  "images": {
+    "3939_1.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/dPNL2p4aC715GVH8yREqaiacD8dal3xJQsbSmMtJASoy7KgPwKYxFEM1qicH43GtO4u3knkXoSkicvjibA4xzvgIVA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "7051b0699072d2e8f8a0e2d2077e5aceee5b4ebe03ef61c5cff181625edfa789"
+    },
+    "3940_1.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/dPNL2p4aC71ibiaawA8lbc92Wj2EN5ooTut5QahewMPUyY8Rt2RmJYpia2CdWzvpTM9jobERwiar6oTRpNx3hFsStg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "bbdf9f7589ee619f068f719e702ab515a405025236c3911898bb412902fb3cec"
+    },
+    "3940_3.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/dPNL2p4aC71ibiaawA8lbc92Wj2EN5ooTu9MrvMoZbvZI5fMVuFdPKicduYpzGjE3MgEHtd6M7CISWibMwCmjveia1A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "9ca2f991b350cfc6531c95a107954eda19a9f1e59baff268a23d293b1862b5bc"
+    },
+    "3940_4.png": {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/dPNL2p4aC71ibiaawA8lbc92Wj2EN5ooTu6iaPbQLF4JH1icrNTMsB1wjxobVgCKWicuXfFmOgjI6fhHIBYFHr1wfSw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1",
+      "sha256": "c7f95e0bba36f5eccca74e7d768d6e0f09fceedc0e6cbbbf83b820137f50f3c5"
+    }
+  },
+  "rounds": [
+    {
+      "case_id": "ZW2022-01",
+      "question_page": "3939",
+      "organizer_answer_page": "3939",
+      "video": {
+        "url": "https://www.ziweicn.com/v/lts1.mp4",
+        "sha256": "a714dd1f64858b53bcbaea5156b94b64c403053c06ee9a67ee16c761b8712f6b",
+        "bytes": 32453388,
+        "cache_filename": "lts1.mp4"
+      },
+      "source_question_numbers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "option_counts": [
+        2,
+        4,
+        3,
+        3,
+        4,
+        4
+      ],
+      "answer_windows_seconds": [
+        [
+          140,
+          155
+        ],
+        [
+          155,
+          166
+        ],
+        [
+          282,
+          296
+        ],
+        [
+          358,
+          369
+        ],
+        [
+          531,
+          547
+        ],
+        [
+          683,
+          708
+        ]
+      ],
+      "charts": [
+        "3939_1.png"
+      ],
+      "metric": "正确题数（共6题）。原赛逐题权重未公布。",
+      "human": {}
+    },
+    {
+      "case_id": "ZW2022-02",
+      "question_page": "3940",
+      "organizer_answer_page": "3941",
+      "video": {
+        "url": "https://www.ziweicn.com/v/lts2.mp4",
+        "sha256": "8df8fea25d7dec05156f646b5b02b275a7524c5a46c9ee31e27fd3b7d283b133",
+        "bytes": 31720375,
+        "cache_filename": "lts2.mp4"
+      },
+      "source_question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "option_counts": [
+        2,
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "answer_windows_seconds": [
+        [
+          127,
+          140
+        ],
+        [
+          257,
+          270
+        ],
+        [
+          298,
+          311
+        ],
+        [
+          402,
+          415
+        ],
+        [
+          549,
+          570
+        ],
+        [
+          694,
+          708
+        ]
+      ],
+      "charts": [
+        "3940_1.png",
+        "3940_3.png",
+        "3940_4.png"
+      ],
+      "metric": "正确题数（共6题）。原赛逐题权重未公布。",
+      "human": {
+        "announced_maximum": 85,
+        "reported_counts_by_score": {
+          "85": 2,
+          "65": 2,
+          "60": 1
+        },
+        "times_seconds": [
+          [
+            19,
+            31
+          ],
+          [
+            39,
+            46
+          ]
+        ],
+        "official_weights_by_item": null,
+        "valid_submissions": null,
+        "rationale": "原赛采用85分制；未见逐题权重。不给满分者补造逐题答卷或严格字母得分。"
+      }
+    }
+  ]
+}

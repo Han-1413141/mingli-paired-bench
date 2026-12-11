@@ -131,6 +131,11 @@ def source_records(root, cfg):
         status, answer_signature = classify(row, keys.get(rid))
         event = str(row[cfg["event_field"]]) if cfg.get("event_field") else "all"
         weight = maximum(row.get("weight"))
+        if cfg.get("weight_basis") == "correct_count_only":
+            # One hit is an evaluation convention, not a published point value.
+            if weight not in (1, None):
+                raise ValueError(f"Unexpected non-unit benchmark weight in {ns}/{rid}")
+            weight = None
         item = dict(id=qid, case_id=qualified(ns, "case", cid), event=event,
                     status=status, weight=weight, source=ns, row_ids=[rid],
                     signature=fingerprint(row.get("question"), options),
@@ -217,7 +222,11 @@ def build_catalog(config, root):
             groups[event] = dict(**stats, official_max=declaration.get("official_max"),
                                  official_unit=declaration.get("official_unit"),
                                  official_rule=declaration.get("official_rule"))
-        summaries[ns] = dict(**counts(joined.values()), events=groups)
+            if "reported_aggregate" in declaration:
+                groups[event]["reported_aggregate"] = declaration["reported_aggregate"]
+        batch_fields = ("source_family", "batch_version", "answer_evidence", "evidence", "weight_basis")
+        summaries[ns] = dict(**counts(joined.values()), events=groups,
+                             **{k: source[k] for k in batch_fields if k in source})
     parents = {item_id: item_id for item_id in items}
 
     def representative(item_id):
@@ -247,7 +256,9 @@ def build_catalog(config, root):
     possible_cases = sorted(sorted(ids) for ids in dates.values()
                             if len({cid.split("/", 1)[0] for cid in ids}) > 1)
     confirmed = [members for members in families.values() if len(members) > 1]
-    summary = dict(schema="mingli-source-catalog/1", sources=summaries,
+    summary = dict(schema="mingli-source-catalog/2", sources=summaries,
+                   catalog_version=config.get("version"), source_batches=len(summaries),
+                   source_families=len({s.get("source_family", ns) for ns, s in summaries.items()}),
                    source_questions=sum(x["original_questions"] for x in summaries.values()),
                    source_case_records=sum(x["case_records"] for x in summaries.values()),
                    distinct_original_questions=len(families),

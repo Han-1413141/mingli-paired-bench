@@ -77,6 +77,24 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(summary["distinct_original_questions"], 1)
             self.assertEqual(summary["candidate_wording_groups"], 0)
 
+    def test_lecture_hits_and_official_points_remain_separate(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            fixed = bundle(root, "written", [item("Q", weight=10)], [{"item_id": "Q", "answer": "A"}])
+            lecture = bundle(root, "audio", [item("Q", "lecture", weight=1)], [{"item_id": "Q", "answer": "B"}])
+            fixed["source_family"] = lecture["source_family"] = "one-contest"
+            lecture.update(weight_basis="correct_count_only", answer_evidence="oral_solution",
+                           events={"all": {"questions": 1, "official_max": 85, "official_unit": "points",
+                                           "reported_aggregate": {"points": 85, "entrants_at_score": 2}}})
+            summary, index = build_catalog({"sources": [fixed, lecture]}, root)
+            self.assertEqual((summary["source_families"], summary["source_batches"]), (1, 2))
+            event = summary["sources"]["audio"]["events"]["all"]
+            self.assertEqual(event["keyed_choice"], 1)
+            self.assertIsNone(event["keyed_possible_points"])
+            self.assertEqual(event["official_max"], 85)
+            self.assertEqual(event["reported_aggregate"]["entrants_at_score"], 2)
+            self.assertIsNone(next(q["weight"] for q in index["items"] if q["source"] == "audio"))
+
     def test_optional_keys_and_explicit_exclusions(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
