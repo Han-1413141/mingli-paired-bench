@@ -1,0 +1,354 @@
+{
+  "schema": "domestic-human-score-extension/1",
+  "as_of": "2026-12-11",
+  "counting": "逐题观察为一份选手答卷中的一道原题。原卷中一项字母与文字冲突，保留两种解读但只计一条原作答。两个论坛各考一个命例；比赛彼此独立，两个题库的原题号没有重叠。",
+  "shusquare_2009_round1": {
+    "unique_items": 10,
+    "previous_papers": 2,
+    "additional_papers": 46,
+    "combined_papers": 48,
+    "previous_paper_item_observations": 20,
+    "additional_paper_item_observations": 460,
+    "combined_paper_item_observations": 480,
+    "new_rows_official_equal_fixed": 40,
+    "new_rows_official_disagree_with_fixed": 6,
+    "new_fixed_score_histogram": {
+      "4": 6,
+      "5": 16,
+      "6": 17,
+      "7": 7
+    },
+    "new_official_score_histogram": {
+      "4": 7,
+      "5": 15,
+      "6": 16,
+      "7": 8
+    },
+    "new_item_hit_counts": [
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-01",
+        "hits": 26,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-02",
+        "hits": 16,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-03",
+        "hits": 35,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-04",
+        "hits": 14,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-05",
+        "hits": 29,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-06",
+        "hits": 35,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-07",
+        "hits": 20,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-08",
+        "hits": 38,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-09",
+        "hits": 15,
+        "n": 46
+      },
+      {
+        "item_id": "shusquare-2009-r1/item/SHU2009R1-10",
+        "hits": 27,
+        "n": 46
+      }
+    ],
+    "differences": [
+      {
+        "record": "D01",
+        "official": 5,
+        "fixed_key": 6,
+        "page": 2,
+        "post_format": "十个有序字母"
+      },
+      {
+        "record": "D02",
+        "official": 6,
+        "fixed_key": 5,
+        "page": 2,
+        "post_format": "逐题选项字母及文字"
+      },
+      {
+        "record": "D03",
+        "official": 4,
+        "fixed_key": 5,
+        "page": 4,
+        "post_format": "逐题选项字母及文字"
+      },
+      {
+        "record": "D04",
+        "official": 6,
+        "fixed_key": 5,
+        "page": 5,
+        "post_format": "题号与选项字母"
+      },
+      {
+        "record": "D05",
+        "official": 7,
+        "fixed_key": 6,
+        "page": 6,
+        "post_format": "题号与选项字母"
+      },
+      {
+        "record": "D06",
+        "official": 5,
+        "fixed_key": 6,
+        "page": 10,
+        "post_format": "题号与选项字母"
+      }
+    ],
+    "previous_ambiguity": "一份并列优胜卷第2题字母与选项文字冲突。两份旧卷为20条原作答、19条无歧义。加入本轮后480条原作答、479条无歧义。",
+    "selection": "取十题均能辨认且有发布者批分的公开答卷。一个账号有两份完整作答，取较晚一份；不计代他人发帖。讨论区可见其他回帖，分数描述所收答卷。",
+    "organizer_award": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=12#pid738416",
+    "published_key": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=12#pid738385"
+  },
+  "qian64_2015_round1": {
+    "unique_items": 9,
+    "previous_papers": 3,
+    "additional_papers": 8,
+    "combined_papers": 11,
+    "previous_paper_item_observations": 27,
+    "additional_paper_item_observations": 72,
+    "combined_paper_item_observations": 99,
+    "new_top_ten": 7,
+    "new_outside_published_top_ten": 1,
+    "top_ten_fixed_hits_in_published_order": [
+      5,
+      5,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+    ],
+    "top_ten_original_points_out_of_100": [
+      47,
+      44,
+      39,
+      34,
+      32,
+      32,
+      18,
+      18,
+      16,
+      8
+    ],
+    "one_additional_unranked_paper_fixed_hits": 2,
+    "all_papers_item_counts": [
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-01",
+        "hits": 2,
+        "n": 11
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-02",
+        "hits": 4,
+        "n": 11
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-03",
+        "hits": 8,
+        "n": 11
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-04",
+        "hits": 4,
+        "n": 11
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-05",
+        "hits": 6,
+        "n": 11
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-06",
+        "hits": 1,
+        "n": 11
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-07",
+        "hits": 0,
+        "n": 11
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-08",
+        "hits": 6,
+        "n": 11
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-09",
+        "hits": 4,
+        "n": 11
+      }
+    ],
+    "top_ten_item_counts": [
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-01",
+        "hits": 2,
+        "n": 10
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-02",
+        "hits": 4,
+        "n": 10
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-03",
+        "hits": 8,
+        "n": 10
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-04",
+        "hits": 4,
+        "n": 10
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-05",
+        "hits": 5,
+        "n": 10
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-06",
+        "hits": 1,
+        "n": 10
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-07",
+        "hits": 0,
+        "n": 10
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-08",
+        "hits": 5,
+        "n": 10
+      },
+      {
+        "item_id": "qian64-2015-r1/item/QIAN2015R1-09",
+        "hits": 4,
+        "n": 10
+      }
+    ],
+    "scope": "十份排名答卷均有主持人批出的客观题小计。榜外答卷九项均可辨认，无单列批分或原赛排名。原赛另有两道分析题。",
+    "award": "https://web.archive.org/web/20160422213416/http://www.qian64.com/thread-21721-1-1.html#pid184512"
+  },
+  "forum_total": {
+    "unique_items": 19,
+    "previous_papers": 5,
+    "additional_papers": 54,
+    "combined_papers": 59,
+    "previous_paper_item_observations": 47,
+    "additional_paper_item_observations": 532,
+    "combined_paper_item_observations": 579,
+    "combined_unambiguous_item_observations": 578,
+    "new_unique_items": 0
+  },
+  "hong_kong_2023": {
+    "unique_items": 40,
+    "first_item": "hkjfma/item/Q396",
+    "last_item": "hkjfma/item/Q435",
+    "previous_winner_rows": 7,
+    "additional_award_rows": 36,
+    "combined_award_rows": 43,
+    "new_individual_item_records": 0,
+    "new_individual_group_scores": 0,
+    "winner_raw": {
+      "18": 2,
+      "19": 3,
+      "20": 1,
+      "21": 1
+    },
+    "second_raw": {
+      "18": 8,
+      "19": 4
+    },
+    "third_raw": {
+      "16": 6,
+      "17": 13,
+      "18": 4,
+      "19": 1
+    },
+    "all_awards_raw": {
+      "16": 6,
+      "17": 13,
+      "18": 14,
+      "19": 8,
+      "20": 1,
+      "21": 1
+    },
+    "all_awards_trimmed": {
+      "13": 24,
+      "14": 12,
+      "15": 7
+    },
+    "astra": {
+      "model": "GPT-6.2 Astra",
+      "effort": "max",
+      "raw_hits": 18,
+      "raw_possible": 40,
+      "trimmed_score": 14,
+      "trimmed_possible": 30,
+      "comparison_raw": {
+        "human_below_model": 19,
+        "same": 14,
+        "human_above_model": 10
+      },
+      "comparison_trimmed": {
+        "human_below_model": 24,
+        "same": 12,
+        "human_above_model": 7
+      },
+      "model_record": "docs/external-model-comparison.md",
+      "model_data": "data/sources/external-model-scores.json"
+    },
+    "evidence": {
+      "official_page": "https://hkjfma.org/?p=10105",
+      "score_sheets": [
+        {
+          "award_rank": 1,
+          "rows": 7,
+          "url": "https://hkjfma.org/wp-content/uploads/2023/09/367708265_10227006713327386_8653851229976436861_n-1.jpg",
+          "sha256": "270baef68ff7282af696ad6454346e17f5279899c3a1edc8e6e31983400e45a9"
+        },
+        {
+          "award_rank": 2,
+          "rows": 12,
+          "url": "https://hkjfma.org/wp-content/uploads/2023/09/367709173_10227006713487390_2402161550757507200_n.jpg",
+          "sha256": "0e2dc943ea73f3dcdc51c9236d990ffc4b283d2d6d6b03b3f98c8b838c87d906"
+        },
+        {
+          "award_rank": 3,
+          "rows": 24,
+          "url": "https://hkjfma.org/wp-content/uploads/2023/09/367694853_10227006713767397_5927952724709152324_n.jpg",
+          "sha256": "18be03cc4f254c80d14dc2610e65faba527a1ca286cafa043488b36dbb9112ac"
+        }
+      ]
+    },
+    "scope": "43 行为同一届三张获奖表的记录。冠军、亚军、季军均有原始分与去最高最低盘后的赛事分。新录的36条只有全卷分数和未标盘号的最高最低分，不能比较卷内子集；没有全场分布。"
+  }
+}
