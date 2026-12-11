@@ -28,6 +28,16 @@
 
 法国夏季奥运田径首次出赛的新增档案共有 34 份，市镇和民用钟均有换算依据。32 份沿用法国全国规则，另两份按当地历史管辖处理。1906 年的里博维莱（Ribeauvillé）处于德意志帝国管辖，按 1893 年帝国法律采用中欧时，较格林尼治平时快一小时。瑟克兰（Seclin）在 1940 年 5 月底已受占领，6 月的出生记录依当地德军夏时换算，较格林尼治平时快两小时。两份的格林尼治时均与原库换算相符。34 人中 25 份记为整点、5 份半点、4 份其他分钟，均为原库 5 级。[德国联邦物理技术研究院所收法令影印，第 93 页原件](https://www.ptb.de/cms/fileadmin/internet/publikationen/masstaebe/Hefte_Komplett_PDF/mst12.pdf#page=40) · [瑟克兰市政府的现场回忆记录](https://ville-seclin.fr/actualites/1625-memoire-le-temoignage-d-octavie-duprez-2) · [法国北部当时张贴的改时令](https://www.ccra.fr/image/decouvrir/39-45/39-45_expositionccra.pdf#page=19) · [Poulle 的占领区时间研究](https://www.persee.fr/doc/bec_0373-6237_1999_num_157_2_450989?pageId=T1_495)
 
+## 诺奖首次获奖档案
+
+33 份候选中，法国本土 19 份有 11 份通过地点、钟时和原存格林尼治时的一致性检查。其中 6 份按有当地依据的旧时制换算，5 份按全国规则换算。10 份原始钟时记为整点，1 份半点，原库均标 5 级。其余 8 份法国记录中，7 份仍有地方平时与巴黎平时两种解释，1 份需区分地方视太阳时与平太阳时。美国、意大利和荷兰共 13 份留待各地时间史核验。
+
+另有 1 份历史法属阿尔及利亚记录。两份原资料的坐标相距约 1 公里，却共同落在意大利同名市镇，距离正确的阿尔及利亚市镇约 856 公里。1911 年法律将当时当地民用钟定在格林尼治平时，原档所存格林尼治时与按法令换算的结果仍差一小时。逐人档记录了正确市镇、法律换算结果和原值，保留该条供独立订正。[法国 1911 年法令](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000868660) · [IANA 阿尔及利亚历次时制](https://data.iana.org/time-zones/tzdb/africa) · [安纳巴大学的城市沿革与位置](https://biblio.univ-annaba.dz/wp-content/uploads/2019/11/These-Matoug-Hichem.pdf#page=40) · [GeoNames 市镇坐标](https://www.geonames.org/2499054/commune-de-drean.html)
+
+## 市镇史补录
+
+波尔多在 1889 年 5 月 1 日采用巴黎平时，鲁昂自 1880 年起收到巴黎天文台传来的时号。按两地采用巴黎授时前的地方平时补录，并逐条核对原档格林尼治时及市镇位置，可在原表之外增收议会 3 份、学院 1 份、诺奖 2 份。计入补录后，三类事件分别有 69、40、13 份可以换算。不同事件可属于同一个人。里尔市议会 1899 年仍讨论过大广场钟相对车站提前五分钟的军方安排；这些记载未给出早年民用出生登记采用的基准。[Dastre 的同期记述](https://fr.wikisource.org/wiki/Questions_scientifiques_-_L%E2%80%99Heure_l%C3%A9gale/01) · [波尔多市镇钟史研究](https://www.persee.fr/doc/anami_0003-4398_2022_num_134_319_9129) · [Baillaud 的法国授时史研究](https://journals.openedition.org/rhcf/pdf/416#page=5) · [里尔市议会原件，第 31 页](https://archives.lille.fr/media/f7c367a2-ca0b-43f9-887b-0ac57c019afe.pdf#page=31)
+
 ## 按冻结输入复现
 
 以单独的 Python 环境从仓库根目录运行。前两个参数指本机已经重建的职业事件与寿命候选文件。`OUTPUT` 是仓库之外的新目录。程序按实际使用的字段及顺序核验两批输入，再对两份输出逐字节比对冻结的摘要。[职业事件构建器](../scripts/build_french_deputies.py) · [法国寿命档案构建器](../scripts/match_french_deaths.py) · [规约与来源锁](../data/protocols/french-birth-clocks.json)
@@ -37,8 +47,10 @@ python -m pip install tzdata==2025.3
 python scripts/check_french_birth_clocks.py --career CAREER/elected.private.jsonl --deaths DEATHS/candidates-private.jsonl --output OUTPUT
 python scripts/check_french_event_clocks.py --cohort academie --input AWARDS/academie-elections.private.jsonl --output ACADEMIE_OUTPUT
 python scripts/check_french_event_clocks.py --cohort athletics --input AWARDS/athletics-first-games.private.jsonl --output ATHLETICS_OUTPUT
+python scripts/check_french_event_clocks.py --cohort nobel --input AWARDS/nobel-first-awards.private.jsonl --output NOBEL_OUTPUT
+python scripts/check_french_municipal_additions.py --input NOBEL_OUTPUT/nobel.private.jsonl --output NOBEL_ADDITIONS
 ```
 
-输出为 `career.private.jsonl`、`deaths.private.jsonl` 和 `summary.json`。选择 `clock_supported=true` 的记录，按 `ogid` 关联原档，使用 `nominal_utc`、`chart_lon` 和 `chart_lat` 排盘。两份逐人文件只在本地生成。
+各批次分别生成同名逐人文件和 `summary.json`，市镇补录生成 `municipal-additions.private.jsonl`。最后一条命令也接受议会和学院的原始换算文件。选择 `clock_supported=true` 的记录，按 `ogid` 关联原档，使用 `nominal_utc`、`chart_lon` 和 `chart_lat` 排盘。逐人文件只在本地生成。
 
 随代码提供的独立地理快照仅含 34,969 个市镇的名称、代码、省份和中心坐标。档案提取自 data.gouv.fr / Etalab 的行政地理 API，原始行政名称和代码来自 INSEE 等，适用 Licence Ouverte 2.0；坐标数据库随法国官方几何数据按 ODbL 1.0 标明来源，其全国资料还含供应方列明的 OpenStreetMap 贡献者海外几何数据。快照取得日期为 2026 年 12 月 11 日。复用个人档案时同时遵守 Open Gauquelin 的 CC BY-SA 4.0 和相关原始档案条件。[行政字段来源及许可](https://www.data.gouv.fr/datasets/decoupage-administratif-1) · [几何数据及 ODbL 许可](https://www.data.gouv.fr/datasets/contours-administratifs) · [ODbL 1.0 原文](https://opendatacommons.org/licenses/odbl/1-0/) · [Open Gauquelin 许可](https://opengauquelin.org/about)

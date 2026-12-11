@@ -1,0 +1,124 @@
+{
+  "schema": "astra-hk30-stop/1",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "account_stop_utc": "2026-12-11T07:11:30.323770+00:00",
+  "case_count": 6,
+  "questions_per_case": 5,
+  "unique_questions": 30,
+  "input_conditions": {
+    "western": {
+      "completed_charts": 2,
+      "failed_charts": 0,
+      "unsent_charts": 4,
+      "valid_answers": 10,
+      "abstentions": 0,
+      "correct": 2
+    },
+    "jyotish": {
+      "completed_charts": 2,
+      "failed_charts": 0,
+      "unsent_charts": 4,
+      "valid_answers": 10,
+      "abstentions": 0,
+      "correct": 1
+    },
+    "bazi": {
+      "completed_charts": 1,
+      "failed_charts": 1,
+      "unsent_charts": 4,
+      "valid_answers": 5,
+      "abstentions": 0,
+      "correct": 1
+    },
+    "ziwei": {
+      "completed_charts": 1,
+      "failed_charts": 0,
+      "unsent_charts": 5,
+      "valid_answers": 5,
+      "abstentions": 0,
+      "correct": 2
+    },
+    "no_chart": {
+      "completed_charts": 1,
+      "failed_charts": 0,
+      "unsent_charts": 5,
+      "valid_answers": 0,
+      "abstentions": 5,
+      "correct": 0
+    },
+    "dangsaju": {
+      "completed_charts": 5,
+      "failed_charts": 0,
+      "unsent_charts": 1,
+      "valid_answers": 25,
+      "abstentions": 0,
+      "correct": 7
+    },
+    "maya": {
+      "completed_charts": 5,
+      "failed_charts": 0,
+      "unsent_charts": 1,
+      "valid_answers": 0,
+      "abstentions": 25,
+      "correct": 0
+    },
+    "weton": {
+      "completed_charts": 0,
+      "failed_charts": 0,
+      "unsent_charts": 6,
+      "valid_answers": 0,
+      "abstentions": 0,
+      "correct": 0
+    },
+    "pawukon": {
+      "completed_charts": 0,
+      "failed_charts": 0,
+      "unsent_charts": 6,
+      "valid_answers": 0,
+      "abstentions": 0,
+      "correct": 0
+    },
+    "mahabote": {
+      "completed_charts": 1,
+      "failed_charts": 0,
+      "unsent_charts": 5,
+      "valid_answers": 0,
+      "abstentions": 5,
+      "correct": 0
+    }
+  },
+  "paired_western_jyotish": {
+    "n": 10,
+    "both_correct": 1,
+    "left_only": 1,
+    "right_only": 0,
+    "both_wrong": 8
+  },
+  "separate_calculation_exam": {
+    "name": "FateSign Chinese",
+    "intended": 12,
+    "received": 5,
+    "correct": 5,
+    "author_accuracy_on_returned_items_by_round": {
+      "1": [
+        5,
+        5
+      ],
+      "2": [
+        5,
+        5
+      ],
+      "3": [
+        5,
+        5
+      ]
+    }
+  },
+  "source_sha256": {
+    "main": "eab7fcc4af807c191d90d85fceaf81d2fe431033852df8b836c599d1ea2fc8db",
+    "maya": "2b703a3f1a63b70c0c35edb77730b4f7067836aa182a2ca07d812f3344c613e8",
+    "southeast": "b6b70d79adacc6d18ca09ae3e9e3043f2acfecf11011d0910494939ad9f64b5c",
+    "new_methods": "42aa30e43e5d67c83da30498f2d724333e35bb085c9bd353d7be5f908860f2cc"
+  }
+}

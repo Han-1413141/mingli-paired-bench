@@ -5,11 +5,11 @@
 | 产品与冻结版本 | 本次开放的产品功能 | 星数 | 冻结版本许可 | 旧批有效 | 命中 | 缺项 | 冠军百题再测 |
 |---|---|---:|---|---:|---:|---:|---|
 | [赛博算命 Skill · bazi-pai-pan](https://github.com/jinchenma94/bazi-skill/tree/112a5d84cd1a001a0038cafca3be68d93e4c0cc9) | 原版说明与 Python 八字排盘 | 4,400 | MIT | 50 | 20 | 0 | 首盘 5 题有效、命中 0 题 |
-| [mingli-skills · AI 命理工程化](https://github.com/weizeW/mingli-skills/tree/c16eca0964ec79268aa20415c09a9ce242b8c009) | 原版奇门遁甲说明与 qimen.py | 115 | 冻结仓未见许可文件 | 50 | 18 | 0 | 已登记 |
-| [太卜 · taibu-divination](https://github.com/hhszzzz/taibu/tree/4b2a51a97390179ebe219ecbfb6646047b8aaba4) | 原版说明与八字命盘 | 852 | 根目录 AGPL-3.0-only，三个子包各有 MIT 许可 | 45 | 17 | 5 | 已登记 |
-| [bazi-ziwei-skills · 八字紫微合盘](https://github.com/dzcmemory-web/bazi-ziwei-skills/tree/2cde65c2b289666dec5924a3086f3c86386bcbc3) | 原版说明与八字、紫微合盘 | 151 | MIT | 50 | 19 | 0 | 已登记 |
-| [Cantian AI · Bazi MCP](https://github.com/cantian-ai/bazi-mcp)，[bazi-mcp@0.1.0](https://registry.npmjs.org/bazi-mcp/0.1.0) | 原版 MCP 服务的八字排盘 | 436 | ISC | 45 | 15 | 5 | 增强留存首盘已获准派发 |
-| [命语 · Mingyu MCP](https://github.com/Brhiza/mingyu)，[mingyu-mcp@0.4.3](https://registry.npmjs.org/mingyu-mcp/0.4.3) | 原版 MCP 服务的八字与紫微排盘 | 634 | 运行包 AGPL-3.0-only。当前 GitHub 主仓标为 MIT | 45 | 14 | 5 | 已登记 |
+| [mingli-skills · AI 命理工程化](https://github.com/weizeW/mingli-skills/tree/c16eca0964ec79268aa20415c09a9ce242b8c009) | 原版奇门遁甲说明与 qimen.py | 115 | 冻结仓未见许可文件 | 50 | 18 | 0 | 未派发 |
+| [太卜 · taibu-divination](https://github.com/hhszzzz/taibu/tree/4b2a51a97390179ebe219ecbfb6646047b8aaba4) | 原版说明与八字命盘 | 852 | 根目录 AGPL-3.0-only，三个子包各有 MIT 许可 | 45 | 17 | 5 | 未派发 |
+| [bazi-ziwei-skills · 八字紫微合盘](https://github.com/dzcmemory-web/bazi-ziwei-skills/tree/2cde65c2b289666dec5924a3086f3c86386bcbc3) | 原版说明与八字、紫微合盘 | 151 | MIT | 50 | 19 | 0 | 未派发 |
+| [Cantian AI · Bazi MCP](https://github.com/cantian-ai/bazi-mcp)，[bazi-mcp@0.1.0](https://registry.npmjs.org/bazi-mcp/0.1.0) | 原版 MCP 服务的八字排盘 | 436 | ISC | 45 | 15 | 5 | 首盘 5 题有效、命中 0 题，MCP 未启动 |
+| [命语 · Mingyu MCP](https://github.com/Brhiza/mingyu)，[mingyu-mcp@0.4.3](https://registry.npmjs.org/mingyu-mcp/0.4.3) | 原版 MCP 服务的八字与紫微排盘 | 634 | 运行包 AGPL-3.0-only。当前 GitHub 主仓标为 MIT | 45 | 14 | 5 | 未派发 |
 
 太卜和命语在旧批各有一盘回执未知，Cantian AI 有一盘回执不完整。这三盘各含五题。六个产品组均无已记录的明确弃答。相同旧卷、同一 Luna 和 Codex 宿主下，自研 CLI 有效 50 题、命中 23 题。仅开离线 Python 的通用组有效 15 题、命中 5 题，另有 30 题明确弃答、5 题回执未知。旧批成绩文件 SHA-256 为 `70013ce1bac20cc2a99e7f9a9375e3c28e257a215cac4e565d5ca6e789329db5`。
 
@@ -24,4 +24,7 @@
 
 截至 2026 年 12 月 11 日北京时间 14:16，赛博算命 Skill 的首盘已收齐并独立判分，5 题均有有效选择，命中 0 题。两轮共 5 笔 HTTP 200，均由官方返回 gpt-6.2-astra/max。模型调用了 1 次八字排盘，阅读原版说明 2 次。按官方用量和标准价折算为 1.2660372 美元。本项采用各届冠军的年度原始答对总数，这份汇总没有该盘的冠军分数。
 
-首盘留存了实际 HTTP 请求与响应、原生宿主消息和模型收到的工具结果。产品子进程和宿主的原始标准输入、输出和错误流未单独留存。增强版已在离线试件中保存这些原件，覆盖正常调用和工具返回错误。Cantian MCP 的首盘已获准使用增强版。其余组截至上述时间尚无正式成绩。
+首盘留存了实际 HTTP 请求与响应、原生宿主消息和模型收到的工具结果。产品子进程和宿主的原始标准输入、输出和错误流未单独留存。增强版已在离线试件中保存这些原件，覆盖正常调用和工具返回错误。北京时间 14:36，Cantian MCP 的首盘已收齐，5 题有效、命中 0 题，共 6 笔 HTTP 200，标准价折算 1.4177284 美元。产品请求因宿主缺少 Windows 安装目录环境变量而未能启动 MCP，模型收到错误结果，另有 3 次离线 Python 调用成功。该盘保留在原分配组，并标记 MCP 未启动。增强版已从这盘的真实 Python 调用核对原始标准输出和标准错误，宿主的原始标准流也已保存。修正版已在与正式进程相同的环境中离线运行六款产品和自研 CLI。真实生产 MCP 子进程的标准流尚待验证。
+
+
+北京时间 15:11，另一项实验的官方 API 请求返回额度耗尽，研究账户统一停止新增请求。截止此时，本组正式收到同一盘的两份答卷，共 11 笔官方 HTTP 200，标准价折算合计 2.6837656 美元。六个产品的 120 个盘次中只派发了 2 个，同宿主自研 CLI 的 20 个盘次均未派发。两份答卷合计 10 个有效选项，覆盖 5 道不同题。现有结果只描述这两个盘次，尚无七组百题成绩或冠军差值。

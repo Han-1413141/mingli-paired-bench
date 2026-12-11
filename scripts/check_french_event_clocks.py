@@ -26,6 +26,18 @@ def profile(person, index, zone):
     day = local.date()
     city = base.fold(birth["PLACE"])
     result = base.assess(person, index, zone)
+    if (birth["CY"] == "DZ" and city == "mondovi" and
+            date(1911,3,12) <= day < date(1914,8,1)):
+        lon, lat = 7.75, 36.68333
+        distance = base.km_between(lon, lat, result["source_lon"], result["source_lat"])
+        result["independent_commune"] = dict(id="GeoNames:2499054", lon=lon, lat=lat,
+                                             distance_km=round(distance,3))
+        result = occupied_clock(result, local, 0, "WET", "1911-law;iana-algiers;drean-history;drean-location")
+        if result["clock_supported"]:
+            result.update(chart_lon=lon, chart_lat=lat, chart_coordinate_source="documented_Drean_commune")
+        else:
+            result["status"] = "archived_UT_disagrees"
+        return result
     if (result["status"] == "franco_german_jurisdiction" and city == "ribeauville" and
             date(1893,4,2) <= day < date(1914,8,1)):
         return occupied_clock(result, local, 3600, "CET", "alsace-moselle;reich-law-1893")

@@ -1,0 +1,34 @@
+{
+  "schema": "southeast-paired-account-stop-stage/1",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "account_stop": {
+    "at": "2026-12-11T07:11:30.323770Z",
+    "reason": "credit_balance_exhausted",
+    "evidence_sha256": "a997841ece3e37688c148f440bcabc7f7537adcac34cc6cc85bc148554004df2"
+  },
+  "distinct_cases": 6,
+  "distinct_original_questions": 30,
+  "planned_case_track_cells": 18,
+  "planned_question_track_cells": 90,
+  "tracks": {
+    "weton": {"complete_cases":0,"not_dispatched_cases":6,"received_items":0,"answered":0,"correct":0,"abstained":0,"not_dispatched_items":30},
+    "pawukon": {"complete_cases":0,"not_dispatched_cases":6,"received_items":0,"answered":0,"correct":0,"abstained":0,"not_dispatched_items":30},
+    "mahabote": {"complete_cases":1,"not_dispatched_cases":5,"received_items":5,"answered":0,"correct":0,"abstained":5,"not_dispatched_items":25}
+  },
+  "received": {
+    "track": "mahabote",
+    "case": "C011",
+    "http": 200,
+    "started_at": "2026-12-11T06:37:54.980899Z",
+    "finished_at": "2026-12-11T06:39:08.395873Z",
+    "native_input_tokens": 439,
+    "native_output_tokens": 1954,
+    "native_total_tokens": 2393,
+    "estimated_usd": "0.081672",
+    "actual_usd": null,
+    "sse_sha256": "c213e82a41952771dc1fa5fad7437b6a384359d7980e0f243ed68d38f98568f0"
+  },
+  "registration_sha256": "6c055327092c3e1c0184aa5628dd760123c857526714d7623bd62da354848961",
+  "private_stage_sha256": "8bcae8c0f71085e8a88f16265f4abe8f50ea27919975ba1ee0b6651cc775071b"
+}

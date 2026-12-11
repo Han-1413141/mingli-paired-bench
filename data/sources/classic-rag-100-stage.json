@@ -1,0 +1,213 @@
+{
+  "schema": "baziqa.human100.classic_rag.account_stop.v1",
+  "study_date": "2026-12-11",
+  "scope_sha256": "a29681a0090793423dc63be89a88c0703ecb761acacbbaa57a955e2df7b970f3",
+  "registration_sha256": "0e642189083af0ea948410c5a6d58e03f5f56d993c1caccd8ec7deadddd4e0ce",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "arm": "self_cli_classic_rag_v1",
+  "stopped_at_utc": "2026-12-11T07:11:30.323770+00:00",
+  "reason": "credit_balance_exhausted",
+  "shared_stop_evidence_sha256": "a997841ece3e37688c148f440bcabc7f7537adcac34cc6cc85bc148554004df2",
+  "cases_planned": 20,
+  "cases_completed": [
+    "C004",
+    "C006",
+    "C007"
+  ],
+  "cases_technical_failure": [
+    "C005"
+  ],
+  "cases_not_dispatched": [
+    "C008",
+    "C009",
+    "C021",
+    "C022",
+    "C023",
+    "C024",
+    "C025",
+    "C026",
+    "C027",
+    "C028",
+    "C029",
+    "C030",
+    "C031",
+    "C032",
+    "C033",
+    "C034"
+  ],
+  "questions_planned": 100,
+  "valid_answers": 15,
+  "correct_on_valid": 4,
+  "technical_unreceived_questions": 5,
+  "undispatched_questions": 80,
+  "reports_final_100_accuracy": false,
+  "stage_cases": [
+    {
+      "case_id": "C004",
+      "stage_state": "completed",
+      "questions": 5,
+      "valid": 5,
+      "hits": 0,
+      "requests": 7,
+      "native_complete": 7,
+      "rag_calls": 0,
+      "known_usage_usd": "1.0399828",
+      "ordinary_first_pass_same_case": {
+        "valid": 0,
+        "hits": 0
+      }
+    },
+    {
+      "case_id": "C005",
+      "stage_state": "failed",
+      "questions": 5,
+      "valid": 0,
+      "hits": 0,
+      "requests": 3,
+      "native_complete": 2,
+      "rag_calls": 0,
+      "known_usage_usd": "0.1574592",
+      "ordinary_first_pass_same_case": {
+        "valid": 0,
+        "hits": 0
+      }
+    },
+    {
+      "case_id": "C006",
+      "stage_state": "completed",
+      "questions": 5,
+      "valid": 5,
+      "hits": 4,
+      "requests": 6,
+      "native_complete": 6,
+      "rag_calls": 1,
+      "known_usage_usd": "1.1398044",
+      "ordinary_first_pass_same_case": {
+        "valid": 5,
+        "hits": 1
+      }
+    },
+    {
+      "case_id": "C007",
+      "stage_state": "completed",
+      "questions": 5,
+      "valid": 5,
+      "hits": 0,
+      "requests": 6,
+      "native_complete": 6,
+      "rag_calls": 0,
+      "known_usage_usd": "1.2411280",
+      "ordinary_first_pass_same_case": {
+        "valid": 5,
+        "hits": 0
+      }
+    }
+  ],
+  "paired_results": {
+    "ordinary_first_pass": {
+      "paired_valid": 10,
+      "rag_hits": 4,
+      "ordinary_hits": 1,
+      "outcomes": {
+        "both": 1,
+        "rag_only": 3,
+        "ordinary_only": 0,
+        "neither": 6
+      }
+    },
+    "ordinary_with_prior_technical_followup": {
+      "paired_valid": 15,
+      "rag_hits": 4,
+      "ordinary_hits": 1,
+      "outcomes": {
+        "both": 1,
+        "rag_only": 3,
+        "ordinary_only": 0,
+        "neither": 11
+      }
+    }
+  },
+  "paired_ziwei_different_tool_condition": {
+    "paired_valid": 15,
+    "rag_hits": 4,
+    "ziwei_hits": 5
+  },
+  "tool_evidence": {
+    "C004": {
+      "queries": [],
+      "tool_executions": {
+        "bazi_natal": 1,
+        "bazi_view": 1,
+        "ziwei_natal": 1,
+        "ziwei_liunian_view": 1,
+        "bazi_liuyue": 5,
+        "bazi_liunian": 11,
+        "ziwei_liunian": 12
+      },
+      "validation_sha256": "44bd7303e6d6e85e33506120aaf3fcd81c87544b3e6fc232fdf41bbaf3fe9bf9"
+    },
+    "C006": {
+      "queries": [
+        {
+          "query": "安文昌文曲",
+          "returned_passages": [
+            28230,
+            28183,
+            28225,
+            28305
+          ],
+          "next_http": 200,
+          "verified_forward": true
+        }
+      ],
+      "tool_executions": {
+        "bazi_view": 2,
+        "ziwei_liunian_view": 2,
+        "bazi_liunian": 5,
+        "ziwei_liunian": 3,
+        "bazi_natal": 1,
+        "rag_search": 1
+      },
+      "validation_sha256": "443487388a5fb4f8a2eb903af15c1cf7dd65398895964d6874399a63e6dfb097"
+    },
+    "C007": {
+      "queries": [],
+      "tool_executions": {
+        "bazi_natal": 1,
+        "ziwei_natal": 1,
+        "bazi_view": 2,
+        "ziwei_liunian_view": 1,
+        "bazi_liunian": 11,
+        "ziwei_liunian": 12
+      },
+      "validation_sha256": "62f0e7bdddcd455a7accabd553cf7e992cda104b1d313d9197a7c6bd7b219966"
+    }
+  },
+  "actual_rag_calls": 1,
+  "eligible_classic_index_sha256": "051fe7a547596618dda8d596e3e7f603ab347f395cdd5aaf5c29b16406d6239f",
+  "classification": "4 fixed classical works, 10 source texts, 1036 passages; local FTS5 BM25",
+  "fees": {
+    "reservations": 22,
+    "http200_completed": 21,
+    "requests_priced": 21,
+    "requests_unknown": 1,
+    "known_usage_usd": "3.5783744",
+    "upper_estimate_usd": null,
+    "invoice_amount_usd": null
+  },
+  "ziwei_final": {
+    "cases": 20,
+    "valid": 100,
+    "correct": 50,
+    "requests": 85,
+    "known_usage_usd": "20.0460740",
+    "summary_sha256": "624e270f61abc5065c23374789b61c85efeb3440614b733e246035f2e79416d2"
+  },
+  "combined_known_usage_usd": "23.6244484",
+  "ordinary_results_sha256": "9f95c733875518e33a2aa369a8895001244f7a7df45e5c2d08ef4dd27df5eb2e",
+  "raw_inventory_sha256": {
+    "ziwei": "9ded058465534b29d56acf012c43f834ee50a4fff12f38cb2babc30a8e5082d5",
+    "classic_rag": "74f2b2eb10a741b600cff7b5c15f79504222ccdc5f8c428499f892dfa59a3286"
+  }
+}

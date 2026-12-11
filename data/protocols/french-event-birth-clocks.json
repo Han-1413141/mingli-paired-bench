@@ -15,6 +15,13 @@
       "input_sha256": "4001b95d783af94e99648921224d13b935bcd7b7eafc7884321cf3471e67834a",
       "material_sha256": "f11c1191bb558a27f0a03acd5838a2f327b15fe4a330275fb9605366d9556045",
       "rows_sha256": "5dbcea74f92525b06b970325d78cfb9e3b56d09227568b1ebba9c8f138a1b33e"
+    },
+    "nobel": {
+      "count": 33,
+      "qualified": 11,
+      "input_sha256": "a49c86585b40d8ac913597ca5c917c4e7d03f4ec4ebb2713690b97e168288a6e",
+      "material_sha256": "8496db51a02e451e5f4859b57081477c8d4258f80096b768f33ff20980065969",
+      "rows_sha256": "6f330f69d6434646ebd47fed8b41a2676e456d18ffb868e5913f310b4777b5bc"
     }
   },
   "sources": {
@@ -26,6 +33,39 @@
     "reich-law-1893": "https://www.ptb.de/cms/fileadmin/internet/publikationen/masstaebe/Hefte_Komplett_PDF/mst12.pdf#page=40",
     "seclin-municipal-history": "https://ville-seclin.fr/actualites/1625-memoire-le-temoignage-d-octavie-duprez-2",
     "nord-time-order": "https://www.ccra.fr/image/decouvrir/39-45/39-45_expositionccra.pdf#page=19",
-    "poulle": "https://www.persee.fr/doc/bec_0373-6237_1999_num_157_2_450989?pageId=T1_495"
+    "poulle": "https://www.persee.fr/doc/bec_0373-6237_1999_num_157_2_450989?pageId=T1_495",
+    "iana-algiers": "https://data.iana.org/time-zones/tzdb/africa",
+    "drean-history": "https://biblio.univ-annaba.dz/wp-content/uploads/2019/11/These-Matoug-Hichem.pdf#page=40",
+    "drean-location": "https://www.geonames.org/2499054/commune-de-drean.html",
+    "dastre-1898": "https://fr.wikisource.org/wiki/Questions_scientifiques_-_L%E2%80%99Heure_l%C3%A9gale/01",
+    "bordeaux-clocks": "https://www.persee.fr/doc/anami_0003-4398_2022_num_134_319_9129",
+    "lille-1899": "https://archives.lille.fr/media/f7c367a2-ca0b-43f9-887b-0ac57c019afe.pdf#page=31"
+  },
+  "municipal_additions": {
+    "career": {
+      "count": 3,
+      "input_sha256": "d4bb82e51258bb5ad3ec606faa42eb8a62308f39f0a4465e796984aa6b88b87a",
+      "rows_sha256": "1ad8965777dcd57f2298a0a3b97292d97990b37ebbed78245793d3ed31fd8adc",
+      "cities": {
+        "Bordeaux": 3
+      }
+    },
+    "academie": {
+      "count": 1,
+      "input_sha256": "cbd9d73ba7ad6173aedbabaa5fa158d7f53b4e72e790f5f09808f152fff9cf83",
+      "rows_sha256": "3d4942c1db23139992333e420b5b4acfd2db72652350af307492add61b4b62a6",
+      "cities": {
+        "Bordeaux": 1
+      }
+    },
+    "nobel": {
+      "count": 2,
+      "input_sha256": "6f330f69d6434646ebd47fed8b41a2676e456d18ffb868e5913f310b4777b5bc",
+      "rows_sha256": "6ee39dcdb4c1f5ee24b7171e288a5e09e3d2ff179c17d1138fa5d6e2cb204df9",
+      "cities": {
+        "Bordeaux": 1,
+        "Rouen": 1
+      }
+    }
   }
 }

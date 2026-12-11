@@ -8,6 +8,8 @@
 
 [阶跃 Step-5 的同盘答卷](docs/step.md)记录了同一模型通过 Step Code、Codex 和 DSH 三个客户端调用命理 CLI 的结果。
 
+在四届冠军百题上，GPT-6.2 Astra 的纯紫微工具组已交齐 100 题，答对 50 题，冠军合计答对 54 题。在另一份香港六盘卷上，首个共同命例的五道题，紫微答对 2 题，八字、西洋和印度盘各答对 1 题。[纯紫微百题](docs/ziwei-100.md) · [香港换盘实测](docs/astra-hk30-at-stop.md) · [古籍检索组收到的 15 题](docs/classic-rag-100-stage.md) · [换序后选项与答案的变化](docs/option-order-results.md)
+
 ## 先做哪套题
 
 | 想测什么 | 用哪份卷 | 历届冠军在这些题上答对了多少 |
