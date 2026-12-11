@@ -120,7 +120,7 @@ def input_times(row):
         return None
     record = row["record"]
     source = record["birth_source"]
-    if source["CY"] != "FR" or clock["ogid"] != record["ogid"]:
+    if clock["country"] != source["CY"] or clock["ogid"] != record["ogid"]:
         raise ValueError("Historical clock belongs to a different country or person")
     utc = datetime.fromisoformat(clock["nominal_utc"])
     civil = datetime.fromisoformat(clock["local_clock"])
@@ -132,8 +132,8 @@ def input_times(row):
     ):
         raise ValueError("Historical UTC and legal clock do not agree")
     longitude, latitude = float(clock["chart_lon"]), float(clock["chart_lat"])
-    if not (-5.5 <= longitude <= 10 and 41 <= latitude <= 51.5):
-        raise ValueError("Expected verified metropolitan French coordinates")
+    if not (-180 <= longitude <= 180 and -90 <= latitude <= 90):
+        raise ValueError("Invalid coordinates in the verified birth clock")
     mean, apparent = local_solar_clocks(utc, latitude, longitude)
     audit = dict(
         source_local=civil.isoformat(),
@@ -199,7 +199,7 @@ def build(archive, out):
             raise ValueError(f"Require {package}=={expected}")
     summary_file = archive / "summary.json"
     base = read_json(summary_file)
-    if base["schema"] != "mingli-archive-integers/1":
+    if base["schema"] not in {"mingli-archive-integers/1", "mingli-archive-integers/1.1"}:
         raise ValueError("Unknown archival form schema")
     for filename in (FORM, EVIDENCE):
         if digest(archive / filename) != base["files_sha256"][filename]:

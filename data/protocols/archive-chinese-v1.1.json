@@ -1,0 +1,74 @@
+{
+  "schema": "archive-chinese-release/1.1",
+  "parent_schema": "mingli-archive-integers/1.1",
+  "archive_chinese_summary_sha256": "678bb29771eea6f5650deb09a282a1a9f83595600ffaa1ee810f7e73edc2a790",
+  "rule_spec": "docs/archive-chinese.md",
+  "same_form_v1_question_rows_compared": 249,
+  "replaced_question_count": 56,
+  "held_out": {
+    "completed_age_at_death": 205,
+    "first_elected_lower_house_term_start": 44,
+    "election_academie_francaise": 27,
+    "first_olympic_athletics_start_for_france": 29
+  },
+  "birth_country": {
+    "FR": 304,
+    "BE": 1
+  },
+  "parent_summary_sha256": "a9cd7709307c8b68a3c99cb43cd5f96cd6e39e8ec0042e291c66891b0ebb5ef4",
+  "parent_no_chart_sha256": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
+  "parent_evidence_sha256": "2bc1ffbbe3fc985f30d6ff44abfaffd3d63e0e8fcc888d447998dcae21602d09",
+  "emitted": {
+    "bazi": 305,
+    "ziwei": 305
+  },
+  "common_items": 305,
+  "unavailability": {
+    "bazi": {},
+    "ziwei": {}
+  },
+  "chart_files_sha256": {
+    "bazi": "fe92ba1a662231db4bf614a3c6b90193646b37496a746adb93c1b8680dc11532",
+    "ziwei": "5ba354d373a0564be4848d9f084aaee7302e391610327fe8641c0b527cfa7a54"
+  },
+  "shared_fields_sha256": {
+    "bazi": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e",
+    "ziwei": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e"
+  },
+  "audit_files_sha256": {
+    "time-audit.jsonl": "4a5e6f1c58744072f52118ed9dca914ddc662aac23a604999b0f7456356a84db",
+    "unavailable.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  },
+  "apparent_sensitive": {
+    "apparent_changes_hour_branch": 25,
+    "apparent_changes_traditional_date": 1
+  },
+  "quarter_hour_sensitivity": {
+    "quarter_hour_changes_hour_branch": 92,
+    "quarter_hour_changes_traditional_date": 5
+  },
+  "source_minute_classes": {
+    "whole_hour": 220,
+    "half_hour": 57,
+    "other_minute": 28
+  },
+  "legal_time_bases": {
+    "PMT": 101,
+    "municipal_PMT": 15,
+    "WEST": 88,
+    "WET": 94,
+    "CEST": 1,
+    "CET": 1,
+    "documented_commune_mean_time": 5
+  },
+  "engine_versions": {
+    "astronomy-engine": "2.1.19",
+    "lunar-python": "1.4.8",
+    "sxtwl": "2.0.7",
+    "iztro": "2.6.5"
+  },
+  "adapters_sha256": {
+    "build_archive_chinese.py": "b3d827046a7d6bb041a260d35e6e81c5e2c0b864c36ce4b57bc2b8b5550af836",
+    "archive_ziwei.cjs": "d6be011ee137ca62bf8f8cc3c786a4c554240590cf07d2d8070f800e0566b897"
+  }
+}

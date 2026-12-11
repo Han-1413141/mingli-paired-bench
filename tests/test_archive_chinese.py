@@ -49,6 +49,7 @@ class FrenchArchiveCharts(unittest.TestCase):
             },
             "clock_validation": {
                 "ogid": "synthetic",
+                "country": "FR",
                 "clock_supported": True,
                 "local_clock": "1900-05-02T13:00:00",
                 "nominal_utc": "1900-05-02T12:50:39",
@@ -67,6 +68,19 @@ class FrenchArchiveCharts(unittest.TestCase):
         self.assertTrue(audit["quarter_hour_changes_hour_branch"])
         example["clock_validation"]["offset_seconds"] = 3600
         with self.assertRaisesRegex(ValueError, "legal clock"):
+            engine.input_times(example)
+
+        example["record"]["birth_source"]["CY"] = "BE"
+        example["clock_validation"].update(
+            country="BE", offset_seconds=0, time_standard="WET",
+            nominal_utc="1900-05-02T13:00:00", chart_lon=4 + 20 / 60,
+            chart_lat=50 + 50 / 60,
+        )
+        utc, mean, audit = engine.input_times(example)
+        self.assertEqual(utc, datetime(1900, 5, 2, 13, 0))
+        self.assertEqual(mean, datetime(1900, 5, 2, 13, 17, 20))
+        example["clock_validation"]["country"] = "FR"
+        with self.assertRaisesRegex(ValueError, "different country"):
             engine.input_times(example)
 
     @unittest.skipUnless(

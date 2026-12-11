@@ -357,12 +357,13 @@
       "type": "匿名人物资料选真盘",
       "design": "12位真人，每人约50项资料，选五盘中唯一真盘；同年干扰盘。提供 Placidus／整宫视图。",
       "result": "152位纳入分析的占星师平均2.49/12，研究报告的95% CI 为2.29–2.70。最高5/12，随机2.4/12；328为包括其他参与者的总数。",
-      "materials": "原作者保留体验入口及结果。报告未附可下载的逐例答案／逐人作答数据包。",
+      "materials": "公开原测与328份匿名答卷可读，导出表逐题给 A–E 选择及正误。152人有379/1824次正确；可从表推回每题唯一正确字母。志愿者自述和全部候选图不在导出表内。",
       "reuse": "条款 §1.I(ix,xx) 限制自动采集。只链接，不下载人物问卷、星盘或客户端答案。没有另行授权时，不安排自动模型在页面作答。",
       "reference_ids": [
         "ct",
         "ctquiz",
-        "ctterms"
+        "ctterms",
+        "ctdata"
       ]
     },
     {
@@ -867,6 +868,11 @@
       "id": "vidhata",
       "title": "Vidhata，31 盘及三模型同题测试",
       "url": "https://vidhata.app/ai-astrology-benchmark"
+    },
+    {
+      "id": "ctdata",
+      "title": "Clearer Thinking 研究方匿名答卷",
+      "url": "https://docs.google.com/spreadsheets/d/1pYd5_I0V12tvB-ogjcHIfk-1K0_Es1VqiFuqkLSd5o8/edit?gid=0"
     }
   ]
 }

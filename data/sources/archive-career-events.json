@@ -1,0 +1,62 @@
+{
+  "version": "v1.1-inputs",
+  "scope": "Source pools before historical clock checks and exam sampling.",
+  "sources": {
+    "birth_exports": "https://opengauquelin.org/download/",
+    "academy_chairs": "https://www.academie-francaise.fr/les-immortels/les-quarante-aujourdhui?fauteuil={1..40}",
+    "athletics_federation": "https://www.athle.fr/pdf/JO_historique.pdf",
+    "olympedia_method": "https://www.olympedia.org/static/about",
+    "shortlist_only": "https://github.com/KeithGalli/Olympics-Dataset/blob/master/athletes/bios.csv"
+  },
+  "file_sha256": {
+    "global-deceased/sources/ogdb-time.csv.zip": "c7cb47823a942a057f953416d2faa24afe6703762d6179221c4a3f2fd78402c3",
+    "global-deceased/sources/ogdb-pg-dump.zip": "b9a90c6bfc5856a05305360e8faa7d67ca71f001a9ae5ab4efd79df81dc0d01c",
+    "global-deceased/candidates-private.jsonl": "838a95df48f2f145f6ee18cb1329858f1bdaac970f35b7d4b42df95ebb3a4e3c",
+    "global-deceased/excluded-prior.private.json": "1b9b6a7dc6287110e558fd457b259d50f1bad5987675d882c47b4ad13e72b34c",
+    "event-sources/ffa-document-lines.private.jsonl": "5403dcfcc8cea40c83448e1119c9c6bd52b5e9e5e67c38034d58b3dfe7db530f",
+    "event-sources/bios.csv": "dfc0b64c53b8132a8d15392f183fbb60a9255bae617ab698338841934823bc5b"
+  },
+  "html_collections": {
+    "academie-cache": {
+      "html_files": 176,
+      "sha256_of_sorted_file_digests": "a53412a8b9e5c4085b174ac54fab1aef8d1b7fd3563c18b7539b680ad908af4d"
+    },
+    "olympedia-cache": {
+      "html_files": 49,
+      "sha256_of_sorted_file_digests": "3714cf65ee825d1ec6a3a3bcc47ac82019c0bdb68eb0c6c9b0bd8bfe32aa4b0f"
+    }
+  },
+  "products": {
+    "academie-elections.private.jsonl": {
+      "rows": 88,
+      "sha256": "8d83c37edce99cc93ad844d8ab15b1850734511e76d15e7ce142ab84c23bdaea"
+    },
+    "athletics-first-games.private.jsonl": {
+      "rows": 34,
+      "sha256": "4001b95d783af94e99648921224d13b935bcd7b7eafc7884321cf3471e67834a"
+    },
+    "academie-sex.private.jsonl": {
+      "rows": 88,
+      "sha256": "c2d43d1f29c1da4ea105dd84af4fdd257603c0ceeaba00aa819835f72484d1f5"
+    },
+    "athletics-sex.private.jsonl": {
+      "rows": 34,
+      "sha256": "591340c3aaf6d14f871b87c140db01c84dafc98781c69a62f25556e4334626d6"
+    }
+  },
+  "historic_clock_protocol": "data/protocols/french-event-birth-clocks.json",
+  "selection": [
+    {
+      "cohort": "Academie francaise",
+      "source_pool": 88,
+      "clock_eligible": 39,
+      "used_v1_1": 27
+    },
+    {
+      "cohort": "French Olympic athletics",
+      "source_pool": 34,
+      "clock_eligible": 34,
+      "used_v1_1": 29
+    }
+  ]
+}
