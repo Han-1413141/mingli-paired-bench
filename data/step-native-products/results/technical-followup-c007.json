@@ -14,15 +14,14 @@
     "request_sha256": "53d6ea2d4adfdb452b210d6d477c88ac58734491c7db622f178a95fe7492c246",
     "arm": "self_cli",
     "case_id": "C007",
-    "transport": "official_step_https_via_loopback_connect",
     "wire_sha256": "4ae5aa3a0e739c10bc9c0e4be2a5b5d2a4638d3827d5025b8e058979a63824b6",
     "relay_error": "ConnectionResetError",
     "usage_or_charge_known": false,
     "confirmed_application_response": false,
-    "connect_succeeded": true,
     "archived_outcome_sha256": "8bf3ef6c90b2f4df23472da3548cb1b9305313174aa6149bb6e5e7a0898897f3",
     "connect_metadata_sha256": "5439a20f8ce310551e67b7b9e7cf1353bada58417d2be375a42321407f39bdc3",
-    "follow_on_released": false
+    "follow_on_released": false,
+    "tls_established": true
   },
   "first_request_shape": {
     "request_bytes": 7371,
@@ -36,7 +35,7 @@
     "official_http": null,
     "submit_to_relay_error_artifact_seconds": 19.366,
     "timing_basis": "UTC ledger submitted to UTC relay-error file mtime",
-    "route": "official_step_https_via_loopback_connect"
+    "route": "official_step_https_direct"
   },
   "historical_comparison": {
     "request_bytes": 8396,
@@ -48,5 +47,16 @@
     "stream": true,
     "official_http": 200,
     "comparison": "historical self_cli official Step run; request shape descriptive only"
-  }
+  },
+  "transport_evidence": {
+    "trace_sha256": "5439a20f8ce310551e67b7b9e7cf1353bada58417d2be375a42321407f39bdc3",
+    "actual_proxy_status_field_present": false,
+    "actual_proxy_connect_status": null,
+    "actual_proxy_stage_present": false,
+    "address_count": 2,
+    "first_http": null,
+    "planned_transport": "official_step_https_via_loopback_connect",
+    "observed_transport": "official_step_https_direct"
+  },
+  "transport_audit_sha256": "5b6c747e46bb4b2d8bc8885914cabe3724256eacf3c74b5e52581893bf6590bb"
 }

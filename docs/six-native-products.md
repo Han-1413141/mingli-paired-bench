@@ -47,7 +47,7 @@ Step-5/max 也参加这项比较。六个产品各占一组，自研命理 CLI �
 
 22:23，阶跃官方 Step-5/max 以流式 API 完成了另一项独立复核。客户端只发一条 user 消息，未登记工具。模型核对了六组配对差值，七组共同 20 题的结果不足以支持稳定的工具增益。输入是已经登记的配对数据与两笔补测摘录。首试逐题选项、完整得分及下游汇总仍由程序直接核验。[官方直连回执与配对复核结果](../data/step-native-products/protocol-changes/paired-direct-review.json)
 
-自研 CLI 的 C004 和 C007 分别于 22:13、22:22 发出一次独立补测。两份均在第一轮提交后连接重置，未收到 HTTP 状态、答卷或用量。原首试记录保留。另有 21 份因首试在首次 POST 前停止进入单独的补测批次。[C004 补测回执](../data/step-native-products/results/technical-followup-c004.json) · [C007 补测回执](../data/step-native-products/results/technical-followup-c007.json)
+自研 CLI 的 C004 和 C007 分别于 22:13、22:22 发出一次独立补测。两份均在第一轮提交后连接重置，未收到 HTTP 状态、答卷或用量。原首试记录保留。另有 21 份因首试在首次 POST 前停止进入单独的补测批次。首批在 C028 分别使用参天、八字排盘和太卜，三份均在第一轮提交后失收。C007 和这三份 C028 曾登记为经 CONNECT 隧道发送。实际连接原件显示，适配器误用了直接连接。四次请求均已封存。[C004 补测回执](../data/step-native-products/results/technical-followup-c004.json) · [C007 连接勘误及回执](../data/step-native-products/results/technical-followup-c007.json) · [C028 三份补测的连接勘误及回执](../data/step-native-products/results/technical-followup-c028-first-three.json)
 
 ## OpenAI 模型的工具实测
 
