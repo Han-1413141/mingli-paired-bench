@@ -1,0 +1,89 @@
+{
+  "stage": "partial_first_receipts",
+  "model": "step-5",
+  "effort": "max",
+  "arm": "self_cli",
+  "repetition": 1,
+  "scope_sha256": "a29681a0090793423dc63be89a88c0703ecb761acacbbaa57a955e2df7b970f3",
+  "cases": [
+    {
+      "host": "codex",
+      "case_id": "C007",
+      "answered": 5,
+      "correct": 2
+    },
+    {
+      "host": "step_code",
+      "case_id": "C008",
+      "answered": 5,
+      "correct": 3
+    },
+    {
+      "host": "codex",
+      "case_id": "C009",
+      "answered": 5,
+      "correct": 0
+    }
+  ],
+  "total": {
+    "answered": 15,
+    "correct": 5
+  },
+  "blind_sha256": "e36573b2b20e8b3763de7075e54e0340ed2de269ae8526ab25091a7226944426",
+  "private_hits_sha256": "3e91af364bf5697f7afca2587929082f0800b7435401d6f3192f6de8bedbced0",
+  "same_case_other_complete_step_host_firsts": 0,
+  "dsh_service_only_pairing": [
+    {
+      "case_id": "C007",
+      "first_host": "codex",
+      "first_correct": 2,
+      "service_only_correct_previously_scored": 1,
+      "same_choice": 3,
+      "paired_items": 5
+    },
+    {
+      "case_id": "C008",
+      "first_host": "step_code",
+      "first_correct": 3,
+      "service_only_correct_previously_scored": 3,
+      "same_choice": 4,
+      "paired_items": 5
+    }
+  ],
+  "dsh_prior_summary_sha256": "682f0ccd381cb4f44114729658d4817fae16151b06fe6887f9a2ccbb44757bf5",
+  "other_model_first_comparison": [
+    {
+      "model": "gpt-6.2-astra",
+      "scope": "first max self_cli, paired answered only",
+      "paired": 15,
+      "new_step_hits": 5,
+      "existing_model_hits": 4,
+      "previous_scores_sha256": "5ff1d5ee4fbdc4be210de37d65cf79ea92dc7c31d74f3140ccc18171d8b18670"
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "scope": "first max self_cli, paired answered only",
+      "paired": 15,
+      "new_step_hits": 5,
+      "existing_model_hits": 5,
+      "previous_scores_sha256": "fc61f98e6062b50e15749f1cee8da89c3a536fceee9129f1f93949c2aa4da86c"
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "scope": "first max self_cli, paired answered only",
+      "paired": 15,
+      "new_step_hits": 5,
+      "existing_model_hits": 2,
+      "previous_scores_sha256": "4ca9639dd330765931446ea74d0b59176f3c10014bd42b5a17e36826cb891e3a"
+    },
+    {
+      "model": "gpt-6-luna",
+      "scope": "first max self_cli, paired answered only",
+      "paired": 15,
+      "new_step_hits": 5,
+      "existing_model_hits": 6,
+      "previous_scores_sha256": "3503df76157750c7a6bbb7dd01e885875292154a38192fa2114205b7b8517040"
+    }
+  ],
+  "full_host_score_published": false
+}
