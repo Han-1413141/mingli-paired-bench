@@ -1,0 +1,1997 @@
+{
+  "schema": "step-hk30-common-case/1",
+  "as_of": "2026-12-11T17:31:16+08:00",
+  "case": "C011",
+  "model": "step-5",
+  "effort": "max",
+  "questions": [
+    "Q045",
+    "Q046",
+    "Q047",
+    "Q048",
+    "Q049"
+  ],
+  "six_case_ids": [
+    "C011",
+    "C012",
+    "C086",
+    "C092",
+    "C110",
+    "C111"
+  ],
+  "shared_request_sha256": "478e90450d6d1032ae0aef3bdf48fcaa64f0054b05ec875a99fa78490555c918",
+  "shared_request_rule": "Remove chart from user JSON, preserve displayed question and option order; hash canonical compact UTF-8 JSON.",
+  "previous_public_result": {
+    "path": "data/sources/step-c011-comparison.json",
+    "sha256": "161ab3e98cae1ee3fa0f63cfd27de2f7ecce2cf1dfbd5237ebdce27813fee57d"
+  },
+  "score_sources": {
+    "common": {
+      "path": "migration/birth_systems/scores/C011-step-original-comparison.json",
+      "sha256": "61651b7025118db9631c1a0b75a9fe118979a934ff8a8ac43386306980d38dc1"
+    },
+    "southeast": {
+      "path": "migration/south-asia/scores/2026-12-11T06-32-40.304985+00-00.json",
+      "sha256": "500ddae77af0de445bcff632502368004bcaea67d6c13b09d0f7bc8a78d94e6d"
+    },
+    "cohorts": {
+      "path": "migration/birth_systems/scores/step_cohorts/c9dd638100c2d96fa760.json",
+      "sha256": "c9dd638100c2d96fa7605885f3fbccbc79fd2eacd9244b622283796c1965dd37"
+    },
+    "key_register": {
+      "path": "migration/registration.json",
+      "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+    },
+    "keys": {
+      "path": "keys.jsonl",
+      "sha256": "b26b8fd85b2d2223cac31f64243ab91c70b598d89f1e14bc57af38ea184a3a8a"
+    },
+    "six_case_keys": {
+      "path": "natal-migration-v1/private/keys.json",
+      "sha256": "553c8818abf815eb389feeb1d1a9b9c4e71f3d0afb5711c64173663f39c711cd"
+    }
+  },
+  "conditions": [
+    {
+      "key": "bazi",
+      "name": "香港六例的子平八字盘",
+      "registration": {
+        "path": "migration/step-natal-v1/registration.json",
+        "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+      },
+      "registered_request": {
+        "path": "migration/step-natal-v1/inputs/bazi/C011.json",
+        "sha256": "b6f254396fcdb944edabcda4fcc1c94ed04fe229431cbd1712bf2a6a354df52b"
+      },
+      "actual_request": {
+        "path": "migration/step-natal-v1/runs/bazi/C011/native/request.json",
+        "sha256": "4bbe29b66b64d4a7e4aa035b309e992bd71443dcd3df92af6aca82370a1a1a94"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/step-natal-v1/runs/bazi/C011/answer.json",
+          "sha256": "e7f9417bd3d18c213d56a1758537974ed3a1f0bffba17c4b2a3ba9ddaaf86cae"
+        },
+        "receipt": {
+          "path": "migration/step-natal-v1/runs/bazi/C011/native/receipt.json",
+          "sha256": "780571e5dfc225e4db5c240df5ce742a336c5cb934ae7b09b34b9947b82402e4"
+        },
+        "request": {
+          "path": "migration/step-natal-v1/runs/bazi/C011/native/request.json",
+          "sha256": "4bbe29b66b64d4a7e4aa035b309e992bd71443dcd3df92af6aca82370a1a1a94"
+        },
+        "received_at": "2026-12-11T05:50:21.263079+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 0,
+        "wrong": 5,
+        "abstain": 0,
+        "score_source": "common"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "in_progress",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/bazi/C011/native/receipt.json",
+            "sha256": "780571e5dfc225e4db5c240df5ce742a336c5cb934ae7b09b34b9947b82402e4"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/bazi/C011/answer.json",
+            "sha256": "e7f9417bd3d18c213d56a1758537974ed3a1f0bffba17c4b2a3ba9ddaaf86cae"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/bazi/C012/native/receipt.json",
+            "sha256": "892c5299f470793a7dc98ef0fe77e893a12eeb8c923a6bb47fe26023b9ff4f47"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/bazi/C012/answer.json",
+            "sha256": "342b3df7dbf899d06de1c5543a535387ef33d176471a70cf29b79405cfbe642d"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/bazi/C086/native/receipt.json",
+            "sha256": "252424962c62d24d4c5a769ba5b9738b11bd2681abfc852017ef713b2e83ce43"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/bazi/C086/answer.json",
+            "sha256": "ad5dbaf552845d184de1724cc0fbb9f59e8a723290be14b9f1727607d9efa263"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/bazi/C092/native/receipt.json",
+            "sha256": "f2c493c9e91b9e82f8b12514cc1c46cf092fd2e5d054876fe752524705574818"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/bazi/C092/answer.json",
+            "sha256": "5e337f0eeb017d1f9952de61b47c1615e76e2d8240b60c547835901ed326a461"
+          }
+        },
+        "C110": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/bazi/C110/native/provider.jsonl",
+            "sha256": "41022191fc9180214af63d9fbbf9a87662dbac8a4eb35211b4b50cfafccff60b",
+            "prefix_bytes": 135
+          }
+        }
+      }
+    },
+    {
+      "key": "ziwei",
+      "name": "香港六例的紫微斗数盘",
+      "registration": {
+        "path": "migration/step-natal-v1/registration.json",
+        "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+      },
+      "registered_request": {
+        "path": "migration/step-natal-v1/inputs/ziwei/C011.json",
+        "sha256": "b6546757f36d785d752f2fbc61b0c9b87f815291977596670edbb2a0a66c2c5b"
+      },
+      "actual_request": {
+        "path": "migration/step-natal-v1/runs/ziwei/C011/native/request.json",
+        "sha256": "9a76e7d3e1812eea1f3d57394468edd9b86ac4951e588440daffa0c8153e696c"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/step-natal-v1/runs/ziwei/C011/answer.json",
+          "sha256": "0b5b5966ec94aee0e746e3df9bee9dbe8aeace83d0d17b0ece363792dc849466"
+        },
+        "receipt": {
+          "path": "migration/step-natal-v1/runs/ziwei/C011/native/receipt.json",
+          "sha256": "7e43f94a7afd516c9a7e99eef20d2c273a393e86e0227ed7ab3004ada5927cdf"
+        },
+        "request": {
+          "path": "migration/step-natal-v1/runs/ziwei/C011/native/request.json",
+          "sha256": "9a76e7d3e1812eea1f3d57394468edd9b86ac4951e588440daffa0c8153e696c"
+        },
+        "received_at": "2026-12-11T06:01:32.916199+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 3,
+        "wrong": 2,
+        "abstain": 0,
+        "score_source": "common"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "in_progress",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/ziwei/C011/native/receipt.json",
+            "sha256": "7e43f94a7afd516c9a7e99eef20d2c273a393e86e0227ed7ab3004ada5927cdf"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/ziwei/C011/answer.json",
+            "sha256": "0b5b5966ec94aee0e746e3df9bee9dbe8aeace83d0d17b0ece363792dc849466"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/ziwei/C012/native/receipt.json",
+            "sha256": "3f18189c58e60bf26e009935eb0e888a77cdfebb8570d9f38273b032993b758c"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/ziwei/C012/answer.json",
+            "sha256": "d0a62e2ca6f23b3ef58c3063b066f4abba54eb393cfcd9f25e4a4950a8780460"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/ziwei/C086/native/receipt.json",
+            "sha256": "9791cae2ae14610caa8d474a2dd7893c824a2b13f6d8b2a471f6e19a4612e7fd"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/ziwei/C086/answer.json",
+            "sha256": "f155518de090dd83a59be9c87f33ec136b64e16c1b06c3d757a6739454e24715"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/ziwei/C092/native/receipt.json",
+            "sha256": "3d39856877cdb20edf8c803ea7d65cf6a74346b7657ef50b58f393e47e980963"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/ziwei/C092/answer.json",
+            "sha256": "da06e44b5d3bda416041cc80092d30c987907b90bafac66e9c98a4c33c67fd14"
+          }
+        },
+        "C110": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/ziwei/C110/native/provider.jsonl",
+            "sha256": "1ef76c75f00cff617f39d14ef886ddfe0907e709c6f98578bbeb24f250ab3d9a",
+            "prefix_bytes": 135
+          }
+        }
+      }
+    },
+    {
+      "key": "western",
+      "name": "香港六例的西洋回归黄道整宫盘",
+      "registration": {
+        "path": "migration/step-natal-v1/registration.json",
+        "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+      },
+      "registered_request": {
+        "path": "migration/step-natal-v1/inputs/western/C011.json",
+        "sha256": "ebdbc7a655063877e942caa2c5d01b5a682300c1a686cc4b9d6bdb3c15fb8819"
+      },
+      "actual_request": {
+        "path": "migration/step-natal-v1/runs/western/C011/native/request.json",
+        "sha256": "4bc7f605d9c459fae050646ade3cce3455f63b6128452b05e95455c0ddbf80f5"
+      },
+      "first": {
+        "status": "interrupted",
+        "http": 200,
+        "evidence": {
+          "path": "migration/step-natal-v1/runs/western/C011/native/receipt.json",
+          "sha256": "f3d5184074ddfd666657ad92963df860db0eea3e36139ae333ebd84bd5955b55"
+        }
+      },
+      "six_cases_primary": {
+        "C011": "interrupted",
+        "C012": "complete",
+        "C086": "pre_submission_failure",
+        "C092": "length",
+        "C110": "complete",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/western/C011/native/receipt.json",
+            "sha256": "f3d5184074ddfd666657ad92963df860db0eea3e36139ae333ebd84bd5955b55"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/western/C012/native/receipt.json",
+            "sha256": "3800dc8381aaaa5efc658800b6ce0a0652ce63f2d4172b3afd494e1bb1742245"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/western/C012/answer.json",
+            "sha256": "ca5e658ad8fef56e2c2806cda40219e472c4e159f69108761cb5503ac211506f"
+          }
+        },
+        "C086": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/western/C086/pre_submission_evidence.json",
+            "sha256": "9eddf5dce82fdc404a0558b3a6d594076ffdbdc7c60d7d55db7911672ee556ed"
+          }
+        },
+        "C092": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/western/C092/native/receipt.json",
+            "sha256": "e7693947771baa92fe91f09126e2a1d7f648d2b7a16ce7a83be19ff103e91242"
+          }
+        },
+        "C110": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/western/C110/native/receipt.json",
+            "sha256": "e9d139451c1c36a3f4a98b42eb63069a14b60d0164aef2ceeed3320ace28ff28"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/western/C110/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        }
+      },
+      "makeup_registration": {
+        "path": "migration/step-natal-v1/makeup/cells/western-C011/registration.json",
+        "sha256": "8776df1ab8cfcf24d2baa53eeea536fa8fb7b15b7644378cd74e49eafacd1276"
+      },
+      "makeup": {
+        "status": "unsubmitted"
+      }
+    },
+    {
+      "key": "jyotish",
+      "name": "香港六例的印度 Lahiri 本命盘",
+      "registration": {
+        "path": "migration/step-natal-v1/registration.json",
+        "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+      },
+      "registered_request": {
+        "path": "migration/step-natal-v1/inputs/jyotish/C011.json",
+        "sha256": "ca84d75e6e19f37c0c8ee518231284d4c39379728eb9a4632cdbcfe0e367766e"
+      },
+      "actual_request": {
+        "path": "migration/step-natal-v1/runs/jyotish/C011/native/request.json",
+        "sha256": "8dd4dfa6455effc4c51d43c25cc0896a2d16eb1fb341581a0df32afa3bc64dac"
+      },
+      "first": {
+        "status": "interrupted",
+        "http": 200,
+        "evidence": {
+          "path": "migration/step-natal-v1/runs/jyotish/C011/native/receipt.json",
+          "sha256": "37b92855a6569131ba4f22f32fa329ccac69bcb3efc2207ac682b53bdd99eef8"
+        }
+      },
+      "six_cases_primary": {
+        "C011": "interrupted",
+        "C012": "complete",
+        "C086": "pre_submission_failure",
+        "C092": "interrupted",
+        "C110": "in_progress",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/jyotish/C011/native/receipt.json",
+            "sha256": "37b92855a6569131ba4f22f32fa329ccac69bcb3efc2207ac682b53bdd99eef8"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/jyotish/C012/native/receipt.json",
+            "sha256": "8960e9228c584773205f692db4eb4e4916f3e3872ac8d3da5100e501907ded63"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/jyotish/C012/answer.json",
+            "sha256": "e82e04dea8555162dace2af9ef691f201b3ba731b3432eac444914954b7fe9bf"
+          }
+        },
+        "C086": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/jyotish/C086/pre_submission_evidence.json",
+            "sha256": "21f6a1a21bcf3c505856a96ac3e4e664a189eaaa26fc5bbdd2ec4fd55473ae55"
+          }
+        },
+        "C092": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/jyotish/C092/native/receipt.json",
+            "sha256": "656d05f5ac11c40a812578e98aecef13df358ec104b312c82ce30690a2a381ac"
+          }
+        },
+        "C110": {
+          "evidence": {
+            "path": "migration/step-natal-v1/runs/jyotish/C110/native/provider.jsonl",
+            "sha256": "dbff00e2a81421f5aa3e7e901ae355201ad51035db829bbc0f0d4d9b02347666",
+            "prefix_bytes": 135
+          }
+        }
+      },
+      "makeup_registration": {
+        "path": "migration/step-natal-v1/makeup/cells/jyotish-C011/registration.json",
+        "sha256": "b6ae8bd6d5e907f5ff9932dea368d24f3d89240e91cd984aa0e055ce1e0a925c"
+      },
+      "makeup": {
+        "status": "unsubmitted"
+      }
+    },
+    {
+      "key": "dangsaju",
+      "name": "韩国唐四柱四星",
+      "registration": {
+        "path": "migration/step-natal-v1/registration.json",
+        "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+      },
+      "registered_request": {
+        "path": "migration/step-natal-v1/inputs/dangsaju/C011.json",
+        "sha256": "17632fb74219ed2fa2da91fa27a35dd079f072e1fa35494e0f63584114c92fa7"
+      },
+      "actual_request": {
+        "path": "migration/step-natal-v1/runs/dangsaju/C011/native/request.json",
+        "sha256": "9893fe37ed6bdb23856c95eac36cb9abfec133b488f41f5c7d516890201c9d21"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/step-natal-v1/runs/dangsaju/C011/answer.json",
+          "sha256": "117e36eb1f90316295c69e045856bfd243594e2faf82fb147c4660a42103c78d"
+        },
+        "receipt": {
+          "path": "migration/step-natal-v1/runs/dangsaju/C011/native/receipt.json",
+          "sha256": "64dd613a7126844d05d18eb0367dfe2ae3ac3603e8e3731115c79c93c949b37a"
+        },
+        "request": {
+          "path": "migration/step-natal-v1/runs/dangsaju/C011/native/request.json",
+          "sha256": "9893fe37ed6bdb23856c95eac36cb9abfec133b488f41f5c7d516890201c9d21"
+        },
+        "received_at": "2026-12-11T06:16:16.375853+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 0,
+        "wrong": 5,
+        "abstain": 0,
+        "score_source": "common"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C011/native/receipt.json",
+            "sha256": "64dd613a7126844d05d18eb0367dfe2ae3ac3603e8e3731115c79c93c949b37a"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C011/answer.json",
+            "sha256": "117e36eb1f90316295c69e045856bfd243594e2faf82fb147c4660a42103c78d"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C012/native/receipt.json",
+            "sha256": "c7df7dc71ee789a36093252d684a938438feffc22d057ec4b238f279213cd628"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C012/answer.json",
+            "sha256": "af68d3954e3d0d5096c379caecc5d21a502cc6d4b6b15150a6c45ee30d652ccf"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C086/native/receipt.json",
+            "sha256": "1f203741a9957943f160a71ec21e58d0a0e8d033b05d6ee311cde338786f3cf0"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C086/answer.json",
+            "sha256": "401150c3e84f67b8cf0c1ecc31be4236c7eb705e7f2edacea305f803645ce380"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C092/native/receipt.json",
+            "sha256": "85d3d00e1a55935eaf594f044ca44cf5527fd833252c70e2314c248aec8b9c32"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C092/answer.json",
+            "sha256": "c1cce8fae6e8e2f6d9d0e5c5eab51af935a9e6b2cd467aa16335e874bf00b34d"
+          }
+        }
+      }
+    },
+    {
+      "key": "maya",
+      "name": "玛雅历日",
+      "registration": {
+        "path": "migration/step-natal-v1/registration.json",
+        "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+      },
+      "registered_request": {
+        "path": "migration/step-natal-v1/inputs/maya/C011.json",
+        "sha256": "9403e39def5adbd1e3f80e55b3660e57efe60674f748032fab26689495842ebb"
+      },
+      "actual_request": {
+        "path": "migration/step-natal-v1/runs/maya/C011/native/request.json",
+        "sha256": "660766ecbc1ee45fae8dc1a56c04a9c33355766a6538a8f71049cb444fd254a9"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/step-natal-v1/runs/maya/C011/answer.json",
+          "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+        },
+        "receipt": {
+          "path": "migration/step-natal-v1/runs/maya/C011/native/receipt.json",
+          "sha256": "0f62d130dd14f76498944f119c4b269266be0b54eed80d7c675dca4555c49217"
+        },
+        "request": {
+          "path": "migration/step-natal-v1/runs/maya/C011/native/request.json",
+          "sha256": "660766ecbc1ee45fae8dc1a56c04a9c33355766a6538a8f71049cb444fd254a9"
+        },
+        "received_at": "2026-12-11T06:08:20.082664+00:00",
+        "status": "complete",
+        "answered": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 5,
+        "score_source": "common"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/maya/C011/native/receipt.json",
+            "sha256": "0f62d130dd14f76498944f119c4b269266be0b54eed80d7c675dca4555c49217"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/maya/C011/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/maya/C012/native/receipt.json",
+            "sha256": "fb99cd949adf16f580a19b4480364554b6942f8d602de3bd16f4c2dbee233dd2"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/maya/C012/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/maya/C086/native/receipt.json",
+            "sha256": "736066a6604c52f6039fd202adc149f09b00eb7979bd1b34821783ffab122ef9"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/maya/C086/answer.json",
+            "sha256": "4d6c564fb82c57aeb63c4d3b51dfef5c727874c08323ec65e64fa35bb981adc7"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/maya/C092/native/receipt.json",
+            "sha256": "586b4072072cff2654fe2673b83a6bf0233828d380fad9e55904e67ac5ebc24e"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/maya/C092/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        }
+      }
+    },
+    {
+      "key": "mahabote",
+      "name": "缅甸 Mahabote 七类生日",
+      "registration": {
+        "path": "migration/south-asia/official-step/registration.json",
+        "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
+      },
+      "registered_request": {
+        "path": "migration/south-asia/official-step/inputs/mahabote/C011.json",
+        "sha256": "bdfc937e8e7aab72ed3340066d5321b59667d02dc26b1938385166b3765c786a"
+      },
+      "actual_request": {
+        "path": "migration/south-asia/official-step/runs/mahabote/C011/native/request.json",
+        "sha256": "b20c513bad775eb3848c7725c6952f55429588cb5df98f9f23a180796fa938bc"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/south-asia/official-step/runs/mahabote/C011/answer.json",
+          "sha256": "1d478729a72c6672d9e772f0fac1375bcd9a66dcd61f000a4e72789ec353ce80"
+        },
+        "receipt": {
+          "path": "migration/south-asia/official-step/runs/mahabote/C011/native/receipt.json",
+          "sha256": "4b489ccd2aa56988fc54008e0c7e7950d12bf13d6f18a8d11af1c886558ca1fb"
+        },
+        "request": {
+          "path": "migration/south-asia/official-step/runs/mahabote/C011/native/request.json",
+          "sha256": "b20c513bad775eb3848c7725c6952f55429588cb5df98f9f23a180796fa938bc"
+        },
+        "received_at": "2026-12-11T06:30:22.231188+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 3,
+        "wrong": 2,
+        "abstain": 0,
+        "score_source": "southeast"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "interrupted",
+        "C110": "in_progress",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C011/native/receipt.json",
+            "sha256": "4b489ccd2aa56988fc54008e0c7e7950d12bf13d6f18a8d11af1c886558ca1fb"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C011/answer.json",
+            "sha256": "1d478729a72c6672d9e772f0fac1375bcd9a66dcd61f000a4e72789ec353ce80"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C012/native/receipt.json",
+            "sha256": "b9eda52dc005335609096be060bda546e0fed3712b3cd7b76c44ad6d718f4565"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C012/answer.json",
+            "sha256": "d409bae4af260fc4c0b8233e9a92012cc79b3c39221b7cd9f3689582ac8772ec"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C086/native/receipt.json",
+            "sha256": "bfbf38e13ee7f4d98a621e13c72b8cdecc436598429290166b02c7a1f3ba7315"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C086/answer.json",
+            "sha256": "4531554c8f396e008f2f8853781cd437b2ed701b8b53cb57a62c4bd67a9d3e0d"
+          }
+        },
+        "C092": {
+          "evidence": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C092/native/receipt.json",
+            "sha256": "a271985bce65deeb6886aff2fb84b281606a63bcd175fe354dbdf08647276777"
+          }
+        },
+        "C110": {
+          "evidence": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C110/native/provider.jsonl",
+            "sha256": "7cc079be5fd964c0d996d421c404a74300de4f971c47c1eddc8d5b95447c3646",
+            "prefix_bytes": 135
+          }
+        }
+      }
+    },
+    {
+      "key": "weton",
+      "name": "爪哇 Weton 日落换日",
+      "registration": {
+        "path": "migration/south-asia/official-step/registration.json",
+        "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
+      },
+      "registered_request": {
+        "path": "migration/south-asia/official-step/inputs/weton/C011.json",
+        "sha256": "2d7d25596a6bf2606157281fd9afa9e7ecb1df5090df96f0a67da68e9a002cd2"
+      },
+      "actual_request": {
+        "path": "migration/south-asia/official-step/runs/weton/C011/native/request.json",
+        "sha256": "2b86afffd68d0921afc4e2829f3b9ecb4fb7c0a5ff3ba8f9e6f83a64577caa52"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/south-asia/official-step/runs/weton/C011/answer.json",
+          "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+        },
+        "receipt": {
+          "path": "migration/south-asia/official-step/runs/weton/C011/native/receipt.json",
+          "sha256": "0f2f84ffb95fdd98bcea385d06dc9e4ebb9066b887dda65b2cdf0c4d8f14033e"
+        },
+        "request": {
+          "path": "migration/south-asia/official-step/runs/weton/C011/native/request.json",
+          "sha256": "2b86afffd68d0921afc4e2829f3b9ecb4fb7c0a5ff3ba8f9e6f83a64577caa52"
+        },
+        "received_at": "2026-12-11T06:17:43.949106+00:00",
+        "status": "complete",
+        "answered": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 5,
+        "score_source": "southeast"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "complete",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/weton/C011/native/receipt.json",
+            "sha256": "0f2f84ffb95fdd98bcea385d06dc9e4ebb9066b887dda65b2cdf0c4d8f14033e"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/weton/C011/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/weton/C012/native/receipt.json",
+            "sha256": "b3f738e37a42dc2a2fe3da9261ac9aad394f6a8457c872160eeec0dcc736eaac"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/weton/C012/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/weton/C086/native/receipt.json",
+            "sha256": "8bdb52506ae64248df6639dd670afae4c7920714330c07e5dba1b812aff6aa13"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/weton/C086/answer.json",
+            "sha256": "717913f69fe1af066e365e4ef8e2db3eb87d5a6712bf7a5a869ae62ae2b2716d"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/weton/C092/native/receipt.json",
+            "sha256": "706254e70194d336661767bf4fe479b5260d44a7224c27911f85c1e0086a26cc"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/weton/C092/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C110": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/weton/C110/native/receipt.json",
+            "sha256": "4c414c7ed5898f1c863b0e0f6018fff83ec5deb09563e5cb47991bab1686952e"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/weton/C110/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        }
+      }
+    },
+    {
+      "key": "pawukon",
+      "name": "巴厘 Pawukon 日出换日",
+      "registration": {
+        "path": "migration/south-asia/official-step/registration.json",
+        "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
+      },
+      "registered_request": {
+        "path": "migration/south-asia/official-step/inputs/pawukon/C011.json",
+        "sha256": "eb3616648a0ee356f0f4f60f9f99f3487c44208624325757a4f459a7e6433e49"
+      },
+      "actual_request": {
+        "path": "migration/south-asia/official-step/runs/pawukon/C011/native/request.json",
+        "sha256": "2c3681597630d1a205ceb0bf3ddb1daa6cd2deaf1eb8a07b1f133a37c11231f6"
+      },
+      "first": {
+        "status": "unconfirmed",
+        "http": null,
+        "evidence": {
+          "path": "migration/south-asia/official-step/runs/pawukon/C011/native/receipt.json",
+          "sha256": "20837da47b5e2b21cfab842e37ab5bbc88d60852afd6557226e8076cddea6042"
+        }
+      },
+      "six_cases_primary": {
+        "C011": "unconfirmed",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "in_progress",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "evidence": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C011/native/receipt.json",
+            "sha256": "20837da47b5e2b21cfab842e37ab5bbc88d60852afd6557226e8076cddea6042"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C012/native/receipt.json",
+            "sha256": "1769475d6b2475878dc2dac0ebf68696b98bf0f9a5e6aea8926d3658fd519b91"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C012/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C086/native/receipt.json",
+            "sha256": "2fb7ef35593b7820103dd5907038f8571950972355799d6d8a60b4cfd17b4430"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C086/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C092/native/receipt.json",
+            "sha256": "1705ebd5af189c880c659d8af3637ea3ee6af45c07f9ab21f0fc09f2e420d2ac"
+          },
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C092/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C110": {
+          "evidence": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C110/native/provider.jsonl",
+            "sha256": "e10cb8a5b6b0d5f63f187f3932d54575397ab034b9fbf72544fda3ad0089a812",
+            "prefix_bytes": 135
+          }
+        }
+      }
+    },
+    {
+      "key": "qizheng",
+      "name": "七政四余 Moira 回归黄道 360 度制",
+      "registration": {
+        "path": "migration/birth_systems/step_independent/registration.json",
+        "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/requests/step/qizheng_moira/C011.json",
+        "sha256": "fa8b4c64a36df581f79595df1f8d97acb6ee332f3944801cca17408fb4e4bcf7"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/runs/step/qizheng_moira/C011/native/request.json",
+        "sha256": "fa8b4c64a36df581f79595df1f8d97acb6ee332f3944801cca17408fb4e4bcf7"
+      },
+      "first": {
+        "status": "interrupted",
+        "http": 200,
+        "evidence": {
+          "path": "migration/birth_systems/runs/step/qizheng_moira/C011/native/receipt.json",
+          "sha256": "18ca124db6ddf1b647b04b253cb26b8124df2dfa15aebb05bbe595f820a51755"
+        }
+      },
+      "six_cases_primary": {
+        "C011": "interrupted",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "complete",
+        "C111": "complete"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "evidence": {
+            "path": "migration/birth_systems/runs/step/qizheng_moira/C011/native/receipt.json",
+            "sha256": "18ca124db6ddf1b647b04b253cb26b8124df2dfa15aebb05bbe595f820a51755"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/native/receipt.json",
+            "sha256": "5dd06e7683ba7244c4a415ab15c84e3e8cd6edd7f8442ef203ef4b2e943bcb68"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/answer.json",
+            "sha256": "95b9097a0e2c733b7e7afa0890cf5ca7cb1edffecfc5fe32f8333f1e4c8a3a17"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C086/native/receipt.json",
+            "sha256": "f4257a0e555565dfbd374bc049a65ddd005e49b0d261b3c53cd5fc77671cf4e9"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C086/answer.json",
+            "sha256": "c16021cef2b3f9c489a5082ab98ae2de7bafabe91d903b961b3b40ab52a53aeb"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C092/native/receipt.json",
+            "sha256": "6ac86004c05f80639eb9b3a7ed2abc4155256d7c7bd3b16580079e8fcd2ae76d"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C092/answer.json",
+            "sha256": "5fddd38135d0bcf098d3d9e9cf818ae4089c534844ef515d62bfd46861d284dd"
+          }
+        },
+        "C110": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C110/native/receipt.json",
+            "sha256": "9e30853b4f3d4df86842e97dff9ff16867d53f0b110a0569da2bdecebf8063e3"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C110/answer.json",
+            "sha256": "95989df29b2921035f7e43d32f4592793697b15c7d4801255e0a21204567474f"
+          }
+        },
+        "C111": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C111/native/receipt.json",
+            "sha256": "c4dd804b6b7350221075b8eb51741aeff376f1c7f10487f3bc3b0b75f206c1b8"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C111/answer.json",
+            "sha256": "d1b269f01035c7f9124df47e17a9cf82cfe6fe371466824a6ccc10ae8ce376c8"
+          }
+        }
+      },
+      "makeup_registration": {
+        "path": "migration/birth_systems/step_technical/registration.json",
+        "sha256": "903a4ffba9c48b38a6262029986e76b7a98cba0c33a038a3743a7d173daadf70"
+      },
+      "makeup": {
+        "answer": {
+          "path": "migration/birth_systems/step_technical/runs/qizheng_moira/C011/answer.json",
+          "sha256": "8d28b40c40323cd2a8451dd865f77716aa7123a1a2bb7ba31fd45b436fa41243"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_technical/runs/qizheng_moira/C011/native/receipt.json",
+          "sha256": "687cd2a0527314781f6a511408161f650eaaf97e20b328823fd8bc412c016699"
+        },
+        "request": {
+          "path": "migration/birth_systems/step_technical/runs/qizheng_moira/C011/native/request.json",
+          "sha256": "fa8b4c64a36df581f79595df1f8d97acb6ee332f3944801cca17408fb4e4bcf7"
+        },
+        "received_at": "2026-12-11T08:07:56.147724+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 0,
+        "score_source": "cohorts"
+      }
+    },
+    {
+      "key": "paulus-seven-lots",
+      "name": "保罗七点",
+      "registration": {
+        "path": "migration/birth_systems/step_independent/registration.json",
+        "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/requests/step/paulus_seven_lots/C011.json",
+        "sha256": "6e8b048df3e0f8d9f3474c994c3cf67383e82b074ce466d18d7fe425bd85aba0"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/runs/step/paulus_seven_lots/C011/native/request.json",
+        "sha256": "6e8b048df3e0f8d9f3474c994c3cf67383e82b074ce466d18d7fe425bd85aba0"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/runs/step/paulus_seven_lots/C011/answer.json",
+          "sha256": "26dd049e4aeb3479ce044cda01c7fd9269b40fcb0a7f5facea87e9d8a56c1c5a"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/runs/step/paulus_seven_lots/C011/native/receipt.json",
+          "sha256": "bb2554cebe2b96c1aa1952e8fc7756247c3bea84dff9e1b5b11e2728a23b554b"
+        },
+        "request": {
+          "path": "migration/birth_systems/runs/step/paulus_seven_lots/C011/native/request.json",
+          "sha256": "6e8b048df3e0f8d9f3474c994c3cf67383e82b074ce466d18d7fe425bd85aba0"
+        },
+        "received_at": "2026-12-11T09:18:13.539216+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 0,
+        "wrong": 5,
+        "abstain": 0,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "in_progress",
+        "C086": "unsubmitted",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/runs/step/paulus_seven_lots/C011/native/receipt.json",
+            "sha256": "bb2554cebe2b96c1aa1952e8fc7756247c3bea84dff9e1b5b11e2728a23b554b"
+          },
+          "answer": {
+            "path": "migration/birth_systems/runs/step/paulus_seven_lots/C011/answer.json",
+            "sha256": "26dd049e4aeb3479ce044cda01c7fd9269b40fcb0a7f5facea87e9d8a56c1c5a"
+          }
+        },
+        "C012": {
+          "evidence": {
+            "path": "migration/birth_systems/step_independent/runs/paulus_seven_lots/C012/native/provider.jsonl",
+            "sha256": "5853772b767468e79b62b0a4139611f8e8551ad9896d79dd7e6d8f33295c07b9",
+            "prefix_bytes": 135
+          }
+        }
+      }
+    },
+    {
+      "key": "biruni-firdaria",
+      "name": "比鲁尼法达",
+      "registration": {
+        "path": "migration/birth_systems/step_independent/registration.json",
+        "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/requests/step/biruni_firdaria/C011.json",
+        "sha256": "6a887896148eff3cf44368ab9024f326f510ddcc4e052eb083029c9662b6d13c"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/runs/step/biruni_firdaria/C011/native/request.json",
+        "sha256": "6a887896148eff3cf44368ab9024f326f510ddcc4e052eb083029c9662b6d13c"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/runs/step/biruni_firdaria/C011/answer.json",
+          "sha256": "994ab73251401e94d56f61f6c574ee5dee10b9bc3dc49074bb0481c6d8b3dae0"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/runs/step/biruni_firdaria/C011/native/receipt.json",
+          "sha256": "9436c9f0c34d46e9687b5ed7d7129844ac4c79c19c3d13014a5a2984c204d775"
+        },
+        "request": {
+          "path": "migration/birth_systems/runs/step/biruni_firdaria/C011/native/request.json",
+          "sha256": "6a887896148eff3cf44368ab9024f326f510ddcc4e052eb083029c9662b6d13c"
+        },
+        "received_at": "2026-12-11T09:23:30.857972+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 0,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "unsubmitted",
+        "C086": "unsubmitted",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/runs/step/biruni_firdaria/C011/native/receipt.json",
+            "sha256": "9436c9f0c34d46e9687b5ed7d7129844ac4c79c19c3d13014a5a2984c204d775"
+          },
+          "answer": {
+            "path": "migration/birth_systems/runs/step/biruni_firdaria/C011/answer.json",
+            "sha256": "994ab73251401e94d56f61f6c574ee5dee10b9bc3dc49074bb0481c6d8b3dae0"
+          }
+        }
+      }
+    },
+    {
+      "key": "kyusei_kigaku",
+      "name": "日本九星气学本命星和月命星",
+      "registration": {
+        "path": "migration/birth_systems/step_independent/registration.json",
+        "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/requests/step/kyusei_kigaku/C011.json",
+        "sha256": "c8afb70092d668f1f6e4ceb2a41d164f3ba25988347f9154fc4508e7e5d225a1"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/runs/step/kyusei_kigaku/C011/native/request.json",
+        "sha256": "c8afb70092d668f1f6e4ceb2a41d164f3ba25988347f9154fc4508e7e5d225a1"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/runs/step/kyusei_kigaku/C011/answer.json",
+          "sha256": "2e4c2f70ab454742552f58c534cff3ef3bb3389169aaaa2b9d8e69c0be3b011c"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/runs/step/kyusei_kigaku/C011/native/receipt.json",
+          "sha256": "35ac5f525b4f01289fe0c94541c16b0d43e571cf57eca2f1ea3bc5fb2bf6e69f"
+        },
+        "request": {
+          "path": "migration/birth_systems/runs/step/kyusei_kigaku/C011/native/request.json",
+          "sha256": "c8afb70092d668f1f6e4ceb2a41d164f3ba25988347f9154fc4508e7e5d225a1"
+        },
+        "received_at": "2026-12-11T09:18:05.409207+00:00",
+        "status": "complete",
+        "answered": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 5,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "unsubmitted",
+        "C086": "unsubmitted",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/runs/step/kyusei_kigaku/C011/native/receipt.json",
+            "sha256": "35ac5f525b4f01289fe0c94541c16b0d43e571cf57eca2f1ea3bc5fb2bf6e69f"
+          },
+          "answer": {
+            "path": "migration/birth_systems/runs/step/kyusei_kigaku/C011/answer.json",
+            "sha256": "2e4c2f70ab454742552f58c534cff3ef3bb3389169aaaa2b9d8e69c0be3b011c"
+          }
+        }
+      }
+    },
+    {
+      "key": "sukuyo_honmei",
+      "name": "日本宿曜二十七宿本命宿",
+      "registration": {
+        "path": "migration/birth_systems/step_independent/registration.json",
+        "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/requests/step/sukuyo_honmei/C011.json",
+        "sha256": "f5ec077569b276994c61b7999f9b2c48fc24322a65b5296133b33e9fbc18b719"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/runs/step/sukuyo_honmei/C011/native/request.json",
+        "sha256": "f5ec077569b276994c61b7999f9b2c48fc24322a65b5296133b33e9fbc18b719"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/runs/step/sukuyo_honmei/C011/answer.json",
+          "sha256": "aece6671218c4e7afa45b79eeb96fbb1f74933200e46c8ee5268075cb5b6b2a1"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/runs/step/sukuyo_honmei/C011/native/receipt.json",
+          "sha256": "b9a24553a5385dfff92829c12293236b5d1958ce318b28e7bba77295d6021e07"
+        },
+        "request": {
+          "path": "migration/birth_systems/runs/step/sukuyo_honmei/C011/native/request.json",
+          "sha256": "f5ec077569b276994c61b7999f9b2c48fc24322a65b5296133b33e9fbc18b719"
+        },
+        "received_at": "2026-12-11T09:18:07.795980+00:00",
+        "status": "complete",
+        "answered": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 5,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "unsubmitted",
+        "C086": "unsubmitted",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/runs/step/sukuyo_honmei/C011/native/receipt.json",
+            "sha256": "b9a24553a5385dfff92829c12293236b5d1958ce318b28e7bba77295d6021e07"
+          },
+          "answer": {
+            "path": "migration/birth_systems/runs/step/sukuyo_honmei/C011/answer.json",
+            "sha256": "aece6671218c4e7afa45b79eeb96fbb1f74933200e46c8ee5268075cb5b6b2a1"
+          }
+        }
+      }
+    },
+    {
+      "key": "tibetan_mewa",
+      "name": "藏式年属与年九宫数",
+      "registration": {
+        "path": "migration/birth_systems/step_methods/registration.json",
+        "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/step_methods/requests/tibetan_phugpa_mewa/C011.json",
+        "sha256": "870a3ae98d6d0e1d88576826823af9262d6e0dbb19a921e480ff4cac6901a5e9"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/step_methods/runs/tibetan_phugpa_mewa/C011/native/request.json",
+        "sha256": "870a3ae98d6d0e1d88576826823af9262d6e0dbb19a921e480ff4cac6901a5e9"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/step_methods/runs/tibetan_phugpa_mewa/C011/answer.json",
+          "sha256": "a600969222b869ac6d461ab92f3532eba81e48aeb465f0b3d2a6fa7b50f723ff"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_methods/runs/tibetan_phugpa_mewa/C011/native/receipt.json",
+          "sha256": "754d8622cdc752da488d5d6af6659843abdb470531f8ea1b64e3ec5a7447be3a"
+        },
+        "request": {
+          "path": "migration/birth_systems/step_methods/runs/tibetan_phugpa_mewa/C011/native/request.json",
+          "sha256": "870a3ae98d6d0e1d88576826823af9262d6e0dbb19a921e480ff4cac6901a5e9"
+        },
+        "received_at": "2026-12-11T09:14:54.468642+00:00",
+        "status": "complete",
+        "answered": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 5,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "in_progress",
+        "C086": "unsubmitted",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/tibetan_phugpa_mewa/C011/native/receipt.json",
+            "sha256": "754d8622cdc752da488d5d6af6659843abdb470531f8ea1b64e3ec5a7447be3a"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/tibetan_phugpa_mewa/C011/answer.json",
+            "sha256": "a600969222b869ac6d461ab92f3532eba81e48aeb465f0b3d2a6fa7b50f723ff"
+          }
+        },
+        "C012": {
+          "evidence": {
+            "path": "migration/birth_systems/step_methods/runs/tibetan_phugpa_mewa/C012/native/provider.jsonl",
+            "sha256": "bc9a7bfddd9412473cb41b34bed167fcb175c97655a6838bc023d9ccc7c587ca",
+            "prefix_bytes": 135
+          }
+        }
+      }
+    },
+    {
+      "key": "vimshottari",
+      "name": "印度 Vimśottarī 大运与分运",
+      "registration": {
+        "path": "migration/birth_systems/step_methods/registration.json",
+        "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/step_methods/requests/jyotish_vimshottari/C011.json",
+        "sha256": "38c7120cd1390f34d7d108872e20d969b040fa02f7af19dc082a9256fe332acf"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/step_methods/runs/jyotish_vimshottari/C011/native/request.json",
+        "sha256": "38c7120cd1390f34d7d108872e20d969b040fa02f7af19dc082a9256fe332acf"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/step_methods/runs/jyotish_vimshottari/C011/answer.json",
+          "sha256": "a15b8f25c4625dd53a285877d9f1e0d9fd422249a0d16a1614ba084f1d694d7c"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_methods/runs/jyotish_vimshottari/C011/native/receipt.json",
+          "sha256": "2438e6564adefed2b15cb8d2a5566368a70a11ae0a3d25bf8f4814aca4e12404"
+        },
+        "request": {
+          "path": "migration/birth_systems/step_methods/runs/jyotish_vimshottari/C011/native/request.json",
+          "sha256": "38c7120cd1390f34d7d108872e20d969b040fa02f7af19dc082a9256fe332acf"
+        },
+        "received_at": "2026-12-11T09:24:51.598084+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 0,
+        "score_source": "keys"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "in_progress",
+        "C086": "unsubmitted",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/jyotish_vimshottari/C011/native/receipt.json",
+            "sha256": "2438e6564adefed2b15cb8d2a5566368a70a11ae0a3d25bf8f4814aca4e12404"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/jyotish_vimshottari/C011/answer.json",
+            "sha256": "a15b8f25c4625dd53a285877d9f1e0d9fd422249a0d16a1614ba084f1d694d7c"
+          }
+        },
+        "C012": {
+          "evidence": {
+            "path": "migration/birth_systems/step_methods/runs/jyotish_vimshottari/C012/native/provider.jsonl",
+            "sha256": "2d50d1bd4408bc7e6a192b1e6a4c7354f47e461a56f912af7c97aa638c5ce768",
+            "prefix_bytes": 135
+          }
+        }
+      }
+    },
+    {
+      "key": "human_design",
+      "name": "人类图双时点闸门及爻位",
+      "registration": {
+        "path": "migration/birth_systems/step_independent/registration.json",
+        "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/requests/step/human_design/C011.json",
+        "sha256": "ddd1b99b7bc458c31560bb44a7ccaebb557bb512968d46395dbf82ec281e1ca3"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/runs/step/human_design/C011/native/request.json",
+        "sha256": "ddd1b99b7bc458c31560bb44a7ccaebb557bb512968d46395dbf82ec281e1ca3"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/runs/step/human_design/C011/answer.json",
+          "sha256": "7fc72c13515d4d103d25689ca1d5be992288810a1169dbad1ec2f71720911987"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/runs/step/human_design/C011/native/receipt.json",
+          "sha256": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
+        },
+        "request": {
+          "path": "migration/birth_systems/runs/step/human_design/C011/native/request.json",
+          "sha256": "ddd1b99b7bc458c31560bb44a7ccaebb557bb512968d46395dbf82ec281e1ca3"
+        },
+        "received_at": "2026-12-11T07:37:53.951525+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 0,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "complete",
+        "C111": "complete"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/runs/step/human_design/C011/native/receipt.json",
+            "sha256": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
+          },
+          "answer": {
+            "path": "migration/birth_systems/runs/step/human_design/C011/answer.json",
+            "sha256": "7fc72c13515d4d103d25689ca1d5be992288810a1169dbad1ec2f71720911987"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C012/native/receipt.json",
+            "sha256": "e1b4d54eb3d9915c1bb03f9db2e53d7b77302ae1776ba7e00e9046d8f442feb2"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C012/answer.json",
+            "sha256": "a6504c5ffbaea6df37694d375e7236f34553162f352a2edd1032e119cc5c5890"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C086/native/receipt.json",
+            "sha256": "822383edb3974fa5e965eb8200d2775281d2f1930b747ac2668d0b626e9838d3"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C086/answer.json",
+            "sha256": "d3261e37659b475ec006d26342dbb68ac0cbfecf6918e402a2b9356a4d834d1f"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C092/native/receipt.json",
+            "sha256": "76c8bf3c19fba4baf725ad9f48d330cf39febf1228ab922f992cbf60c3dd40a7"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C092/answer.json",
+            "sha256": "adb892c1f4e8f9066c88ae13db70aeff0e59744fa3c84b19d163ecf6ae1dac39"
+          }
+        },
+        "C110": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C110/native/receipt.json",
+            "sha256": "e872b4f33af5b5ec6818973a3a66ec5eb2ba8f69bc10a4aac1941607f84496d9"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C110/answer.json",
+            "sha256": "d9fb817d05347e05d14e52e9490121a2021fc6606bd86ee23dad00052a7533de"
+          }
+        },
+        "C111": {
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C111/native/receipt.json",
+            "sha256": "e9766354f398e5e077583fbacf0031a7f244ca25148eafe570ef4a71b92abe20"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C111/answer.json",
+            "sha256": "7ea60ada3820b9e6d63a4efcf5b0d4d4c97a738203801025b51d8f3b8fcc43cc"
+          }
+        }
+      }
+    },
+    {
+      "key": "modern_life_path",
+      "name": "现代生命灵数",
+      "registration": {
+        "path": "migration/birth_systems/step_methods/registration.json",
+        "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/step_methods/requests/modern_life_path/C011.json",
+        "sha256": "6cd36a1dce03b147006ba58f40f66906e8a3ca8e53996306714928ad67aca194"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/native/request.json",
+        "sha256": "6cd36a1dce03b147006ba58f40f66906e8a3ca8e53996306714928ad67aca194"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/answer.json",
+          "sha256": "c7170cd7bbdc26aae3bb8572dda69c42cf692bde539755980a288c26c5c8aff5"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/native/receipt.json",
+          "sha256": "b3aff6a2fea0754f8e2ea82d0fb2ba8769aae05d2dad59ee26787345887ad24b"
+        },
+        "request": {
+          "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/native/request.json",
+          "sha256": "6cd36a1dce03b147006ba58f40f66906e8a3ca8e53996306714928ad67aca194"
+        },
+        "received_at": "2026-12-11T08:17:46.575238+00:00",
+        "status": "complete",
+        "answered": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 5,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "in_progress",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/native/receipt.json",
+            "sha256": "b3aff6a2fea0754f8e2ea82d0fb2ba8769aae05d2dad59ee26787345887ad24b"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/answer.json",
+            "sha256": "c7170cd7bbdc26aae3bb8572dda69c42cf692bde539755980a288c26c5c8aff5"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/modern_life_path/C012/native/receipt.json",
+            "sha256": "8815f837486b5a64fb4b92e5309b1ecd07cd837b8ab98a6b84cb011fbaf81ef9"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/modern_life_path/C012/answer.json",
+            "sha256": "e419e922761f7bd3692deec281aeca09e413269fec7a6c55c0ad7f903cb7ef64"
+          }
+        },
+        "C086": {
+          "evidence": {
+            "path": "migration/birth_systems/step_methods/runs/modern_life_path/C086/native/provider.jsonl",
+            "sha256": "1a5422be166ff67c670dd79c040df987adc95f1b34cffbecd08f3dfe981a56b0",
+            "prefix_bytes": 135
+          }
+        }
+      }
+    },
+    {
+      "key": "modern_cardology",
+      "name": "Cardology 生日牌",
+      "registration": {
+        "path": "migration/birth_systems/step_methods/registration.json",
+        "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/step_methods/requests/modern_cardology/C011.json",
+        "sha256": "61e7f9725ee7be0b836f4794a8739e3daac3376e43c227e6044b3436c3374cc6"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/native/request.json",
+        "sha256": "61e7f9725ee7be0b836f4794a8739e3daac3376e43c227e6044b3436c3374cc6"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/answer.json",
+          "sha256": "b550d14eb0ac4fa10a1d21528bcb25763013be1b889bef797994fb71cbfaa3e8"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/native/receipt.json",
+          "sha256": "bce616b0aea4adbc0da2a616b65331fa6d17a8567e73d2a2c3a4f575aca26422"
+        },
+        "request": {
+          "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/native/request.json",
+          "sha256": "61e7f9725ee7be0b836f4794a8739e3daac3376e43c227e6044b3436c3374cc6"
+        },
+        "received_at": "2026-12-11T08:33:23.063535+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 0,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "unsubmitted",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/native/receipt.json",
+            "sha256": "bce616b0aea4adbc0da2a616b65331fa6d17a8567e73d2a2c3a4f575aca26422"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/answer.json",
+            "sha256": "b550d14eb0ac4fa10a1d21528bcb25763013be1b889bef797994fb71cbfaa3e8"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/modern_cardology/C012/native/receipt.json",
+            "sha256": "dd84a3855bd3decd67f93d4a7e3d615d1d5d1a3fa0649d4a8a2ce6e4b1ec01e8"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/modern_cardology/C012/answer.json",
+            "sha256": "2c4cd79bf5ebde1f3c3a7b4e55e7d86b030840fd691d12fc6248109e2c72681c"
+          }
+        }
+      }
+    },
+    {
+      "key": "modern_ladini",
+      "name": "Ladini 命运矩阵",
+      "registration": {
+        "path": "migration/birth_systems/step_methods/registration.json",
+        "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+      },
+      "registered_request": {
+        "path": "migration/birth_systems/step_methods/requests/modern_ladini/C011.json",
+        "sha256": "7320c04337bec4f2e606ff24415b671738773b5c8168793e349045f877af81ca"
+      },
+      "actual_request": {
+        "path": "migration/birth_systems/step_methods/runs/modern_ladini/C011/native/request.json",
+        "sha256": "7320c04337bec4f2e606ff24415b671738773b5c8168793e349045f877af81ca"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/birth_systems/step_methods/runs/modern_ladini/C011/answer.json",
+          "sha256": "90b4120bc1e1e04bff34b01fac6ddc62a2593af37bcf1012eac2b125a98a1b05"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_methods/runs/modern_ladini/C011/native/receipt.json",
+          "sha256": "2d76adef1a5662bbb3da9c0f946d28bc0f37a8230b411d96ec3f7edf12d1314c"
+        },
+        "request": {
+          "path": "migration/birth_systems/step_methods/runs/modern_ladini/C011/native/request.json",
+          "sha256": "7320c04337bec4f2e606ff24415b671738773b5c8168793e349045f877af81ca"
+        },
+        "received_at": "2026-12-11T09:16:38.729999+00:00",
+        "status": "complete",
+        "answered": 5,
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 0,
+        "score_source": "cohorts"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "unsubmitted",
+        "C092": "unsubmitted",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/modern_ladini/C011/native/receipt.json",
+            "sha256": "2d76adef1a5662bbb3da9c0f946d28bc0f37a8230b411d96ec3f7edf12d1314c"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/modern_ladini/C011/answer.json",
+            "sha256": "90b4120bc1e1e04bff34b01fac6ddc62a2593af37bcf1012eac2b125a98a1b05"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/modern_ladini/C012/native/receipt.json",
+            "sha256": "e24cb8927fd8cbfa113913a1b72e61b560dc43918016dce73545fa91b2f4e22e"
+          },
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/modern_ladini/C012/answer.json",
+            "sha256": "c4e42f702c9822a161806b06ef0880672ee6605d157957b24e51f067b0917554"
+          }
+        }
+      }
+    },
+    {
+      "key": "no_chart",
+      "name": "无盘对照",
+      "registration": {
+        "path": "migration/step-natal-v1/registration.json",
+        "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+      },
+      "registered_request": {
+        "path": "migration/step-natal-v1/inputs/no_chart/C011.json",
+        "sha256": "9e4457bef8436394a03909e0394e0ff9de44ef9abbfe82e2545132e01a4b448f"
+      },
+      "actual_request": {
+        "path": "migration/step-natal-v1/runs/no_chart/C011/native/request.json",
+        "sha256": "8d74258e3cdd7b7ea89abe1c90db72d8d3372dd2f9de083140d7ad8618056fd3"
+      },
+      "first": {
+        "answer": {
+          "path": "migration/step-natal-v1/runs/no_chart/C011/answer.json",
+          "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+        },
+        "receipt": {
+          "path": "migration/step-natal-v1/runs/no_chart/C011/native/receipt.json",
+          "sha256": "0e9fb2cf4cc5e06ae790dc4bbfcdb986ddd424e2e1b0802ca923051b8bf74614"
+        },
+        "request": {
+          "path": "migration/step-natal-v1/runs/no_chart/C011/native/request.json",
+          "sha256": "8d74258e3cdd7b7ea89abe1c90db72d8d3372dd2f9de083140d7ad8618056fd3"
+        },
+        "received_at": "2026-12-11T06:01:59.478537+00:00",
+        "status": "complete",
+        "answered": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 5,
+        "score_source": "common"
+      },
+      "six_cases_primary": {
+        "C011": "complete",
+        "C012": "complete",
+        "C086": "complete",
+        "C092": "complete",
+        "C110": "unsubmitted",
+        "C111": "unsubmitted"
+      },
+      "six_case_evidence": {
+        "C011": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/no_chart/C011/native/receipt.json",
+            "sha256": "0e9fb2cf4cc5e06ae790dc4bbfcdb986ddd424e2e1b0802ca923051b8bf74614"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/no_chart/C011/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C012": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/no_chart/C012/native/receipt.json",
+            "sha256": "3ae6764b9835eb8c07e065a590d802c2f7e3135888ac71e3901636b720fd7ac4"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/no_chart/C012/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C086": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/no_chart/C086/native/receipt.json",
+            "sha256": "7d18ff7920262622172ea1278cd4025ae1bd1279e9aead19353ab543ad897f91"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/no_chart/C086/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        },
+        "C092": {
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/no_chart/C092/native/receipt.json",
+            "sha256": "59533bebf02c2b60fe37e9bded64731e0260f8c1028cde6eb02461fc6af837f5"
+          },
+          "answer": {
+            "path": "migration/step-natal-v1/runs/no_chart/C092/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          }
+        }
+      }
+    }
+  ],
+  "completed_six_case_sets": [
+    {
+      "key": "qizheng",
+      "makeup_cases": [
+        "C011"
+      ],
+      "cases": {
+        "C011": {
+          "answer": {
+            "path": "migration/birth_systems/step_technical/runs/qizheng_moira/C011/answer.json",
+            "sha256": "8d28b40c40323cd2a8451dd865f77716aa7123a1a2bb7ba31fd45b436fa41243"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_technical/runs/qizheng_moira/C011/native/receipt.json",
+            "sha256": "687cd2a0527314781f6a511408161f650eaaf97e20b328823fd8bc412c016699"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_technical/runs/qizheng_moira/C011/native/request.json",
+            "sha256": "fa8b4c64a36df581f79595df1f8d97acb6ee332f3944801cca17408fb4e4bcf7"
+          },
+          "received_at": "2026-12-11T08:07:56.147724+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 1,
+          "wrong": 4,
+          "abstain": 0,
+          "score_source": "cohorts"
+        },
+        "C012": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/answer.json",
+            "sha256": "95b9097a0e2c733b7e7afa0890cf5ca7cb1edffecfc5fe32f8333f1e4c8a3a17"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/native/receipt.json",
+            "sha256": "5dd06e7683ba7244c4a415ab15c84e3e8cd6edd7f8442ef203ef4b2e943bcb68"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/native/request.json",
+            "sha256": "a45f15324e2fdf5ac7184f8d1f5c9a04380adbff476c184c97c6decd7cd31d6a"
+          },
+          "received_at": "2026-12-11T08:17:01.447533+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 1,
+          "wrong": 4,
+          "abstain": 0,
+          "score_source": "cohorts"
+        },
+        "C086": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C086/answer.json",
+            "sha256": "c16021cef2b3f9c489a5082ab98ae2de7bafabe91d903b961b3b40ab52a53aeb"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C086/native/receipt.json",
+            "sha256": "f4257a0e555565dfbd374bc049a65ddd005e49b0d261b3c53cd5fc77671cf4e9"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C086/native/request.json",
+            "sha256": "d3cc893a2806483ea7ac70771ca04e8dabe7b3e5415130c46ad82a492abaaf4f"
+          },
+          "received_at": "2026-12-11T08:29:37.104242+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 1,
+          "wrong": 4,
+          "abstain": 0,
+          "score_source": "cohorts"
+        },
+        "C092": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C092/answer.json",
+            "sha256": "5fddd38135d0bcf098d3d9e9cf818ae4089c534844ef515d62bfd46861d284dd"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C092/native/receipt.json",
+            "sha256": "6ac86004c05f80639eb9b3a7ed2abc4155256d7c7bd3b16580079e8fcd2ae76d"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C092/native/request.json",
+            "sha256": "28f11681cd9b823d9082f3ee07435659a608ebcd00eadab3de8fb07bec5eb885"
+          },
+          "received_at": "2026-12-11T09:15:41.698457+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 1,
+          "wrong": 4,
+          "abstain": 0,
+          "score_source": "cohorts"
+        },
+        "C110": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C110/answer.json",
+            "sha256": "95989df29b2921035f7e43d32f4592793697b15c7d4801255e0a21204567474f"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C110/native/receipt.json",
+            "sha256": "9e30853b4f3d4df86842e97dff9ff16867d53f0b110a0569da2bdecebf8063e3"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C110/native/request.json",
+            "sha256": "62496d1ead0c048599ca53135ec4ee6a4a986f27b5dd5adae1b542ebc3ba3692"
+          },
+          "received_at": "2026-12-11T09:16:22.858857+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 1,
+          "wrong": 4,
+          "abstain": 0,
+          "score_source": "cohorts"
+        },
+        "C111": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C111/answer.json",
+            "sha256": "d1b269f01035c7f9124df47e17a9cf82cfe6fe371466824a6ccc10ae8ce376c8"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C111/native/receipt.json",
+            "sha256": "c4dd804b6b7350221075b8eb51741aeff376f1c7f10487f3bc3b0b75f206c1b8"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C111/native/request.json",
+            "sha256": "3820c5b6abf0c680efff73071e1f3b0602be8cb9ed3a37ba77f6383325f82bf2"
+          },
+          "received_at": "2026-12-11T09:25:28.091818+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 1,
+          "wrong": 4,
+          "abstain": 0,
+          "score_source": "keys"
+        }
+      },
+      "total": {
+        "answered": 30,
+        "correct": 6,
+        "wrong": 24,
+        "abstain": 0
+      }
+    },
+    {
+      "key": "human_design",
+      "makeup_cases": [],
+      "cases": {
+        "C011": {
+          "answer": {
+            "path": "migration/birth_systems/runs/step/human_design/C011/answer.json",
+            "sha256": "7fc72c13515d4d103d25689ca1d5be992288810a1169dbad1ec2f71720911987"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/runs/step/human_design/C011/native/receipt.json",
+            "sha256": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
+          },
+          "request": {
+            "path": "migration/birth_systems/runs/step/human_design/C011/native/request.json",
+            "sha256": "ddd1b99b7bc458c31560bb44a7ccaebb557bb512968d46395dbf82ec281e1ca3"
+          },
+          "received_at": "2026-12-11T07:37:53.951525+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 1,
+          "wrong": 4,
+          "abstain": 0,
+          "score_source": "cohorts"
+        },
+        "C012": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C012/answer.json",
+            "sha256": "a6504c5ffbaea6df37694d375e7236f34553162f352a2edd1032e119cc5c5890"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C012/native/receipt.json",
+            "sha256": "e1b4d54eb3d9915c1bb03f9db2e53d7b77302ae1776ba7e00e9046d8f442feb2"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C012/native/request.json",
+            "sha256": "1e826db772108109f21334e1d0ba956a21961f5c9206c44755dcaea7393ab233"
+          },
+          "received_at": "2026-12-11T09:18:17.095653+00:00",
+          "status": "complete",
+          "answered": 0,
+          "correct": 0,
+          "wrong": 0,
+          "abstain": 5,
+          "score_source": "cohorts"
+        },
+        "C086": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C086/answer.json",
+            "sha256": "d3261e37659b475ec006d26342dbb68ac0cbfecf6918e402a2b9356a4d834d1f"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C086/native/receipt.json",
+            "sha256": "822383edb3974fa5e965eb8200d2775281d2f1930b747ac2668d0b626e9838d3"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C086/native/request.json",
+            "sha256": "e9446e3562c941ba136feb0947ca008ee3405749bc8ea044898553d98bff4b28"
+          },
+          "received_at": "2026-12-11T09:26:44.686903+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 2,
+          "wrong": 3,
+          "abstain": 0,
+          "score_source": "keys"
+        },
+        "C092": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C092/answer.json",
+            "sha256": "adb892c1f4e8f9066c88ae13db70aeff0e59744fa3c84b19d163ecf6ae1dac39"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C092/native/receipt.json",
+            "sha256": "76c8bf3c19fba4baf725ad9f48d330cf39febf1228ab922f992cbf60c3dd40a7"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C092/native/request.json",
+            "sha256": "95a546acd8a9c405923c6d5d0e6b316ddc92d3b091a4aab3873948af955409b7"
+          },
+          "received_at": "2026-12-11T09:30:38.897961+00:00",
+          "status": "complete",
+          "answered": 5,
+          "correct": 2,
+          "wrong": 3,
+          "abstain": 0,
+          "score_source": "keys"
+        },
+        "C110": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C110/answer.json",
+            "sha256": "d9fb817d05347e05d14e52e9490121a2021fc6606bd86ee23dad00052a7533de"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C110/native/receipt.json",
+            "sha256": "e872b4f33af5b5ec6818973a3a66ec5eb2ba8f69bc10a4aac1941607f84496d9"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C110/native/request.json",
+            "sha256": "e4eed7dcdc9e023c776706f8ad6496d2ecf05c6747110965e638f81758868472"
+          },
+          "received_at": "2026-12-11T09:28:14.129035+00:00",
+          "status": "complete",
+          "answered": 0,
+          "correct": 0,
+          "wrong": 0,
+          "abstain": 5,
+          "score_source": "keys"
+        },
+        "C111": {
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C111/answer.json",
+            "sha256": "7ea60ada3820b9e6d63a4efcf5b0d4d4c97a738203801025b51d8f3b8fcc43cc"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C111/native/receipt.json",
+            "sha256": "e9766354f398e5e077583fbacf0031a7f244ca25148eafe570ef4a71b92abe20"
+          },
+          "request": {
+            "path": "migration/birth_systems/step_independent/runs/human_design/C111/native/request.json",
+            "sha256": "c452c7ff0b5115cafd89ddf77e58ec4af0cbce9279830d53e0fb80ace8d2fca3"
+          },
+          "received_at": "2026-12-11T09:26:58.400930+00:00",
+          "status": "complete",
+          "answered": 0,
+          "correct": 0,
+          "wrong": 0,
+          "abstain": 5,
+          "score_source": "keys"
+        }
+      },
+      "total": {
+        "answered": 15,
+        "correct": 5,
+        "wrong": 10,
+        "abstain": 15
+      }
+    }
+  ]
+}

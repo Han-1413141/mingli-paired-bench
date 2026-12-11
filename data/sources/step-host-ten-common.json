@@ -1,0 +1,182 @@
+{
+  "stage": "paired_complete_first_host_answers",
+  "model": "step-5",
+  "effort": "max",
+  "arm": "self_cli",
+  "scope_sha256": "a29681a0090793423dc63be89a88c0703ecb761acacbbaa57a955e2df7b970f3",
+  "included_cases": [
+    "C006",
+    "C021"
+  ],
+  "item_ids": [
+    "Q020",
+    "Q021",
+    "Q022",
+    "Q023",
+    "Q024",
+    "Q091",
+    "Q092",
+    "Q093",
+    "Q094",
+    "Q095"
+  ],
+  "score_reused_from": "step5_C006_three_hosts.json",
+  "by_case": {
+    "C006": {
+      "n": 5,
+      "hits": {
+        "step_code": 1,
+        "codex": 0,
+        "dsh": 0
+      },
+      "all_three_same_choice": 3,
+      "two_same_choice": 0,
+      "all_three_different_choice": 2,
+      "all_three_same_and_correct": 0,
+      "correct_by_host_subset": {
+        "none": 4,
+        "step_code": 1
+      },
+      "pairs": [
+        {
+          "left": "step_code",
+          "right": "codex",
+          "same_choice": 3,
+          "both_correct": 0,
+          "left_only_correct": 1,
+          "right_only_correct": 0,
+          "both_wrong": 4
+        },
+        {
+          "left": "step_code",
+          "right": "dsh",
+          "same_choice": 3,
+          "both_correct": 0,
+          "left_only_correct": 1,
+          "right_only_correct": 0,
+          "both_wrong": 4
+        },
+        {
+          "left": "codex",
+          "right": "dsh",
+          "same_choice": 3,
+          "both_correct": 0,
+          "left_only_correct": 0,
+          "right_only_correct": 0,
+          "both_wrong": 5
+        }
+      ]
+    },
+    "C021": {
+      "n": 5,
+      "hits": {
+        "step_code": 1,
+        "codex": 2,
+        "dsh": 2
+      },
+      "all_three_same_choice": 1,
+      "two_same_choice": 4,
+      "all_three_different_choice": 0,
+      "all_three_same_and_correct": 0,
+      "correct_by_host_subset": {
+        "codex": 1,
+        "codex + dsh": 1,
+        "step_code + dsh": 1,
+        "none": 2
+      },
+      "pairs": [
+        {
+          "left": "step_code",
+          "right": "codex",
+          "same_choice": 1,
+          "both_correct": 0,
+          "left_only_correct": 1,
+          "right_only_correct": 2,
+          "both_wrong": 2
+        },
+        {
+          "left": "step_code",
+          "right": "dsh",
+          "same_choice": 3,
+          "both_correct": 1,
+          "left_only_correct": 0,
+          "right_only_correct": 1,
+          "both_wrong": 3
+        },
+        {
+          "left": "codex",
+          "right": "dsh",
+          "same_choice": 3,
+          "both_correct": 1,
+          "left_only_correct": 1,
+          "right_only_correct": 1,
+          "both_wrong": 2
+        }
+      ]
+    }
+  },
+  "combined": {
+    "n": 10,
+    "hits": {
+      "step_code": 2,
+      "codex": 2,
+      "dsh": 2
+    },
+    "all_three_same_choice": 4,
+    "two_same_choice": 4,
+    "all_three_different_choice": 2,
+    "all_three_same_and_correct": 0,
+    "correct_by_host_subset": {
+      "none": 6,
+      "step_code": 1,
+      "codex": 1,
+      "codex + dsh": 1,
+      "step_code + dsh": 1
+    },
+    "pairs": [
+      {
+        "left": "step_code",
+        "right": "codex",
+        "same_choice": 4,
+        "both_correct": 0,
+        "left_only_correct": 2,
+        "right_only_correct": 2,
+        "both_wrong": 6
+      },
+      {
+        "left": "step_code",
+        "right": "dsh",
+        "same_choice": 6,
+        "both_correct": 1,
+        "left_only_correct": 1,
+        "right_only_correct": 1,
+        "both_wrong": 7
+      },
+      {
+        "left": "codex",
+        "right": "dsh",
+        "same_choice": 6,
+        "both_correct": 1,
+        "left_only_correct": 1,
+        "right_only_correct": 1,
+        "both_wrong": 7
+      }
+    ]
+  },
+  "dsh_C021": {
+    "receipt": "C021.native_final_v1.json",
+    "adjudication": "native_final_v1",
+    "original_status": "submission_or_receipt_unknown",
+    "original_error": "extra_round",
+    "host_final_verified": true,
+    "provider_only_late_final": false
+  },
+  "excludes": "C022 尚未收齐三个宿主的完整首答。Step Code 的服务端晚到答文不计入宿主首答。",
+  "hashes": {
+    "C006_previous_public_summary": "974003740a0ab8d05f14fd1560f157f3d6947f6fc9a900001753964c42af767a",
+    "C006_previous_hits": "78b3c1da83a47eff7d89b57365d8dc2d194c6a195f03ce746aa0e2f1fb2bafd5",
+    "C021_blind": "b1d55ffed302f590984b14e52784b19e5ca44a9248081c0b1579e572f940181a",
+    "C021_hits": "2ad819fc3160140e15f487736dbdf63602774abf2c2a91b75bf3156b394dd17c",
+    "matched_private_items": "8f3cf0e6a2bcc6873a2819c1a1de84e06f91416a2e1843cf641a77d720cb9f86"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "periodical": "Astrology: The Astrologers’ Quarterly",
+  "archive_license_notice": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/index.html",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "counts": {
+    "rounds": 6,
+    "questions": 11,
+    "questions_with_locatable_human_evidence_other_than_unsized_zero_statement": 10,
+    "questions_with_original_counted_hits_at_one_or_more_resolutions": 5,
+    "note_counted_hits": "R1, R3, R4-1, R4-2, R4-4 across the group. R4 further supplies the winner on all six items."
+  },
+  "rounds": [
+    {
+      "id": "R1",
+      "description": "一盘断已知日期发生的事件",
+      "scoring_units": 1,
+      "source_input": {
+        "pdf": "astrologers_quarterly_1930_v4_n2_jun-aug.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n2_jun-aug.pdf#page=24",
+        "pdf_pages": [
+          24,
+          25
+        ],
+        "original_print_pages": "80–81",
+        "pdf_sha256": "5383c5edf4c67f7031306d13949347219b8dcd1eed4bcd2752dc161a8cdf85aa"
+      },
+      "source_result": {
+        "pdf": "astrologers_quarterly_1930_v4_n3_sep-nov.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n3_sep-nov.pdf#page=9",
+        "pdf_pages": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "original_print_pages": "122–125",
+        "pdf_sha256": "ae3e22093808ccc07a2eb1b073e6dd49bbd5e0795b646296b868567c0a6a0c03"
+      },
+      "human_evidence": "13份同题答卷，原作者按三个具体程度给出13、9、3份命中。奖给其中一份。13是答卷数，包含合署答卷。",
+      "participant_files": {
+        "R1a.png": "5a2279b52a9c24887357ec6905ce26a34e8a0556e779dd46e0838367ee3ed2ef",
+        "R1b.png": "d6b166b53ec9ace2d736c9a1b65a301fd543c698808a505e8f1aa590e88c90c8"
+      }
+    },
+    {
+      "id": "R2",
+      "description": "同一家庭三人合断一个事件",
+      "scoring_units": 1,
+      "source_input": {
+        "pdf": "astrologers_quarterly_1933_v7_n1_mar-may.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n1_mar-may.pdf#page=8",
+        "pdf_pages": [
+          8
+        ],
+        "original_print_pages": "5",
+        "pdf_sha256": "25f83f66170d8b822b47296f4fa51a2dc852e88ccd44ae6abac88da3b6e42bb5"
+      },
+      "source_result": {
+        "pdf": "astrologers_quarterly_1933_v7_n2_jun-aug.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n2_jun-aug.pdf#page=8",
+        "pdf_pages": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "original_print_pages": "59–62",
+        "pdf_sha256": "3d5fa428d7a9f9d4773db3cfae7cada82d453c011f6e6071e62ea4441b9865b7"
+      },
+      "human_evidence": "11份投稿均在揭晓文中可逐一定位。11份事件判断、1份最接近奖，无逐份数值。获奖者与另一参赛者合作。",
+      "participant_files": {
+        "R2.png": "40a5db94835861c67d5dbe5e2468edcd7252d0faa5f1737cba6aae4cfa1f7d4a"
+      }
+    },
+    {
+      "id": "R3",
+      "description": "一盘辨一项个人特征",
+      "scoring_units": 1,
+      "source_input": {
+        "pdf": "astrologers_quarterly_1933_v7_n3_sep-nov.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n3_sep-nov.pdf#page=10",
+        "pdf_pages": [
+          10
+        ],
+        "original_print_pages": "111",
+        "pdf_sha256": "a0a71d3be47a3c2484e052d313aaf2d24c834643f024e0ac1c27b938cc321e82"
+      },
+      "source_result": {
+        "pdf": "astrologers_quarterly_1933-34_v7_n4_dec-feb.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933-34_v7_n4_dec-feb.pdf#page=6",
+        "pdf_pages": [
+          6
+        ],
+        "original_print_pages": "157",
+        "pdf_sha256": "503c87c8cd7f03845b4af47d3f68b3488a1d2f152fb001e21d12100dd107d9f1"
+      },
+      "human_evidence": "编辑记2份来稿均未答中；另有在揭晓后一期发表的迟稿，无日期证明它在揭晓前提交，单列。",
+      "participant_files": {
+        "R3.png": "4f1ee581f758f389f7e87751b462dff61466d684802dd174b7599beab019f577"
+      }
+    },
+    {
+      "id": "R4",
+      "description": "六人逐一断职业",
+      "scoring_units": 6,
+      "source_input": {
+        "pdf": "astrologers_quarterly_1936-37_v10_n4_dec-feb.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1936-37_v10_n4_dec-feb.pdf#page=44",
+        "pdf_pages": [
+          44
+        ],
+        "original_print_pages": "188",
+        "pdf_sha256": "7de61af0c3c047838635b1d9138c6f7e9de68d4b362fd5b7fb9c37f8b3a51c37"
+      },
+      "source_result": {
+        "pdf": "astrologers_quarterly_1937_v11_n1_mar-may.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n1_mar-may.pdf#page=37",
+        "pdf_pages": [
+          37,
+          38,
+          39
+        ],
+        "original_print_pages": "36–38",
+        "pdf_sha256": "a3777b748b922df9db2007ef306189a8029c89f6875cc3552a698a3e17ad44e7"
+      },
+      "human_evidence": "6份及时整卷。冠军逐题完全命中为1、0、0、0、0、0，其余五题原评为部分相符。全体第1、2、4题完全命中为1/6、1/6、0/6。另有一份迟卷获赠订阅，不计入6份。",
+      "participant_files": {
+        "R4.png": "dbba755c4b3ba24227fe7b3144615369d1a080d9024a7242b260922206dacc1d"
+      }
+    },
+    {
+      "id": "R5",
+      "description": "十三盘中按顺序辨认两名兄弟",
+      "scoring_units": 1,
+      "source_input": {
+        "pdf": "astrologers_quarterly_1937_v11_n1_mar-may.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n1_mar-may.pdf#page=35",
+        "pdf_pages": [
+          35
+        ],
+        "original_print_pages": "34",
+        "pdf_sha256": "a3777b748b922df9db2007ef306189a8029c89f6875cc3552a698a3e17ad44e7"
+      },
+      "source_result": {
+        "pdf": "astrologers_quarterly_1937_v11_n2_jun-aug.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n2_jun-aug.pdf#page=31",
+        "pdf_pages": [
+          31
+        ],
+        "original_print_pages": "78",
+        "pdf_sha256": "0065aaf429272f454bdaef986334958771daccca525f7bceff3feb401f923a32"
+      },
+      "human_evidence": "只记未收到完全正确的解，提交者数未报，不能计算人类正确率。另一期附的生日不在作答卷内。",
+      "participant_files": {
+        "R5.png": "7369d0dc909a9011dafd3b3e2208c8093dcbfafbe9d992ea2a677af5241ba181"
+      }
+    },
+    {
+      "id": "R6",
+      "description": "两人合断同一种疾病",
+      "scoring_units": 1,
+      "source_input": {
+        "pdf": "astrologers_quarterly_1938_v12_n2_jun-aug.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1938_v12_n2_jun-aug.pdf#page=5",
+        "pdf_pages": [
+          5
+        ],
+        "original_print_pages": "44",
+        "pdf_sha256": "6a4a9bdd203c18bc7aca88f331cfe5b8913dd85a805903d19dbcd2a15d110106"
+      },
+      "source_result": {
+        "pdf": "astrologers_quarterly_1938_v12_n3_sep-nov.pdf",
+        "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1938_v12_n3_sep-nov.pdf#page=9",
+        "pdf_pages": [
+          9,
+          10
+        ],
+        "original_print_pages": "90–91",
+        "pdf_sha256": "48e81b18c0355092b51b3ba6527385c5548d0ccae29f32eeff864b2285ceb21f"
+      },
+      "human_evidence": "1份获奖答案原文与临床部位可核。总交卷数未报，其他回答只按类别概述。",
+      "participant_files": {
+        "R6.png": "dca34480994a1bc07e8d8af3db596ffede39cbd9909fdf8773c88a02ff34a895"
+      }
+    }
+  ]
+}
