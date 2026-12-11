@@ -41,3 +41,6 @@ python -B scripts/build-champion-date-methods.py --local ../mingli-paired-bench-
 ```
 
 本地 `forms/<track>/packets/` 是实际受试材料。每盘保留原来的5个题号，仅供调度的 `handoff.json` 列出20个稳定盘号、各盘题号和80份文件的逐份摘要。`organizer/date-evidence.json` 含逐盘原文标记和核对位置，留给资料核验者。
+## 首盘结果
+
+阶跃 Step-5（max）在“只给公历生日和共同资料”的 C004 对照卷上交回五个明确弃答。五道题均有终答记录，有效选项为零。2011 年冠军只公布了全届 15 题的成绩，不能给 C004 的五题填写冠军分。[首盘收件与判分](../data/sources/step-champion-pilots-c004.json)

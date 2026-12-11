@@ -1,0 +1,54 @@
+{
+  "case": "C004",
+  "original_items": [
+    "Q010",
+    "Q011",
+    "Q012",
+    "Q013",
+    "Q014"
+  ],
+  "human_score_on_these_five": null,
+  "model": "step-5",
+  "effort": "max",
+  "records": [
+    {
+      "suite": "birth85",
+      "method": "human_design",
+      "valid_choices": 0,
+      "explicit_abstentions": 0,
+      "correct_among_completed_answer_slots": null,
+      "native_model": "step-5",
+      "finish_reason": "content_filter",
+      "done": true,
+      "end_utc": "2026-12-11T08:38:15.135495+00:00",
+      "http": 200,
+      "sha256_receipt": "a3f50de743e27a71c7ac3e1c6654f943b7f49edf9cc77e5934b5285099cbefcb"
+    },
+    {
+      "suite": "birth85",
+      "method": "qizheng_moira_range",
+      "valid_choices": 5,
+      "explicit_abstentions": 0,
+      "correct_among_completed_answer_slots": 0,
+      "native_model": "step-5",
+      "finish_reason": "stop",
+      "done": true,
+      "end_utc": "2026-12-11T08:43:36.288422+00:00",
+      "http": 200,
+      "sha256_receipt": "08db6608bcbd58ee7e034f620251b83d2d08c01887b8062ffea33af9b745449b"
+    },
+    {
+      "suite": "date100",
+      "method": "date_no_chart",
+      "valid_choices": 0,
+      "explicit_abstentions": 5,
+      "correct_among_completed_answer_slots": 0,
+      "native_model": "step-5",
+      "finish_reason": "stop",
+      "done": true,
+      "end_utc": "2026-12-11T08:41:06.407349+00:00",
+      "http": 200,
+      "sha256_receipt": "123b7aca80629a606084a0a0e8e43dd409327b1b2664e31259ddbb3c6b4c5efe"
+    }
+  ]
+}
