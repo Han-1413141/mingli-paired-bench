@@ -4,13 +4,13 @@
 
 **[挑一份试卷](docs/papers.md)　·　[看模型成绩](docs/results-100.md)　·　[在电脑上出题](docs/quickstart.md)**
 
-想核对一个分数，可以从[原始数据与出处](data/raw/README.md)开始。这里分别收录赛事记录、原刊影像、上游模型作答和本项目的模型选择，并说明哪些文件来自原件、哪些经过转录或去标识处理。
+想核对一个分数，可以从[原题、答卷和成绩索引](data/README.md)开始。这里能找到赛事记录、原刊影像、上游模型作答和本项目的逐题选择，也可以[下载已归档的原始数据](https://github.com/Han-1413141/mingli-paired-bench/releases/tag/data-2026-12-11)。
 
 想知道还有哪些命理，可以查[术数总目录](docs/coverage-index.md)。目录区分已有文献、能够排盘、已制成试卷和已经交回模型答卷。香港六例的同一批 30 道题已有[七政四余](docs/qizheng.md)、[人类图](docs/human-design.md)、西洋占星、印度占星、韩国唐四柱等多种盘面。另有一份[排盘计算卷](docs/ai-chart-comparison.md)，专测模型能否从出生时地算对四柱、星位和宫头。[跨体系同题比较](docs/systems-and-tests.md) · [我们如何查找和补录](docs/coverage-method.md)
 
 [阶跃 Step-5 的同盘答卷](docs/step.md)记录了同一模型通过 Step Code、Codex 和 DSH 三个客户端调用命理 CLI 的结果。
 
-在[香港六例的 30 道同题](docs/step-hk30-common-case.md)上，Step-5/max 读七政四余盘答对 6 题，其中一盘用了技术补测。读人类图答对 5 题、答错 10 题、弃答 15 题。七政四余组对全部 30 题都给出了选项。
+在[香港六例的 30 道同题](docs/step-hk30-six-case-results.md)上，Step-5/max 已交齐 18 种盘面或生日算法的答卷，其中 12 种全部来自首答。韩国唐四柱答对 10 题，八字和紫微各 9 题，七政四余 6 题，人类图 5 题。人类图另有 15 题明确弃答，无盘对照 30 题全部弃答。[逐题看模型选了什么](data/sources/step-hk30-six-case-items.csv)
 
 在四届冠军百题上，GPT-6.2 Astra 的纯紫微工具组已交齐 100 题，答对 50 题，冠军合计答对 54 题。在另一份香港六盘卷上，首个共同命例的五道题，紫微答对 2 题，八字、西洋和印度盘各答对 1 题。[纯紫微百题](docs/ziwei-100.md) · [香港换盘实测](docs/astra-hk30-at-stop.md) · [古籍检索组收到的 15 题](docs/classic-rag-100-stage.md) · [换序后选项与答案的变化](docs/option-order-results.md)
 

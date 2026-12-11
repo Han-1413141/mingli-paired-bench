@@ -1,0 +1,14 @@
+# 在哪里找原题、答卷和成绩
+
+香港比赛的题由当年的命题人提供，BaziQA 整理了历年赛题和参考答案。本项目按同一个命例和题号把原题、参赛者成绩和模型选择对应起来。伦敦读者赛、国内论坛赛及 FateSign 排盘题各有自己的出处。
+
+| 想核对什么 | 从这里开始 |
+|---|---|
+| 香港赛题来自哪一届，哪些答案有勘误 | [赛事、转写与使用范围](../docs/provenance-and-rights.md) · [555 道题的参考选项](raw/baziqa/reference_options.jsonl) · [取得固定版原卷的方法](raw/baziqa/README.md) |
+| 真人交过什么答案，模型能和哪些人比较 | [香港及国内赛事原始记录](raw/domestic-contests/) · [伦敦原刊题图和赛果](raw/london-reader-contests/) · [哪些年份有整届、分盘或逐题成绩](../docs/human-baselines.md) |
+| 同一批百题，原作者的 GPT-6 与我们的模型各选了什么 | [原作者三轮逐题选项](raw/baziqa/champion100_gpt6_bazi_thick.csv) · [本项目逐题选择](raw/model-runs/answers.jsonl) · [工具调用记录](raw/model-runs/tool-calls.jsonl) · [成绩比较](../docs/results-100.md) |
+| 如何在不改选项的情况下估计盲猜得分 | [固定题组](protocols/joint-guessing.json) · [各组命中清单](sources/champion100-group-results.json) · [计分方法](../docs/chance-control.md) |
+| 同一个模型读八字、紫微、七政四余或人类图，有多少题答得不一样 | [香港六例逐题作答](sources/step-hk30-six-case-items.csv) · [各条件六盘成绩](../docs/step-hk30-six-case-results.md) |
+| AI 能不能从给定的出生时地正确排盘 | [FateSign 授权公开的 12 道原题和参考四柱](ai-chart-comparison/fatesign-1.0.0/cases.json) · [排盘实测数据](ai-chart-comparison/) · [历法、星位和宫头的评分方法](../docs/ai-chart-comparison.md) |
+
+[原始数据归档版及下载](https://github.com/Han-1413141/mingli-paired-bench/releases/tag/data-2026-12-11)保留当时发布的材料。后续收回的答卷与新增来源放在本页对应的目录里，原下载包保持原样。每个来源分别注明原件、转录、去标识字段及许可。含个人生辰和生平的完整比赛卷按原出处取得。认证信息不随模型记录发布。

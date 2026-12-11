@@ -1,0 +1,65 @@
+{
+  "upstream": "StarProtocolTeam/bazi-benchmark",
+  "commit": "c8187ee0dc458bc209d3144374328c60ca3456e5",
+  "case_dataset_version": "1.0.0",
+  "historical_run": "2026-11-23",
+  "upstream_files": {
+    "cases.json": {
+      "url": "https://github.com/StarProtocolTeam/bazi-benchmark/blob/c8187ee0dc458bc209d3144374328c60ca3456e5/cases.json",
+      "git_blob_sha1": "a839f8edc0c434b9eec24379bd9d8ec365bc7955",
+      "sha256": "cfe3e30d3e51af00c6a09bed090bc93e0b32720836da5dddf69b756044603f61",
+      "bytes": 16342,
+      "copied_verbatim": true
+    },
+    "LICENSE-DATA.md": {
+      "url": "https://github.com/StarProtocolTeam/bazi-benchmark/blob/c8187ee0dc458bc209d3144374328c60ca3456e5/LICENSE-DATA.md",
+      "git_blob_sha1": "059fda1c1f73041c47f1a6a5a3b7f06a131e81fd",
+      "sha256": "94c6c9be07ad09c9d2b00e4efc7621ef8bdaaa9f54f93fbdadc57b9ff2603152",
+      "bytes": 657,
+      "copied_verbatim": true
+    },
+    "CITATION.cff": {
+      "url": "https://github.com/StarProtocolTeam/bazi-benchmark/blob/c8187ee0dc458bc209d3144374328c60ca3456e5/CITATION.cff",
+      "git_blob_sha1": "d8e6c31680e045c080f05769a77bbe37967f1318",
+      "sha256": "6c845c60cc94901e7cbfa74d86acb3b55ac718e03d742c1a35cfe21a76e56880",
+      "bytes": 770,
+      "copied_verbatim": true
+    },
+    "LICENSE": {
+      "url": "https://github.com/StarProtocolTeam/bazi-benchmark/blob/c8187ee0dc458bc209d3144374328c60ca3456e5/LICENSE",
+      "git_blob_sha1": "7d7236963be101ce6bb17351790fd7a5bf2185f5",
+      "sha256": "67652f838280957ed6597edda8fdcfdb8f7175276f9207aec23576d2b4cdd9b0",
+      "bytes": 1072,
+      "copied_verbatim": true
+    },
+    "llm-eval/results/2026-11-23/raw.jsonl": {
+      "url": "https://github.com/StarProtocolTeam/bazi-benchmark/blob/c8187ee0dc458bc209d3144374328c60ca3456e5/llm-eval/results/2026-11-23/raw.jsonl",
+      "git_blob_sha1": "c22eaec30f71d2ac4f975b2e924661c3e8899147",
+      "sha256": "fa790b9d2446a50f471329b8c1adbb23d327076a1f60daa682c3e894b356ea1c",
+      "bytes": 3762177,
+      "copied_verbatim": false
+    },
+    "llm-eval/results/2026-11-23/scored.jsonl": {
+      "url": "https://github.com/StarProtocolTeam/bazi-benchmark/blob/c8187ee0dc458bc209d3144374328c60ca3456e5/llm-eval/results/2026-11-23/scored.jsonl",
+      "git_blob_sha1": "85d4719c3c0e4ffb60be5e05101b74b69e456fea",
+      "sha256": "5c0bb50c757a1326ebaa4d5f03bcffa3e52af39c5d9971d2906d7057cc91686c",
+      "bytes": 752599,
+      "copied_verbatim": false
+    }
+  },
+  "source_lines": "1-based JSONL line number in the pinned Git blob",
+  "published_historical_selection": {
+    "lang": "zh",
+    "style": "spec",
+    "models": 13,
+    "runs_per_case": 3,
+    "rows": 468
+  },
+  "step5_original_handoff_sha256": {
+    "boundary12": "105514f0531cebca63d35d9caf7ce3b7dd2a2d839d836a042cec2e4280f03fba",
+    "real8": "dd462d6fbee3757cc68122c2ecc2463502db8e21e1e596322136f348a9078b1b"
+  },
+  "reported_model": "step-5",
+  "requested_effort": "max",
+  "last_first_attempt_receipt_utc": "2026-12-11T09:35:33.729475+00:00"
+}
