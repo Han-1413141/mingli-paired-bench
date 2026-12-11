@@ -11,7 +11,9 @@
 | [全部逐题选择](results/choices.csv) | 每个工具和题号对应的首次选择、认可答案、是否交卷及是否命中 |
 | [与自研 CLI 的同题比较](results/paired.csv) | 双方都给出有效选项的题数，以及同对、同错或只有一方正确的题数 |
 | [逐盘收件依据](results/receipts.json) | 原生用量、实际的工具使用情况、独立收件指纹、题源与产品版本 |
+| [140 份首试核验](results/first-attempt-verification.json) | 终态、失收原因、发送与用量统计、已核原件指纹 |
+| [首试成绩与配对明细](results/first-attempt-summary.json) | 每组首试成绩、七组共同题、同版配对、分差与按命盘计算的区间 |
 
 例如，一盘因工具报错而没有终答时，五个原题号仍在逐题表中，模型的选择留空。一个工具交了卷、另一个没有交卷时，两者在这一盘没有可配对的分数。完整实验说明和旧版五十题的成绩见[六款工具测试](../../docs/six-native-products.md)。
 
-安装本仓库后，可在仓库根目录运行 `python scripts/compare_step_products.py`。程序只比较同一运行规约、同题都有有效选择的盘，另算共同具备排盘条件的 85 道题。分差按整盘重抽样估计区间。一组只有一个共同命盘时，只给实际分差，区间留空。[计算程序](../../scripts/compare_step_products.py)
+安装本仓库后，可在仓库根目录运行 `python scripts/compare_step_products.py`。程序先列各组的首试命中数、有效选择和缺答，再找七组在同一运行规约下均有选择的共同题。每个产品与自研 CLI 的两组比较也按规约和同题配对，另列共同具备排盘条件的 85 道题。分差按整盘重抽样估计区间。一组只有一个共同命盘时，区间留空。[计算程序](../../scripts/compare_step_products.py)

@@ -1,0 +1,1755 @@
+{
+  "schema": "step-native-products/paired-comparison/1",
+  "control": "self_cli",
+  "direction": "product minus self_cli",
+  "unit": "percentage points",
+  "planned_cases": 20,
+  "chart_available_cases": 17,
+  "published_shared_cases": [
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C008",
+    "C009",
+    "C021",
+    "C022",
+    "C023",
+    "C024",
+    "C025",
+    "C026",
+    "C027",
+    "C028",
+    "C029",
+    "C030",
+    "C031",
+    "C032",
+    "C033",
+    "C034"
+  ],
+  "choices_sha256": "aad96645cf03173609f7b2d8143790c4ef172ace05152ed1898bef04136216c2",
+  "receipts_sha256": "16b87102825c3bbc342852d7f844033770c2b8220c37ab1b8f22c9854a814505",
+  "registration_sha256": "75e85c8b280ebe70e4c35a40712e664ce3b40262de4272ffb76a25aef50259e0",
+  "first_attempt_scorecards": {
+    "all_cases": {
+      "mcp_cantian": {
+        "planned_questions": 100,
+        "published_cases": 20,
+        "published_questions": 100,
+        "terminal_states": {
+          "completed": 13,
+          "presend_held": 3,
+          "unknown_held": 4
+        },
+        "valid_choices": 65,
+        "correct": 17,
+        "incorrect": 48,
+        "missing_choices": 35,
+        "correct_fraction_of_valid": 0.26153846153846155
+      },
+      "mcp_mingyu": {
+        "planned_questions": 100,
+        "published_cases": 20,
+        "published_questions": 100,
+        "terminal_states": {
+          "completed": 11,
+          "presend_held": 3,
+          "unknown_held": 6
+        },
+        "valid_choices": 55,
+        "correct": 14,
+        "incorrect": 41,
+        "missing_choices": 45,
+        "correct_fraction_of_valid": 0.2545454545454545
+      },
+      "self_cli": {
+        "planned_questions": 100,
+        "published_cases": 20,
+        "published_questions": 100,
+        "terminal_states": {
+          "completed": 8,
+          "presend_held": 5,
+          "unknown_held": 7
+        },
+        "valid_choices": 40,
+        "correct": 15,
+        "incorrect": 25,
+        "missing_choices": 60,
+        "correct_fraction_of_valid": 0.375
+      },
+      "skill_bazi_paipan": {
+        "planned_questions": 100,
+        "published_cases": 20,
+        "published_questions": 100,
+        "terminal_states": {
+          "completed": 12,
+          "presend_held": 3,
+          "unknown_held": 5
+        },
+        "valid_choices": 60,
+        "correct": 14,
+        "incorrect": 46,
+        "missing_choices": 40,
+        "correct_fraction_of_valid": 0.23333333333333334
+      },
+      "skill_bazi_ziwei": {
+        "planned_questions": 100,
+        "published_cases": 20,
+        "published_questions": 100,
+        "terminal_states": {
+          "completed": 9,
+          "presend_held": 3,
+          "unknown_held": 8
+        },
+        "valid_choices": 40,
+        "correct": 11,
+        "incorrect": 29,
+        "missing_choices": 60,
+        "correct_fraction_of_valid": 0.275
+      },
+      "skill_mingli": {
+        "planned_questions": 100,
+        "published_cases": 20,
+        "published_questions": 100,
+        "terminal_states": {
+          "completed": 10,
+          "presend_held": 2,
+          "unknown_held": 8
+        },
+        "valid_choices": 50,
+        "correct": 16,
+        "incorrect": 34,
+        "missing_choices": 50,
+        "correct_fraction_of_valid": 0.32
+      },
+      "skill_taibu": {
+        "planned_questions": 100,
+        "published_cases": 20,
+        "published_questions": 100,
+        "terminal_states": {
+          "completed": 13,
+          "presend_held": 2,
+          "unknown_held": 5
+        },
+        "valid_choices": 65,
+        "correct": 17,
+        "incorrect": 48,
+        "missing_choices": 35,
+        "correct_fraction_of_valid": 0.26153846153846155
+      }
+    },
+    "chart_available": {
+      "mcp_cantian": {
+        "planned_questions": 85,
+        "published_cases": 17,
+        "published_questions": 85,
+        "terminal_states": {
+          "completed": 11,
+          "presend_held": 3,
+          "unknown_held": 3
+        },
+        "valid_choices": 55,
+        "correct": 15,
+        "incorrect": 40,
+        "missing_choices": 30,
+        "correct_fraction_of_valid": 0.2727272727272727
+      },
+      "mcp_mingyu": {
+        "planned_questions": 85,
+        "published_cases": 17,
+        "published_questions": 85,
+        "terminal_states": {
+          "completed": 10,
+          "presend_held": 3,
+          "unknown_held": 4
+        },
+        "valid_choices": 50,
+        "correct": 13,
+        "incorrect": 37,
+        "missing_choices": 35,
+        "correct_fraction_of_valid": 0.26
+      },
+      "self_cli": {
+        "planned_questions": 85,
+        "published_cases": 17,
+        "published_questions": 85,
+        "terminal_states": {
+          "completed": 7,
+          "presend_held": 4,
+          "unknown_held": 6
+        },
+        "valid_choices": 35,
+        "correct": 14,
+        "incorrect": 21,
+        "missing_choices": 50,
+        "correct_fraction_of_valid": 0.4
+      },
+      "skill_bazi_paipan": {
+        "planned_questions": 85,
+        "published_cases": 17,
+        "published_questions": 85,
+        "terminal_states": {
+          "completed": 10,
+          "presend_held": 3,
+          "unknown_held": 4
+        },
+        "valid_choices": 50,
+        "correct": 12,
+        "incorrect": 38,
+        "missing_choices": 35,
+        "correct_fraction_of_valid": 0.24
+      },
+      "skill_bazi_ziwei": {
+        "planned_questions": 85,
+        "published_cases": 17,
+        "published_questions": 85,
+        "terminal_states": {
+          "completed": 8,
+          "presend_held": 3,
+          "unknown_held": 6
+        },
+        "valid_choices": 40,
+        "correct": 11,
+        "incorrect": 29,
+        "missing_choices": 45,
+        "correct_fraction_of_valid": 0.275
+      },
+      "skill_mingli": {
+        "planned_questions": 85,
+        "published_cases": 17,
+        "published_questions": 85,
+        "terminal_states": {
+          "completed": 8,
+          "presend_held": 2,
+          "unknown_held": 7
+        },
+        "valid_choices": 40,
+        "correct": 11,
+        "incorrect": 29,
+        "missing_choices": 45,
+        "correct_fraction_of_valid": 0.275
+      },
+      "skill_taibu": {
+        "planned_questions": 85,
+        "published_cases": 17,
+        "published_questions": 85,
+        "terminal_states": {
+          "completed": 10,
+          "presend_held": 2,
+          "unknown_held": 5
+        },
+        "valid_choices": 50,
+        "correct": 13,
+        "incorrect": 37,
+        "missing_choices": 35,
+        "correct_fraction_of_valid": 0.26
+      }
+    }
+  },
+  "common_valid_questions_all_seven": {
+    "all_cases": {
+      "v1_limited": {
+        "questions": 0,
+        "contributing_cases": 0,
+        "same_protocol_cases": [
+          "C004",
+          "C005",
+          "C006",
+          "C007"
+        ],
+        "correct_by_arm": {
+          "mcp_cantian": 0,
+          "mcp_mingyu": 0,
+          "self_cli": 0,
+          "skill_bazi_paipan": 0,
+          "skill_bazi_ziwei": 0,
+          "skill_mingli": 0,
+          "skill_taibu": 0
+        }
+      },
+      "v2_unlimited": {
+        "questions": 20,
+        "contributing_cases": 4,
+        "same_protocol_cases": [
+          "C022",
+          "C023",
+          "C024",
+          "C025",
+          "C026",
+          "C027",
+          "C028",
+          "C029",
+          "C030",
+          "C031",
+          "C032",
+          "C033",
+          "C034"
+        ],
+        "correct_by_arm": {
+          "mcp_cantian": 7,
+          "mcp_mingyu": 6,
+          "self_cli": 6,
+          "skill_bazi_paipan": 5,
+          "skill_bazi_ziwei": 5,
+          "skill_mingli": 7,
+          "skill_taibu": 6
+        }
+      }
+    },
+    "chart_available": {
+      "v1_limited": {
+        "questions": 0,
+        "contributing_cases": 0,
+        "same_protocol_cases": [
+          "C004",
+          "C005",
+          "C006"
+        ],
+        "correct_by_arm": {
+          "mcp_cantian": 0,
+          "mcp_mingyu": 0,
+          "self_cli": 0,
+          "skill_bazi_paipan": 0,
+          "skill_bazi_ziwei": 0,
+          "skill_mingli": 0,
+          "skill_taibu": 0
+        }
+      },
+      "v2_unlimited": {
+        "questions": 20,
+        "contributing_cases": 4,
+        "same_protocol_cases": [
+          "C022",
+          "C023",
+          "C024",
+          "C025",
+          "C026",
+          "C027",
+          "C028",
+          "C029",
+          "C030",
+          "C031",
+          "C032",
+          "C033",
+          "C034"
+        ],
+        "correct_by_arm": {
+          "mcp_cantian": 7,
+          "mcp_mingyu": 6,
+          "self_cli": 6,
+          "skill_bazi_paipan": 5,
+          "skill_bazi_ziwei": 5,
+          "skill_mingli": 7,
+          "skill_taibu": 6
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "arm": "mcp_cantian",
+      "mixed_protocol_cases": [
+        "C008",
+        "C009",
+        "C021"
+      ],
+      "operating_revisions": [
+        {
+          "case_id": "C004",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C005",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C006",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C007",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C008",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C009",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C021",
+          "product": null,
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C022",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C023",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C024",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C025",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C026",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C027",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C028",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C029",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C030",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C031",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C032",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C033",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C034",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        }
+      ],
+      "strata": [
+        {
+          "protocol_version": "v1_limited",
+          "scope": "all_cases",
+          "planned": 20,
+          "included": 0,
+          "planned_cases": 4,
+          "contributing_cases": 0,
+          "sampling_groups": 4,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 20
+          }
+        },
+        {
+          "protocol_version": "v1_limited",
+          "scope": "chart_available",
+          "planned": 15,
+          "included": 0,
+          "planned_cases": 3,
+          "contributing_cases": 0,
+          "sampling_groups": 3,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "all_cases",
+          "planned": 65,
+          "included": 30,
+          "planned_cases": 13,
+          "contributing_cases": 6,
+          "sampling_groups": 13,
+          "contributing_groups": 6,
+          "both_correct": 7,
+          "left_only": 6,
+          "right_only": 4,
+          "neither_correct": 13,
+          "right_minus_left_pp": -6.666666666666667,
+          "case_bootstrap_95_pp": [
+            -23.333333333333332,
+            8.0
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3999,
+          "status_pairs": {
+            "answered/answered": 30,
+            "answered/presend_held_without_choice": 5,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 5,
+            "unknown_held_without_choice/answered": 5,
+            "unknown_held_without_choice/unknown_held_without_choice": 10
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "chart_available",
+          "planned": 65,
+          "included": 30,
+          "planned_cases": 13,
+          "contributing_cases": 6,
+          "sampling_groups": 13,
+          "contributing_groups": 6,
+          "both_correct": 7,
+          "left_only": 6,
+          "right_only": 4,
+          "neither_correct": 13,
+          "right_minus_left_pp": -6.666666666666667,
+          "case_bootstrap_95_pp": [
+            -23.333333333333332,
+            8.0
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3999,
+          "status_pairs": {
+            "answered/answered": 30,
+            "answered/presend_held_without_choice": 5,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 5,
+            "unknown_held_without_choice/answered": 5,
+            "unknown_held_without_choice/unknown_held_without_choice": 10
+          }
+        }
+      ]
+    },
+    {
+      "arm": "mcp_mingyu",
+      "mixed_protocol_cases": [
+        "C008",
+        "C009"
+      ],
+      "operating_revisions": [
+        {
+          "case_id": "C004",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C005",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C006",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C007",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C008",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C009",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C021",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C022",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C023",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C024",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C025",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C026",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C027",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C028",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C029",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C030",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C031",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C032",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C033",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C034",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        }
+      ],
+      "strata": [
+        {
+          "protocol_version": "v1_limited",
+          "scope": "all_cases",
+          "planned": 20,
+          "included": 0,
+          "planned_cases": 4,
+          "contributing_cases": 0,
+          "sampling_groups": 4,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 15,
+            "unknown_held_without_choice/unknown_held_without_choice": 5
+          }
+        },
+        {
+          "protocol_version": "v1_limited",
+          "scope": "chart_available",
+          "planned": 15,
+          "included": 0,
+          "planned_cases": 3,
+          "contributing_cases": 0,
+          "sampling_groups": 3,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "all_cases",
+          "planned": 70,
+          "included": 30,
+          "planned_cases": 14,
+          "contributing_cases": 6,
+          "sampling_groups": 14,
+          "contributing_groups": 6,
+          "both_correct": 5,
+          "left_only": 5,
+          "right_only": 4,
+          "neither_correct": 16,
+          "right_minus_left_pp": -3.3333333333333335,
+          "case_bootstrap_95_pp": [
+            -14.285714285714286,
+            8.571428571428571
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3998,
+          "status_pairs": {
+            "answered/answered": 30,
+            "answered/unknown_held_without_choice": 5,
+            "presend_held_without_choice/answered": 5,
+            "presend_held_without_choice/presend_held_without_choice": 15,
+            "unknown_held_without_choice/unknown_held_without_choice": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "chart_available",
+          "planned": 70,
+          "included": 30,
+          "planned_cases": 14,
+          "contributing_cases": 6,
+          "sampling_groups": 14,
+          "contributing_groups": 6,
+          "both_correct": 5,
+          "left_only": 5,
+          "right_only": 4,
+          "neither_correct": 16,
+          "right_minus_left_pp": -3.3333333333333335,
+          "case_bootstrap_95_pp": [
+            -14.285714285714286,
+            8.571428571428571
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3998,
+          "status_pairs": {
+            "answered/answered": 30,
+            "answered/unknown_held_without_choice": 5,
+            "presend_held_without_choice/answered": 5,
+            "presend_held_without_choice/presend_held_without_choice": 15,
+            "unknown_held_without_choice/unknown_held_without_choice": 15
+          }
+        }
+      ]
+    },
+    {
+      "arm": "skill_bazi_paipan",
+      "mixed_protocol_cases": [
+        "C008",
+        "C009"
+      ],
+      "operating_revisions": [
+        {
+          "case_id": "C004",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C005",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C006",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C007",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C008",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C009",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C021",
+          "product": null,
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C022",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C023",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C024",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C025",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C026",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C027",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C028",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C029",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C030",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C031",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C032",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C033",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C034",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        }
+      ],
+      "strata": [
+        {
+          "protocol_version": "v1_limited",
+          "scope": "all_cases",
+          "planned": 20,
+          "included": 0,
+          "planned_cases": 4,
+          "contributing_cases": 0,
+          "sampling_groups": 4,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 15,
+            "unknown_held_without_choice/unknown_held_without_choice": 5
+          }
+        },
+        {
+          "protocol_version": "v1_limited",
+          "scope": "chart_available",
+          "planned": 15,
+          "included": 0,
+          "planned_cases": 3,
+          "contributing_cases": 0,
+          "sampling_groups": 3,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "all_cases",
+          "planned": 70,
+          "included": 30,
+          "planned_cases": 14,
+          "contributing_cases": 6,
+          "sampling_groups": 14,
+          "contributing_groups": 6,
+          "both_correct": 6,
+          "left_only": 7,
+          "right_only": 3,
+          "neither_correct": 14,
+          "right_minus_left_pp": -13.333333333333334,
+          "case_bootstrap_95_pp": [
+            -35.0,
+            0.0
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3998,
+          "status_pairs": {
+            "answered/answered": 30,
+            "answered/presend_held_without_choice": 5,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 10,
+            "unknown_held_without_choice/answered": 5,
+            "unknown_held_without_choice/unknown_held_without_choice": 10
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "chart_available",
+          "planned": 70,
+          "included": 30,
+          "planned_cases": 14,
+          "contributing_cases": 6,
+          "sampling_groups": 14,
+          "contributing_groups": 6,
+          "both_correct": 6,
+          "left_only": 7,
+          "right_only": 3,
+          "neither_correct": 14,
+          "right_minus_left_pp": -13.333333333333334,
+          "case_bootstrap_95_pp": [
+            -35.0,
+            0.0
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3998,
+          "status_pairs": {
+            "answered/answered": 30,
+            "answered/presend_held_without_choice": 5,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 10,
+            "unknown_held_without_choice/answered": 5,
+            "unknown_held_without_choice/unknown_held_without_choice": 10
+          }
+        }
+      ]
+    },
+    {
+      "arm": "skill_bazi_ziwei",
+      "mixed_protocol_cases": [
+        "C008",
+        "C009"
+      ],
+      "operating_revisions": [
+        {
+          "case_id": "C004",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C005",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C006",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C007",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C008",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C009",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C021",
+          "product": null,
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C022",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C023",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C024",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C025",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C026",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C027",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C028",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C029",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C030",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C031",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C032",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C033",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C034",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        }
+      ],
+      "strata": [
+        {
+          "protocol_version": "v1_limited",
+          "scope": "all_cases",
+          "planned": 20,
+          "included": 0,
+          "planned_cases": 4,
+          "contributing_cases": 0,
+          "sampling_groups": 4,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 10,
+            "unknown_held_without_choice/unknown_held_without_choice": 10
+          }
+        },
+        {
+          "protocol_version": "v1_limited",
+          "scope": "chart_available",
+          "planned": 15,
+          "included": 0,
+          "planned_cases": 3,
+          "contributing_cases": 0,
+          "sampling_groups": 3,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 10,
+            "unknown_held_without_choice/unknown_held_without_choice": 5
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "all_cases",
+          "planned": 70,
+          "included": 30,
+          "planned_cases": 14,
+          "contributing_cases": 6,
+          "sampling_groups": 14,
+          "contributing_groups": 6,
+          "both_correct": 6,
+          "left_only": 4,
+          "right_only": 4,
+          "neither_correct": 16,
+          "right_minus_left_pp": 0.0,
+          "case_bootstrap_95_pp": [
+            -20.0,
+            20.0
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3998,
+          "status_pairs": {
+            "answered/answered": 30,
+            "answered/presend_held_without_choice": 5,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 10,
+            "unknown_held_without_choice/unknown_held_without_choice": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "chart_available",
+          "planned": 70,
+          "included": 30,
+          "planned_cases": 14,
+          "contributing_cases": 6,
+          "sampling_groups": 14,
+          "contributing_groups": 6,
+          "both_correct": 6,
+          "left_only": 4,
+          "right_only": 4,
+          "neither_correct": 16,
+          "right_minus_left_pp": 0.0,
+          "case_bootstrap_95_pp": [
+            -20.0,
+            20.0
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3998,
+          "status_pairs": {
+            "answered/answered": 30,
+            "answered/presend_held_without_choice": 5,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 10,
+            "unknown_held_without_choice/unknown_held_without_choice": 15
+          }
+        }
+      ]
+    },
+    {
+      "arm": "skill_mingli",
+      "mixed_protocol_cases": [
+        "C008",
+        "C009"
+      ],
+      "operating_revisions": [
+        {
+          "case_id": "C004",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C005",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C006",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C007",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C008",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C009",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C021",
+          "product": null,
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C022",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C023",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C024",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C025",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C026",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C027",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C028",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C029",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C030",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C031",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C032",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C033",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C034",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        }
+      ],
+      "strata": [
+        {
+          "protocol_version": "v1_limited",
+          "scope": "all_cases",
+          "planned": 20,
+          "included": 0,
+          "planned_cases": 4,
+          "contributing_cases": 0,
+          "sampling_groups": 4,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 20
+          }
+        },
+        {
+          "protocol_version": "v1_limited",
+          "scope": "chart_available",
+          "planned": 15,
+          "included": 0,
+          "planned_cases": 3,
+          "contributing_cases": 0,
+          "sampling_groups": 3,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "all_cases",
+          "planned": 70,
+          "included": 25,
+          "planned_cases": 14,
+          "contributing_cases": 5,
+          "sampling_groups": 14,
+          "contributing_groups": 5,
+          "both_correct": 5,
+          "left_only": 5,
+          "right_only": 3,
+          "neither_correct": 12,
+          "right_minus_left_pp": -8.0,
+          "case_bootstrap_95_pp": [
+            -41.07142857142857,
+            26.666666666666668
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3986,
+          "status_pairs": {
+            "answered/answered": 25,
+            "answered/unknown_held_without_choice": 10,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 10,
+            "unknown_held_without_choice/unknown_held_without_choice": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "chart_available",
+          "planned": 70,
+          "included": 25,
+          "planned_cases": 14,
+          "contributing_cases": 5,
+          "sampling_groups": 14,
+          "contributing_groups": 5,
+          "both_correct": 5,
+          "left_only": 5,
+          "right_only": 3,
+          "neither_correct": 12,
+          "right_minus_left_pp": -8.0,
+          "case_bootstrap_95_pp": [
+            -41.07142857142857,
+            26.666666666666668
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 3986,
+          "status_pairs": {
+            "answered/answered": 25,
+            "answered/unknown_held_without_choice": 10,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 10,
+            "unknown_held_without_choice/unknown_held_without_choice": 15
+          }
+        }
+      ]
+    },
+    {
+      "arm": "skill_taibu",
+      "mixed_protocol_cases": [
+        "C008",
+        "C009"
+      ],
+      "operating_revisions": [
+        {
+          "case_id": "C004",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C005",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C006",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C007",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C008",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C009",
+          "product": null,
+          "control": null,
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C021",
+          "product": null,
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": false
+        },
+        {
+          "case_id": "C022",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C023",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C024",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C025",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C026",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C027",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C028",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C029",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C030",
+          "product": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "control": "215fa2cee33d596cf6ffc634ed0f77c0865199ef67a32f3fea18504962d2a92c",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C031",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C032",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C033",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        },
+        {
+          "case_id": "C034",
+          "product": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "control": "2956472dd0b11229343a23375e89939c1610b9c77491f856e3de92c4a188c106",
+          "both_documented_and_equal": true
+        }
+      ],
+      "strata": [
+        {
+          "protocol_version": "v1_limited",
+          "scope": "all_cases",
+          "planned": 20,
+          "included": 0,
+          "planned_cases": 4,
+          "contributing_cases": 0,
+          "sampling_groups": 4,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 20
+          }
+        },
+        {
+          "protocol_version": "v1_limited",
+          "scope": "chart_available",
+          "planned": 15,
+          "included": 0,
+          "planned_cases": 3,
+          "contributing_cases": 0,
+          "sampling_groups": 3,
+          "contributing_groups": 0,
+          "both_correct": 0,
+          "left_only": 0,
+          "right_only": 0,
+          "neither_correct": 0,
+          "right_minus_left_pp": null,
+          "case_bootstrap_95_pp": null,
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 0,
+          "status_pairs": {
+            "unknown_held_without_choice/answered": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "all_cases",
+          "planned": 70,
+          "included": 35,
+          "planned_cases": 14,
+          "contributing_cases": 7,
+          "sampling_groups": 14,
+          "contributing_groups": 7,
+          "both_correct": 7,
+          "left_only": 7,
+          "right_only": 4,
+          "neither_correct": 17,
+          "right_minus_left_pp": -8.571428571428571,
+          "case_bootstrap_95_pp": [
+            -35.0,
+            8.0
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 4000,
+          "status_pairs": {
+            "answered/answered": 35,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 10,
+            "unknown_held_without_choice/unknown_held_without_choice": 15
+          }
+        },
+        {
+          "protocol_version": "v2_unlimited",
+          "scope": "chart_available",
+          "planned": 70,
+          "included": 35,
+          "planned_cases": 14,
+          "contributing_cases": 7,
+          "sampling_groups": 14,
+          "contributing_groups": 7,
+          "both_correct": 7,
+          "left_only": 7,
+          "right_only": 4,
+          "neither_correct": 17,
+          "right_minus_left_pp": -8.571428571428571,
+          "case_bootstrap_95_pp": [
+            -35.0,
+            8.0
+          ],
+          "seed": 20261211,
+          "draws_requested": 4000,
+          "draws_used": 4000,
+          "status_pairs": {
+            "answered/answered": 35,
+            "presend_held_without_choice/presend_held_without_choice": 10,
+            "presend_held_without_choice/unknown_held_without_choice": 10,
+            "unknown_held_without_choice/unknown_held_without_choice": 15
+          }
+        }
+      ]
+    }
+  ]
+}

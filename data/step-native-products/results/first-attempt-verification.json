@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-11T13:48:56.951644+00:00",
+  "first_attempts": 140,
+  "case_count": 20,
+  "raw_statuses": {
+    "completed": 76,
+    "unknown_held": 41,
+    "presend_held": 21,
+    "reserved": 2
+  },
+  "sealed_statuses": {
+    "completed": 76,
+    "unknown_held": 43,
+    "presend_held": 21
+  },
+  "terminal_with_seal": 140,
+  "technical_classifications": {
+    "complete_final": 76,
+    "WireError": 3,
+    "original_local_tool_limit": 2,
+    "original_local_unauthorized_tool": 2,
+    "original_invalid_json": 2,
+    "original_submitted_missing_provider_receipt": 1,
+    "original_v1_client_rejected_requested_13th_round_before_step_post": 2,
+    "tls_eof_before_first_post": 20,
+    "confirmed_local_sqlite_exit": 2,
+    "local_sqlite_relay_error": 2,
+    "local_host_timeout_before_first_post": 1,
+    "provider_http_503": 3,
+    "tls_eof_after_preceding_posts": 1,
+    "response_entity_IncompleteRead": 4,
+    "before_response_headers_RemoteDisconnected": 1,
+    "before_response_headers_ConnectionResetError": 17,
+    "OSError": 1
+  },
+  "raw_submission_counts": {
+    "actual_post": 643,
+    "ledger_usage": 610,
+    "http_200_in_ledger": 619,
+    "raw_native_completed": 604
+  },
+  "reconciled_submission_counts": {
+    "http_200": 619,
+    "rounds_with_usage": 614,
+    "prompt_tokens": 11436077,
+    "completion_tokens": 2563043,
+    "total_tokens": 13999120,
+    "unknown_usage_rounds": 29
+  },
+  "public_file_hashes": {
+    "choices.csv": "aad96645cf03173609f7b2d8143790c4ef172ace05152ed1898bef04136216c2",
+    "paired.csv": "6180405f83d1a584805bd3e631f4842a3e578fab6149c248f378a9c704043192",
+    "README.md": "0491f3d3e38d39242b3073923a720c711efa0f12c533c2f9b0ab7daa27e675ab",
+    "receipts.json": "16b87102825c3bbc342852d7f844033770c2b8220c37ab1b8f22c9854a814505"
+  },
+  "passed": true,
+  "schema": "step-native-products-closeout-summary/1",
+  "private_independent_audit_sha256": "651b493ee2705736e16f1e8deff124061d95a25c6be353978d23353a2add7d73",
+  "public_analysis_sha256": "6b05c0685c39e27b9e334b4a1cfa9bfb26f48276065715725c258c38f74d55b8",
+  "technical_followups_included": false,
+  "historical_reaped_unknown_count": 2
+}

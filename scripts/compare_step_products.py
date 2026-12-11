@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 import csv
 from hashlib import sha256
 import io
@@ -17,6 +17,24 @@ CONTROL = "self_cli"
 VERSIONS = ("v1_limited", "v2_unlimited")
 SEED = 20261211
 DRAWS = 4000
+
+
+def scorecard(cells, choices, arm, cases, planned_questions):
+    terminal_states = Counter(cells[case, arm]["status"] for case in cases)
+    rows = [row for case in cases for row in choices[case, arm].values()]
+    valid = sum(row["status"] == "answered" for row in rows)
+    hits = sum(row["hit"] for row in rows)
+    return dict(
+        planned_questions=planned_questions,
+        published_cases=len(cases),
+        published_questions=len(rows),
+        terminal_states=dict(sorted(terminal_states.items())),
+        valid_choices=valid,
+        correct=hits,
+        incorrect=valid - hits,
+        missing_choices=len(rows) - valid,
+        correct_fraction_of_valid=hits / valid if valid else None,
+    )
 
 
 def snapshot(choices_path, receipts_path, registration_path):
@@ -68,6 +86,38 @@ def snapshot(choices_path, receipts_path, registration_path):
             raise ValueError("Every published case and tool pair must carry the same five questions")
 
     eligible = set(registration["shared_chart_eligibility"]["cases"])
+    planned_by_scope = {
+        "all_cases": registered_items,
+        "chart_available": set(registration["shared_chart_eligibility"]["items"]),
+    }
+    cases_by_scope = {"all_cases": closed, "chart_available": closed & eligible}
+    scorecards = {}
+    shared = {}
+    for scope, cases in cases_by_scope.items():
+        scorecards[scope] = {
+            arm: scorecard(cells, choices, arm, cases, len(planned_by_scope[scope]))
+            for arm in sorted(arms)
+        }
+        shared[scope] = {}
+        for version in VERSIONS:
+            shared_cases = [
+                case for case in sorted(cases)
+                if all(cells[case, arm]["protocol_version"] == version for arm in arms)
+            ]
+            shared_items = [
+                (case, item) for case in shared_cases for item in sorted(case_items[case])
+                if all(choices[case, arm][item]["status"] == "answered" for arm in arms)
+            ]
+            shared[scope][version] = dict(
+                questions=len(shared_items),
+                contributing_cases=len({case for case, _ in shared_items}),
+                same_protocol_cases=shared_cases,
+                correct_by_arm={
+                    arm: sum(choices[case, arm][item]["hit"] for case, item in shared_items)
+                    for arm in sorted(arms)
+                },
+            )
+
     comparisons = []
     for arm in sorted(arms - {CONTROL}):
         mixed = {case for case in closed if cells[case, arm]["protocol_version"]
@@ -105,6 +155,8 @@ def snapshot(choices_path, receipts_path, registration_path):
         choices_sha256=sha256(choice_bytes).hexdigest(),
         receipts_sha256=sha256(receipt_bytes).hexdigest(),
         registration_sha256=sha256(registration_bytes).hexdigest(),
+        first_attempt_scorecards=scorecards,
+        common_valid_questions_all_seven=shared,
         comparisons=comparisons,
     )
 

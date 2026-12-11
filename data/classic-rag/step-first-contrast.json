@@ -1,0 +1,35 @@
+{
+  "schema": "step-classic-rag-closeout-comparison/1",
+  "as_of": "2026-12-11T21:48:00+08:00",
+  "same_protocol": {
+    "all": {
+      "questions": 40,
+      "control_correct": 15,
+      "rag_correct": 16
+    },
+    "rag_called": {
+      "questions": 35,
+      "control_correct": 12,
+      "rag_correct": 14
+    },
+    "rag_not_called": {
+      "questions": 5,
+      "control_correct": 3,
+      "rag_correct": 2
+    }
+  },
+  "wrong_to_right": 5,
+  "right_to_wrong": 4,
+  "all_ordinary_first_valid": 40,
+  "all_rag_first_valid": 95,
+  "all_rag_first_correct": 31,
+  "historical_capped": {
+    "questions": 20,
+    "control_valid": 0,
+    "rag_valid": 15,
+    "rag_correct": 3
+  },
+  "answers_sha256": "2c5305386e4330b672484aebc836effddf6e85164518017221ac3961da5cf4b3",
+  "private_paired_scores_sha256": "f74c382014b9c910a341eaaab65eb08735dc11d589a09c5291e7df62b7207d1a",
+  "private_paired_receipt_sha256": "243b984578d85993b3490e3840bdbd9e5f451fa34e27be4b1aed31d1dac9f562"
+}
