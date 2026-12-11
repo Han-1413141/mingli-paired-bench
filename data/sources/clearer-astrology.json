@@ -1,0 +1,74 @@
+{
+  "schema": "clearer-astrology/1",
+  "study": "The Astrology Challenge",
+  "authors": [
+    "Spencer Greenberg",
+    "André Ferretti"
+  ],
+  "report_date": "2024-07-21",
+  "verified_on": "2026-12-11",
+  "report": "https://www.clearerthinking.org/post/can-astrologers-use-astrological-charts-to-understand-people-s-character-and-lives-our-new-study-pu",
+  "interactive_tool": "https://www.clearerthinking.org/tools/the-astrology-challenge",
+  "terms": "https://www.clearerthinking.org/clearer-thinking-terms-of-service",
+  "published_response_sheet": "https://docs.google.com/spreadsheets/d/1pYd5_I0V12tvB-ogjcHIfk-1K0_Es1VqiFuqkLSd5o8/edit?gid=0",
+  "csv_export": "https://docs.google.com/spreadsheets/d/1pYd5_I0V12tvB-ogjcHIfk-1K0_Es1VqiFuqkLSd5o8/export?format=csv&gid=0",
+  "csv_raw_sha256": "c051cc83f6b11d61c027fc51d5d861148ffb866a12f2a5fc09f104235b3921ed",
+  "csv_lf_utf8_sha256": "1814e200d92ddcabe9eed9b599bc406afe96c8a652ac3ee60af443a46ad43cf1",
+  "scope": "same-study human baseline and response scoring",
+  "paper_items_studied": 12,
+  "locally_rebuilt_candidate_items": 0,
+  "options_per_item": 5,
+  "study_subjects": 12,
+  "profile_responses_per_subject_as_described": 43,
+  "chart_systems_offered": [
+    "Placidus",
+    "Whole Sign"
+  ],
+  "raw_browser_order_logged_in_export": false,
+  "original_profiles_or_chart_assets_in_export": false,
+  "researcher_explicit_use": "The authors invite analysis of the anonymized response spreadsheet.",
+  "open_license_identified": false,
+  "external_model_use_of_original_profiles_verified": false,
+  "published_summary": {
+    "average_correct_reported": 2.49,
+    "mean_correct_95_percent_CI_reported": [
+      2.29,
+      2.7
+    ],
+    "random_expected_correct": 2.4,
+    "maximum_observed": 5
+  },
+  "replicated_from_csv": {
+    "all_completed_participants": 328,
+    "primary_participants": 152,
+    "planned_per_participant": 12,
+    "primary_total_correct": 379,
+    "primary_total_attempts": 1824,
+    "primary_accuracy": 0.20778508771929824,
+    "mean_correct": 2.4934210526315788,
+    "median_correct": 3.0,
+    "max_correct": 5,
+    "score_frequency": {
+      "0": 8,
+      "1": 31,
+      "2": 35,
+      "3": 43,
+      "4": 26,
+      "5": 9
+    },
+    "correct_per_item": {
+      "CT-Q01": 50,
+      "CT-Q02": 34,
+      "CT-Q03": 36,
+      "CT-Q04": 31,
+      "CT-Q05": 30,
+      "CT-Q06": 65,
+      "CT-Q07": 16,
+      "CT-Q08": 30,
+      "CT-Q09": 26,
+      "CT-Q10": 21,
+      "CT-Q11": 22,
+      "CT-Q12": 18
+    }
+  }
+}

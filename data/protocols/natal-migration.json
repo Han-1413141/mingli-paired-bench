@@ -1,0 +1,132 @@
+{
+  "schema": "natal-migration-protocol/1",
+  "source_commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+  "status": "frozen_before_model_dispatch",
+  "build_packages": {
+    "astronomy-engine": "2.1.19",
+    "pyerfa": "2.0.1.5",
+    "tzdata": "2025.2"
+  },
+  "chart_methods": {
+    "western": "Apparent tropical ecliptic of date; ten bodies; whole-sign houses; traditional seven rulers.",
+    "jyotish": "D1 Lahiri anchored to SE 2.10 J2000 mean, IAU 2006 precession and nutation; seven classical bodies and mean Rahu/Ketu; whole-sign houses, lunar mansion and pada.",
+    "bazi": "Existing hash-verified local chart from mingli-agent-cli 0.4.0, sect 1. Uses local civil clock minus explicit DST.",
+    "ziwei": "Existing hash-verified local chart from mingli-agent-cli 0.4.0 / ziwei-cli 0.1.0. Uses local civil clock minus explicit DST.",
+    "no_chart": "null"
+  },
+  "selection": "Convenience subset of Hong Kong source cases with organizer text or images checked, printed civil hour and minute, official keys and existing paired-quality questions. Results apply to this subset.",
+  "coordinate_reference": "Hong Kong Observatory headquarters, WGS84, 22:18:07.3 N / 114:10:27.6 E. Source provides Hong Kong, not birth building.",
+  "stability_rule": "Recompute two clock endpoints at four city bounding-box corners. Reject any ascendant sign, body sign or house, lunar mansion or pada change, or change in the Chinese standard clock branch from the printed minute. One minute printed resolution tested at +/-30 seconds, independent of actual recording accuracy.",
+  "evaluation": "Same frozen questions, original option order, same birth year/gender/contest year and reviewed prior facts. Whole case is one independent response context per track. Paired item scores, uncertainty clustered by source split_cluster; 5 copies do not multiply the independent case count. Public contest bank may be familiar to models.",
+  "local_input_sha256": {
+    "cases.jsonl": "97d17bd0f034338681ab1312577ae9270bdc5f93e88a03cdc346be50079bd370",
+    "items.jsonl": "515cd6f580467cf7845ad645200f922cb077f9398704d3fa5269d62222715177",
+    "keys.jsonl": "b26b8fd85b2d2223cac31f64243ab91c70b598d89f1e14bc57af38ea184a3a8a"
+  },
+  "references": {
+    "positions": "https://github.com/cosinekitty/astronomy",
+    "erfa": "https://github.com/liberfa/erfa",
+    "ref_implementation": "https://www.astro.com/swisseph/swephinfo_e.htm",
+    "hong_kong_clock": "https://www.hko.gov.hk/en/gts/time/Summertime.htm",
+    "hong_kong_coordinates": "https://www.weather.gov.hk/en/gts/astronomy/astro_portal.html",
+    "hong_kong_bounds": "https://www.landsd.gov.hk/en/resources/mapping-information/hk-geographic-data.html"
+  },
+  "candidates": {
+    "C029": {
+      "offset_hours": 9,
+      "uncertainty_seconds": 30,
+      "item_ids": [
+        "Q131",
+        "Q132",
+        "Q135"
+      ],
+      "source_local_file": "2016-forum.html",
+      "source_sha256": "c7215562f1ecc6981b65e4a6b041fed9bf481f9a0a1818d79988c222799f0886",
+      "original_contest_questions": "https://web.archive.org/web/20190923160006/http://www.forum.hkjfma.org/discuz/forum.php?mod=viewthread&tid=33126&extra=page%3D1"
+    },
+    "C011": {
+      "offset_hours": 8,
+      "uncertainty_seconds": 30,
+      "item_ids": [
+        "Q045",
+        "Q046",
+        "Q047",
+        "Q048",
+        "Q049"
+      ],
+      "source_local_file": "412.html",
+      "source_sha256": "4ed40439532cc887e1967071cd6482a467a595d42e34759a1181d7c9d66f2c4c",
+      "original_contest_questions": "https://hkjfma.org/?p=412"
+    },
+    "C012": {
+      "offset_hours": 8,
+      "uncertainty_seconds": 30,
+      "item_ids": [
+        "Q050",
+        "Q051",
+        "Q052",
+        "Q053",
+        "Q054"
+      ],
+      "source_local_file": "412.html",
+      "source_sha256": "4ed40439532cc887e1967071cd6482a467a595d42e34759a1181d7c9d66f2c4c",
+      "original_contest_questions": "https://hkjfma.org/?p=412"
+    },
+    "C086": {
+      "offset_hours": 8,
+      "uncertainty_seconds": 30,
+      "item_ids": [
+        "Q396",
+        "Q397",
+        "Q398",
+        "Q399",
+        "Q400"
+      ],
+      "source_local_file": "10091.html",
+      "source_sha256": "b023d03764f29a34dd74190e949c25a6a1dbf5a3b51fa6cf2f4115f222b302dc",
+      "original_contest_questions": "https://hkjfma.org/?p=10091"
+    },
+    "C092": {
+      "offset_hours": 8,
+      "uncertainty_seconds": 30,
+      "item_ids": [
+        "Q426",
+        "Q427",
+        "Q428",
+        "Q429",
+        "Q430"
+      ],
+      "source_local_file": "10091.html",
+      "source_sha256": "b023d03764f29a34dd74190e949c25a6a1dbf5a3b51fa6cf2f4115f222b302dc",
+      "original_contest_questions": "https://hkjfma.org/?p=10091"
+    },
+    "C110": {
+      "offset_hours": 8,
+      "uncertainty_seconds": 30,
+      "item_ids": [
+        "Q516",
+        "Q517",
+        "Q518",
+        "Q519",
+        "Q520"
+      ],
+      "source_local_file": "2026-1.jpg",
+      "source_sha256": "76ad31f6b24e96828501cabeb10643085c28dce871ff6d4a9e1f068151541e6e",
+      "original_contest_questions": "https://hkjfma.org/?p=13618"
+    },
+    "C111": {
+      "offset_hours": 8,
+      "uncertainty_seconds": 30,
+      "item_ids": [
+        "Q521",
+        "Q522",
+        "Q523",
+        "Q524",
+        "Q525"
+      ],
+      "source_local_file": "2026-2.jpg",
+      "source_sha256": "21bdd3c746abcec01b2ea1a81cbc8a110b4cfe8c4002c04c02fec36e124e2785",
+      "original_contest_questions": "https://hkjfma.org/?p=13618"
+    }
+  }
+}

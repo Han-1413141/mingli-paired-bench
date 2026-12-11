@@ -1,0 +1,681 @@
+{
+  "schema": "east-asian-natal-source-register/1",
+  "verified_on": "2026-12-11",
+  "scope": "下列14条为方法家族、区域版本或待考文献条目，条数不代表已实现、独立或有效的体系数。",
+  "systems": [
+    {
+      "id": "EA01",
+      "name": "子平四柱",
+      "region": "中、日、韩、越",
+      "variants": "各地称八字、四柱推命、사주명리、Tứ Trụ/Tử Bình。格局、调候、强弱、盲派的读盘规则另记。",
+      "chart": "四柱、大运",
+      "calendar": "当地出生年月日时，节气分月，子时换日和起运法随冻结版本。",
+      "place_and_clock": "已给时支者沿用；精确钟时核时区、夏令时；真太阳时另需经度。",
+      "sex_or_extra": "本项目有大运，使用题载性别。",
+      "scoring": "同卷客观选项，已有香港赛事与论坛参照；选手获奖不能推出所用流派。",
+      "sources": [
+        "A01",
+        "A02",
+        "A15",
+        "A35",
+        "A47"
+      ]
+    },
+    {
+      "id": "EA02",
+      "name": "紫微斗数",
+      "region": "中、越",
+      "variants": "三方四正和飞星四化作为读盘或配置差异。越南 Tử Vi Đẩu Số 单列安星表和历法。",
+      "chart": "十二宫、星曜和大限",
+      "calendar": "阴历年月日、闰月标记、时支。",
+      "place_and_clock": "从钟时换算需当地日期和时区；香港历与越南历有分日差。",
+      "sex_or_extra": "性别及年阴阳影响大限顺逆；个别流派的火铃安置也受影响。",
+      "scoring": "ISZN 资料能按原盘、选项答题；越南论坛另有同题及发题人批复。",
+      "sources": [
+        "A03",
+        "A23",
+        "A24",
+        "A25",
+        "A31",
+        "A32"
+      ]
+    },
+    {
+      "id": "EA03",
+      "name": "五星星命与七政四余",
+      "region": "中国及中古跨地域传播",
+      "variants": "果老星宗、琴堂等须锁具体文献；敦煌十一曜单列古例版本。",
+      "chart": "七曜、虚曜、星宿、宫度",
+      "calendar": "出生历日及时辰，历元、宿距、虚曜算法及度制。",
+      "place_and_clock": "要给出升点或地平宫位，须地点及当地时刻解释；仅时支时报告位置范围。",
+      "sex_or_extra": "核算天体位置不取性别。",
+      "scoring": "敦煌有古籍计算位置和现代天文复算，缺全套人生结局键。",
+      "sources": [
+        "A04",
+        "A05"
+      ]
+    },
+    {
+      "id": "EA04",
+      "name": "称骨",
+      "region": "中国",
+      "variants": "日用通书表；版本及男女歌分别标注。",
+      "chart": "四个分量和总数",
+      "calendar": "阴历年、月、日、时支，指定重量表。",
+      "place_and_clock": "已给历日时支不需地理坐标。",
+      "sex_or_extra": "查分量依所录版本；读歌若分男女按该版本。",
+      "scoring": "可测查表；宽泛歌辞须预定客观事件再计分。",
+      "sources": [
+        "A06"
+      ]
+    },
+    {
+      "id": "EA05",
+      "name": "河洛理数",
+      "region": "中国",
+      "variants": "据特定版本的河洛理数命卦。",
+      "chart": "命卦、元堂与年卦",
+      "calendar": "岁月日时干支，固定取数、起卦及岁运方法。",
+      "place_and_clock": "当地时辰；过节、子时照选本。",
+      "sex_or_extra": "规则区分男女时取原题字段。",
+      "scoring": "可复核先后天卦及流年；尚无所核赛事题键。",
+      "sources": [
+        "A07",
+        "A08"
+      ]
+    },
+    {
+      "id": "EA06",
+      "name": "铁板神数",
+      "region": "中国",
+      "variants": "考刻定分本记录具体条文表。",
+      "chart": "刻分和条文编号",
+      "calendar": "生辰加指定起数表；所查实现另取父母生肖等考刻。",
+      "place_and_clock": "若要求刻分，通常时辰范围不足；先记录原始精度。",
+      "sex_or_extra": "按版本；六亲生辰或已知事件是附加入参。",
+      "scoring": "适合另设已知亲属信息组；考刻用过的字段不能再计命中。",
+      "sources": [
+        "A09"
+      ]
+    },
+    {
+      "id": "EA07",
+      "name": "奇门终身局",
+      "region": "中国",
+      "variants": "同一奇门起局体系按用途拆为出生局和问事局。",
+      "chart": "出生时九宫盘",
+      "calendar": "取出生时点和节气，指定拆补/置闰、排布法及阴阳遁。",
+      "place_and_clock": "核当地时区、夏令时；用太阳时的版本另需经度。",
+      "sex_or_extra": "所据软件立出生局可按时间与地点；性别按具体解法记录。",
+      "scoring": "可比较同题。只拿到起问时局的命例不能倒作出生局。",
+      "sources": [
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "id": "EA08",
+      "name": "唐四柱（당사주）",
+      "region": "韩国",
+      "variants": "韩国十二星民俗传本。出生年月日时的四次推星，独立于子平。",
+      "chart": "年、月、日、时各一星",
+      "calendar": "韩国阴历年支、月、日和出生时支；版本固定顺数及闰月。",
+      "place_and_clock": "本次取出生地标准日时；已有时支直接沿用，未迁移到首尔钟时。",
+      "sex_or_extra": "四星顺数男女共式；不取姓名或亲属信息。",
+      "scoring": "双外部算例通过；20盘覆盖100题；另六盘30题与冻结母包配对。",
+      "sources": [
+        "A12",
+        "A13",
+        "A43",
+        "A44",
+        "A45",
+        "A46"
+      ]
+    },
+    {
+      "id": "EA09",
+      "name": "土亭秘诀（토정비결）",
+      "region": "韩国",
+      "variants": "年度运势方法。",
+      "chart": "指定年份的卦及十二月断语",
+      "calendar": "阴历生日、当年年龄、指定目标年及相关数表，取常见144卦版。",
+      "place_and_clock": "不取出生时；历法用于换日。",
+      "sex_or_extra": "所据基本算法不分男女；须外加目标年。",
+      "scoring": "可核年度卦象。同一目标年、同一客观问题才可比事件分。",
+      "sources": [
+        "A14",
+        "A15"
+      ]
+    },
+    {
+      "id": "EA10",
+      "name": "高尾流算命学",
+      "region": "日本",
+      "variants": "现代日本传承，阴占与阳占是同一法两面。",
+      "chart": "阴占干支、阳占人体星图、天中杀",
+      "calendar": "学馆基础星图输入出生年月日。",
+      "place_and_clock": "依该版历日；基础表不取坐标或时分。",
+      "sex_or_extra": "基础星图不取性别；追加大运须另定规则。",
+      "scoring": "适合生日精度组和星图复算；学馆星图有转载限制。",
+      "sources": [
+        "A16"
+      ]
+    },
+    {
+      "id": "EA11",
+      "name": "九星气学",
+      "region": "日本",
+      "variants": "园田本命与方位法分用途。",
+      "chart": "本命星、月命星；另有方位盘",
+      "calendar": "出生年、月；临近立春和节入用具体当地钟点。",
+      "place_and_clock": "年、月界先核节气时刻；择方另需出发地、目的地及时点。",
+      "sex_or_extra": "基本年月星不取性别。",
+      "scoring": "本命年月星可复查；迁居方向是不同任务。",
+      "sources": [
+        "A17",
+        "A18"
+      ]
+    },
+    {
+      "id": "EA12",
+      "name": "宿曜道与宿曜历",
+      "region": "日本；佛教星占东传",
+      "variants": "日历本命宿与中古行星命盘分别建模，前者不可替代后者。",
+      "chart": "本命宿；中古版本另见行星、宫位",
+      "calendar": "简表用选历阴历月日。中古完整盘需准确出生时点、历元和宫度法。",
+      "place_and_clock": "简表按所选历日；完整盘需要可解释的地方时及地点。",
+      "sex_or_extra": "简表不分男女。合宿另需另一人的生日。",
+      "scoring": "书中两张历史命盘可核盘面；择吉、合宿和人生验证另设。",
+      "sources": [
+        "A19",
+        "A20",
+        "A21"
+      ]
+    },
+    {
+      "id": "EA13",
+      "name": "六星占术",
+      "region": "日本",
+      "variants": "细木家现代商业方法。",
+      "chart": "运命星和特定年、月、日周期",
+      "calendar": "出生年月日；定期运势加目标日期。",
+      "place_and_clock": "基础生日表无坐标。",
+      "sex_or_extra": "配对需另一人的生日；基础运命星用单人生日。",
+      "scoring": "目前只核官方输入与服务，未核得开放整卷或同题成绩。",
+      "sources": [
+        "A22"
+      ]
+    },
+    {
+      "id": "EA14",
+      "name": "蒙古佛教占星与占卜手稿",
+      "region": "蒙古",
+      "variants": "馆藏同时有多个用途，未把整部手稿登记成单人命盘算法。",
+      "chart": "图表与仪式文本",
+      "calendar": "逐页判别出生干支、择时或仪式条件；未锁完整起盘法。",
+      "place_and_clock": "地点和时辰需求随条目待考。",
+      "sex_or_extra": "逐项待定。",
+      "scoring": "仅馆藏线索；此次无可用于比赛的题目。",
+      "sources": [
+        "A48"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EA-HK",
+      "kind": "existing_contest",
+      "record": "香港四届冠军整卷54/100，比赛规则45/80。五人次，四届。两种分母分别使用。",
+      "registry": "../../docs/human-baselines.md",
+      "sources": [
+        "A47"
+      ]
+    },
+    {
+      "id": "EA-TW",
+      "kind": "existing_contest",
+      "record": "2023 ISZN；13盘40个四选题，159条成绩记录；最高67.5分，机读每题1分另列。",
+      "registry": "iszn-evidence.json",
+      "sources": [
+        "A03"
+      ]
+    },
+    {
+      "id": "EA-VN-01",
+      "kind": "forum_same_prompt_with_hints",
+      "event_count_with_host_accepted_answer": 1,
+      "fields_per_event": 3,
+      "complete_pre_hint_winning_response_verified": false,
+      "official_numeric_score": null,
+      "prize_payment_verified": false,
+      "source_ids": {
+        "prompt": "585381",
+        "hint": "585523",
+        "submission": "585812",
+        "judgement": "585888",
+        "external_report_reproduced_by_host": "585893",
+        "follow_up": "585988",
+        "calendar_correction": "586047"
+      },
+      "verified_facts": "1例。主帖给公历日期、时支、性别，承认曾发过该盘，未列出生地。第2页有一份真人提交和发题人对其中一组事件、关系、年份的确认；解题前已有类型提示。发题人发帖称许其后续解释。",
+      "outcome_independence": "找到发题人转载报道；事件与命主的亲属对应仍依发题人，未列独立外证。",
+      "eligible_as_new_main_trial": false,
+      "sources": [
+        "A31",
+        "A32",
+        "A33"
+      ]
+    },
+    {
+      "id": "EA-JP-01",
+      "kind": "archive_birth_and_dated_outcomes",
+      "birth_precision": "minute",
+      "possible_endpoints": [
+        "结婚日期",
+        "任职起始日期",
+        "卸任日期"
+      ],
+      "same_paper_human_score": null,
+      "verification": "出生地点及分钟由国家档案馆展品说明核，日期另与宫内厅履历核对；3项结局同属1人。",
+      "sources": [
+        "A26",
+        "A27"
+      ]
+    },
+    {
+      "id": "EA-CN-01",
+      "kind": "archive_birth_and_dated_outcomes",
+      "birth_precision": "named_double_hour",
+      "possible_endpoints": [
+        "交接职位的历年或阴历日期"
+      ],
+      "same_paper_human_score": null,
+      "verification": "馆刊引实录的子时；出生地有不同记载，对宫度敏感的算法仅作范围复算。传位礼另见故宫研究。",
+      "sources": [
+        "A28",
+        "A29",
+        "A30"
+      ]
+    },
+    {
+      "id": "EA-HIST-01",
+      "kind": "historic_chart_not_life_truth",
+      "record": "敦煌 P.4071 原卷有十一曜位置文字，图本身已佚。天文位置可复算。",
+      "sources": [
+        "A04"
+      ]
+    },
+    {
+      "id": "EA-HIST-02",
+      "kind": "historic_chart_not_life_truth",
+      "record": "日本研究列2例中古宿曜命盘；有年代、星位或宫位可比较，缺独立事件答案。",
+      "sources": [
+        "A20"
+      ]
+    },
+    {
+      "id": "EA-JP-02",
+      "kind": "hiring_exam",
+      "record": "2024年11月出题、2025年4月公布结果。约10份私信交卷，含复试及面谈后仅1人获聘。发布者有参考答案，录用不是同卷分数。",
+      "sources": [
+        "A34"
+      ]
+    },
+    {
+      "id": "EA-KR-01",
+      "kind": "award_and_qualification_leads",
+      "record": "一项资格登记和一则2019年大会获奖报道，均没有同时给出题面、答案、个人逐题回卷。",
+      "sources": [
+        "A36",
+        "A37"
+      ]
+    },
+    {
+      "id": "EA-VN-02",
+      "kind": "forum_lead",
+      "record": "2012年开帖邀请发真实命例并给出四选题形式，首页演示选项不计题。",
+      "sources": [
+        "A38"
+      ]
+    },
+    {
+      "id": "EA-PSY",
+      "kind": "study_not_event_bank",
+      "record": "韩国四柱人格研究及台湾紫微量表研究测量群体相关。后者243人、3名命理师，总体未见量表与判断显著相关，另有亚组结果。",
+      "sources": [
+        "A39",
+        "A40"
+      ]
+    },
+    {
+      "id": "EA-VN-MARRIAGE",
+      "kind": "population_study",
+      "record": "越南婚配研究检验信念如何影响配偶选择、家庭行为，缺独立个人本命事件卷。",
+      "sources": [
+        "A41"
+      ]
+    },
+    {
+      "id": "EA-KR-DATES",
+      "kind": "day_precision_registry",
+      "record": "制作者登记39,494行公众人物，发布六字三柱和职业，没有时柱。可用于生日方法的候选抽样框，未计入有时刻的同卷。",
+      "sources": [
+        "A42"
+      ]
+    }
+  ],
+  "excluded_tasks": [
+    "把起问时刻、摇取的六爻或临时取数作为输入的占事",
+    "须有出行日期、方向或住宅坐向的择时与风水",
+    "须有两个人资料的合婚、相性",
+    "须有实际姓名或笔画、掌纹及面相的任务"
+  ],
+  "implemented_supplement": {
+    "track": "dangsaju",
+    "protocol": "../protocols/dangsaju.json",
+    "champion_cases": 20,
+    "champion_items": 100,
+    "strict_location_cases": 17,
+    "strict_location_items": 85,
+    "matched_cases": 6,
+    "matched_items": 30,
+    "model_calls_by_this_work": 0,
+    "matched_handoff_sha256": "4d7249fa3bdce8da4b2918351c788ad6ce243573f10551dc3f50f72ce5e05d5e",
+    "no_chart_cohort_sha256": "21a26c939aeeb523a9387c8ca9f471de1d21f61bf683da53e92ff3539de9930e",
+    "verified_parent_manifests_sha256": {
+      "archived": "0f3bd06c2af2a5dae664f1ce7519f35d85143a21faf03a5e41dad5b431a76fce",
+      "public_protocol_reference_engines": "3c9fc17a066f31d47f8b47865adc53c08916787ad710df3f993f8017497f224e",
+      "public_rebuild_open_engines": "223e1f6eca2d145192ad657fdfb08c1c30b892a48ea92264afc0e0830be33df5"
+    }
+  },
+  "sources": [
+    {
+      "id": "A01",
+      "title": "国立政治大学《子平学之理论研究》",
+      "source_type": "大学博士论文",
+      "url": "https://thesis.lib.nccu.edu.tw/thesis/detail/f55bc057bbdefe8bf032062c9dc542ec/"
+    },
+    {
+      "id": "A02",
+      "title": "《命理珍宝》作者及出版方的盲派书介",
+      "source_type": "出版方书介",
+      "url": "https://play.google.com/store/books/details?id=Sbx8EAAAQBAJ"
+    },
+    {
+      "id": "A03",
+      "title": "ISZN 第二届命理师大赛题解、成绩",
+      "source_type": "赛事主办方",
+      "url": "https://iszntw.ezycourse.com/zh/blog/2023-international-purple-micro-society-second-numerologist-competition-exam/"
+    },
+    {
+      "id": "A04",
+      "title": "敦煌 P.4071 释读及十一曜位置的比较",
+      "source_type": "同行评议论文",
+      "url": "https://www.jstage.jst.go.jp/article/historiascientiarum/26/3/26_153/_article"
+    },
+    {
+      "id": "A05",
+      "title": "《星学大成》四库本",
+      "source_type": "古籍转录",
+      "url": "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/全覽"
+    },
+    {
+      "id": "A06",
+      "title": "台湾华文电子书库《大杂字不求人》，见称骨分量年月日时表",
+      "source_type": "馆藏原件",
+      "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/NTUL-9900007270/reader"
+    },
+    {
+      "id": "A07",
+      "title": "《河洛理数》联合馆藏",
+      "source_type": "馆藏目录",
+      "url": "https://ci.nii.ac.jp/ncid/BA60273537"
+    },
+    {
+      "id": "A08",
+      "title": "《河洛理数》编者序和目录",
+      "source_type": "文献节选",
+      "url": "https://www.ncc.com.tw/books/goods.php?id=2959&to_cn=1"
+    },
+    {
+      "id": "A09",
+      "title": "铁板神数考刻试算的入参",
+      "source_type": "特定实现自述",
+      "url": "https://www.tiebanshenshuapp.com/trial"
+    },
+    {
+      "id": "A10",
+      "title": "奇门终身局起例",
+      "source_type": "特定实现自述",
+      "url": "https://baihuamingli.com/tools/qimen-birth/"
+    },
+    {
+      "id": "A11",
+      "title": "《兴大中文学报》九宫的术数用途",
+      "source_type": "同行评议论文",
+      "url": "https://chinese.nchu.edu.tw/files/users/189/40-5.pdf"
+    },
+    {
+      "id": "A12",
+      "title": "韩国学中央研究院《韩国民族文化大百科》唐四柱",
+      "source_type": "机构百科",
+      "url": "https://encykorea.aks.ac.kr/Article/E0013895"
+    },
+    {
+      "id": "A13",
+      "title": "韩国国立韩文博物馆馆藏唐四柱写本",
+      "source_type": "博物馆馆藏",
+      "url": "https://www.hangeul.go.kr/webzine/202111/sub1_2.html"
+    },
+    {
+      "id": "A14",
+      "title": "韩国学中央研究院《韩国民族文化大百科》土亭秘诀",
+      "source_type": "机构百科",
+      "url": "https://encykorea.aks.ac.kr/Article/E0059207"
+    },
+    {
+      "id": "A15",
+      "title": "韩国四柱命理民俗研究，含子平、唐四柱、土亭",
+      "source_type": "学位论文",
+      "url": "https://dl.nanet.go.kr/detail/KDMT1201076761"
+    },
+    {
+      "id": "A16",
+      "title": "高尾学馆命式输入及阴占、阳占",
+      "source_type": "流派办学机构",
+      "url": "https://www.sanmei-gaku.com/yourself/"
+    },
+    {
+      "id": "A17",
+      "title": "园田真次郎编《改正方位明鉴》第四版，1934",
+      "source_type": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I1102174"
+    },
+    {
+      "id": "A18",
+      "title": "园田等版本的九星规则与原典页码",
+      "source_type": "实现者校勘说明",
+      "url": "https://uranahi.com/kyusei/sources/"
+    },
+    {
+      "id": "A19",
+      "title": "《宿曜经》，大正藏 1299",
+      "source_type": "大学数字典藏",
+      "url": "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/T/T21n1299.pdf"
+    },
+    {
+      "id": "A20",
+      "title": "Kotyk，Japanese Buddhist Astrology and Astral Magic；图14及其上下文",
+      "source_type": "同行评议论文",
+      "url": "https://www.jstor.org/stable/26854471"
+    },
+    {
+      "id": "A21",
+      "title": "日本国立天文台历计算室，二十七宿与二十八宿",
+      "source_type": "机构历法资料",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C6F3BDBDC8ACBDC9.html"
+    },
+    {
+      "id": "A22",
+      "title": "细木家六星占术公式应用",
+      "source_type": "方法经营者",
+      "url": "https://www.6sei.net/appli"
+    },
+    {
+      "id": "A23",
+      "title": "越南国立河内大学，越南民间紫微与相术",
+      "source_type": "学术论文",
+      "url": "https://js.vnu.edu.vn/SSH/article/download/2299/2186"
+    },
+    {
+      "id": "A24",
+      "title": "越南语紫微安星实现，自述规则与版本分歧",
+      "source_type": "特定实现自述",
+      "url": "https://nhatnguyet.org/en/tien-ich/tu-vi"
+    },
+    {
+      "id": "A25",
+      "title": "胡玉德，越南历史历与推算历的区别",
+      "source_type": "历算程序作者资料",
+      "url": "https://honguyenviet.com/amlich/vncal_en.html"
+    },
+    {
+      "id": "A26",
+      "title": "日本国立公文书馆，出生公告资料展第30项",
+      "source_type": "机构展品与说明",
+      "url": "https://www.archives.go.jp/exhibition/digital/gozaii/contents/30.html"
+    },
+    {
+      "id": "A27",
+      "title": "日本宫内厅履历年表",
+      "source_type": "官方履历",
+      "url": "https://www.kunaicho.go.jp/learn/about/history/history02.html"
+    },
+    {
+      "id": "A28",
+      "title": "故宫博物院《紫禁城》2023年第1期，第131页引《清高宗实录》卷一",
+      "source_type": "馆刊引档",
+      "url": "https://www.dpm.org.cn/Uploads/File/2023/02/09/u63e491b0a8387.pdf"
+    },
+    {
+      "id": "A29",
+      "title": "故宫博物院：清宫档案及传位礼日期",
+      "source_type": "博物院研究",
+      "url": "https://www.dpm.org.cn/building/talk/253744.html"
+    },
+    {
+      "id": "A30",
+      "title": "故宫博物院：出生地点诸说及档案",
+      "source_type": "博物院研究",
+      "url": "https://www.dpm.org.cn/research_talk/248001.html"
+    },
+    {
+      "id": "A31",
+      "title": "越南 Tử Vi Lý Số 同卷第一帖",
+      "source_type": "发题人原帖",
+      "url": "https://tuvilyso.org/forum/index.php?/topic/31879-doan-xem-co-han-lon-xay-ra-trong-3-nam-gan-day/"
+    },
+    {
+      "id": "A32",
+      "title": "越南 Tử Vi Lý Số 原始交卷及发题人批答，第2页",
+      "source_type": "参赛者与发题人原帖",
+      "url": "https://tuvilyso.org/forum/index.php?/topic/31879-doan-xem-co-han-lon-xay-ra-trong-3-nam-gan-day/page/2/"
+    },
+    {
+      "id": "A33",
+      "title": "越南 Tử Vi Lý Số 第3页的回顾与历年口径订正",
+      "source_type": "发题人原帖",
+      "url": "https://tuvilyso.org/forum/index.php?/topic/31879-doan-xem-co-han-lon-xay-ra-trong-3-nam-gan-day/page/3/"
+    },
+    {
+      "id": "A34",
+      "title": "日本天则占馆首次选拔的公开答案与评审口径",
+      "source_type": "主办者说明",
+      "url": "https://note.com/ivy_akane/n/nb58eb37b1172"
+    },
+    {
+      "id": "A35",
+      "title": "日本四柱推命能力检定实施概要",
+      "source_type": "考试方资料",
+      "url": "https://www.kentei-uketsuke.com/sys/sityu-suimei/entry"
+    },
+    {
+      "id": "A36",
+      "title": "韩国命理专家资格登记",
+      "source_type": "资格登记机构",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=52683"
+    },
+    {
+      "id": "A37",
+      "title": "2019年国际易学大会获奖报道",
+      "source_type": "当时报纸",
+      "url": "https://www.khan.co.kr/article/201912161728018"
+    },
+    {
+      "id": "A38",
+      "title": "越南 Lý số Việt Nam 2012 开帖规则",
+      "source_type": "论坛发起人",
+      "url": "https://lyso.vn/xem-tu-vi/mo-quan-nghiem-ly-va-do-vui-voi-la-so-t31561/"
+    },
+    {
+      "id": "A39",
+      "title": "韩国四柱与心理量表研究",
+      "source_type": "同行评议论文",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25837175/"
+    },
+    {
+      "id": "A40",
+      "title": "紫微斗数与具信效度心理量表的相关",
+      "source_type": "中山医学大学论文条目",
+      "url": "https://scholars.csmu.edu.tw/entities/publication/0504838a-2de5-459b-9bf3-47ae1c1ea0bf"
+    },
+    {
+      "id": "A41",
+      "title": "越南婚配信念与家庭行为研究",
+      "source_type": "CESifo工作论文",
+      "url": "https://www.ifo.de/en/cesifo/publications/2024/working-paper/astrology-and-matrimony-social-reinforcement-religious-beliefs"
+    },
+    {
+      "id": "A42",
+      "title": "韩国公众人物职业与三柱资料卡",
+      "source_type": "数据制作者说明",
+      "url": "https://huggingface.co/datasets/brandonrhie/korean-public-figures-saju"
+    },
+    {
+      "id": "A43",
+      "title": "韩国报刊唐四柱逐步算例，2011",
+      "source_type": "署名算例",
+      "url": "https://www.yeongnam.com/web/view.php?key=20110811.010260723550001"
+    },
+    {
+      "id": "A44",
+      "title": "马年合成唐四柱算例",
+      "source_type": "公开教学算例",
+      "url": "https://sajurok.com/column/dangsaju-meaning-how-to-read"
+    },
+    {
+      "id": "A45",
+      "title": "韩国阴阳历离线库 0.3.1",
+      "source_type": "程序作者文档",
+      "url": "https://pypi.org/project/korean-lunar-calendar/0.3.1/"
+    },
+    {
+      "id": "A46",
+      "title": "韩国唐四柱实现公开历法、闰月和钟点口径",
+      "source_type": "特定实现自述",
+      "url": "https://yeok.kr/dangsaju/"
+    },
+    {
+      "id": "A47",
+      "title": "香港青年术数家协会同卷作答统计",
+      "source_type": "比赛主办方",
+      "url": "https://hkjfma.org/?page_id=9961"
+    },
+    {
+      "id": "A48",
+      "title": "蒙古文占星与占卜手稿",
+      "source_type": "美国国家医学图书馆馆藏",
+      "url": "https://circulatingnow.nlm.nih.gov/2014/11/13/mongolian-manuscript-comes-to-turning-the-pages/"
+    }
+  ]
+}

@@ -1,0 +1,872 @@
+{
+  "schema": "global-natal-systems-and-sources/1",
+  "verified_on": "2026-12-11",
+  "scope": "欧洲、中东、非洲、美洲和近现代国际流派。比较同题须核实同一批人、同一方向、同一输入和评分。无模型调用。",
+  "systems": [
+    {
+      "id": "babylon",
+      "name": "晚期巴比伦个人出生天象记录",
+      "region": "两河流域",
+      "attestation": "历史",
+      "input": "出生日期，部分含时段；当地古历、食与月相记录",
+      "assessment": "辨认泥板中的行星和星座，区分推算与观测；从残片复原需注明缺文。早期王朝级天象征兆不计为个人题。",
+      "reference_ids": [
+        "bab"
+      ]
+    },
+    {
+      "id": "egypt",
+      "name": "埃及世俗体出生星盘",
+      "region": "北非",
+      "attestation": "历史",
+      "input": "埃及历日期、夜间时段、地点、七曜",
+      "assessment": "柏林陶片可以核对七曜所在星座及上升点。与希腊传统交流密切；开罗吉凶历、旬星计时和网上十二神生日表另列。",
+      "reference_ids": [
+        "egy",
+        "egycal"
+      ]
+    },
+    {
+      "id": "hellenic",
+      "name": "希腊化及罗马时代本命占星",
+      "region": "地中海东部",
+      "attestation": "历史",
+      "input": "出生时间、经纬度、古历换算",
+      "assessment": "托勒密、瓦伦斯等作者的论法需分别注明。可检验七曜、上升点、昼夜、宫位或特定作者的时主规则；古书断语须有独立传记才可核对事件。",
+      "reference_ids": [
+        "ptolemy",
+        "greek"
+      ]
+    },
+    {
+      "id": "persian",
+      "name": "伊朗巴列维语文献与萨珊时期星命",
+      "region": "伊朗",
+      "attestation": "历史",
+      "input": "生辰、地点，以选定文献的星历和规则计算",
+      "assessment": "文献有从希腊文经巴列维语再到阿拉伯语的传承；所存历史星盘、译本例盘与宇宙起源盘分开。",
+      "reference_ids": [
+        "pahlavi"
+      ]
+    },
+    {
+      "id": "mawalid",
+      "name": "阿拉伯语及波斯语本命与周年推运",
+      "region": "中东、中亚、南亚宫廷",
+      "attestation": "历史",
+      "input": "出生时地；判断某年需给出目标年份及回归地点规则",
+      "assessment": "mawālīd 论本命；Abū Maʿšar 等人区分本命、择时、问时及王朝历史。1411 年 Iskandar Sultan 原件可用作读盘题。",
+      "reference_ids": [
+        "iran",
+        "timur"
+      ]
+    },
+    {
+      "id": "hebrew",
+      "name": "中世纪希伯来语本命与连续推运",
+      "region": "地中海犹太传统",
+      "attestation": "历史",
+      "input": "出生时地、指定文本及年份",
+      "assessment": "伊本·以斯拉《出生之书》有校勘本；独立标注作者、语言和技术传承。同一例盘跨译本只算一个人。",
+      "reference_ids": [
+        "ibnezra"
+      ]
+    },
+    {
+      "id": "talmud",
+      "name": "拉比文献中的出生日及出生时辰之星",
+      "region": "西亚犹太传统",
+      "attestation": "历史文本",
+      "input": "星期或出生时辰所主行星，依原段落的规则",
+      "assessment": "《安息日》156a 保存不同意见。可问文本如何对应；不据此构造共同信奉的现代犹太人格盘。Gematria 用字母数值，需另给姓名或文本。",
+      "reference_ids": [
+        "talmud",
+        "gem"
+      ]
+    },
+    {
+      "id": "medieval",
+      "name": "中世纪拉丁文与文艺复兴至近代早期欧洲本命占星",
+      "region": "欧洲",
+      "attestation": "历史",
+      "input": "出生时地、指定作者的分宫、守护和推运规则",
+      "assessment": "从拉丁文献到 Lilly 1647 年原书第三卷，可出校时、宫位判断与推运题。第二卷提问时起盘；未经独立核实的作者传记断语只标文献自述。",
+      "reference_ids": [
+        "medieval",
+        "lilly"
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "现代热带黄道心理、人本占星",
+      "region": "欧美",
+      "attestation": "近现代流派",
+      "input": "出生时地、分宫法、允许的行星、相位及容许度",
+      "assessment": "记录心理学派及其人格叙述。要从描述出题，设盲态量表或人生事件答案；内在感受可测本人自评，但不与客观事件混计。",
+      "reference_ids": [
+        "psych",
+        "ct"
+      ]
+    },
+    {
+      "id": "sidereal",
+      "name": "西方恒星黄道本命",
+      "region": "欧美",
+      "attestation": "近现代流派",
+      "input": "出生时地，明确 Fagan/Bradley 等岁差基准",
+      "assessment": "同一时刻可与热带黄道比较天体经度及星座；不能从采用恒星黄道推定同时采用印度星宿、大运。",
+      "reference_ids": [
+        "sid"
+      ]
+    },
+    {
+      "id": "uranian",
+      "name": "汉堡学派（Uranian Astrology）",
+      "region": "德国及其海外传承",
+      "attestation": "近现代流派",
+      "input": "出生时地、所选中点和假设星历、圆盘刻度",
+      "assessment": "先核实中点组合及假设天体表；假设天体不能交给 JPL 星历作观测验证。",
+      "reference_ids": [
+        "hamburg",
+        "cosmo"
+      ]
+    },
+    {
+      "id": "cosmobiology",
+      "name": "Ebertin 宇宙生物学（Cosmobiology）",
+      "region": "德国",
+      "attestation": "近现代流派",
+      "input": "出生时地，中点、相位和容许度",
+      "assessment": "以中点测算为入口；其舍弃汉堡学派所用的假设外海王星天体，两者设不同的计算选项。",
+      "reference_ids": [
+        "cosmo"
+      ]
+    },
+    {
+      "id": "harmonics",
+      "name": "谐波占星",
+      "region": "欧洲",
+      "attestation": "近现代流派",
+      "input": "出生时地、谐波阶数、行星和相位标准",
+      "assessment": "给定阶数可复算经度，注明占星师采用的阶数。与衡量同一受试者人生事实的盲题分开。",
+      "reference_ids": [
+        "harmonic"
+      ]
+    },
+    {
+      "id": "evolution",
+      "name": "演化占星",
+      "region": "欧美",
+      "attestation": "近现代流派",
+      "input": "出生时地、所用学校规则",
+      "assessment": "Jeffrey Wolf Green 学校有明确教学体系；可核对月交点、冥王星等盘面因素。前世与灵魂目的只适合考流派解释。",
+      "reference_ids": [
+        "evo"
+      ]
+    },
+    {
+      "id": "maya",
+      "name": "玛雅 Tzolk’in／K’iche’ Chol Q’ij 圣历",
+      "region": "中美洲",
+      "attestation": "历史并有当代实践",
+      "input": "当地出生日、地区、语言、历法对照与换日规则",
+      "assessment": "13 数与 20 日名组合可核算，每 260 日重复。长纪历、Haab 和守日人对特定日期的解释分别标注。",
+      "reference_ids": [
+        "maya",
+        "mayaconv"
+      ]
+    },
+    {
+      "id": "nahua",
+      "name": "纳瓦／墨西加 tonalpohualli",
+      "region": "中美洲",
+      "attestation": "历史",
+      "input": "当地出生日、260 日周期、采用的关联日期",
+      "assessment": "《佛罗伦萨手抄本》卷六记父母请仪式专家断新生儿命运；日名与十三日组可考。未定地方、时代和换算方案时，给原纪日，勿猜公历对应。",
+      "reference_ids": [
+        "nahua",
+        "nahuacor"
+      ]
+    },
+    {
+      "id": "mixtec",
+      "name": "米斯特克历日人名",
+      "region": "中美洲",
+      "attestation": "历史",
+      "input": "写本纪日、数字和日符",
+      "assessment": "曾有以历日命名的人物，考读写本和谱系可与人物资料相配；同名不唯一，历日名本身不是完整断命规则。",
+      "reference_ids": [
+        "mixtec"
+      ]
+    },
+    {
+      "id": "dreamspell",
+      "name": "Dreamspell（梦境历）",
+      "region": "美洲现代传播",
+      "attestation": "现代创制",
+      "input": "格里历生日、Argüelles 体系的历元与闰日规则",
+      "assessment": "可算印记等体系内部标签，另署现代作者；不替代危地马拉社区当日实际使用的 Chol Q’ij。",
+      "reference_ids": [
+        "dream",
+        "maya"
+      ]
+    },
+    {
+      "id": "medicinewheel",
+      "name": "Sun Bear 与 Wabun 的 Earth Astrology",
+      "region": "北美",
+      "attestation": "现代出版体系",
+      "input": "出生日期和指定书中日期表",
+      "assessment": "《The Medicine Wheel: Earth Astrology》有明确署名。仅按该版本考标签；不同北美原住民民族的天文、仪式和命名各有本源。",
+      "reference_ids": [
+        "sunbear"
+      ]
+    },
+    {
+      "id": "colonial",
+      "name": "殖民时代传入美洲的欧洲占星",
+      "region": "中南美洲",
+      "attestation": "历史传播",
+      "input": "出生时地及所依托勒密或其他欧洲体系",
+      "assessment": "南北半球季节解释在历史文献中有争论。做来源标注，不把移入者文献归为前殖民安第斯或泛美洲本命传统。",
+      "reference_ids": [
+        "newworld"
+      ]
+    },
+    {
+      "id": "vintana",
+      "name": "马达加斯加 vintana／vintan’andro",
+      "region": "非洲印度洋沿岸",
+      "attestation": "历史并有民族志",
+      "input": "出生地、当地历日、传统流派使用的月日与月宿规则",
+      "assessment": "Menabe 地区 Sakalava 研究保存出生日期与命运、性格的对应，也记有现代融合算法。锁定地区与对照历，再开发算题。",
+      "reference_ids": [
+        "vintana"
+      ]
+    },
+    {
+      "id": "ethiopic",
+      "name": "埃塞俄比亚吉兹文生辰与名字母占算",
+      "region": "非洲之角",
+      "attestation": "历史手稿",
+      "input": "出生日期、姓名原文字母，历法与拼写需与抄本相符",
+      "assessment": "Princeton Ethiopic MS 42 第34v–35v叶著录出生日期及姓名字母图表。尚缺该叶逐项转录及已核实样例，暂列文献。",
+      "reference_ids": [
+        "ethiopia"
+      ]
+    },
+    {
+      "id": "akan",
+      "name": "阿坎星期名",
+      "region": "西非",
+      "attestation": "历史并有当代实践",
+      "input": "出生日、当地语言和性别命名惯例",
+      "assessment": "可问候选传统名；本人实际姓名须查出生资料。星期名的命名规则不能直接给出个人职业或历年事件。",
+      "reference_ids": [
+        "akan"
+      ]
+    },
+    {
+      "id": "divination",
+      "name": "Ifá、Sikidy",
+      "region": "西非及马达加斯加",
+      "attestation": "独立占卜传统",
+      "input": "前者须有仪式产生的符号，后者须有种子布列",
+      "assessment": "即使在新生儿仪式中使用也不可仅凭出生日期复原。保留为有独立卜具记录的题源。",
+      "reference_ids": [
+        "ifa",
+        "sikidy"
+      ]
+    },
+    {
+      "id": "hd",
+      "name": "人类图（Human Design）",
+      "region": "跨国现代体系",
+      "attestation": "现代创制，1987 年起",
+      "input": "出生时刻、时区；出生时的行星及太阳黄经回溯 88° 时的行星",
+      "assessment": "可算闸门、爻线及其他明确定义的字段；88°是太阳弧，不是固定减88天。年代与方法据创办方，商业材料及图形另有权利条款。",
+      "reference_ids": [
+        "hd",
+        "hdterms",
+        "roxy"
+      ]
+    },
+    {
+      "id": "gene",
+      "name": "Gene Keys 个人图谱",
+      "region": "跨国现代体系",
+      "attestation": "现代创制",
+      "input": "出生日期、时刻和地点",
+      "assessment": "创办方个人图谱按资料生成各领域的数字及线。可考已公开定义的映射；与人类图共享概念的题目按同一人的相关输出统计。",
+      "reference_ids": [
+        "gene",
+        "hd"
+      ]
+    },
+    {
+      "id": "numeric",
+      "name": "现代西方数字命理（生命数及姓名数）",
+      "region": "欧美等地",
+      "attestation": "近现代出版体系",
+      "input": "公历生日；姓名数须给原拼写、字母表、版本",
+      "assessment": "生命数 1–9 可从生日复算；保留 11、22 等的版本需约定先逐位还是分组相加。所谓毕达哥拉斯、迦勒底等今名须随版本记录，古代数象论不直接给出现代算法。",
+      "reference_ids": [
+        "num",
+        "gem"
+      ]
+    },
+    {
+      "id": "birthcards",
+      "name": "塔罗生日牌",
+      "region": "欧美",
+      "attestation": "现代出版体系",
+      "input": "公历生日和指定流派的约减及牌号",
+      "assessment": "Tarot School 公开计算方法，可作生日标签题。随机抽取塔罗牌须另有抽牌记录。",
+      "reference_ids": [
+        "tarot"
+      ]
+    },
+    {
+      "id": "tree",
+      "name": "Graves 树历及其现代生日对照",
+      "region": "欧洲现代传播",
+      "attestation": "现代重构／衍生",
+      "input": "公历生日和具体作者的日期表",
+      "assessment": "与历史 Ogham 铭文、树名传统分开。没有指定对照表的‘古凯尔特树星座’不设标准答案。",
+      "reference_ids": [
+        "celtic"
+      ]
+    }
+  ],
+  "historical_studies": [
+    {
+      "id": "clark59",
+      "name": "Clark 1959 首轮原题",
+      "type": "职业与简历匹配",
+      "design": "两组各5份真实简历和5张图。同组每份简历将5张盘从最像排到最不像。受试者可看到盘下的出生资料。",
+      "result": "20位占星师和20位心理学家／社会工作者做同样任务。占星师首选73/200，平均3.65/10，随机期望2/10。原评分为正确盘所在名次之和，越小越好；占星师均值24.35，对照29.85，随机30。",
+      "materials": "合编PDF按文件页计，第19页说明，第20–22页全部星盘，第23–32页全部简历，第36页标准配对，第38–39页两组逐人名次分布。",
+      "reuse": "完整原题及答案公开可读；未查到整卷、扫描或改编的开放授权。公开代码库只链接。复测属于已公开答案的复测，10个人反复被多人评判。",
+      "reference_ids": [
+        "clark"
+      ]
+    },
+    {
+      "id": "ct24",
+      "name": "Clearer Thinking 2024",
+      "type": "匿名人物资料选真盘",
+      "design": "12位真人，每人约50项资料，选五盘中唯一真盘；同年干扰盘。提供 Placidus／整宫视图。",
+      "result": "152位纳入分析的占星师平均2.49/12，研究报告的95% CI 为2.29–2.70。最高5/12，随机2.4/12；328为包括其他参与者的总数。",
+      "materials": "原作者保留体验入口及结果。报告未附可下载的逐例答案／逐人作答数据包。",
+      "reuse": "条款 §1.I(ix,xx) 限制自动采集。只链接，不下载人物问卷、星盘或客户端答案。没有另行授权时，不安排自动模型在页面作答。",
+      "reference_ids": [
+        "ct",
+        "ctquiz",
+        "ctterms"
+      ]
+    },
+    {
+      "id": "astrotest94",
+      "name": "Skepsis Astrotest 1994 开始，1995 荷文报告，1996/97 英文报告",
+      "type": "七人一一配对",
+      "design": "七份出生资料配七份经本人填写的问卷，占星师可参与拟题。公开网页另列与问卷对应的职业。",
+      "result": "44人交卷；22人为零，最高3/7，均值0.75/7，随机置换时单人命中率1/7，每卷预期命中1个。",
+      "materials": "英文原文列出生资料、职业 A–G、49个组合选中次数。正确配对以表格红色标示，已核颜色与七行，正确选中的次数合计33，与44×0.75吻合。",
+      "reuse": "七份完整问卷未在已核页面找到。按职业重拟可得到7人一一配对的衍生任务，信息少于原卷，基线不得沿用；原文无整套开放许可。",
+      "reference_ids": [
+        "astrotest"
+      ]
+    },
+    {
+      "id": "carlson85",
+      "name": "Carlson 1985",
+      "type": "盘与人格量表匹配／本人自选描述",
+      "design": "第二部分给每张盘三份 California Psychological Inventory（CPI）剖面，选前两名并作1–10贴合度评分。第一部分由参与者自己认领描述。",
+      "result": "第二部分首选40/116（34.5%），随机1/3，第二选择46/114。作者没有从第一部分本人选择得出可靠结论。Ertel 2009 用不同指标重新分析，不能与首选命中率合并。",
+      "materials": "Nature 原文和加州大学预印本可读，后者表2给分类计数和示例图；未定位116套输入、对应的CPI剖面和逐例键。",
+      "reuse": "28是寄出资料的占星师人数；实际有效参与的不同占星师人数未给。116是有效首选。CPI档案不在本次可导入材料内。",
+      "reference_ids": [
+        "carlson",
+        "carlsonuc",
+        "ertel"
+      ]
+    },
+    {
+      "id": "mcgrew90",
+      "name": "McGrew & McFall 1990",
+      "type": "23 人生平档案与出生资料匹配",
+      "design": "23人（4男19女），六位专家与一位非占星师对照。原文件含职业兴趣、16PF、照片和人生经历。",
+      "result": "六位专家首选中位1/23，范围0–3；对照3/23。另有十位照片年龄排序对照，任务不同。",
+      "materials": "论文第79–81页给流程与成绩，未附全部原始生平、照片、量表、输入与答案。",
+      "reuse": "用于设计对照与引用实绩；缺少逐例可复用档案。",
+      "reference_ids": [
+        "indiana"
+      ]
+    },
+    {
+      "id": "davis92",
+      "name": "Davis 1992–94 Astro Sleuthing",
+      "type": "事后盲辨，真实职业和生平事件",
+      "design": "共七次刊登，其中一题连答案刊出，六次征答。第一题在三份带出生证明的资料中选出1991年取得医学博士者。",
+      "result": "作者未统计全部参赛人数。第一题1994年重刊收到五份答卷，0/5正确；原组各次至少一份正确。",
+      "materials": "Correlation 16(2) 附录转载1992年春《Aspects》17(1)第18页完整首题；答题页写下一期揭晓，当前转载未给正确编号。追索原刊下一期或 Astrological Journal 36(6) 第345–347页。",
+      "reuse": "缺首题已验答案，其他题只见梗概；未找到全套开放授权。不能由职业猜测倒推答案。",
+      "reference_ids": [
+        "davis"
+      ]
+    },
+    {
+      "id": "wyman08",
+      "name": "Wyman & Vyse 2008",
+      "type": "本人双盲识别",
+      "design": "52名大学生分别在两份占星描述、两份 NEO-FFI 描述中认领自己的结果。",
+      "result": "作者报告受试者辨识真实 NEO-FFI 描述高于随机，对占星描述未高于随机。",
+      "materials": "方法和研究报告可查，未定位52组可重复发布的原始题。",
+      "reuse": "被试是认领自己的人，不是依据生辰盲断的占星师。",
+      "reference_ids": [
+        "neo"
+      ]
+    },
+    {
+      "id": "leo20",
+      "name": "Alan Leo 主持的20次竞赛，1906–1914",
+      "type": "匿名星盘诠释竞赛",
+      "design": "杂志供匿名盘，编辑先筛选参赛解读，再由当事人选优。",
+      "result": "有获奖文本和当事人反馈，未设随机配对评分；不计算命中率。",
+      "materials": "Dean 复查原刊并转述首届原盘和优胜文，给出卷页。",
+      "reuse": "适合研究历史解释和评分偏好。",
+      "reference_ids": [
+        "leo"
+      ]
+    },
+    {
+      "id": "nobel806",
+      "name": "出生数字与诺奖研究，2017",
+      "type": "事后群体统计",
+      "design": "1901–2010年806位获奖者，将生日约减至1至9，排除组织、重复获奖者等。",
+      "result": "总分布 χ²=4.92，df=8，p=0.77；不同奖项的分布也未见显著差异。",
+      "materials": "论文方法与表1、表2可读，旧电子表来源与排除规则写明。",
+      "reuse": "没有给人或模型预发问题，只能作为群体分析的结果。",
+      "reference_ids": [
+        "num"
+      ]
+    }
+  ],
+  "external_ai_and_software": [
+    {
+      "id": "western-placements",
+      "name": "Cosine Astro，2026-10-13",
+      "models": "DeepSeek V4.1 Flash、GPT-4o mini、Gemini 2.5 Flash",
+      "design": "十组出生输入，每次报9项星座和度数；有效答卷分别10、9、6。作者称用自家星历核对 Swiss Ephemeris。",
+      "results": "有效225项，星座正确124项，月亮1/25，上升15/25。网页正文列方法、汇总和个例，未见25份原生回答与完整机读试题。",
+      "scope": "多个模型在供应商自己的试题上作答，仅作排盘能力背景。",
+      "reference_ids": [
+        "cosine"
+      ]
+    },
+    {
+      "id": "celebrity",
+      "name": "Vox Stella，2025 起，2026 更新",
+      "models": "作者统称 AI，逐次型号未据此确认",
+      "design": "由供应商引擎处理九位名人的盘，模型再读结构化参数并从人数不等的候选名单选人，部分开放猜。",
+      "results": "自报7/9命中。名单人数不一致，名人星盘和传记已公开；未预注册。",
+      "scope": "辨名与历史匿名卷的题目及随机机会均不同。",
+      "reference_ids": [
+        "vox"
+      ]
+    },
+    {
+      "id": "vedic-calculation",
+      "name": "Vidhata，2026-11-13",
+      "models": "GPT-5.5、Claude Opus 5.5、Gemini Pro（原文型号名）",
+      "design": "从随机候选中挑31组多为历法边界的出生输入，每模型两次，186答；非真实结局盲断。",
+      "results": "六个核心盘面字段全对率依次76%、85%、31%。正文给汇总与部分条件；没有核到成套公开输入或原生回执。",
+      "scope": "解释部分另用一盘六问，多语言、两位模型评分。不得作为事件结局或古典盲卷同题分。",
+      "reference_ids": [
+        "vidhata"
+      ]
+    },
+    {
+      "id": "roxy-api",
+      "name": "RoxyAPI 公开接口计算核对",
+      "models": "RoxyAPI 排盘软件接口",
+      "design": "固定提交内的 data/charts.csv、domains/western-planets/references.json、domains/western-angles/references.json、domains/human-design/references.json 等提供复核入口。工程开源，读取参照值无需调用收费接口。",
+      "results": "2026-11-01 自报17领域共2701个量在容差内。每个量与其实际来源比对；NASA只提供天体位置等天文参照。",
+      "scope": "这是程序成绩；样本中合成边界题和引用 Astro-Databank 的实名资料须分开，MIT 不能代替上游许可。原项目当前提交与仓库列的某日结果应分别记。",
+      "reference_ids": [
+        "roxy"
+      ]
+    }
+  ],
+  "source_examples": [
+    {
+      "id": "clark-1959-exp1",
+      "count": 10,
+      "content_type": "历史原卷",
+      "input_locator": "PDF页19–32，分组标签 I、II",
+      "key_locator": "第36页 Scoring system",
+      "participant_locator": "第38–39页表1–2",
+      "same_input_ai_score": null,
+      "reference_ids": [
+        "clark"
+      ]
+    },
+    {
+      "id": "astrotest-1994-career",
+      "count": 7,
+      "content_type": "可依据公开事实另拟职业配对；属于缩减版",
+      "input_locator": "PLACE/DATE/TIME 与 OCCUPATIONS 两表",
+      "key_locator": "Number of choices... 表中的七个红色单元，原卷另给七份问卷",
+      "same_input_ai_score": null,
+      "reference_ids": [
+        "astrotest"
+      ]
+    },
+    {
+      "id": "egypt-berlin-p6152",
+      "count": 1,
+      "content_type": "历史出生星盘读图",
+      "input_locator": "Berlin P. 6152；记录尼禄时期埃及流动历 Phamenoth 23/24 夜间第五小时；馆方换算公元57年2月27日",
+      "key_locator": "馆方释文给七曜及上升点，木星在双子，上升点在天蝎。未知出生时刻的现代分钟数不补齐。",
+      "same_input_ai_score": null,
+      "reference_ids": [
+        "egy"
+      ]
+    },
+    {
+      "id": "wellcome-iskandar",
+      "count": 1,
+      "content_type": "历史出生星盘手稿",
+      "input_locator": "Wellcome MS Persian 474，1411年，86叶",
+      "key_locator": "可与原始图文互核；没有经过独立核实的实际结局或答题人分数",
+      "rights": "Public Domain Mark；保留 Wellcome 来源署名",
+      "reference_ids": [
+        "timur"
+      ]
+    },
+    {
+      "id": "ogdb-andre-demo",
+      "count": 1,
+      "content_type": "在公开文档中给出答案的示范例；避免用于保密盲卷",
+      "input_locator": "OGDB Q520942，trust level 2；Archives de l'Allier，2 E 35 41，第24/292页，1915-01-21 10:00，Bourbon-l'Archambault。",
+      "key_locator": "法兰西公学院档案载1952–1986年任数学物理讲席教授，1963年成为巴黎科学院成员。",
+      "same_input_ai_score": null,
+      "reference_ids": [
+        "og",
+        "ogdownload",
+        "ogrights",
+        "andre",
+        "college"
+      ]
+    },
+    {
+      "id": "maya-calendar-anchor",
+      "count": 1,
+      "content_type": "历法算例",
+      "input_locator": "Smithsonian NMAI 的2000年1月1日示例",
+      "key_locator": "12.19.6.15.2；11 Ik’、10 K’ank’in。这是日期转换校验点，未作为真人命例。",
+      "reference_ids": [
+        "maya",
+        "mayaconv"
+      ]
+    }
+  ],
+  "matching_external_ai": "未查到在 Clark、Skepsis Astrotest、Carlson、McGrew–McFall 或 Clearer Thinking 同一原题、同一输入和评分下可核对的公开 AI 成绩。",
+  "references": [
+    {
+      "id": "clark",
+      "title": "Vernon E. Clark，《In Search》原刊三文合编",
+      "url": "https://cosmocritic.com/wp-content/uploads/2023/12/clark_vernon_three_articles.pdf"
+    },
+    {
+      "id": "astrotest",
+      "title": "Rob Nanninga，The Astrotest，Correlation 15(2)",
+      "url": "https://skepsis.nl/astrology-test/"
+    },
+    {
+      "id": "ct",
+      "title": "Clearer Thinking，2024 研究报告与分组成绩",
+      "url": "https://www.clearerthinking.org/post/can-astrologers-use-astrological-charts-to-understand-people-s-character-and-lives-our-new-study-pu"
+    },
+    {
+      "id": "ctquiz",
+      "title": "Clearer Thinking，原测入口",
+      "url": "https://programs.clearerthinking.org/astrology_challenge.html"
+    },
+    {
+      "id": "ctterms",
+      "title": "Clearer Thinking，使用条款 §1.I、§3、§5",
+      "url": "https://www.clearerthinking.org/clearer-thinking-terms-of-service"
+    },
+    {
+      "id": "carlson",
+      "title": "Shawn Carlson，Nature 318，419–425",
+      "url": "https://doi.org/10.1038/318419a0"
+    },
+    {
+      "id": "carlsonuc",
+      "title": "Lawrence Berkeley Laboratory，LBL-20480",
+      "url": "https://escholarship.org/uc/item/0b40b045"
+    },
+    {
+      "id": "ertel",
+      "title": "Suitbert Ertel，2009 重分析",
+      "url": "https://journalofscientificexploration.org/index.php/jse/article/view/99/37"
+    },
+    {
+      "id": "indiana",
+      "title": "McGrew & McFall，JSE 4，75–83，原文",
+      "url": "https://www.skepticalmedia.com/astrology/Scientific%20Inquiry%20into%20Astrology.pdf"
+    },
+    {
+      "id": "davis",
+      "title": "T. Patrick Davis，Astro Sleuthing Contests，含首题全文",
+      "url": "https://www.astrology-and-science.com/D-astr2.htm"
+    },
+    {
+      "id": "leo",
+      "title": "Geoffrey Dean 查阅《Modern Astrology》竞赛原刊",
+      "url": "https://www.astrology-and-science.com/h-alan2.htm"
+    },
+    {
+      "id": "neo",
+      "title": "Wyman & Vyse，双盲自我识别研究",
+      "url": "https://doi.org/10.3200/GENP.135.3.287-300"
+    },
+    {
+      "id": "og",
+      "title": "Open Gauquelin Database，来源与五档出生证据",
+      "url": "https://opengauquelin.org/"
+    },
+    {
+      "id": "ogdownload",
+      "title": "Open Gauquelin，下载与字段说明",
+      "url": "https://opengauquelin.org/downloads"
+    },
+    {
+      "id": "ogrights",
+      "title": "Open Gauquelin，许可",
+      "url": "https://opengauquelin.org/about"
+    },
+    {
+      "id": "andre",
+      "title": "Open Gauquelin，André Lichnerowicz 出生登记",
+      "url": "https://opengauquelin.org/person/lichnerowicz-andre-1915-01-21"
+    },
+    {
+      "id": "college",
+      "title": "法兰西公学院，André Lichnerowicz 的任职记录",
+      "url": "https://www.college-de-france.fr/fr/personne/andre-lichnerowicz"
+    },
+    {
+      "id": "bab",
+      "title": "晚期巴比伦星命泥板研究",
+      "url": "https://doi.org/10.1515/janeh-2023-0014"
+    },
+    {
+      "id": "egy",
+      "title": "柏林纸草收藏，埃及体例星盘陶片",
+      "url": "https://berlpap.smb.museum/horoskop-im-aegyptischen-stil/?lang=en"
+    },
+    {
+      "id": "egycal",
+      "title": "开罗吉凶历研究",
+      "url": "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/evidence-of-periodicity-in-ancient-egyptian-calendars-of-lucky-and-unlucky-days/1140C421BF7C4B7DF61C8BCB52ADF2B1"
+    },
+    {
+      "id": "greek",
+      "title": "Neugebauer & Van Hoesen，Greek Horoscopes，APS/NYU",
+      "url": "https://sites.dlib.nyu.edu/viewer/books/isaw_aphs000001/1"
+    },
+    {
+      "id": "ptolemy",
+      "title": "托勒密《四书》第三卷",
+      "url": "https://penelope.uchicago.edu/thayer/e/roman/texts/ptolemy/tetrabiblos/3a%2A.html"
+    },
+    {
+      "id": "iran",
+      "title": "《伊朗百科全书》，伊斯兰时代占星各分支",
+      "url": "https://www.iranicaonline.org/articles/astrology-and-astronomy-in-iran/astrology-and-astronomy-in-iran-iii-astrology-in-islamic-times/"
+    },
+    {
+      "id": "pahlavi",
+      "title": "《伊朗百科全书》，巴列维语、阿拉伯语等文献传承",
+      "url": "https://www.iranicaonline.org/articles/horoscope/"
+    },
+    {
+      "id": "timur",
+      "title": "Wellcome，帖木儿王子 Iskandar Sultan 生辰手稿 MS Persian 474",
+      "url": "https://wellcomecollection.org/works/ua87equq"
+    },
+    {
+      "id": "ibnezra",
+      "title": "Shlomo Sela，《Ibn Ezra on Nativities and Continuous Horoscopy》",
+      "url": "https://cris.biu.ac.il/en/publications/abraham-ibn-ezra-on-nativities-and-continuous-horoscopy-a-paralle/"
+    },
+    {
+      "id": "talmud",
+      "title": "《巴比伦塔木德》Shabbat 156a",
+      "url": "https://www.sefaria.org/Shabbat.156a"
+    },
+    {
+      "id": "gem",
+      "title": "Jewish Encyclopedia，Gematria",
+      "url": "https://www.jewishencyclopedia.com/articles/6571-gematria"
+    },
+    {
+      "id": "medieval",
+      "title": "Astrology in the Middle Ages，历史综述",
+      "url": "https://doi.org/10.1111/j.1478-0542.2010.00703.x"
+    },
+    {
+      "id": "lilly",
+      "title": "Wellcome，Lilly，Christian Astrology，1647",
+      "url": "https://wellcomecollection.org/works/s7z7c46y"
+    },
+    {
+      "id": "psych",
+      "title": "Laura Andrikopoulos，20 世纪心理占星史",
+      "url": "https://cultureandcosmos.org/pdfs/26/26-2_Andrikopoulos_Psychological_Astrology_Legitimisation.pdf"
+    },
+    {
+      "id": "evo",
+      "title": "Jeffrey Wolf Green 学校，演化占星课程资料",
+      "url": "https://schoolofevolutionaryastrology.com/"
+    },
+    {
+      "id": "sid",
+      "title": "Swiss Ephemeris，恒星黄道与分宫技术说明",
+      "url": "https://www.astro.com/swisseph/swisseph.htm"
+    },
+    {
+      "id": "hamburg",
+      "title": "汉堡学派研究机构，Witte 方法",
+      "url": "https://www.astrax.de/pdf/InstitutAstrologie.pdf"
+    },
+    {
+      "id": "cosmo",
+      "title": "Astrodienst 占星术语库，Cosmobiology",
+      "url": "https://www.astro.com/astrowiki/en/Cosmobiology"
+    },
+    {
+      "id": "harmonic",
+      "title": "John Addey，Harmonic Anthology 馆藏目录",
+      "url": "https://toc.library.ethz.ch/objects/pdf03/z01_010166407_01.pdf"
+    },
+    {
+      "id": "maya",
+      "title": "Smithsonian NMAI，玛雅历法与 K’iche’ 守日人",
+      "url": "https://maya.nmai.si.edu/calendar/calendar-system"
+    },
+    {
+      "id": "mayaconv",
+      "title": "Smithsonian NMAI，日期换算及实算示例",
+      "url": "https://maya.nmai.si.edu/calendar/maya-calendar-converter"
+    },
+    {
+      "id": "nahua",
+      "title": "Getty，《佛罗伦萨手抄本》卷六 168r，第36章",
+      "url": "https://florentinecodex.getty.edu/en/book/6/folio/168r"
+    },
+    {
+      "id": "nahuacor",
+      "title": "UNAM，纳瓦历与格里历相关常数研究",
+      "url": "https://repositorio.unam.mx/contenidos/4145055"
+    },
+    {
+      "id": "mixtec",
+      "title": "P. Mathews，Mesoamerican Calendar Names",
+      "url": "https://research.famsi.org/whos_who/maya_names_calendar.htm"
+    },
+    {
+      "id": "dream",
+      "title": "Law of Time，Argüelles 相关访谈",
+      "url": "https://lawoftime.org/noos-letter/issue31-Tribute-to-Valum-Votan-Interview.pdf"
+    },
+    {
+      "id": "newworld",
+      "title": "Luís Campos Ribeiro，殖民时期跨半球占星传播",
+      "url": "https://doi.org/10.1017/S0007087425000159"
+    },
+    {
+      "id": "sunbear",
+      "title": "WorldCat，Sun Bear 与 Wabun，《The Medicine Wheel: Earth Astrology》",
+      "url": "https://search.worldcat.org/title/36143799"
+    },
+    {
+      "id": "vintana",
+      "title": "IRD，马达加斯加 Menabe 地区 Vintana-Andro 研究",
+      "url": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf"
+    },
+    {
+      "id": "ethiopia",
+      "title": "Beta maṣāḥǝft，Princeton Ethiopic Manuscript 42 目录",
+      "url": "https://betamasaheft.awhamburg.de/manuscripts/PULet042/main"
+    },
+    {
+      "id": "akan",
+      "title": "《Journal of Pan African Studies》，Akan 等族群命名",
+      "url": "https://www.jpanafrican.org/docs/vol8no3/8.3-8-Olatunji.pdf"
+    },
+    {
+      "id": "ifa",
+      "title": "UNESCO，Ifa divination system",
+      "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+    },
+    {
+      "id": "sikidy",
+      "title": "Madagascar Sikidy 民族数学研究",
+      "url": "https://revista.etnomatematica.org/index.php/RevLatEm/article/download/722/587"
+    },
+    {
+      "id": "hd",
+      "title": "Jovian Archive，体系原始术语及起始年份",
+      "url": "https://jovianarchive.com/pages/human-design-dictionary"
+    },
+    {
+      "id": "hdterms",
+      "title": "Jovian Archive，材料使用条款",
+      "url": "https://jovianarchive.com/pages/terms-and-conditions"
+    },
+    {
+      "id": "gene",
+      "title": "Gene Keys 官方，个人图谱出生输入",
+      "url": "https://genekeys.com/h/generate-profile/"
+    },
+    {
+      "id": "num",
+      "title": "A Test of Numerology，JASNH 13(2)，2017",
+      "url": "https://www.jasnh.com/pdf/Vol13-No2-article2.pdf"
+    },
+    {
+      "id": "tarot",
+      "title": "The Tarot School，生日牌算法",
+      "url": "https://www.tarotschool.com/BirthCards2.html"
+    },
+    {
+      "id": "celtic",
+      "title": "Robert Graves Review，Graves 与树历构想",
+      "url": "https://robertgravesreview.org/pdfs/essay_447.pdf"
+    },
+    {
+      "id": "roxy",
+      "title": "RoxyAPI，排盘接口跨领域参照测试，固定提交",
+      "url": "https://github.com/RoxyAPI/astrology-api-benchmark/tree/c2d9c442b9e2057dc34867fb2fe0ae5b7a01ea43"
+    },
+    {
+      "id": "cosine",
+      "title": "Cosine Astro，十组出生资料，三个聊天模型排盘",
+      "url": "https://www.cosineastro.com/en/ai/chatgpt-astrology-test"
+    },
+    {
+      "id": "vox",
+      "title": "Vox Stella，匿名名人盘辨认实验",
+      "url": "https://voxstella.app/blog/posts/blind-chart-reading-experiment"
+    },
+    {
+      "id": "vidhata",
+      "title": "Vidhata，31 盘及三模型同题测试",
+      "url": "https://vidhata.app/ai-astrology-benchmark"
+    }
+  ]
+}

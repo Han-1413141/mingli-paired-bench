@@ -1,0 +1,123 @@
+{
+  "schema": "maya-sacred-calendar/civil-day/1",
+  "version": "1.1",
+  "purpose": "Gregorian date to 260-day number and day names only",
+  "boundary": "use date as printed in place of birth, same label for its entire civil day",
+  "correlation": "GMT 584283 (Goodman-Martínez-Thompson), 4 Ajaw on 2012-12-21",
+  "day_names_source": "https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf#page=5",
+  "correlation_reference": "https://www.nature.com/articles/srep01597",
+  "regional_day_boundary_reference": "https://www.sicultura.gob.gt/wp-content/uploads/2021/06/Armonizacion-de-los-Calendarios-Mayas-1.pdf#page=46",
+  "community_ceremony": "https://admin.nuevo.agn.gt/pueblos-originarios-celebran-el-waqxaqib-batz-el-ano-nuevo-maya/",
+  "calendar_checks": [
+    {
+      "civil_date": "1939-11-26",
+      "coefficient": 4,
+      "field": "day_name_kiche",
+      "name": "B’atz’",
+      "source": "https://www.sicultura.gob.gt/wp-content/uploads/2021/06/Armonizacion-de-los-Calendarios-Mayas-1.pdf",
+      "locator": "p.46–47, pre-sunset reading"
+    },
+    {
+      "civil_date": "1940-11-25",
+      "coefficient": 5,
+      "field": "day_name_kiche",
+      "name": "Ajmaq",
+      "source": "https://www.sicultura.gob.gt/wp-content/uploads/2021/06/Armonizacion-de-los-Calendarios-Mayas-1.pdf",
+      "locator": "p.46–47, pre-sunset reading"
+    },
+    {
+      "civil_date": "1977-03-02",
+      "coefficient": 4,
+      "field": "day_name_kiche",
+      "name": "Iq’",
+      "source": "https://www.sicultura.gob.gt/wp-content/uploads/2021/06/Armonizacion-de-los-Calendarios-Mayas-1.pdf",
+      "locator": "Calendar round example"
+    },
+    {
+      "civil_date": "2000-01-01",
+      "coefficient": 11,
+      "field": "day_name_yucatec",
+      "name": "Ik’",
+      "source": "https://maya.nmai.si.edu/calendar/calendar-system",
+      "locator": "Gregorian Millennium example"
+    },
+    {
+      "civil_date": "2012-12-21",
+      "coefficient": 4,
+      "field": "day_name_yucatec",
+      "name": "Ajaw",
+      "source": "https://maya.nmai.si.edu/calendar/calendar-system",
+      "locator": "13.0.0.0.0 anchor"
+    },
+    {
+      "civil_date": "2025-01-18",
+      "coefficient": 8,
+      "field": "day_name_kiche",
+      "name": "B’atz’",
+      "source": "https://admin.nuevo.agn.gt/pueblos-originarios-celebran-el-waqxaqib-batz-el-ano-nuevo-maya/",
+      "locator": "dated ceremony with Ángel Zapeta, published 2025-01-19"
+    }
+  ],
+  "hong_kong_items": {
+    "C011": [
+      "Q045",
+      "Q046",
+      "Q047",
+      "Q048",
+      "Q049"
+    ],
+    "C012": [
+      "Q050",
+      "Q051",
+      "Q052",
+      "Q053",
+      "Q054"
+    ],
+    "C086": [
+      "Q396",
+      "Q397",
+      "Q398",
+      "Q399",
+      "Q400"
+    ],
+    "C092": [
+      "Q426",
+      "Q427",
+      "Q428",
+      "Q429",
+      "Q430"
+    ],
+    "C110": [
+      "Q516",
+      "Q517",
+      "Q518",
+      "Q519",
+      "Q520"
+    ],
+    "C111": [
+      "Q521",
+      "Q522",
+      "Q523",
+      "Q524",
+      "Q525"
+    ]
+  },
+  "historical_documented_ids": [
+    "DX01",
+    "DX02",
+    "DX03",
+    "DX04"
+  ],
+  "same_case_maya_human_results": null,
+  "model_dispatch": false,
+  "empty_chart_handoff_sha256": "0f3bd06c2af2a5dae664f1ce7519f35d85143a21faf03a5e41dad5b431a76fce",
+  "dated_source_audit_sha256": "78c441c7d4f4ce8ea1fec43a23a8fe9f09ed2a30b08c2a0445979c0385021a9f",
+  "community_day_sign_author": "Komon Tohil, Zunil, Quetzaltenango",
+  "community_day_sign_reference": "https://maya.nmai.si.edu/sites/default/files/resources/Significado%20de%20los%20dias%20del%20calendario%20sagrado%20maya.pdf",
+  "documented_inputs_sha256": {
+    "natal_inputs.json": "35f55faeca0837ad092a63ec1dda6c0e88ed9a75644fd407cb4ceac5fd295b7b",
+    "questions.json": "574263e288f606e2dc41db815fe3030d999d4a630a377719c3714e814dc69270"
+  },
+  "hong_kong_material_sha256": "7798a62337ab8e18b431b7edf5ebff8af4dc7ec3189d18c29884639dab72427f",
+  "hong_kong_material_definition": "SHA-256 of encoded(case_id -> {template: parsed no-chart packet, civil_date: ISO local source date}) using sorted JSON keys, indent 2, UTF-8 and one final LF. Original whole-file digests are archival references."
+}

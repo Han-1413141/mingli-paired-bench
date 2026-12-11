@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
-      - run: python -m pip install -e ".[charts]" pytest
+      - run: python -m pip install -e ".[charts,migration]" pytest
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Fetch the 17 pinned upstream files and verify their Git blob IDs
         run: python scripts/fetch_upstream.py --output "$RUNNER_TEMP/source"

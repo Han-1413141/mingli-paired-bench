@@ -1,0 +1,46 @@
+{
+  "schema": "dangsaju-protocol/1",
+  "track": "dangsaju",
+  "calendar_package": "korean-lunar-calendar",
+  "calendar_version": "0.3.1",
+  "input_sha256": {
+    "cases.jsonl": "97d17bd0f034338681ab1312577ae9270bdc5f93e88a03cdc346be50079bd370",
+    "items.jsonl": "515cd6f580467cf7845ad645200f922cb077f9398704d3fa5269d62222715177",
+    "subsets.json": "c39b7eb4bd932c7965a710ff4a5c586d82d073414f9eb7343503974ebd27921f"
+  },
+  "matched_protocol_sha256": "ea5f81f2b2f35b2a16af0965e1907e332b8766ec5a03f37284be5dd69dff35f2",
+  "matched_handoff_sha256": "0f3bd06c2af2a5dae664f1ce7519f35d85143a21faf03a5e41dad5b431a76fce",
+  "rule_source": "https://encykorea.aks.ac.kr/Article/E0013895",
+  "calendar_source": "https://pypi.org/project/korean-lunar-calendar/0.3.1/",
+  "year_boundary": "韩国阴历正月初一。生年地支对应十二星起点。",
+  "month_rule": "自年星起顺数，本月自一计；闰月沿用同名月序。",
+  "day_rule": "自月星起，初一为起点，顺数至生辰的阴历日。",
+  "hour_rule": "自日星起，子时为起点，顺数至题载时支。男女同取顺行。",
+  "clock_convention": "跨境复排采用出生地当地日期，按韩国阴阳历换算该公历日期；精确钟点减原题显式夏令时，子时始于23时、阴历日按当地标准时午夜换日。时支题沿用题载时支及生日，不从代表钟点二次扣夏令时。该约定未作韩国本土经度或真太阳时折算。",
+  "clean_chart": "四个阶段各给一颗星，不输出原始生日、时区、性别、题目、答案、事迹或断语。",
+  "worked_examples": [
+    {
+      "id": "KR-W01",
+      "source": "https://www.yeongnam.com/web/view.php?key=20110811.010260723550001",
+      "lunar_input": "蛇年三月初四辰时",
+      "expected": [
+        "天文",
+        "天驿",
+        "天艺",
+        "天权"
+      ]
+    },
+    {
+      "id": "KR-W02",
+      "source": "https://sajurok.com/column/dangsaju-meaning-how-to-read",
+      "lunar_input": "马年三月初八午时（原文虚构算例）",
+      "expected": [
+        "天福",
+        "天孤",
+        "天破",
+        "天刃"
+      ]
+    }
+  ],
+  "evaluation": "冠军百题按五题归一命例；另给 natal-migration-v1 的相同六例三十题追加一个盘面条件。同一人的四星不构成四个观测样本，近现代解释文字未纳入。独立追加条件不参与原冻结比较的先验排名。"
+}

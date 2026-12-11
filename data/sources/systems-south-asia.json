@@ -1,0 +1,779 @@
+{
+  "title": "南亚、东南亚和藏地的出生占星、历法与对照来源",
+  "checked_on": "2026-12-11",
+  "systems": [
+    {
+      "id": "jyotisa",
+      "name": "Jyotiṣa 印度占星与历算",
+      "region": "南亚",
+      "family": "传统总类",
+      "input": "依 Gaṇita、Horā、Saṃhitā 分科",
+      "eligibility": "体系索引",
+      "assessment": "不能将历算、问事和生盘并作一轨。",
+      "reference_ids": [
+        "IN-CLASS",
+        "IN-ICAS"
+      ]
+    },
+    {
+      "id": "parashari",
+      "name": "Parāśarī 本命占星",
+      "region": "印度及南亚",
+      "family": "Jyotiṣa／Horā／Jātaka",
+      "input": "当地生日、钟点、坐标、历史时区、岁差与分盘版本",
+      "eligibility": "同题经历测评候选",
+      "assessment": "可按相同命主及原题对照，生盘须验时地精度。",
+      "reference_ids": [
+        "IN-CLASS",
+        "IN-ICAS",
+        "IN-PUNE-AUTHOR",
+        "IN-REPORT"
+      ]
+    },
+    {
+      "id": "jaimini",
+      "name": "Jaimini Paddhati",
+      "region": "印度",
+      "family": "Jyotiṣa／Horā／Jātaka",
+      "input": "当地出生时地、指标星及运限规则",
+      "eligibility": "同题经历测评候选",
+      "assessment": "采用本派的指标星、星座相位及运限。",
+      "reference_ids": [
+        "IN-ICAS"
+      ]
+    },
+    {
+      "id": "kp",
+      "name": "Krishnamurti Paddhati（KP）",
+      "region": "印度",
+      "family": "Jyotiṣa／现代本命与问事",
+      "input": "精确出生钟点、经纬度、时区、岁差和宫头",
+      "eligibility": "同题经历测评候选",
+      "assessment": "约时跨次主星分界的题应登记为输入不确定。",
+      "reference_ids": [
+        "IN-KP",
+        "IN-RAO"
+      ]
+    },
+    {
+      "id": "tajika",
+      "name": "Tājika 年盘",
+      "region": "印度",
+      "family": "Jyotiṣa／年度回归",
+      "input": "原出生时地、目标年、年盘地点口径",
+      "eligibility": "指定年份的同题候选",
+      "assessment": "只接目标年明确且共同可见的经历题。",
+      "reference_ids": [
+        "IN-TAJ"
+      ]
+    },
+    {
+      "id": "panchanga",
+      "name": "Pañcāṅga 历算",
+      "region": "南亚",
+      "family": "Jyotiṣa／Gaṇita",
+      "input": "日期、地点、时区、日界和历书版本",
+      "eligibility": "规则与历算",
+      "assessment": "用历书检查 tithi、月宿等字段。",
+      "reference_ids": [
+        "IN-CLASS",
+        "IN-PAC"
+      ]
+    },
+    {
+      "id": "prasna",
+      "name": "Praśna 问事",
+      "region": "印度",
+      "family": "Jyotiṣa／问占",
+      "input": "发问时间与地点，部分方法另取数",
+      "eligibility": "单独问占",
+      "assessment": "需有真实发问时刻。",
+      "reference_ids": [
+        "IN-ICAS"
+      ]
+    },
+    {
+      "id": "muhurta",
+      "name": "Muhūrta 择时",
+      "region": "印度、尼泊尔等",
+      "family": "Jyotiṣa／择时",
+      "input": "拟办事项、地点、候选时段及规则",
+      "eligibility": "单独择时",
+      "assessment": "评分依据为规则选择，结果检验另需外证。",
+      "reference_ids": [
+        "IN-CLASS",
+        "NP-PATRO",
+        "LK-KEND"
+      ]
+    },
+    {
+      "id": "nadi_jataka",
+      "name": "Nāḍī 梵文生盘解释",
+      "region": "印度南部",
+      "family": "Jyotiṣa／文本化本命传统",
+      "input": "本命盘、指定文本与校本",
+      "eligibility": "规则与文献",
+      "assessment": "可据具体文本复原判断，尚无冻结适配器。",
+      "reference_ids": [
+        "IN-NADI"
+      ]
+    },
+    {
+      "id": "nadi_leaf",
+      "name": "Nāḍī 拇指寻叶",
+      "region": "印度南部及斯里兰卡",
+      "family": "Nāḍī／寻叶实践",
+      "input": "拇指索引、书叶及现场核对过程",
+      "eligibility": "仅资料",
+      "assessment": "仅凭出生日期不能复原所查原叶。",
+      "reference_ids": [
+        "IN-NADI"
+      ]
+    },
+    {
+      "id": "nepal_kundali",
+      "name": "尼泊尔 Janma Kuṇḍalī",
+      "region": "尼泊尔",
+      "family": "地方 Jyotiṣa 本命盘",
+      "input": "生日、钟点、地点、时区、历别",
+      "eligibility": "同题经历测评候选",
+      "assessment": "先核为当地历或公历及所属历书年版。",
+      "reference_ids": [
+        "NP-CUR",
+        "NP-PATRO"
+      ]
+    },
+    {
+      "id": "lanka_kendara",
+      "name": "斯里兰卡 Kendara",
+      "region": "斯里兰卡",
+      "family": "区域个人生盘",
+      "input": "出生日期、当地时刻、地点、历史时区",
+      "eligibility": "同题经历测评候选",
+      "assessment": "可对个人经历原题，须注明本地规则。",
+      "reference_ids": [
+        "LK-KEND",
+        "LK-SURVEY"
+      ]
+    },
+    {
+      "id": "lanka_porondam",
+      "name": "Visi Porondam 婚配",
+      "region": "斯里兰卡",
+      "family": "Kendara／双人婚配",
+      "input": "双方出生资料或两张生盘",
+      "eligibility": "双人规则或双人外证题",
+      "assessment": "单人卷不具备双人输入，婚配得分与实际婚姻结局分列。",
+      "reference_ids": [
+        "LK-KEND",
+        "LK-SURVEY"
+      ]
+    },
+    {
+      "id": "ashtakoota",
+      "name": "Aṣṭakūṭa 合婚计分",
+      "region": "印度北部",
+      "family": "Jyotiṣa／双人婚配",
+      "input": "有序双方月宿分段，或各自年月日时与时区",
+      "eligibility": "规则与历算",
+      "assessment": "四例合成样例可核逐项得分。",
+      "reference_ids": [
+        "IN-MILAN"
+      ]
+    },
+    {
+      "id": "tibetan_calendar",
+      "name": "藏历 Phugpa、Tsurphu 与不丹等变体",
+      "region": "藏地与喜马拉雅地区",
+      "family": "藏历算学",
+      "input": "当地历日、历法版本、闰月、重日与缺日",
+      "eligibility": "规则与历算",
+      "assessment": "按版本进行公历与藏历转换。",
+      "reference_ids": [
+        "TIB-CAL",
+        "TIB-MTK"
+      ]
+    },
+    {
+      "id": "tibetan_natal",
+      "name": "藏地本命历算与元素占算",
+      "region": "藏地及流散社区",
+      "family": "时轮历算及元素占算",
+      "input": "性别、出生日时地、历算版本",
+      "eligibility": "同题经历测评候选",
+      "assessment": "完整盘与仅用年属、五行等的简算分组。",
+      "reference_ids": [
+        "TIB-MTK",
+        "TIB-INPUT"
+      ]
+    },
+    {
+      "id": "thai_suriyayatra",
+      "name": "泰国 Suriyayātra 星位与上升点盘",
+      "region": "泰国",
+      "family": "区域历算／生盘",
+      "input": "出生时地、当地历法及上升点算法",
+      "eligibility": "同题经历测评候选",
+      "assessment": "文献中的建城事件是历算对照，不能作为个人经历。",
+      "reference_ids": [
+        "TH-LAGNA"
+      ]
+    },
+    {
+      "id": "thai_phrommachat",
+      "name": "泰国 Phrommachat",
+      "region": "泰国",
+      "family": "手册式年属与占算",
+      "input": "本地十二年位及所属手稿的其他分类",
+      "eligibility": "规则与文献",
+      "assessment": "可按指定本子查出生分类。",
+      "reference_ids": [
+        "TH-ANIMAL"
+      ]
+    },
+    {
+      "id": "myanmar_mahabote",
+      "name": "缅甸 Mahabote",
+      "region": "缅甸",
+      "family": "缅历／七类出生年与星期组合",
+      "input": "当地历日、对应缅历年及星期",
+      "eligibility": "日期型同题候选",
+      "assessment": "可生成七类特征，算法版本已核。",
+      "reference_ids": [
+        "MM-CAL"
+      ],
+      "paired_material": {
+        "protocol": "data/protocols/southeast-calendars.json",
+        "track": "mahabote",
+        "scope": "七宫教学版本，4月16日换年、当地民用星期取命星；区别于缅历七类值。",
+        "cases": 6,
+        "questions": 30,
+        "existing_model_runs": 0
+      }
+    },
+    {
+      "id": "myanmar_eight",
+      "name": "缅甸八日出生分类",
+      "region": "缅甸",
+      "family": "出生星期传统",
+      "input": "当地出生星期，星期三另需上下午",
+      "eligibility": "日期或时段型同题候选",
+      "assessment": "区别于七类 Mahabote。",
+      "reference_ids": [
+        "MM-8",
+        "MM-CAL"
+      ]
+    },
+    {
+      "id": "myanmar_zata",
+      "name": "缅甸传统 Zata 生盘",
+      "region": "缅甸",
+      "family": "传统个人生盘",
+      "input": "按原件确定时地与盘式",
+      "eligibility": "仅资料",
+      "assessment": "馆藏与文献有盘式线索，尚未有逐盘结局。",
+      "reference_ids": [
+        "MM-8"
+      ]
+    },
+    {
+      "id": "bali_pawukon",
+      "name": "巴厘 Pawukon / Wuku",
+      "region": "印度尼西亚巴厘岛",
+      "family": "210 日循环历",
+      "input": "当地历日与周期起点",
+      "eligibility": "日期型同题候选",
+      "assessment": "给出 wuku 等历日值，并登记哪些人得到重复组合。",
+      "reference_ids": [
+        "ID-BALI"
+      ],
+      "paired_material": {
+        "protocol": "data/protocols/southeast-calendars.json",
+        "track": "pawukon",
+        "scope": "出生地日出换日，七日、五日和 Wuku。",
+        "cases": 6,
+        "questions": 30,
+        "existing_model_runs": 0
+      }
+    },
+    {
+      "id": "java_weton",
+      "name": "爪哇 Weton / Neptu",
+      "region": "印度尼西亚爪哇",
+      "family": "七日星期与五日 Pasaran",
+      "input": "当地生日与周期起点；婚配需两人",
+      "eligibility": "日期型同题候选",
+      "assessment": "可按规则核对，35 日循环会让不同生日输入重复。",
+      "reference_ids": [
+        "ID-JAVA"
+      ],
+      "paired_material": {
+        "protocol": "data/protocols/southeast-calendars.json",
+        "track": "weton",
+        "scope": "出生地日落换日，七日、五日与 Neptu。",
+        "cases": 6,
+        "questions": 30,
+        "existing_model_runs": 0
+      }
+    },
+    {
+      "id": "laos_lunar",
+      "name": "老挝琅勃拉邦阴历生日占算",
+      "region": "老挝",
+      "family": "地方手稿传统",
+      "input": "当地阴历生日与原件算法",
+      "eligibility": "仅资料",
+      "assessment": "可定位手稿，尚无冻结转录和标准卷。",
+      "reference_ids": [
+        "LA-LUNAR"
+      ]
+    },
+    {
+      "id": "khmer_formula",
+      "name": "高棉占星用表",
+      "region": "柬埔寨",
+      "family": "地方手稿传统",
+      "input": "尚需根据手稿识别变量",
+      "eligibility": "仅资料",
+      "assessment": "馆藏可定位，未有独立验收结果。",
+      "reference_ids": [
+        "KH-FORM"
+      ]
+    },
+    {
+      "id": "vietnam_tuvi",
+      "name": "越南 Tử Vi",
+      "region": "越南",
+      "family": "紫微斗数区域传统",
+      "input": "出生日期、时辰、性别、当地历法、安星版本",
+      "eligibility": "同题经历测评候选",
+      "assessment": "先与原紫微轨按字段比较，区分实质差异和译名差异。",
+      "reference_ids": [
+        "VN-TUVI"
+      ]
+    },
+    {
+      "id": "vietnam_birth_year",
+      "name": "越南按出生年合婚",
+      "region": "越南",
+      "family": "地方年属合婚",
+      "input": "双方农历年；人口研究按公历出生年月估算",
+      "eligibility": "婚配选择与社会影响",
+      "assessment": "调查有外部记录，但普查缺具体生日与时刻。",
+      "reference_ids": [
+        "VN-MARRY"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "IN-CLASS",
+      "title": "印度 Jyotiṣa 三分及个人生盘",
+      "url": "https://sde.uoc.ac.in/sites/default/files/sde_videos/SKT2C08%28General%29.pdf",
+      "source_type": "大学教材",
+      "purpose": "体系列表",
+      "input": "Gaṇita、Horā/Jātaka、Saṃhitā",
+      "evidence": "无原题或个案",
+      "rights": "链接与方法说明"
+    },
+    {
+      "id": "IN-ICAS",
+      "title": "Indian Council of Astrological Sciences 课程",
+      "url": "https://icasindia.org/ICAS/JyotishVisharada.html",
+      "source_type": "专业协会",
+      "purpose": "Jaimini、问事和生盘等课程边界",
+      "input": "日期、时地依分科",
+      "evidence": "课程而非参赛记录",
+      "rights": "链接与方法说明"
+    },
+    {
+      "id": "IN-TAJ",
+      "title": "The Jewel of Annual Astrology",
+      "url": "https://wellcomecollection.org/works/xtr24m57",
+      "source_type": "原典校译",
+      "purpose": "Tājika 年盘",
+      "input": "出生太阳位置、目标年度；另定年盘地点",
+      "evidence": "原典与目录，无逐人结局",
+      "rights": "引目录，译文权利单独处理"
+    },
+    {
+      "id": "IN-KP",
+      "title": "KP Astrology Basics",
+      "url": "https://jyotishsarathi.com/en/guides/kp-astrology-basics",
+      "source_type": "实务方说明",
+      "purpose": "Krishnamurti Paddhati 宫头、星宿及次主星",
+      "input": "本地日时、经纬度、时区、精度与派别参数",
+      "evidence": "实务说明",
+      "rights": "链接与方法说明"
+    },
+    {
+      "id": "IN-NADI",
+      "title": "Patterns of Destiny: Hindu Nāḍī Astrology",
+      "url": "https://lup.lub.lu.se/search/publication/9d12b260-b9e8-4a70-87bf-a3a411882279",
+      "source_type": "学术专著",
+      "purpose": "区分拇指寻叶及梵文生盘传统",
+      "input": "分别需拇指/问答、或本命盘",
+      "evidence": "研究材料，非盲测卷",
+      "rights": "链接与方法说明"
+    },
+    {
+      "id": "IN-PAC",
+      "title": "Rashtriya Panchang",
+      "url": "https://mausam.imd.gov.in/responsive/rashtriyPanchang.php",
+      "source_type": "官方年历",
+      "purpose": "历算参考",
+      "input": "日期、所在地与历书版本",
+      "evidence": "官方历算结果",
+      "rights": "官方出版物，链接引用"
+    },
+    {
+      "id": "NP-PATRO",
+      "title": "Nepal Panchanga Niryanak Samitee 公告",
+      "url": "https://npns.gov.np/content/10/panchanga-publication-20830602/",
+      "source_type": "政府机构",
+      "purpose": "核对尼泊尔历书版本",
+      "input": "当地日期与历书年版",
+      "evidence": "公告，非答卷",
+      "rights": "链接引用"
+    },
+    {
+      "id": "NP-CUR",
+      "title": "CTEVT Prarambhik Jyotish 课程",
+      "url": "https://ctevt.org.np/public/uploads/docs/2019-06-11_Prarambhik%20Jyotish%20Curriculum%20L-%201%20Final.pdf",
+      "source_type": "官方职业课程",
+      "purpose": "尼泊尔 Jyotish 技能",
+      "input": "历书与时地视具体技能",
+      "evidence": "课程要求",
+      "rights": "链接引用"
+    },
+    {
+      "id": "LK-KEND",
+      "title": "2011 Field Survey Report: Sri Lanka",
+      "url": "https://www.natlib.lk/pdf/ich_sri_lanka.pdf",
+      "source_type": "非遗调查",
+      "purpose": "Kendara 与二十项 Visi Porondam",
+      "input": "双方生盘",
+      "evidence": "传统做法与婚俗记录",
+      "rights": "链接引用"
+    },
+    {
+      "id": "LK-SURVEY",
+      "title": "Jayasena & Vithanage 2017",
+      "url": "https://tiikm.com/publication/ICOSS_2017_Abstract_Book.pdf",
+      "source_type": "会议摘要",
+      "purpose": "5000 则征婚启事中的合盘偏好",
+      "input": "启事，通常不具备双方完整时地",
+      "evidence": "社会行为汇总，非婚姻结局",
+      "rights": "链接引用"
+    },
+    {
+      "id": "TIB-MTK",
+      "title": "Men-Tsee-Khang 藏历算学",
+      "url": "https://mentseekhang.org/introduction-to-tibetan-astrology/",
+      "source_type": "专业机构",
+      "purpose": "历算、元素、八卦与九宫数",
+      "input": "依元素简算或详细生盘而异",
+      "evidence": "机构方法说明",
+      "rights": "链接引用"
+    },
+    {
+      "id": "TIB-INPUT",
+      "title": "Men-Tsee-Khang 服务说明",
+      "url": "https://mentseekhang.org/faq/",
+      "source_type": "专业机构",
+      "purpose": "出生输入、服务边界",
+      "input": "机构收姓名、性别、日期、时间、地点",
+      "evidence": "服务说明，无逐盘结果",
+      "rights": "链接引用"
+    },
+    {
+      "id": "TIB-CAL",
+      "title": "Svante Janson, Tibetan Calendar Mathematics",
+      "url": "https://www2.math.uu.se/~svantejs/papers/calendars/tibet.pdf",
+      "source_type": "学术论文",
+      "purpose": "Phugpa、Tsurphu、不丹与蒙古变体",
+      "input": "公历日、历法、闰月与重缺日",
+      "evidence": "历算公式",
+      "rights": "引用方法，全文权利另计"
+    },
+    {
+      "id": "TH-LAGNA",
+      "title": "清迈建城盘研究",
+      "url": "https://sjst.psu.ac.th/journal/45-3/16.pdf",
+      "source_type": "学术论文",
+      "purpose": "泰国 Suriyayātra 历算与上升点",
+      "input": "地点、日期、时刻",
+      "evidence": "城市建制历史盘，非个人题库",
+      "rights": "链接引用"
+    },
+    {
+      "id": "TH-ANIMAL",
+      "title": "Phrommachat 手稿 Or 13650",
+      "url": "https://searcharchives.bl.uk/catalog/032-001608339",
+      "source_type": "馆藏原件目录",
+      "purpose": "十二动物年手册",
+      "input": "当地历法的年位及原稿分类",
+      "evidence": "馆藏描述",
+      "rights": "图片依据馆藏条款"
+    },
+    {
+      "id": "LA-LUNAR",
+      "title": "DREAMSEA 老挝琅勃拉邦手稿",
+      "url": "https://www.hmmlcloud.org/dreamsea/detail.php?msid=3364",
+      "source_type": "馆藏原件目录",
+      "purpose": "依阴历生日推算",
+      "input": "当地阴历生日",
+      "evidence": "手稿，无事件成绩",
+      "rights": "图片依据馆藏条款"
+    },
+    {
+      "id": "KH-FORM",
+      "title": "Traduction d'un formulaire d'astrologie par un Lettré khmer",
+      "url": "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004b79171415",
+      "source_type": "法国馆藏目录",
+      "purpose": "高棉术式",
+      "input": "依原件转录核定",
+      "evidence": "目录，无计算验收卷",
+      "rights": "图片依据馆藏条款"
+    },
+    {
+      "id": "MM-CAL",
+      "title": "Yan Naing Aye, Myanmar Calendar",
+      "url": "https://github.com/yan9a/mmcal/tree/9bd2349f168972daff44be026877080bb55e3a37",
+      "source_type": "作者源码",
+      "purpose": "缅历转换及七类 Mahabote",
+      "input": "缅历年、星期，源输入当地日期",
+      "evidence": "可执行历算法，不含命运标签",
+      "rights": "MIT（代码）"
+    },
+    {
+      "id": "MM-8",
+      "title": "Historical Dictionary of Burma (Myanmar)",
+      "url": "https://ndl.ethernet.edu.et/bitstream/123456789/54155/1/61.pdf.pdf",
+      "source_type": "参考书",
+      "purpose": "周三上午/下午的八日分类",
+      "input": "出生星期，周三加时段",
+      "evidence": "风俗资料",
+      "rights": "链接引用"
+    },
+    {
+      "id": "ID-BALI",
+      "title": "Adat Istiadat Daerah Bali",
+      "url": "https://repositori.kemendikdasmen.go.id/26958/1/ADAT%20ISTIADAT%20DAERAH%20BALI%201976-1977.pdf",
+      "source_type": "政府文化调查",
+      "purpose": "Pawukon、wuku、Otonan",
+      "input": "当地历日和周期锚点",
+      "evidence": "原著记录周期及出生礼",
+      "rights": "链接引用"
+    },
+    {
+      "id": "ID-JAVA",
+      "title": "Sebelas Maret University, Weton",
+      "url": "https://javanologi.uns.ac.id/2022/10/17/weton-en/",
+      "source_type": "大学研究中心",
+      "purpose": "七日星期、五日 Pasaran、Neptu",
+      "input": "当地历日，婚配需两人",
+      "evidence": "传统规则",
+      "rights": "链接引用"
+    },
+    {
+      "id": "VN-MARRY",
+      "title": "Ciscato, Do & Nguyen, Astrology and Matrimony",
+      "url": "https://www.econ.cuhk.edu.hk/wp-content/uploads/2025/08/AstroMatrimony-CDN-July2024.pdf",
+      "source_type": "工作论文、普查与调查",
+      "purpose": "婚配选择与亲友援助",
+      "input": "公开论文按出生年月估算农历年，缺日时",
+      "evidence": "论文及汇总；人口微数据另经 IPUMS",
+      "rights": "论文引用，微数据按授权访问"
+    },
+    {
+      "id": "IN-PUNE",
+      "title": "Narlikar 等，Current Science 96(5), 641–643 (2009)",
+      "url": "https://openurl.ebsco.com/contentitem/gcd%3A37600100?id=ebsco%3Agcd%3A37600100",
+      "source_type": "原创试验论文索引",
+      "purpose": "浦那人类盲测",
+      "input": "研究者向家庭采集日时地，参试者收编号盘",
+      "evidence": "两类各100例，未找到逐盘金标公开下载",
+      "rights": "原始儿童档案无再分发许可"
+    },
+    {
+      "id": "IN-PUNE-AUTHOR",
+      "title": "Narlikar, An Indian Test of Indian Astrology",
+      "url": "https://skepticalinquirer.org/2013/03/an-indian-test-of-indian-astrology/",
+      "source_type": "试验负责人详报",
+      "purpose": "人类对照、收卷与成绩",
+      "input": "仅确认编码盘，不能据此认定盘面日时地均遮挡",
+      "evidence": "27份各40盘，另机构 102/200",
+      "rights": "摘要及方法引用"
+    },
+    {
+      "id": "IN-PUNE-FOLLOW",
+      "title": "Rajopadhye & Ghatpande 2022",
+      "url": "https://skepticalinquirer.org/2022/05/indian-astrology-a-reality-check/",
+      "source_type": "原作者后续分析",
+      "purpose": "规则分组统计",
+      "input": "含原受试者和后增个案",
+      "evidence": "两组各338，有规则汇总，无公开逐案标签",
+      "rights": "摘要及方法引用"
+    },
+    {
+      "id": "IN-EXAM",
+      "title": "University of Delhi, Survey of Indian Astrology, May 2024",
+      "url": "https://sanskrit.du.ac.in/userfiles/downloads/QuestionPapers/MAQuestionPapers/May2024/4thSemMay2024/OEC_121303410_I_Survey%20of%20Indian%20Astrology.pdf",
+      "source_type": "大学原题",
+      "purpose": "课程考题",
+      "input": "知识题无出生日要求",
+      "evidence": "公开试卷，无本卷标准评分或考生成绩",
+      "rights": "只索引原题"
+    },
+    {
+      "id": "IN-UGC",
+      "title": "UGC-NET June 2014, Sanskrit Traditional Subjects 73",
+      "url": "https://www.ugcnetonline.in/question_papers_june2014.php",
+      "source_type": "国家考试目录",
+      "purpose": "含 Jyotisha 的混合科目",
+      "input": "知识题",
+      "evidence": "同届有官方答案目录，未将全卷记作占星题",
+      "rights": "公开题页，逐题复制许可未核定"
+    },
+    {
+      "id": "IN-QA",
+      "title": "OurNakshatra Jyotiṣa QA",
+      "url": "https://huggingface.co/datasets/OurNakshatra/ournakshatra-vedic-astrology-core/tree/dd1934fa80f58cdb636f83ca4f8e23b2cfd6aa9e",
+      "source_type": "公开问答语料",
+      "purpose": "术语、规则与资料检索",
+      "input": "题面文本，无需个人档案",
+      "evidence": "实取602行/594种去首尾空白题干，无模型逐题输出",
+      "rights": "CC BY 4.0（数据卡）"
+    },
+    {
+      "id": "IN-MILAN",
+      "title": "Vedic AI Kundli Milan calculation benchmark",
+      "url": "https://vedicai.co.in/accuracy/kundli-milan",
+      "source_type": "产品方公布算法比对",
+      "purpose": "北印度 Ashtakoota 合婚表格计分",
+      "input": "有序双方月亮宿分段或出生时间、日期和时区",
+      "evidence": "4个合成 JSON 样例；作者汇总11664对/93312因子",
+      "rights": "未确认再分发许可，只索引"
+    },
+    {
+      "id": "IN-LLM31",
+      "title": "Vidhata 三模型 31 盘对比",
+      "url": "https://vidhata.app/ai-astrology-benchmark",
+      "source_type": "产品方自测",
+      "purpose": "由原生日时地自行排盘",
+      "input": "每模型每盘两次，无工具",
+      "evidence": "186次输出的汇总，未找到逐题原始输出",
+      "rights": "产品页保留权利"
+    },
+    {
+      "id": "IN-KUNDLY",
+      "title": "Kundly AstroBench",
+      "url": "https://getkundly.com/accuracy/",
+      "source_type": "产品方自测",
+      "purpose": "内部排盘、阅读、安全",
+      "input": "混合情境与预排盘",
+      "evidence": "303次咨询汇总，27182个计算值、1383条断言，无公开逐题作答",
+      "rights": "产品页，链接引用"
+    },
+    {
+      "id": "IN-ASTROGENESIS",
+      "title": "AstroGenesis Dated-Event Benchmark",
+      "url": "https://astrogenesis.net/benchmark",
+      "source_type": "产品方回顾性规则测试",
+      "purpose": "Vimshottari 选窗内的已知事件比例",
+      "input": "名人出生资料；含占位午时，需分精度",
+      "evidence": "570人3445件；网页与公开 JSON 同表述指标不一致，不列统一基线",
+      "rights": "公开汇总，案例与人物数据权利另计"
+    },
+    {
+      "id": "IN-EPHEM",
+      "title": "Torilando1998/vedic-ephermeris-benchmark",
+      "url": "https://huggingface.co/datasets/Torilando1998/vedic-ephermeris-benchmark/tree/c0e4cc90597fecfb086bb5020c8382240b5ebc9c",
+      "source_type": "自报排盘基准，本地核查",
+      "purpose": "原始时地重排",
+      "input": "100行公开时区、当地钟点和经纬度",
+      "evidence": "太阳/月亮/上升星座分别符合0/11/8行；所谓模型率为一列常量",
+      "rights": "MIT（数据卡）；不采用该答案"
+    },
+    {
+      "id": "IN-RAO",
+      "title": "astro-timing-study",
+      "url": "https://github.com/L0ad1ing/astro-timing-study/tree/73a021e0080e0634b606c1b1994da04c2adbfe3e",
+      "source_type": "个人开源研究",
+      "purpose": "已知事件日期、规则排序和错配盘对照",
+      "input": "Astro-Databank 受源条款约束",
+      "evidence": "规则、结果和修正公开，私有清洗数据库未提交",
+      "rights": "代码 MIT；数据库无附带许可"
+    },
+    {
+      "id": "IN-REPORT",
+      "title": "Vedic Kundli Report Pipeline 合成报告及分项评分",
+      "url": "https://github.com/sap-bhatt/vedic-kundli-report-pipeline/tree/ede7029d00b6300016f339e4238f61f5285d516c",
+      "source_type": "开源模型产物与分项评审",
+      "purpose": "报告覆盖、盘面事实及解释质量",
+      "input": "三个虚构盘，各有12项分段任务",
+      "evidence": "36个案例与段落组合可逐一对齐，三份运行日志记录 claude-haiku-5-5、provider=file",
+      "rights": "仓库为 MIT；仅索引与总分"
+    },
+    {
+      "id": "VN-TUVI",
+      "title": "Nhật Nguyệt 越南 Tử Vi 排盘",
+      "url": "https://nhatnguyet.org/en/tien-ich/tu-vi",
+      "source_type": "越南实务排盘入口",
+      "purpose": "区域术语与排盘输入",
+      "input": "出生日期、时辰及所用历法",
+      "evidence": "排盘入口，无人类或模型成绩",
+      "rights": "链接引用"
+    }
+  ],
+  "verified_files": [
+    {
+      "source_id": "IN-QA",
+      "filename": "ournakshatra-vedic-astrology-core.jsonl",
+      "sha256": "7ba47270bec807b0e2d943437f787dd31597e69108d731107cf5a70f2b338c3c",
+      "rows": 602,
+      "unique_trimmed_questions": 594
+    },
+    {
+      "source_id": "IN-MILAN",
+      "url": "https://vedicai.co.in/accuracy/kundli-milan/fixtures.json",
+      "sha256": "d1f9879ace217f476c94eb0517a341c2f8f44c125bdb01fd75e6065638128b64",
+      "examples": 4
+    },
+    {
+      "source_id": "IN-EPHEM",
+      "filename": "vedic_ephemeris_benchmark.csv",
+      "sha256": "ec6445a85be3b69c07a467a5a17b3b3b0c12cd4ab95b856d0a7ce4ee94525b7c",
+      "rows": 100,
+      "independent_check": {
+        "swe_version": "2.10.03",
+        "backend": "Moshier",
+        "ayanamsa": "Lahiri",
+        "tzdata": "2026.6",
+        "sun_sign_match": 0,
+        "moon_sign_match": 11,
+        "ascendant_sign_match": 8
+      }
+    },
+    {
+      "source_id": "IN-ASTROGENESIS",
+      "url": "https://astrogenesis.net/dated-event-benchmark.json",
+      "sha256": "59cc0e3083e1c5d79d175db974fc426c09a443864e3a73f953c5066c52d7abf2",
+      "item_level_responses": false
+    },
+    {
+      "source_id": "MM-CAL",
+      "filename": "javascript/ceMmDateTime.js",
+      "sha256": "880a5a58b20a582f14e79c52f48afd26d7b0ef1063a8bff404d19368ec420b36"
+    },
+    {
+      "source_id": "IN-REPORT",
+      "filename": "examples/scores.json",
+      "sha256": "3f6a938b9cafdde4372caa9d9c551cd2af9e1a5b7592dadacac39b4bb4df1b0e",
+      "charts": 3,
+      "graded_sections_per_chart": 12,
+      "attribution": "claude-haiku-5-5; provider=file recorded in run logs"
+    }
+  ]
+}

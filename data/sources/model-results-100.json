@@ -1,0 +1,767 @@
+{
+  "study_date": "2026-12-11",
+  "questions": 100,
+  "cases": 20,
+  "years": [
+    2011,
+    2012,
+    2015,
+    2016
+  ],
+  "champion_points": 54,
+  "published_gpt6_bazi_thick": [
+    44,
+    49,
+    46
+  ],
+  "scope_sha256": "a29681a0090793423dc63be89a88c0703ecb761acacbbaa57a955e2df7b970f3",
+  "models": [
+    {
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "arm": "self_cli",
+      "metrics": {
+        "original_first_attempt": {
+          "questions": 100,
+          "hits": 36,
+          "answered": 90,
+          "coverage": 0.9,
+          "accuracy_planned": 0.36,
+          "accuracy_when_valid": 0.4
+        },
+        "technical_makeup_only": {
+          "questions": 10,
+          "hits": 2,
+          "answered": 10,
+          "coverage": 1.0,
+          "accuracy_planned": 0.2,
+          "accuracy_when_valid": 0.2
+        },
+        "with_technical_followup": {
+          "questions": 100,
+          "hits": 38,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.38,
+          "accuracy_when_valid": 0.38
+        }
+      },
+      "first_batch_sha256": "7043681cb9d7786aa8ce8bf30d0d64c7e46090a69ab96091da5b2b56433efaec"
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "max",
+      "arm": "self_cli",
+      "metrics": {
+        "original_first_attempt": {
+          "questions": 100,
+          "hits": 38,
+          "answered": 90,
+          "coverage": 0.9,
+          "accuracy_planned": 0.38,
+          "accuracy_when_valid": 0.4222222222222222
+        },
+        "technical_makeup_only": {
+          "questions": 10,
+          "hits": 1,
+          "answered": 10,
+          "coverage": 1.0,
+          "accuracy_planned": 0.1,
+          "accuracy_when_valid": 0.1
+        },
+        "with_technical_followup": {
+          "questions": 100,
+          "hits": 39,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.39,
+          "accuracy_when_valid": 0.39
+        }
+      },
+      "first_batch_sha256": "df4f693182af5eb566a857e9d33b26889eb7648a4bb370539e05d0cd9390516b"
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "effort": "max",
+      "arm": "self_cli",
+      "metrics": {
+        "original_first_attempt": {
+          "questions": 100,
+          "hits": 32,
+          "answered": 95,
+          "coverage": 0.95,
+          "accuracy_planned": 0.32,
+          "accuracy_when_valid": 0.3368421052631579
+        },
+        "technical_makeup_only": {
+          "questions": 5,
+          "hits": 2,
+          "answered": 5,
+          "coverage": 1.0,
+          "accuracy_planned": 0.4,
+          "accuracy_when_valid": 0.4
+        },
+        "with_technical_followup": {
+          "questions": 100,
+          "hits": 34,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.34,
+          "accuracy_when_valid": 0.34
+        }
+      },
+      "first_batch_sha256": "a39ff62977bb4f8cbac51ca3fc64ae5e5147054f8db053c4bd51c9401bc0fcb7"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "arm": "self_cli",
+      "metrics": {
+        "original_first_attempt": {
+          "questions": 100,
+          "hits": 31,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.31,
+          "accuracy_when_valid": 0.31
+        },
+        "technical_makeup_only": {
+          "questions": 0,
+          "hits": 0,
+          "answered": 0,
+          "coverage": null,
+          "accuracy_planned": null,
+          "accuracy_when_valid": null
+        },
+        "with_technical_followup": {
+          "questions": 100,
+          "hits": 31,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.31,
+          "accuracy_when_valid": 0.31
+        }
+      },
+      "first_batch_sha256": "9dcda1552abf6d69508c0eed2d5817697bdc3fa4f6e81388f247b3d779f541f8"
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "arm": "self_cli",
+      "metrics": {
+        "original_first_attempt": {
+          "questions": 100,
+          "hits": 37,
+          "answered": 80,
+          "coverage": 0.8,
+          "accuracy_planned": 0.37,
+          "accuracy_when_valid": 0.4625
+        },
+        "technical_makeup_only": {
+          "questions": 20,
+          "hits": 5,
+          "answered": 20,
+          "coverage": 1.0,
+          "accuracy_planned": 0.25,
+          "accuracy_when_valid": 0.25
+        },
+        "with_technical_followup": {
+          "questions": 100,
+          "hits": 42,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.42,
+          "accuracy_when_valid": 0.42
+        }
+      },
+      "first_batch_sha256": "aa17f0770f4843431050f1d9a076b71eda09278aeb8fd98de3e7e0b066239480"
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "arm": "no_self_cli_python",
+      "metrics": {
+        "original_first_attempt": {
+          "questions": 100,
+          "hits": 43,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.43,
+          "accuracy_when_valid": 0.43
+        },
+        "technical_makeup_only": {
+          "questions": 0,
+          "hits": 0,
+          "answered": 0,
+          "coverage": null,
+          "accuracy_planned": null,
+          "accuracy_when_valid": null
+        },
+        "with_technical_followup": {
+          "questions": 100,
+          "hits": 43,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.43,
+          "accuracy_when_valid": 0.43
+        }
+      },
+      "first_batch_sha256": "aa17f0770f4843431050f1d9a076b71eda09278aeb8fd98de3e7e0b066239480"
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "arm": "self_cli_optimized",
+      "metrics": {
+        "original_first_attempt": {
+          "questions": 100,
+          "hits": 44,
+          "answered": 95,
+          "coverage": 0.95,
+          "accuracy_planned": 0.44,
+          "accuracy_when_valid": 0.4631578947368421
+        },
+        "technical_makeup_only": {
+          "questions": 5,
+          "hits": 0,
+          "answered": 5,
+          "coverage": 1.0,
+          "accuracy_planned": 0.0,
+          "accuracy_when_valid": 0.0
+        },
+        "with_technical_followup": {
+          "questions": 100,
+          "hits": 44,
+          "answered": 100,
+          "coverage": 1.0,
+          "accuracy_planned": 0.44,
+          "accuracy_when_valid": 0.44
+        }
+      },
+      "first_batch_sha256": "854416b71272b8f2b96d1121e423ff9a6a2dac0dfc7addb5be92dc916e433abd",
+      "makeup_batch_sha256": "6eec055ce3e17fab9193b5457cfd3f466cf113047a0b3f6a6a910e9df21aa786"
+    }
+  ],
+  "contrasts": {
+    "cli_vs_python": {
+      "original": {
+        "all": {
+          "question_count": 100,
+          "planned_slots": 100,
+          "scored_slots": 100,
+          "scope": "all_planned",
+          "counts": {
+            "n": 100,
+            "second_answered": 100,
+            "both_missed": 53,
+            "second_hit": 43,
+            "losses": 10,
+            "first_answered": 80,
+            "first_hit": 37,
+            "both_hit": 33,
+            "wins": 4
+          },
+          "diff_pp": -6.0,
+          "interval95_pp": [
+            -14.0,
+            2.0
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "unconfirmed | answered": 5,
+            "interrupted | answered": 15,
+            "answered | answered": 80
+          }
+        },
+        "both_valid": {
+          "question_count": 100,
+          "planned_slots": 100,
+          "scored_slots": 80,
+          "scope": "both_valid_answers",
+          "counts": {
+            "n": 80,
+            "first_answered": 80,
+            "second_answered": 80,
+            "first_hit": 37,
+            "second_hit": 39,
+            "losses": 6,
+            "both_hit": 33,
+            "both_missed": 37,
+            "wins": 4
+          },
+          "diff_pp": -2.5,
+          "interval95_pp": [
+            -9.23076923076923,
+            4.615384615384615
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "unconfirmed | answered": 5,
+            "interrupted | answered": 15,
+            "answered | answered": 80
+          }
+        }
+      },
+      "with_technical_followup": {
+        "all": {
+          "question_count": 100,
+          "planned_slots": 100,
+          "scored_slots": 100,
+          "scope": "all_planned",
+          "counts": {
+            "n": 100,
+            "first_answered": 100,
+            "second_answered": 100,
+            "both_missed": 51,
+            "first_hit": 42,
+            "second_hit": 43,
+            "losses": 7,
+            "both_hit": 36,
+            "wins": 6
+          },
+          "diff_pp": -1.0,
+          "interval95_pp": [
+            -8.0,
+            6.0
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "answered | answered": 100
+          }
+        },
+        "both_valid": {
+          "question_count": 100,
+          "planned_slots": 100,
+          "scored_slots": 100,
+          "scope": "both_valid_answers",
+          "counts": {
+            "n": 100,
+            "first_answered": 100,
+            "second_answered": 100,
+            "both_missed": 51,
+            "first_hit": 42,
+            "second_hit": 43,
+            "losses": 7,
+            "both_hit": 36,
+            "wins": 6
+          },
+          "diff_pp": -1.0,
+          "interval95_pp": [
+            -8.0,
+            6.0
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "answered | answered": 100
+          }
+        }
+      }
+    },
+    "historical_prompt_vs_cli": {
+      "first_attempt": {
+        "all_100": {
+          "all_slots": {
+            "question_count": 100,
+            "planned_slots": 100,
+            "scored_slots": 100,
+            "scope": "all_planned",
+            "counts": {
+              "n": 100,
+              "both_missed": 51,
+              "first_answered": 95,
+              "first_hit": 44,
+              "wins": 12,
+              "second_answered": 80,
+              "second_hit": 37,
+              "both_hit": 32,
+              "losses": 5
+            },
+            "diff_pp": 7.0,
+            "interval95_pp": [
+              -1.0,
+              15.0
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "unconfirmed | unconfirmed": 5,
+              "answered | interrupted": 15,
+              "answered | answered": 80
+            }
+          },
+          "both_valid": {
+            "question_count": 100,
+            "planned_slots": 100,
+            "scored_slots": 80,
+            "scope": "both_valid_answers",
+            "counts": {
+              "n": 80,
+              "first_answered": 80,
+              "second_answered": 80,
+              "first_hit": 39,
+              "second_hit": 37,
+              "wins": 7,
+              "both_hit": 32,
+              "both_missed": 36,
+              "losses": 5
+            },
+            "diff_pp": 2.5,
+            "interval95_pp": [
+              -5.0,
+              10.588235294117647
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "unconfirmed | unconfirmed": 5,
+              "answered | interrupted": 15,
+              "answered | answered": 80
+            }
+          }
+        },
+        "exact": {
+          "all_slots": {
+            "question_count": 12,
+            "planned_slots": 12,
+            "scored_slots": 12,
+            "scope": "all_planned",
+            "counts": {
+              "n": 12,
+              "first_answered": 12,
+              "second_answered": 12,
+              "first_hit": 4,
+              "second_hit": 5,
+              "both_hit": 4,
+              "both_missed": 7,
+              "losses": 1
+            },
+            "diff_pp": -8.333333333333334,
+            "interval95_pp": [
+              -25.0,
+              0.0
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "answered | answered": 12
+            }
+          },
+          "both_valid": {
+            "question_count": 12,
+            "planned_slots": 12,
+            "scored_slots": 12,
+            "scope": "both_valid_answers",
+            "counts": {
+              "n": 12,
+              "first_answered": 12,
+              "second_answered": 12,
+              "first_hit": 4,
+              "second_hit": 5,
+              "both_hit": 4,
+              "both_missed": 7,
+              "losses": 1
+            },
+            "diff_pp": -8.333333333333334,
+            "interval95_pp": [
+              -25.0,
+              0.0
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "answered | answered": 12
+            }
+          }
+        },
+        "variant": {
+          "all_slots": {
+            "question_count": 17,
+            "planned_slots": 17,
+            "scored_slots": 17,
+            "scope": "all_planned",
+            "counts": {
+              "n": 17,
+              "both_missed": 9,
+              "first_answered": 12,
+              "first_hit": 8,
+              "wins": 4,
+              "second_answered": 7,
+              "second_hit": 4,
+              "both_hit": 4
+            },
+            "diff_pp": 23.529411764705884,
+            "interval95_pp": [
+              5.882352941176471,
+              46.15384615384615
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "unconfirmed | unconfirmed": 5,
+              "answered | interrupted": 5,
+              "answered | answered": 7
+            }
+          },
+          "both_valid": {
+            "question_count": 17,
+            "planned_slots": 17,
+            "scored_slots": 7,
+            "scope": "both_valid_answers",
+            "counts": {
+              "n": 7,
+              "first_answered": 7,
+              "second_answered": 7,
+              "first_hit": 6,
+              "second_hit": 4,
+              "wins": 2,
+              "both_hit": 4,
+              "both_missed": 1
+            },
+            "diff_pp": 28.571428571428573,
+            "interval95_pp": [
+              0.0,
+              100.0
+            ],
+            "usable_resamples": 3950,
+            "status_pairs": {
+              "unconfirmed | unconfirmed": 5,
+              "answered | interrupted": 5,
+              "answered | answered": 7
+            }
+          }
+        },
+        "same_date_only": {
+          "all_slots": {
+            "question_count": 1,
+            "planned_slots": 1,
+            "scored_slots": 1,
+            "scope": "all_planned",
+            "counts": {
+              "n": 1,
+              "first_answered": 1,
+              "second_answered": 1,
+              "first_hit": 1,
+              "second_hit": 1,
+              "both_hit": 1
+            },
+            "diff_pp": 0.0,
+            "interval95_pp": [
+              0.0,
+              0.0
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "answered | answered": 1
+            }
+          },
+          "both_valid": {
+            "question_count": 1,
+            "planned_slots": 1,
+            "scored_slots": 1,
+            "scope": "both_valid_answers",
+            "counts": {
+              "n": 1,
+              "first_answered": 1,
+              "second_answered": 1,
+              "first_hit": 1,
+              "second_hit": 1,
+              "both_hit": 1
+            },
+            "diff_pp": 0.0,
+            "interval95_pp": [
+              0.0,
+              0.0
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "answered | answered": 1
+            }
+          }
+        },
+        "no_same_date": {
+          "all_slots": {
+            "question_count": 70,
+            "planned_slots": 70,
+            "scored_slots": 70,
+            "scope": "all_planned",
+            "counts": {
+              "n": 70,
+              "first_answered": 70,
+              "first_hit": 31,
+              "wins": 8,
+              "both_missed": 35,
+              "second_answered": 60,
+              "second_hit": 27,
+              "losses": 4,
+              "both_hit": 23
+            },
+            "diff_pp": 5.714285714285714,
+            "interval95_pp": [
+              -4.285714285714286,
+              15.714285714285714
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "answered | interrupted": 10,
+              "answered | answered": 60
+            }
+          },
+          "both_valid": {
+            "question_count": 70,
+            "planned_slots": 70,
+            "scored_slots": 60,
+            "scope": "both_valid_answers",
+            "counts": {
+              "n": 60,
+              "first_answered": 60,
+              "second_answered": 60,
+              "first_hit": 28,
+              "second_hit": 27,
+              "losses": 4,
+              "both_hit": 23,
+              "both_missed": 28,
+              "wins": 5
+            },
+            "diff_pp": 1.6666666666666667,
+            "interval95_pp": [
+              -7.6923076923076925,
+              12.0
+            ],
+            "usable_resamples": 4000,
+            "status_pairs": {
+              "answered | interrupted": 10,
+              "answered | answered": 60
+            }
+          }
+        }
+      },
+      "with_technical_followup": {
+        "all_100": {
+          "question_count": 100,
+          "planned_slots": 100,
+          "scored_slots": 100,
+          "scope": "all_planned",
+          "counts": {
+            "n": 100,
+            "first_answered": 100,
+            "second_answered": 100,
+            "both_missed": 49,
+            "first_hit": 44,
+            "second_hit": 42,
+            "both_hit": 35,
+            "wins": 9,
+            "losses": 7
+          },
+          "diff_pp": 2.0,
+          "interval95_pp": [
+            -5.0,
+            9.0
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "answered | answered": 100
+          }
+        },
+        "exact": {
+          "question_count": 12,
+          "planned_slots": 12,
+          "scored_slots": 12,
+          "scope": "all_planned",
+          "counts": {
+            "n": 12,
+            "first_answered": 12,
+            "second_answered": 12,
+            "first_hit": 4,
+            "second_hit": 5,
+            "both_hit": 4,
+            "both_missed": 7,
+            "losses": 1
+          },
+          "diff_pp": -8.333333333333334,
+          "interval95_pp": [
+            -25.0,
+            0.0
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "answered | answered": 12
+          }
+        },
+        "variant": {
+          "question_count": 17,
+          "planned_slots": 17,
+          "scored_slots": 17,
+          "scope": "all_planned",
+          "counts": {
+            "n": 17,
+            "first_answered": 17,
+            "second_answered": 17,
+            "both_missed": 9,
+            "first_hit": 8,
+            "second_hit": 6,
+            "both_hit": 6,
+            "wins": 2
+          },
+          "diff_pp": 11.764705882352942,
+          "interval95_pp": [
+            0.0,
+            33.333333333333336
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "answered | answered": 17
+          }
+        },
+        "same_date_only": {
+          "question_count": 1,
+          "planned_slots": 1,
+          "scored_slots": 1,
+          "scope": "all_planned",
+          "counts": {
+            "n": 1,
+            "first_answered": 1,
+            "second_answered": 1,
+            "first_hit": 1,
+            "second_hit": 1,
+            "both_hit": 1
+          },
+          "diff_pp": 0.0,
+          "interval95_pp": [
+            0.0,
+            0.0
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "answered | answered": 1
+          }
+        },
+        "no_same_date": {
+          "question_count": 70,
+          "planned_slots": 70,
+          "scored_slots": 70,
+          "scope": "all_planned",
+          "counts": {
+            "n": 70,
+            "first_answered": 70,
+            "second_answered": 70,
+            "first_hit": 31,
+            "second_hit": 30,
+            "wins": 7,
+            "both_hit": 24,
+            "both_missed": 33,
+            "losses": 6
+          },
+          "diff_pp": 1.4285714285714286,
+          "interval95_pp": [
+            -7.142857142857143,
+            11.428571428571429
+          ],
+          "usable_resamples": 4000,
+          "status_pairs": {
+            "answered | answered": 70
+          }
+        }
+      }
+    }
+  },
+  "interval": {
+    "method": "paired case-cluster percentile bootstrap",
+    "draws": 4000,
+    "seed": 20261210
+  }
+}

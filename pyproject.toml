@@ -15,6 +15,12 @@ classifiers = ["Programming Language :: Python :: 3", "Topic :: Scientific/Engin
 
 [project.optional-dependencies]
 charts = ["lunar-python==1.4.8"]
+migration = [
+    "astronomy-engine==2.1.19",
+    "pyerfa==2.0.1.5",
+    "tzdata==2025.2",
+    "korean-lunar-calendar==0.3.1",
+]
 sources = ["beautifulsoup4==4.14.3", "Pillow>=12,<13"]
 
 [project.urls]

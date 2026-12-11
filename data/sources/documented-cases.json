@@ -1,0 +1,98 @@
+{
+  "schema": "documented-historical-cases/1",
+  "dataset_id": "paris-prize-records-v1",
+  "checked_date": "2026-12-11",
+  "sample": {
+    "cases": 4,
+    "objective_items": 4,
+    "items_per_person": 1,
+    "choices": 4,
+    "city": "Paris, France",
+    "registered_female": 4,
+    "birth_year_range": [
+      1893,
+      1915
+    ],
+    "all_deceased": true,
+    "selection": "purposive matched historical cohort"
+  },
+  "publisher_sources": [
+    {
+      "role": "birth registers",
+      "publisher": "Archives de Paris",
+      "url": "https://archives.paris.fr/"
+    },
+    {
+      "role": "dated archive transcription and scan provenance",
+      "publisher": "Open Gauquelin Database / Thierry Graff",
+      "url": "https://github.com/tig12/ogdb-wiki/tree/e85fbb844355c785f09a04acc0a7978a126b14cb",
+      "license_for_transcription": "CC BY-SA 4.0"
+    },
+    {
+      "role": "historical timed-data cross-check",
+      "publisher": "Open Gauquelin Database",
+      "url": "https://opengauquelin.org/downloads"
+    },
+    {
+      "role": "historical civil time",
+      "publisher": "IANA time zone database (2025b, Europe/Paris)",
+      "url": "https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz"
+    },
+    {
+      "role": "historical civil time corroboration",
+      "publisher": "French Senate",
+      "url": "https://www.senat.fr/rap/1989-1990/i1989_1990_0256.pdf"
+    },
+    {
+      "role": "chemistry award",
+      "publisher": "Nobel Prize",
+      "url": "https://api.nobelprize.org/2.1/nobelPrize/che/1935"
+    },
+    {
+      "role": "music composition award",
+      "publisher": "Académie de France à Rome",
+      "url": "https://villamedici.it/en/the-story/"
+    },
+    {
+      "role": "literary award",
+      "publisher": "Académie Goncourt",
+      "url": "https://www.academiegoncourt.com/tous-les-laureats-prix-goncourt"
+    },
+    {
+      "role": "piano competition placement",
+      "publisher": "Queen Elisabeth Competition (historical Eugène Ysaÿe competition)",
+      "url": "https://queenelisabethcompetition.be/en/competitions-details-laureates/events/piano-1938/"
+    }
+  ],
+  "outputs": {
+    "subject_tracks": [
+      "western",
+      "jyotish",
+      "no_chart"
+    ],
+    "files": 12,
+    "case_question_sha256": "574263e288f606e2dc41db815fe3030d999d4a630a377719c3714e814dc69270",
+    "handoff_sha256": "0c2997013bfcb9c834d8d8f5b57851406439f9780605e5790909ed6cba0c7773"
+  },
+  "primary": "hits out of four planned questions; unsuccessful or missing responses score zero",
+  "uniform_baseline": {
+    "per_item": "1/4",
+    "two_independent_choices": "1/16",
+    "all_four_independent_choices": "1/256",
+    "all_four_under_uniform_permutation": "1/24",
+    "a_preselected_pair_under_uniform_permutation": "1/12"
+  },
+  "human_baseline": null,
+  "outcomes": "Model and human attempts not part of this release.",
+  "chart_checks": {
+    "central_max_abs_degrees": 0.003579,
+    "max_is_rounded": true,
+    "stable_across_test_grid": {
+      "western": 3,
+      "jyotish": 2,
+      "both": 1
+    },
+    "sampling": "central-time whole-sign categorical chart compared at three clock readings and four city-coordinate perturbations per case; no probability distribution assumed"
+  },
+  "public_contains": "Aggregate metadata and source links only. Civil timestamps, original scans, subject mappings, questions, item keys and per-case charts held by local evaluator."
+}

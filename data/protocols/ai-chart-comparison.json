@@ -1,0 +1,136 @@
+{
+  "schema": "mingli-ai-chart-comparison/1",
+  "as_of": "2026-12-11",
+  "endpoint_policy": "independent single-user messages, no tools for models, separate purpose and frozen case key for each series",
+  "tracks": [
+    {
+      "id": "fatesign-zh-spec-single-v1",
+      "unit": "calendar test case",
+      "n": 12,
+      "prompt_style": "spec",
+      "language": "zh",
+      "runs_per_case": 1,
+      "fields": [
+        "year",
+        "month",
+        "day",
+        "hour"
+      ],
+      "scorable_nonempty_fields": 47,
+      "unknown_hour_policy": "require null hour for whole-chart score; omit from field denominator",
+      "source_commit": "c8187ee0dc458bc209d3144374328c60ca3456e5",
+      "source_url": "https://github.com/StarProtocolTeam/bazi-benchmark/tree/c8187ee0dc458bc209d3144374328c60ca3456e5",
+      "published_run": "2026-11-23",
+      "source_replay": {
+        "rows": 1872,
+        "models": 13,
+        "developers": 7,
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "styles": [
+          "plain",
+          "spec"
+        ],
+        "runs": 3,
+        "field_parser": "llm-eval/score.mjs",
+        "case_version": "1.0.0",
+        "source_raw_sha256_local_worktree": "3ac99ea8c44d5049e7d1a98e800e22908cfaa63b108d6d34b76c7c5f67d1bf98",
+        "raw_prompt_replacement_character_rows": 11,
+        "zh_spec_affected_rows": 8
+      },
+      "handoff_sha256": "105514f0531cebca63d35d9caf7ce3b7dd2a2d839d836a042cec2e4280f03fba"
+    },
+    {
+      "id": "original-chart-calculation-real8-v1",
+      "subjects": 5,
+      "units": 8,
+      "evidence": "read original chart before cross-checking with deterministic software",
+      "tracks": {
+        "bazi": {
+          "n": 3,
+          "fields": [
+            "year",
+            "month",
+            "day",
+            "hour"
+          ]
+        },
+        "ziwei": {
+          "n": 3,
+          "fields": [
+            "ming_branch",
+            "shen_branch",
+            "ziwei_branch",
+            "bureau"
+          ]
+        },
+        "western": {
+          "n": 2,
+          "fields": [
+            "sun",
+            "moon",
+            "mercury",
+            "mars",
+            "asc",
+            "mc",
+            "cusp2",
+            "cusp3"
+          ],
+          "degrees_domain": "[0,360)",
+          "tolerance_degrees": 0.1,
+          "reproducible_convention": "apparent geocentric tropical positions at given UT and place; Placidus house cusps"
+        }
+      },
+      "output": "single JSON object. Missing values fail per field. Reject duplicate keys, extra keys and unparsable objects.",
+      "whole_chart": "all required fields match",
+      "handoff_sha256": "dd462d6fbee3757cc68122c2ecc2463502db8e21e1e596322136f348a9078b1b"
+    }
+  ],
+  "engine_versions": {
+    "mingli-agent-cli": "0.4.0",
+    "ziwei-cli": "0.1.0",
+    "lunar-python": "1.4.8",
+    "iztro": "2.6.5",
+    "sxtwl": "2.0.7",
+    "pysweph": "2.10.3.6",
+    "astronomy-engine": "2.1.19"
+  },
+  "report_denominators": [
+    "scheduled charts per model and method",
+    "returned complete charts",
+    "scorable fields by subject and family",
+    "number of unique birth records"
+  ],
+  "status_categories": [
+    "correct",
+    "wrong",
+    "refusal",
+    "truncated",
+    "unparsed",
+    "technical_error",
+    "unknown_receipt",
+    "not_sent"
+  ],
+  "coverage_sources": {
+    "OpenAI": "https://developers.openai.com/api/docs/models",
+    "Anthropic": "https://platform.claude.com/docs/en/models/overview",
+    "Google": "https://ai.google.dev/gemini-api/docs/models",
+    "DeepSeek": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "Alibaba": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "ByteDance": "https://ai.byteplus.com/en/model",
+    "Zhipu": "https://docs.z.ai/guides/overview/overview",
+    "MiniMax": "https://platform.minimax.io/docs/guides/models-intro",
+    "Moonshot": "https://platform.kimi.ai/docs/get-your-api-key",
+    "xAI": "https://docs.grok.com/developers/models",
+    "Mistral": "https://docs.mistral.ai/models",
+    "Cohere": "https://docs.cohere.com/docs/models",
+    "Meta": "https://dev.meta.ai/",
+    "Amazon": "https://docs.aws.amazon.com/nova/latest/userguide/what-is-nova.html",
+    "Baidu": "https://cloud.baidu.com/doc/qianfan/index.html",
+    "Tencent": "https://cloud.tencent.com/document/product/1729/104753",
+    "NVIDIA": "https://developer.nvidia.com/topics/ai/nemotron"
+  },
+  "catalog_comparison": "Catalog identifiers do not imply permission, independent weights, a compatible text API or completed exams."
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "natal-migration-public-protocol/2",
+  "source_commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+  "base_protocol": "natal-migration.json",
+  "base_protocol_sha256": "7ccf7f7898ad5cb27eb6c9618646c94adf769ddbf65c68179b57b0da55e1a9ca",
+  "case_ids": [
+    "C011",
+    "C012",
+    "C086",
+    "C092",
+    "C110",
+    "C111"
+  ],
+  "question_count": 30,
+  "shared_cohort_sha256": "21a26c939aeeb523a9387c8ca9f471de1d21f61bf683da53e92ff3539de9930e",
+  "frozen_step_reference": {
+    "protocol_sha256": "ea5f81f2b2f35b2a16af0965e1907e332b8766ec5a03f37284be5dd69dff35f2",
+    "handoff_sha256": "0f3bd06c2af2a5dae664f1ce7519f35d85143a21faf03a5e41dad5b431a76fce",
+    "chinese_chart_engine": "mingli-agent-cli/0.4.0",
+    "reference_ziwei_component": "ziwei-cli/0.1.0"
+  },
+  "chart_engines": {
+    "mingli-agent-cli/0.4.0": {
+      "chart_methods": {
+        "bazi": "Existing hash-verified local chart from mingli-agent-cli 0.4.0, sect 1. Uses local civil clock minus explicit DST.",
+        "ziwei": "Existing hash-verified local chart from mingli-agent-cli 0.4.0 / ziwei-cli 0.1.0. Uses local civil clock minus explicit DST."
+      },
+      "content_sha256": "62477ed2d587a4e1cb07aef3e3369293951c75bd4a633a69472ac2b268dcb2b5"
+    },
+    "lunar-python/1.4.8 + iztro/2.6.5": {
+      "chart_methods": {
+        "bazi": "lunar-python 1.4.8; sect 1, eight periods. Local civil clock minus explicitly recorded DST.",
+        "ziwei": "iztro 2.6.5; bySolar, Chinese language, palace positions, major and minor stars. Local civil clock minus explicitly recorded DST."
+      },
+      "content_sha256": "bf421bd69e3d26d4764ec85bcf799b086e710e19d19070bb32d904a359a7cdd6"
+    }
+  }
+}
