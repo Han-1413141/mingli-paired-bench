@@ -2,7 +2,7 @@
 
 这里用真实命例比较同一个 AI 读不同命盘时的表现。八字和紫微斗数共用一份 100 题的赛事卷，可以逐题比较，也可以跟历届冠军比。另一份 30 题的比赛卷保留相同的命主、问题和选项，用来比较七政四余、人类图、西洋占星等更多方法。
 
-**[挑一份试卷](docs/papers.md)　·　[看模型成绩](docs/results-100.md)　·　[在电脑上出题](docs/quickstart.md)**
+**[挑一份试卷](docs/papers.md)　·　[看各项实验在比什么](docs/experiments.md)　·　[看模型成绩](docs/results-100.md)　·　[在电脑上出题](docs/quickstart.md)**
 
 想核对一个分数，可以从[原题、答卷和成绩索引](data/README.md)开始。这里能找到赛事记录、原刊影像、上游模型作答和本项目的逐题选择，也可以[下载已归档的原始数据](https://github.com/Han-1413141/mingli-paired-bench/releases/tag/data-2026-12-11)。
 

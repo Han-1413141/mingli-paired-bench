@@ -7,6 +7,7 @@
 | 香港赛题来自哪一届，哪些答案有勘误 | [赛事、转写与使用范围](../docs/provenance-and-rights.md) · [555 道题的参考选项](raw/baziqa/reference_options.jsonl) · [取得固定版原卷的方法](raw/baziqa/README.md) |
 | 真人交过什么答案，模型能和哪些人比较 | [香港及国内赛事原始记录](raw/domestic-contests/) · [伦敦原刊题图和赛果](raw/london-reader-contests/) · [哪些年份有整届、分盘或逐题成绩](../docs/human-baselines.md) |
 | 同一批百题，原作者的 GPT-6 与我们的模型各选了什么 | [原作者三轮逐题选项](raw/baziqa/champion100_gpt6_bazi_thick.csv) · [本项目逐题选择](raw/model-runs/answers.jsonl) · [工具调用记录](raw/model-runs/tool-calls.jsonl) · [成绩比较](../docs/results-100.md) |
+| 六款公开工具与自研命理 CLI 怎么比 | [七个条件及发卷前登记](step-native-products/README.md) · [原始选择与缺答](step-native-products/results/choices.csv) · [双方都有选择的同题结果](step-native-products/results/paired.csv) |
 | 自研 CLI 实际检索了哪些古籍，模型收到了哪几段 | [四部书的版本和许可](classic-rag/README.md) · [九份实际入库的转录](classic-rag/wikisource-texts.zip) · [真实查询、段号与摘录位置](classic-rag/c006-query.json) |
 | 同一个 Step-5 通过 Step Code、Codex 和 DSH 答题，成绩是否改变 | [三种客户端的 300 个首答题位](step-hosts/first.csv) · [三方都交回选项的题](step-hosts/common-first.csv) · [独立判分和输入条件](../docs/step.md) |
 | 如何在不改选项的情况下估计盲猜得分 | [各字母和模型在相同原题上的成绩](sources/champion100-position-baselines.json) · [固定题组](protocols/joint-guessing.json) · [各组命中清单](sources/champion100-group-results.json) · [计分方法](../docs/chance-control.md) |
