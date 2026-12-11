@@ -1,0 +1,16 @@
+case_id,item_id,form,stage,status,displayed_choice,original_choice,correct
+C025,Q111,original_repeat,technical_supplement,unknown_held,,,
+C025,Q112,original_repeat,technical_supplement,unknown_held,,,
+C025,Q113,original_repeat,technical_supplement,unknown_held,,,
+C025,Q114,original_repeat,technical_supplement,unknown_held,,,
+C025,Q115,original_repeat,technical_supplement,unknown_held,,,
+C025,Q111,rot1,technical_supplement,answered,A,B,false
+C025,Q112,rot1,technical_supplement,answered,B,A,false
+C025,Q113,rot1,technical_supplement,answered,D,A,false
+C025,Q114,rot1,technical_supplement,answered,A,D,false
+C025,Q115,rot1,technical_supplement,answered,C,D,false
+C025,Q111,rot3,technical_supplement,unknown_held,,,
+C025,Q112,rot3,technical_supplement,unknown_held,,,
+C025,Q113,rot3,technical_supplement,unknown_held,,,
+C025,Q114,rot3,technical_supplement,unknown_held,,,
+C025,Q115,rot3,technical_supplement,unknown_held,,,
