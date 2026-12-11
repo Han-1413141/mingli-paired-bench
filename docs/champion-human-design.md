@@ -54,3 +54,8 @@ python scripts/summarize_champion_bodygraph.py --folder LOCAL/champion-human-des
 ~~~sh
 python scripts/verify_champion_chart_pair.py --local-root LOCAL --out LOCAL/champion-chart-pair-v1/step-handoff.json
 ~~~
+
+
+## 已收模型首答
+
+[Step-5 冠军卷的逐题首答和最新阶段成绩](../data/step-champion/README.md)按各卷登记的公开题号给出模型选项、弃答和判定结果，区分完整年度和共同实收题。

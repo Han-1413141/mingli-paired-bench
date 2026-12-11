@@ -64,3 +64,8 @@ python scripts/build_champion_qizheng.py --root LOCAL --human-design HUMAN_DESIG
 ## 首盘结果
 
 阶跃 Step-5（max）在 C004 交回五个有效选项，七政四余组答对 **0/5**。同一盘的人类图组收到了供应商的内容过滤终止回执，五道题均没有得到最终选择。C004 属于 2011 年，该届公布的冠军成绩为全届 8/15，未公布这五题的单盘分。两组余下的 16 盘另行登记，保留与原卷相同的盘面和题目。首盘原件只计一次。[两组的原生回执和计分口径](../data/sources/step-champion-pilots-c004.json)
+
+
+## 已收模型首答
+
+[Step-5 冠军卷的逐题首答和最新阶段成绩](../data/step-champion/README.md)按各卷登记的公开题号给出模型选项、弃答和判定结果，区分完整年度和共同实收题。

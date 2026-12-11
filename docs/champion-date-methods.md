@@ -44,3 +44,8 @@ python -B scripts/build-champion-date-methods.py --local ../mingli-paired-bench-
 ## 首盘结果
 
 阶跃 Step-5（max）在“只给公历生日和共同资料”的 C004 对照卷上交回五个明确弃答。五道题均有终答记录，有效选项为零。2011 年冠军只公布了全届 15 题的成绩，不能给 C004 的五题填写冠军分。[首盘收件与判分](../data/sources/step-champion-pilots-c004.json)
+
+
+## 已收模型首答
+
+[Step-5 冠军卷的逐题首答和最新阶段成绩](../data/step-champion/README.md)按各卷登记的公开题号给出模型选项、弃答和判定结果，区分完整年度和共同实收题。
