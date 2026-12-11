@@ -1,0 +1,116 @@
+{
+  "first": {
+    "step_code": {
+      "planned": 100,
+      "answered": 55,
+      "hits": 22,
+      "status_counts": {
+        "interrupted": 40,
+        "answered": 55,
+        "refused": 5
+      }
+    },
+    "codex": {
+      "planned": 100,
+      "answered": 65,
+      "hits": 23,
+      "status_counts": {
+        "interrupted": 25,
+        "answered": 65,
+        "refused": 5,
+        "unconfirmed": 5
+      }
+    },
+    "dsh": {
+      "planned": 100,
+      "answered": 65,
+      "hits": 25,
+      "status_counts": {
+        "interrupted": 30,
+        "answered": 65,
+        "unconfirmed": 5
+      }
+    }
+  },
+  "common_first": {
+    "cases": [
+      "C006",
+      "C021",
+      "C026",
+      "C029",
+      "C034"
+    ],
+    "questions": 25,
+    "hits": {
+      "step_code": 8,
+      "codex": 8,
+      "dsh": 8
+    },
+    "three_same_choice": 13,
+    "all_three_correct": 4,
+    "pairwise": [
+      {
+        "host_a": "step_code",
+        "host_b": "codex",
+        "same_choice": 14,
+        "both_correct": 4,
+        "a_only_correct": 4,
+        "b_only_correct": 4,
+        "both_wrong": 13
+      },
+      {
+        "host_a": "step_code",
+        "host_b": "dsh",
+        "same_choice": 17,
+        "both_correct": 6,
+        "a_only_correct": 2,
+        "b_only_correct": 2,
+        "both_wrong": 15
+      },
+      {
+        "host_a": "codex",
+        "host_b": "dsh",
+        "same_choice": 17,
+        "both_correct": 6,
+        "a_only_correct": 2,
+        "b_only_correct": 2,
+        "both_wrong": 15
+      }
+    ]
+  },
+  "model": "step-5",
+  "effort": "max",
+  "as_of": "2026-12-11T18:27:08+08:00",
+  "supplements": {
+    "service_only/dsh": {
+      "positions": 10,
+      "answered": 10,
+      "hits": 4
+    },
+    "service_only/step_code": {
+      "positions": 10,
+      "answered": 10,
+      "hits": 4
+    },
+    "technical_makeup_v1/codex": {
+      "positions": 5,
+      "answered": 0,
+      "hits": 0
+    },
+    "technical_makeup_v1/dsh": {
+      "positions": 10,
+      "answered": 10,
+      "hits": 1
+    },
+    "technical_makeup_v1/step_code": {
+      "positions": 5,
+      "answered": 0,
+      "hits": 0
+    },
+    "technical_presend_recovery_v1/codex": {
+      "positions": 5,
+      "answered": 0,
+      "hits": 0
+    }
+  }
+}
