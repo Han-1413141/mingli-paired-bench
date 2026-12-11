@@ -35,6 +35,12 @@ python -m mingli_paired.views prepare --root ../mingli-local/work --out ../mingl
 python -m mingli_paired.scoring baseline --root ../mingli-local/work --subset human_paired100
 ```
 
+要像看试卷一样翻页，可以把生成的八字卷导出为网页。双击网页，在每个命盘下就能读到原题和选项。其他几份卷同样可导出，见[离线阅读和整套导出](offline-reader.md)。
+
+```shell
+python scripts/render_paper.py --paper ../mingli-local/bazi80 --out ../mingli-local/八字试卷.html
+```
+
 ## 文件里有什么
 
 例如，八字卷的 bazi80/packets 目录下有 16 份文件，每份对应一个命盘。模型只读这份题包。form.json 记录题号和选项顺序，交给评分程序。参考答案保存在 work/keys.jsonl，答题时不要把这个文件交给模型。紫微卷的用法相同。
