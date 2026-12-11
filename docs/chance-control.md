@@ -35,7 +35,26 @@
 
 首轮百题封存清单的 SHA-256，Astra 为 `7043681cb9d7786aa8ce8bf30d0d64c7e46090a69ab96091da5b2b56433efaec`，Sol 为 `df4f693182af5eb566a857e9d33b26889eb7648a4bb370539e05d0cd9390516b`。本页对应的分组清单文件 SHA-256 为 `85a053ee5f87d53172846f4bfa3963c05bd44a29fa8dd620627a88563c8b2c3f`。
 
-## 2015 年人类同卷成绩
+## 冠军百题上的模型对照
+
+下表比较八个完成冠军百题的模型条件，沿用上面的 49 个固定题组，属于事后分析。“首答全答组”指组内每题都交回了有效选项。三列的分母都是原定的 49 组，技术失收涉及的组仍占一个位置。最后一列仅补入事先登记的技术失收，八个条件都由此得到完整的百题答卷。
+
+| 模型及答题条件 | 首答全答组 | 首答全对组 | 含技术补测的全对组 |
+|---|---:|---:|---:|
+| GPT-6 Astra · high，仅离线 Python | 49 | 9 | 9 |
+| GPT-6 Astra · high，自研 CLI 与离线 Python | 32 | 6 | 8 |
+| GPT-6 Astra · high，同上并加历史提示词 | 44 | 9 | 9 |
+| GPT-6.2 Astra · max，自研 CLI 与离线 Python | 42 | 7 | 7 |
+| GPT-6.2 Astra · max，纯紫微工具 | 49 | 10 | 10 |
+| GPT-6.2 Sol · max，自研 CLI 与离线 Python | 39 | 8 | 9 |
+| GPT-6.1 Terra · max，自研 CLI 与离线 Python | 44 | 6 | 8 |
+| GPT-6 Luna · max，自研 CLI 与离线 Python | 49 | 5 | 5 |
+
+BaziQA 原作者的 GPT-6 八字厚盘在同样 100 题上三轮分别答对 44、49、46 题，按上述题组计分，三轮都是 **8/49 组全对**。本项目 GPT-6 high 使用自研 CLI 也是 8/49，加历史提示词为 9/49，仅给离线 Python 也是 9/49。这个结果和[单题比较](results-100.md)一致，两种计分方式都没有显示自研 CLI 稳定胜出。纯紫微组的 10/49 来自另一型号及档位。
+
+可以下载[本项目逐题记录](../data/raw/model-runs/answers.jsonl)、[BaziQA 三轮逐题记录](../data/raw/baziqa/champion100_gpt6_bazi_thick.csv)和[各条件全对的组号](../data/sources/champion100-group-results.json)。运行 `python scripts/compare_champion_question_groups.py --check` 即可用这些公开文件核对本表。人类四届总分 54/100 无法还原为 49 组的结果。2015 年保留了部分选手的逐题选项，可以按当届的 17 组另行比较。
+
+## 2015 年获奖者的逐题记录
 
 [协会原公告的固定存档](https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2015_winners_forum_tid32958.txt)公布了五位获奖者逐题作答。将每人的选项与同一版赛事题键对照，逐盘核对公告小计后，按同一 17 组计分。
 

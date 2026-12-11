@@ -1,0 +1,356 @@
+{
+  "schema": "mingli-champion100-group-results/1",
+  "subset": "human_paired100",
+  "total_groups": 49,
+  "mean_guess_probability": "11367/196000",
+  "inputs_sha256": {
+    "data/raw/model-runs/answers.jsonl": "255af306c6862b10eee2b0baacbaa19158e59bd20bf117020109fe546d2291fa",
+    "data/raw/baziqa/champion100_gpt6_bazi_thick.csv": "054c67becbe776f46e2cac64332a216e5b4012daec32cd7bc97a7b71c2cf4119",
+    "data/protocols/joint-guessing.json": "85a053ee5f87d53172846f4bfa3963c05bd44a29fa8dd620627a88563c8b2c3f"
+  },
+  "official_api": [
+    {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "condition": "no_self_cli_python",
+      "first": {
+        "answered": 100,
+        "correct": 43,
+        "groups_answered": 49,
+        "groups_all_correct": 9,
+        "successful_group_ids": [
+          "human_paired100-G002",
+          "human_paired100-G004",
+          "human_paired100-G012",
+          "human_paired100-G015",
+          "human_paired100-G016",
+          "human_paired100-G017",
+          "human_paired100-G021",
+          "human_paired100-G027",
+          "human_paired100-G048"
+        ]
+      },
+      "including_makeup": {
+        "answered": 100,
+        "correct": 43,
+        "groups_answered": 49,
+        "groups_all_correct": 9,
+        "successful_group_ids": [
+          "human_paired100-G002",
+          "human_paired100-G004",
+          "human_paired100-G012",
+          "human_paired100-G015",
+          "human_paired100-G016",
+          "human_paired100-G017",
+          "human_paired100-G021",
+          "human_paired100-G027",
+          "human_paired100-G048"
+        ]
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "condition": "self_cli",
+      "first": {
+        "answered": 80,
+        "correct": 37,
+        "groups_answered": 32,
+        "groups_all_correct": 6,
+        "successful_group_ids": [
+          "human_paired100-G002",
+          "human_paired100-G012",
+          "human_paired100-G015",
+          "human_paired100-G017",
+          "human_paired100-G021",
+          "human_paired100-G027"
+        ]
+      },
+      "including_makeup": {
+        "answered": 100,
+        "correct": 42,
+        "groups_answered": 49,
+        "groups_all_correct": 8,
+        "successful_group_ids": [
+          "human_paired100-G002",
+          "human_paired100-G011",
+          "human_paired100-G012",
+          "human_paired100-G015",
+          "human_paired100-G017",
+          "human_paired100-G021",
+          "human_paired100-G027",
+          "human_paired100-G048"
+        ]
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "condition": "self_cli_optimized",
+      "first": {
+        "answered": 95,
+        "correct": 44,
+        "groups_answered": 44,
+        "groups_all_correct": 9,
+        "successful_group_ids": [
+          "human_paired100-G004",
+          "human_paired100-G009",
+          "human_paired100-G012",
+          "human_paired100-G021",
+          "human_paired100-G024",
+          "human_paired100-G027",
+          "human_paired100-G041",
+          "human_paired100-G042",
+          "human_paired100-G048"
+        ]
+      },
+      "including_makeup": {
+        "answered": 100,
+        "correct": 44,
+        "groups_answered": 49,
+        "groups_all_correct": 9,
+        "successful_group_ids": [
+          "human_paired100-G004",
+          "human_paired100-G009",
+          "human_paired100-G012",
+          "human_paired100-G021",
+          "human_paired100-G024",
+          "human_paired100-G027",
+          "human_paired100-G041",
+          "human_paired100-G042",
+          "human_paired100-G048"
+        ]
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "condition": "self_cli",
+      "first": {
+        "answered": 100,
+        "correct": 31,
+        "groups_answered": 49,
+        "groups_all_correct": 5,
+        "successful_group_ids": [
+          "human_paired100-G003",
+          "human_paired100-G016",
+          "human_paired100-G017",
+          "human_paired100-G024",
+          "human_paired100-G041"
+        ]
+      },
+      "including_makeup": {
+        "answered": 100,
+        "correct": 31,
+        "groups_answered": 49,
+        "groups_all_correct": 5,
+        "successful_group_ids": [
+          "human_paired100-G003",
+          "human_paired100-G016",
+          "human_paired100-G017",
+          "human_paired100-G024",
+          "human_paired100-G041"
+        ]
+      }
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "effort": "max",
+      "condition": "self_cli",
+      "first": {
+        "answered": 95,
+        "correct": 32,
+        "groups_answered": 44,
+        "groups_all_correct": 6,
+        "successful_group_ids": [
+          "human_paired100-G008",
+          "human_paired100-G012",
+          "human_paired100-G017",
+          "human_paired100-G021",
+          "human_paired100-G041",
+          "human_paired100-G048"
+        ]
+      },
+      "including_makeup": {
+        "answered": 100,
+        "correct": 34,
+        "groups_answered": 49,
+        "groups_all_correct": 8,
+        "successful_group_ids": [
+          "human_paired100-G008",
+          "human_paired100-G012",
+          "human_paired100-G017",
+          "human_paired100-G021",
+          "human_paired100-G027",
+          "human_paired100-G034",
+          "human_paired100-G041",
+          "human_paired100-G048"
+        ]
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "condition": "self_cli",
+      "first": {
+        "answered": 90,
+        "correct": 36,
+        "groups_answered": 42,
+        "groups_all_correct": 7,
+        "successful_group_ids": [
+          "human_paired100-G008",
+          "human_paired100-G011",
+          "human_paired100-G012",
+          "human_paired100-G021",
+          "human_paired100-G027",
+          "human_paired100-G041",
+          "human_paired100-G042"
+        ]
+      },
+      "including_makeup": {
+        "answered": 100,
+        "correct": 38,
+        "groups_answered": 49,
+        "groups_all_correct": 7,
+        "successful_group_ids": [
+          "human_paired100-G008",
+          "human_paired100-G011",
+          "human_paired100-G012",
+          "human_paired100-G021",
+          "human_paired100-G027",
+          "human_paired100-G041",
+          "human_paired100-G042"
+        ]
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "condition": "ziwei_cli_only",
+      "first": {
+        "answered": 100,
+        "correct": 50,
+        "groups_answered": 49,
+        "groups_all_correct": 10,
+        "successful_group_ids": [
+          "human_paired100-G008",
+          "human_paired100-G011",
+          "human_paired100-G012",
+          "human_paired100-G016",
+          "human_paired100-G017",
+          "human_paired100-G019",
+          "human_paired100-G021",
+          "human_paired100-G033",
+          "human_paired100-G034",
+          "human_paired100-G041"
+        ]
+      },
+      "including_makeup": {
+        "answered": 100,
+        "correct": 50,
+        "groups_answered": 49,
+        "groups_all_correct": 10,
+        "successful_group_ids": [
+          "human_paired100-G008",
+          "human_paired100-G011",
+          "human_paired100-G012",
+          "human_paired100-G016",
+          "human_paired100-G017",
+          "human_paired100-G019",
+          "human_paired100-G021",
+          "human_paired100-G033",
+          "human_paired100-G034",
+          "human_paired100-G041"
+        ]
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "max",
+      "condition": "self_cli",
+      "first": {
+        "answered": 90,
+        "correct": 38,
+        "groups_answered": 39,
+        "groups_all_correct": 8,
+        "successful_group_ids": [
+          "human_paired100-G003",
+          "human_paired100-G004",
+          "human_paired100-G010",
+          "human_paired100-G012",
+          "human_paired100-G017",
+          "human_paired100-G027",
+          "human_paired100-G029",
+          "human_paired100-G041"
+        ]
+      },
+      "including_makeup": {
+        "answered": 100,
+        "correct": 39,
+        "groups_answered": 49,
+        "groups_all_correct": 9,
+        "successful_group_ids": [
+          "human_paired100-G003",
+          "human_paired100-G004",
+          "human_paired100-G010",
+          "human_paired100-G012",
+          "human_paired100-G017",
+          "human_paired100-G021",
+          "human_paired100-G027",
+          "human_paired100-G029",
+          "human_paired100-G041"
+        ]
+      }
+    }
+  ],
+  "published_baziqa_gpt6_thick": [
+    {
+      "answered": 100,
+      "correct": 44,
+      "groups_answered": 49,
+      "groups_all_correct": 8,
+      "successful_group_ids": [
+        "human_paired100-G004",
+        "human_paired100-G012",
+        "human_paired100-G014",
+        "human_paired100-G021",
+        "human_paired100-G027",
+        "human_paired100-G041",
+        "human_paired100-G042",
+        "human_paired100-G048"
+      ]
+    },
+    {
+      "answered": 100,
+      "correct": 49,
+      "groups_answered": 49,
+      "groups_all_correct": 8,
+      "successful_group_ids": [
+        "human_paired100-G004",
+        "human_paired100-G011",
+        "human_paired100-G012",
+        "human_paired100-G014",
+        "human_paired100-G017",
+        "human_paired100-G021",
+        "human_paired100-G027",
+        "human_paired100-G048"
+      ]
+    },
+    {
+      "answered": 100,
+      "correct": 46,
+      "groups_answered": 49,
+      "groups_all_correct": 8,
+      "successful_group_ids": [
+        "human_paired100-G004",
+        "human_paired100-G012",
+        "human_paired100-G014",
+        "human_paired100-G021",
+        "human_paired100-G027",
+        "human_paired100-G041",
+        "human_paired100-G042",
+        "human_paired100-G048"
+      ]
+    }
+  ]
+}
