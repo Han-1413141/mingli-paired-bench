@@ -9,7 +9,7 @@
 | 评分口径 | 成绩表没有列出逐题作答、每题分值或满分。40 道题可以按本项目的规则每题计 1 分，单列命中数和分母。真人成绩仍按学会公布的分数报告。 |
 | 模型条件 | 可以用赛后题解重建只含盘面与题干选项的图像试卷。本登记没有运行模型。 |
 
-[证据索引](../data/sources/iszn-evidence.json)给出逐题页码、命主编号、裁切坐标、26 张原件的网址和 SHA-256，以及不含姓名的成绩分布。学会的[另一版文章](https://iszntw.ezycourse.com/zh/blog/2023-國際紫微學會第二屆-命理師大賽-考題與成績公布/)与[官方 Facebook 公告](https://www.facebook.com/iszntaipei/posts/pfbid0geuBs3aWRVuVDRzFJYXumj2jUN5xPfXzbAdvHMCKV12wfjP51okLzoAxMwk4KUxml)指向同一届。[主办方解题节目一](https://www.youtube.com/watch?v=TGhuztdP2f8)及[节目二](https://www.youtube.com/watch?v=BBzqj6F2c7A)仅供查考，所有题数、答案和成绩均以主办方静态原件核对。2024、2025 年的整卷取证尚未完成，不计入以上数量。
+[证据索引](../data/sources/iszn-evidence.json)给出逐题页码、命主编号、裁切坐标、26 张原件的网址和 SHA-256，以及不含姓名的成绩分布。学会的[另一版文章](https://iszntw.ezycourse.com/zh/blog/2023-國際紫微學會第二屆-命理師大賽-考題與成績公布/)与[官方 Facebook 公告](https://www.facebook.com/iszntaipei/posts/pfbid0geuBs3aWRVuVDRzFJYXumj2jUN5xPfXzbAdvHMCKV12wfjP51okLzoAxMwk4KUxml)指向同一届。[主办方解题节目一](https://www.youtube.com/watch?v=TGhuztdP2f8)及[节目二](https://www.youtube.com/watch?v=BBzqj6F2c7A)仅供查考，所有题数、答案和成绩均以主办方静态原件核对。后续两届的卷量和真人赛分见下文。
 
 ## 模型看到什么
 
@@ -32,3 +32,15 @@ python scripts/build_iszn.py score --key ../iszn-local/judge/key.json --predicti
 预测文件是按题号列出选项位置的 JSON 对象，例如 `{"ISZN23-Q01": 2, "ISZN23-Q02": null}`，此处数字仅示格式。1–4 表示所选位置，`null` 表示弃答。缺席和弃答均不计分，分别报告。重复题号、未知题号、非整数或越界位置会使评分停止。分母固定为 40，程序不换算真人赛分。
 
 给受试系统只提供当前命主在 `candidate/` 下的盘与题图，不开放 `judge/`、证据索引或联网检索。原图含生辰和参赛者名单，学会页面未载明第三方公开再发布整卷的许可。请在符合来源与数据处理条件的本地环境重建，仅分享题号与汇总统计。
+
+
+## 2024 年以后的赛事
+
+| 届次 | 当届参赛者记述的卷量 | 实际取得的成绩材料 | 可用于外部验证的原题 |
+| --- | --- | --- | ---: |
+| 2024 年第三届 | 21 张命盘、40 题 | 第四名选手公布的盖章奖状及整张成绩表。184 条成绩，最高 82.5 分，中位数 50 分，最低 0 分。两人并列第四，同为 72.5 分。[参赛者原文与成绩表](https://jasonlee0404.pixnet.net/blog/posts/17346937431) | 0 |
+| 2025 年第四届 | 14 张命盘、40 道单选，限时 24 小时 | 参赛者保存的学会获奖公告列冠军 60 分两人、亚军 55 分一人、季军 52.5 分一人、优选 50 分两人。另一份手写自校卷为 19/40，选手自算 47.5 分。[原帖、公告截图与自校卷](https://airr69.pixnet.net/blog/posts/16197061304) | 0 |
+
+2024 年的成绩分布按原表的行号和分数列转录。2025 年学会公告只列出六名获奖者，另请参赛者自行对照原公告所附答案。现存截图显示了这段说明，个人自校卷也保留了四十格作答记录。用这些材料可以核对该届的获奖分数和一份个人自报成绩。两届仍缺少可与答案逐题对应的命盘、题干和选项，无法重建同卷测试。[成绩分布、图片来源和 SHA-256](../data/sources/iszn-later-editions.json)
+
+截至 2026 年 12 月 11 日，学会 EzyCourse 站点地图有 678 个页面地址，其中 492 个属于部落格路径。含比赛题解的两条路径均指向 2023 年第二届。另查了学会迁移后的 Teachify 公开课程目录、商城商品标题、官方频道返回的 728 条视频和 38 条直播标题。2025 年上线的系列视频中，八条题名注明第二届，第 9 和第 11 节的题名只标节数。所查公开来源尚无可确认的 2026 年当届原卷或榜单。学会社交平台的原公告未能直接读取，2025 年成绩的证据来自参赛者保存的学会公告截图。[课程网站点地图](https://iszntw.ezycourse.com/sitemap.xml) · [学会课程迁移公告](https://iszncourses.kaik.io/posts/start-teaching) · [官方频道](https://www.youtube.com/@iszntaipei/videos)

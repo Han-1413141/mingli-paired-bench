@@ -1,0 +1,310 @@
+{
+  "schema": "iszn-later-editions-evidence/1",
+  "checked_on": "2026-12-11",
+  "organizer": "社團法人國際紫微學會（台灣 ISZN）",
+  "use": "真人赛分及赛制的来源记录。已核得可逐题验证的后续赛卷共0份。",
+  "editions": {
+    "2024": {
+      "edition": 3,
+      "held": "2024-11",
+      "report_url": "https://jasonlee0404.pixnet.net/blog/posts/17346937431",
+      "artifacts": [
+        {
+          "type": "参赛者公开的学会盖章获奖证书",
+          "url": "https://pimg.1px.tw/jasonlee0404/1737634906-1459903593-g.jpg",
+          "sha256": "c4bdfcf34e788b60d825e7b93316805b6d260a0df6c99f138f871c0850d10de3"
+        },
+        {
+          "type": "参赛者公开的第三届成绩表",
+          "url": "https://pimg.1px.tw/jasonlee0404/1737634906-45225907-g.jpg",
+          "sha256": "d5d27203dd0575ebb823e81f8abde781e52be7335bbfd9167f88fe2f9238fda1"
+        }
+      ],
+      "paper_size_reported_by_entrant": {
+        "charts": 21,
+        "items": 40
+      },
+      "observed_result_rows": 184,
+      "highest_reported_points": 82.5,
+      "median_reported_points": 50.0,
+      "lowest_reported_points": 0,
+      "reported_score_histogram_by_table_rows": [
+        {
+          "first_row": 1,
+          "last_row": 1,
+          "reported_points": 82.5,
+          "records": 1
+        },
+        {
+          "first_row": 2,
+          "last_row": 2,
+          "reported_points": 77.5,
+          "records": 1
+        },
+        {
+          "first_row": 3,
+          "last_row": 6,
+          "reported_points": 75,
+          "records": 4
+        },
+        {
+          "first_row": 7,
+          "last_row": 8,
+          "reported_points": 72.5,
+          "records": 2
+        },
+        {
+          "first_row": 9,
+          "last_row": 13,
+          "reported_points": 70,
+          "records": 5
+        },
+        {
+          "first_row": 14,
+          "last_row": 19,
+          "reported_points": 67.5,
+          "records": 6
+        },
+        {
+          "first_row": 20,
+          "last_row": 23,
+          "reported_points": 65,
+          "records": 4
+        },
+        {
+          "first_row": 24,
+          "last_row": 25,
+          "reported_points": 62.5,
+          "records": 2
+        },
+        {
+          "first_row": 26,
+          "last_row": 33,
+          "reported_points": 60,
+          "records": 8
+        },
+        {
+          "first_row": 34,
+          "last_row": 54,
+          "reported_points": 57.5,
+          "records": 21
+        },
+        {
+          "first_row": 55,
+          "last_row": 79,
+          "reported_points": 55,
+          "records": 25
+        },
+        {
+          "first_row": 80,
+          "last_row": 91,
+          "reported_points": 52.5,
+          "records": 12
+        },
+        {
+          "first_row": 92,
+          "last_row": 107,
+          "reported_points": 50,
+          "records": 16
+        },
+        {
+          "first_row": 108,
+          "last_row": 126,
+          "reported_points": 47.5,
+          "records": 19
+        },
+        {
+          "first_row": 127,
+          "last_row": 138,
+          "reported_points": 45,
+          "records": 12
+        },
+        {
+          "first_row": 139,
+          "last_row": 147,
+          "reported_points": 42.5,
+          "records": 9
+        },
+        {
+          "first_row": 148,
+          "last_row": 158,
+          "reported_points": 40,
+          "records": 11
+        },
+        {
+          "first_row": 159,
+          "last_row": 163,
+          "reported_points": 37.5,
+          "records": 5
+        },
+        {
+          "first_row": 164,
+          "last_row": 175,
+          "reported_points": 35,
+          "records": 12
+        },
+        {
+          "first_row": 176,
+          "last_row": 176,
+          "reported_points": 32.5,
+          "records": 1
+        },
+        {
+          "first_row": 177,
+          "last_row": 179,
+          "reported_points": 30,
+          "records": 3
+        },
+        {
+          "first_row": 180,
+          "last_row": 181,
+          "reported_points": 27.5,
+          "records": 2
+        },
+        {
+          "first_row": 182,
+          "last_row": 182,
+          "reported_points": 22.5,
+          "records": 1
+        },
+        {
+          "first_row": 183,
+          "last_row": 183,
+          "reported_points": 20,
+          "records": 1
+        },
+        {
+          "first_row": 184,
+          "last_row": 184,
+          "reported_points": 0,
+          "records": 1
+        }
+      ],
+      "notes": "证书和成绩表第7行对应并列第四名72.5分。按表内人数序号及分数列抄录；末段名次列有重复，未据其重排。0分行原样保留。成绩表不提供每人的试题选择。",
+      "recovered_complete_items": 0,
+      "organizer_key_obtained": false,
+      "candidate_bundle_available": false
+    },
+    "2025": {
+      "edition": 4,
+      "held": "2025-11-15/2025-11-16",
+      "report_url": "https://airr69.pixnet.net/blog/posts/16197061304",
+      "artifacts": [
+        {
+          "type": "学会获奖公告封面，经参赛者文章保存",
+          "url": "https://pimg.1px.tw/airr69/1764336105-393660751-g.jpg",
+          "sha256": "5ceb7097b28a33a6cc72de75165b84c8b6537abe574282053ada717a7069c108"
+        },
+        {
+          "type": "参赛者的手写作答和自校格子",
+          "url": "https://pimg.1px.tw/airr69/1764336166-2930482460-g.jpg",
+          "sha256": "fe2fb0f603ecfca8dd0919edf843edd3909470a4fce758ebe8e144d7a776b0fe"
+        },
+        {
+          "type": "学会发布的获奖分数与成绩说明，经参赛者截图保存",
+          "url": "https://pimg.1px.tw/airr69/1764336147-1538716900-g.jpg",
+          "sha256": "6072121813a83cae07cf77c515f10edab2b53857be255b82892af57c693259c5"
+        }
+      ],
+      "paper_size_reported_by_entrant": {
+        "charts": 14,
+        "items": 40,
+        "format": "单选",
+        "duration_hours": 24
+      },
+      "award_score_counts": [
+        {
+          "award": "冠軍",
+          "points": 60,
+          "count": 2
+        },
+        {
+          "award": "亞軍",
+          "points": 55,
+          "count": 1
+        },
+        {
+          "award": "季軍",
+          "points": 52.5,
+          "count": 1
+        },
+        {
+          "award": "優選勝",
+          "points": 50,
+          "count": 2
+        }
+      ],
+      "self_scored_paper": {
+        "correct": 19,
+        "out_of": 40,
+        "self_reported_points": 47.5,
+        "organizer_reported_rank": null
+      },
+      "notes": "学会截图称只公布获奖者成绩，并请学生自行对照该帖标准答案。现有截图展示获奖名单与说明；参赛者手写格子不含题干、选项或盘面。",
+      "recovered_complete_items": 0,
+      "organizer_key_obtained": false,
+      "candidate_bundle_available": false
+    },
+    "2026": {
+      "edition": null,
+      "event_confirmed_in_checked_sources": false,
+      "recovered_complete_items": 0,
+      "candidate_bundle_available": false
+    }
+  },
+  "organizer_scope": [
+    {
+      "url": "https://iszntw.ezycourse.com/sitemap.xml",
+      "sha256": "91856789f7f955eee64ff8e7a6ff7380df056188fa5c3c27805dc418ebcea390",
+      "listed_locations": 678,
+      "listed_blog_locations": 492,
+      "method": "检查去除网址编码后的页面路径，并核对部落格新消息分类。赛事题解两条均为既有2023第二届。"
+    },
+    {
+      "url": "https://iszntw.ezycourse.com/zh/blog/category/部落格01/1783/",
+      "method": "在公开的新消息分类核对各条标题。"
+    },
+    {
+      "url": "https://iszncourses.kaik.io/posts/start-teaching",
+      "method": "学会2026年2月页面说明部分线上课程迁至Teachify。"
+    },
+    {
+      "url": "https://iszncourses.kaik.io/llms.txt",
+      "sha256": "df00db0667a55ccb24df810d1f4fd8b051cf186122ab4157ddf6335048d27232",
+      "method": "公开内容目录未列后续赛事题解。"
+    },
+    {
+      "url": "https://iszntw.qdm.tw/sitemap.xml",
+      "sha256": "f1dc76b76b210fe8b177913dc4628ed2963128b08c66b80d8a11529b8f845a22",
+      "method": "核对商城站点地图中的商品标题、图注与链接。"
+    },
+    {
+      "url": "https://www.youtube.com/@iszntaipei/videos",
+      "returned_video_titles": 728,
+      "method": "按公开视频标题检索比赛、竞赛和试题。十条题名含大赛，八条明示第二届，两条仅标第9和第11节。"
+    },
+    {
+      "url": "https://www.youtube.com/@iszntaipei/streams",
+      "returned_stream_titles": 38,
+      "method": "核对返回的直播标题。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jO2eyi_Jbik",
+      "method": "第9节发表于2025年6月，标题未署赛事届次。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9SolrTISGtU",
+      "method": "第11节发表于2025年6月，标题未署赛事届次。"
+    },
+    {
+      "url": "https://www.facebook.com/iszntaipei/",
+      "method": "公开检索受站点访问限制；2025年获奖公告通过参赛者保存的截图核对。"
+    }
+  ],
+  "rights": "学会页面和参赛者文章未给出向第三方公开再分发后续试卷、个人作答或成绩表图像的授权。仅列链接、内容摘要值和不含姓名的统计。",
+  "external_validation": {
+    "new_questions": 0,
+    "admitted_editions": [],
+    "missing": "2024与2025都缺少可逐题核对的原卷命盘、题干、选项与学会答案。2026年未取得可确认届次的公开资料。"
+  }
+}

@@ -763,5 +763,135 @@
     "method": "paired case-cluster percentile bootstrap",
     "draws": 4000,
     "seed": 20261210
+  },
+  "published_baseline_on_our_valid_items": {
+    "author_condition": "gpt6_bazi_thick",
+    "author_source_sha256": "8197d413be91998998036e89ed34006e3ee6d84138d9be9ae6d98ee1419d6666",
+    "previous_90_summary_sha256": "aed31c8a346055dedbdadea008332d9b14c1b57b42a3572851ce7f1ad7f7beb4",
+    "study_scope_sha256": "a29681a0090793423dc63be89a88c0703ecb761acacbbaa57a955e2df7b970f3",
+    "accepted_keys": "原赛认可答案；2015年Q108有两个认可选项",
+    "source_type": "filters on archived choices and adjudicated same-option records",
+    "groups": {
+      "gpt-6-astra/high": {
+        "first_attempt": [
+          {
+            "author_run": 1,
+            "common_valid_slots": 80,
+            "ours_hits": 37,
+            "author_hits": 39,
+            "both_hit": 28,
+            "ours_only": 9,
+            "author_only": 11
+          },
+          {
+            "author_run": 2,
+            "common_valid_slots": 80,
+            "ours_hits": 37,
+            "author_hits": 43,
+            "both_hit": 31,
+            "ours_only": 6,
+            "author_only": 12
+          },
+          {
+            "author_run": 3,
+            "common_valid_slots": 80,
+            "ours_hits": 37,
+            "author_hits": 41,
+            "both_hit": 29,
+            "ours_only": 8,
+            "author_only": 12
+          }
+        ],
+        "with_technical_followup": [
+          {
+            "author_run": 1,
+            "common_valid_slots": 100,
+            "ours_hits": 42,
+            "author_hits": 44,
+            "both_hit": 31,
+            "ours_only": 11,
+            "author_only": 13
+          },
+          {
+            "author_run": 2,
+            "common_valid_slots": 100,
+            "ours_hits": 42,
+            "author_hits": 49,
+            "both_hit": 35,
+            "ours_only": 7,
+            "author_only": 14
+          },
+          {
+            "author_run": 3,
+            "common_valid_slots": 100,
+            "ours_hits": 42,
+            "author_hits": 46,
+            "both_hit": 33,
+            "ours_only": 9,
+            "author_only": 13
+          }
+        ]
+      },
+      "gpt-6.2-astra/max": {
+        "first_attempt": [
+          {
+            "author_run": 1,
+            "common_valid_slots": 90,
+            "ours_hits": 36,
+            "author_hits": 42,
+            "both_hit": 27,
+            "ours_only": 9,
+            "author_only": 15
+          },
+          {
+            "author_run": 2,
+            "common_valid_slots": 90,
+            "ours_hits": 36,
+            "author_hits": 46,
+            "both_hit": 28,
+            "ours_only": 8,
+            "author_only": 18
+          },
+          {
+            "author_run": 3,
+            "common_valid_slots": 90,
+            "ours_hits": 36,
+            "author_hits": 44,
+            "both_hit": 28,
+            "ours_only": 8,
+            "author_only": 16
+          }
+        ],
+        "with_technical_followup": [
+          {
+            "author_run": 1,
+            "common_valid_slots": 100,
+            "ours_hits": 38,
+            "author_hits": 44,
+            "both_hit": 28,
+            "ours_only": 10,
+            "author_only": 16
+          },
+          {
+            "author_run": 2,
+            "common_valid_slots": 100,
+            "ours_hits": 38,
+            "author_hits": 49,
+            "both_hit": 29,
+            "ours_only": 9,
+            "author_only": 20
+          },
+          {
+            "author_run": 3,
+            "common_valid_slots": 100,
+            "ours_hits": 38,
+            "author_hits": 46,
+            "both_hit": 29,
+            "ours_only": 9,
+            "author_only": 17
+          }
+        ]
+      }
+    }
   }
 }
