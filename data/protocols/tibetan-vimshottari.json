@@ -1,0 +1,39 @@
+{
+  "schema": "matched-tibetan-year-and-vimshottari/1",
+  "tracks": ["tibetan_phugpa_mewa", "jyotish_vimshottari"],
+  "case_order": ["C011", "C012", "C086", "C092", "C110", "C111"],
+  "material_sha256": "47a8bd447f5f88cd27134bb75e58181e557853bf0301f6b79eebf022ed9a73e3",
+  "handoff_sha256": "aa19a29b732655771962fe0deef4b2f33ae18d5153b922332603b9717963000f",
+  "caltib": {"version":"0.3.9","engine":"phugpa","wheel_sha256":"1962a2508013424d43815961e5e986696a685125651ff1953334b02a10e2f3ce"},
+  "losar_checks": {
+    "1950-02-17":"Janson table 1","1966-02-21":"Janson table 1",
+    "1971-02-26":"Janson table 1","1972-02-15":"Janson table 1",
+    "1980-02-17":"Janson table 1","1981-02-05":"Janson table 1",
+    "1982-02-24":"Janson table 1","2002-02-13":"Janson table 1",
+    "2024-02-10":"Dalai Lama office, contemporary Losar announcement",
+    "2026-02-18":"The Mirror issue 171, explicitly designated Phugpa"
+  },
+  "elemental_year_checks": [
+    {"date":"1950-07-01","animal":"虎","element":"铁","mewa":5,"refs":["janson","cornu"]},
+    {"date":"2023-07-01","animal":"兔","element":"水","mewa":4,"refs":["janson","erlewine"]},
+    {"date":"2024-07-01","animal":"龙","element":"木","mewa":3,"refs":["janson","erlewine"]}
+  ],
+  "vimshottari_checks": [
+    {"moon_degrees":140.61666666666667,"first":"金星","balance_years":9.075,"tolerance":0.000001,"ref":"maitreya"},
+    {"moon_degrees":50.11666666666667,"first":"月亮","balance_years":2.4125,"tolerance":0.000001,"ref":"bansal"},
+    {"moon_degrees":100.859,"first":"土星","balance_years":8.2755,"tolerance":0.002,"subperiod":"太阳","subperiod_remaining_days":73,"tolerance_days":1,"ref":"chennai"}
+  ],
+  "sources": {
+    "mentsee":"https://mentseekhang.org/introduction-to-tibetan-astrology/",
+    "janson":"https://www2.math.uu.se/~svantejs/papers/calendars/tibet.pdf#page=2",
+    "dalai-office":"https://www.dalailama.com/videos/losar-message-2024",
+    "mirror":"https://melong.online/wp-content/uploads/2026/03/20260325-THE-MIRROR-n.171-interactive-lr.pdf#page=24",
+    "cornu":"https://www.tibetanbuddhistencyclopedia.com/en/images/4/41/Tibetan_Astrology_%28_PDFDrive_%29.pdf#page=118",
+    "erlewine":"https://www.startypes.com/pdf/e-books/Tibetan-Astrology.pdf#page=289",
+    "caltib":"https://pypi.org/project/caltib/0.3.9/",
+    "maitreya":"https://saravali.github.io/astrology/dasa_balance.html",
+    "bansal":"https://storage.yandexcloud.net/j108/library/zjhjjzy2/Y.K._Bansal_-_Mathematical_Astrology.pdf#page=98",
+    "chennai":"https://jathakam-chart.com/guides/vimshottari-dasa-balance/",
+    "bphs":"https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf#page=76"
+  }
+}

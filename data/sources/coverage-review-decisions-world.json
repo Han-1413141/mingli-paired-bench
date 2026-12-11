@@ -1,0 +1,482 @@
+{
+  "schema": "system-coverage-decisions/1",
+  "as_of": "2026-12-11",
+  "additions": [
+    {
+      "id": "ayook-count",
+      "register": "global",
+      "name": "Ayöök（Mixe）260日历的出生日性格判断",
+      "kind": "method",
+      "region": "美洲·墨西哥瓦哈卡",
+      "input": "当地历日、数词、日名和社区对照；换算公历需有当地连续计日基准",
+      "assessment": "有特定日名的性格例解，可作文本及历法题。本次未取得同一人出生材料和随后独立测量的性格或事件。",
+      "sources": [
+        {
+          "id": "ayook",
+          "title": "Un  calendario de 260 días entre los ayöök de Oaxaca",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/view/17052"
+        },
+        {
+          "id": "ayook2",
+          "title": "Araceli Rojas，El calendario de 260 días y otros calendarios a la luz de la sabiduría de los ayöök de Oaxaca",
+          "url": "https://www.scielo.org.mx/scielo.php?pid=S0071-16752022000100175&script=sci_arttext"
+        }
+      ],
+      "aliases": [
+        "Mixe",
+        "Ayöök"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "global:maya"
+        },
+        {
+          "type": "compare",
+          "target": "global:nahua"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Rojas 与瓦哈卡守历者合作的民族志分别记载日象征、仪式、出生日性格及数值的强弱。",
+          "source_ids": [
+            "ayook",
+            "ayook2"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "Rojas 记录数值怎样改变日名所对应性格的强弱。需用当地历日对照。",
+        "source_ids": [
+          "ayook",
+          "ayook2"
+        ]
+      },
+      "note": "有特定日名的性格例解，可作文本及历法题。本次未取得同一人出生材料和随后独立测量的性格或事件。"
+    },
+    {
+      "id": "zapotec-count",
+      "register": "global",
+      "name": "萨波特克 piyè／biyè 命名与占日",
+      "kind": "method",
+      "region": "美洲·墨西哥瓦哈卡",
+      "input": "原手稿、所属社区及当日历名；须区分出生当天与后来行占的日期",
+      "assessment": "手册81记1691、1693年的日月食供校历。墓葬记名与科尔多瓦记述支持日名命名，但历名可能取占日，不据此反推唯一生日。",
+      "sources": [
+        {
+          "id": "zap",
+          "title": "Urcid，Zapotec Writing，第46页的历日名讨论",
+          "url": "https://www.famsi.org/zapotecwriting/zapotec_text.pdf#page=46"
+        },
+        {
+          "id": "zap2",
+          "title": "FAMSI © 2005 - David Tavárez - Nicachi Songs: Zapotec Ritual Texts and Postclassic Ritual Knowledge in Colonial Oaxaca",
+          "url": "https://www.famsi.org/reports/02050/section02.htm"
+        },
+        {
+          "id": "zap3",
+          "title": "ECLIPSE RECORDS IN A CORPUS OF COLONIAL ZAPOTEC 260-DAY CALENDARS",
+          "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/eclipse-records-in-a-corpus-of-colonial-zapotec-260day-calendars/C463A73BC274B28B451FACE868459A33"
+        }
+      ],
+      "aliases": [
+        "piyè",
+        "biyè"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "global:mixtec"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Villa Alta 收存成套本地手抄历；萨波特克语日名与登记体系不能从玛雅表译出。",
+          "source_ids": [
+            "zap",
+            "zap2",
+            "zap3"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "原本可逐日核查；未把同属260日循环的其他民族姓名表套入此条。",
+        "source_ids": [
+          "zap",
+          "zap2",
+          "zap3"
+        ]
+      },
+      "note": "手册81记1691、1693年的日月食供校历。墓葬记名与科尔多瓦记述支持日名命名，但历名可能取占日，不据此反推唯一生日。"
+    },
+    {
+      "id": "hawaii-omen",
+      "register": "global",
+      "name": "夏威夷 kilo hōkū 与出生时的天象征兆",
+      "kind": "collection",
+      "region": "大洋洲·夏威夷",
+      "input": "地点、当地实际观测天象、记述来源与人物传承；单凭现代生日不足",
+      "assessment": "国家公园管理局述卡美哈梅哈一世诞生的风暴及异光传说，出生年有1753–1761年间多说；用作传说与传记辨别，不设精确星盘答案。",
+      "sources": [
+        {
+          "id": "hawaii",
+          "title": "Kepa 和 Onaona Maly，Mauna Kea 档案与口述史，Part II, Hawaiian knowledge of the stars",
+          "url": "https://dlnr.hawaii.gov/ecosystems/files/2013/07/Mauna-Kea-Ka-Piko-Kaulana-O-Ka-Aina-Part-II.pdf#page=29"
+        },
+        {
+          "id": "kame",
+          "title": "Kamehameha the Great - Puʻukoholā Heiau National Historic Site (U.S. National Park Service)",
+          "url": "https://www.nps.gov/puhe/learn/historyculture/kamehameha.htm"
+        }
+      ],
+      "aliases": [
+        "kilo hōkū"
+      ],
+      "related": [],
+      "influence": [
+        {
+          "claim": "州土地与自然资源部门公布的口述与档案研究记出生在某星下的阶序预兆，原语区分观星与航海。",
+          "source_ids": [
+            "hawaii",
+            "kame"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "以出生时观测和后世记述为证，未见供任意生日计算的通用表。",
+        "source_ids": [
+          "hawaii",
+          "kame"
+        ]
+      },
+      "note": "国家公园管理局述卡美哈梅哈一世诞生的风暴及异光传说，出生年有1753–1761年间多说；用作传说与传记辨别，不设精确星盘答案。"
+    },
+    {
+      "id": "astrocarto",
+      "register": "global",
+      "name": "Jim Lewis 的 Astro*Carto*Graphy（占星地理图）",
+      "kind": "method",
+      "region": "北美创制·跨国传播",
+      "input": "出生绝对时刻、星历和地理坐标，给定行星、四角定义及目标地点；本地出生钟点另须时区",
+      "assessment": "按原图或指定星历复算行星升、落和上下中天线。经纬线是几何答案；搬家后生活改善另须有迁居及结局资料。",
+      "sources": [
+        {
+          "id": "jim",
+          "title": "Astrological device and method",
+          "url": "https://patents.google.com/patent/US4304554A/en"
+        },
+        {
+          "id": "astroclick",
+          "title": "Astrodienst，AstroClick Travel 用户手册与本命角线用途",
+          "url": "https://www.astro.com/faq/fq_fh_ac_trav_e.htm?lang=t&nhor=15&pa=nmo"
+        }
+      ],
+      "aliases": [
+        "Astro*Carto*Graphy",
+        "astrocartography",
+        "Jim Lewis"
+      ],
+      "related": [],
+      "influence": [
+        {
+          "claim": "James Lewis Slayden 的美国专利 US4304554A 保存可复查的地图、图示和技术说明。",
+          "source_ids": [
+            "jim"
+          ]
+        },
+        {
+          "claim": "Astrodienst 将此法用于公开的 AstroClick Travel 地图，并在用户手册中指向 Lewis 的著作。",
+          "source_ids": [
+            "astroclick"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "可按指定星历与四角定义绘制出生角线；本次登记不含迁居结局盲题。",
+        "source_ids": [
+          "jim"
+        ]
+      },
+      "note": "按原图或指定星历复算行星升、落和上下中天线。经纬线是几何答案；搬家后生活改善另须有迁居及结局资料。"
+    },
+    {
+      "id": "ottoman-yildiz",
+      "register": "global",
+      "name": "Yıldıznâme（星命书）",
+      "kind": "collection",
+      "region": "西亚·奥斯曼土耳其",
+      "input": "抄本、原文字母，依该本提供出生时间、所用时辰或字值等。不能将现代单一网站的母名算法推广到全部抄本",
+      "assessment": "原词条有时辰与行星等解释。未取得本次可公开评分的具名求问原卷；先按抄本建立规则，不把同一份阿拉伯星盘重复计人。",
+      "sources": [
+        {
+          "id": "yild",
+          "title": "YILDIZNÂME - TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/yildizname"
+        },
+        {
+          "id": "ebced",
+          "title": "EBCED - TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/ebced"
+        }
+      ],
+      "aliases": [
+        "Yıldıznâme",
+        "yıldızname"
+      ],
+      "related": [
+        {
+          "type": "associated",
+          "target": "global:mawalid"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "土耳其宗教基金会《伊斯兰百科全书》分别著录 Yıldıznâme、Ebced 及其交集，证实专门文类。",
+          "source_ids": [
+            "yild",
+            "ebced"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "应先指定抄本，原名不能直接作为统一算法名。",
+        "source_ids": [
+          "yild",
+          "ebced"
+        ]
+      },
+      "note": "原词条有时辰与行星等解释。未取得本次可公开评分的具名求问原卷；先按抄本建立规则，不把同一份阿拉伯星盘重复计人。"
+    },
+    {
+      "id": "meso-birth-omens",
+      "register": "global",
+      "name": "Šumma izbu（异常出生征兆集）",
+      "kind": "collection",
+      "region": "西亚·两河流域",
+      "input": "文献编号、新生人或动物的实际征象、相应条文；不是出生时间",
+      "assessment": "约公元前650年的泥板可作条文复原。每条若见某征兆则如何是文本命题，不是一次有日期和结局的真人试验。另存古代写给国王报告异常出生现象的书信；史料可核，不据此配给预言成绩。",
+      "sources": [
+        {
+          "id": "izbu",
+          "title": "剑桥大学，A Book of Ominous Births, 650 BC",
+          "url": "https://www.reproduction.group.cam.ac.uk/features/ominous-births"
+        }
+      ],
+      "aliases": [
+        "Šumma izbu"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:babylon"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "尼尼微王室藏书保存系统的条件征兆表，判词对象可涉及统治者或国家。",
+          "source_ids": [
+            "izbu"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "出生异常是征兆输入，部分断语谈国王与国家。条文与个案分录。",
+        "source_ids": [
+          "izbu"
+        ]
+      },
+      "note": "约公元前650年的泥板可作条文复原。每条若见某征兆则如何是文本命题，不是一次有日期和结局的真人试验。"
+    },
+    {
+      "id": "yoruba-birth-names",
+      "register": "global",
+      "name": "约鲁巴按出生情形命名（orúkọ àmútọ̀runwá）",
+      "kind": "method",
+      "region": "非洲·尼日利亚西南部约鲁巴",
+      "input": "分娩实际情形、双生子的出生次序、当地约鲁巴语拼法；生日不能给出该次序",
+      "assessment": "可据传统答先出生者 Táíwò，后出生者 Kẹ́hìndé；只得到候选传统名。本人法定姓名和后来的职业另取证。",
+      "sources": [
+        {
+          "id": "yorname",
+          "title": "T. Ehineni，Studies in African Languages and Cultures，约鲁巴语人名与出生情形",
+          "url": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-4da5903b-66fd-45ed-a2db-f5dce38a6a42/c/ehineni.pdf#page=7"
+        },
+        {
+          "id": "twin",
+          "title": "Cultic powers of Yoruba twins: manifestation of traditional and religious beliefs of the Yoruba，1983",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6687030/"
+        }
+      ],
+      "aliases": [
+        "orúkọ àmútọ̀runwá",
+        "Táíwò",
+        "Kẹ́hìndé"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:akan"
+        },
+        {
+          "type": "associated",
+          "target": "global:divination"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "命名研究归纳按出生情形而得的名字，双生子的出生先后和称谓另有独立研究。",
+          "source_ids": [
+            "yorname",
+            "twin"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "可以对照出生情形与传统候选名；法定姓名只依本人记录。",
+        "source_ids": [
+          "yorname",
+          "twin"
+        ]
+      },
+      "note": "可据传统答先出生者 Táíwò，后出生者 Kẹ́hìndé；只得到候选传统名。本人法定姓名和后来的职业另取证。"
+    },
+    {
+      "id": "egyptian-natal-hemerology",
+      "name": "古埃及吉凶历中的出生日断辞",
+      "register": "global",
+      "kind": "method",
+      "region": "非洲·古埃及",
+      "input": "指定时代、写本和埃及民用历的季、月、日；只用有明文的日期，注明缺文。",
+      "assessment": "开罗纸草的出生日断辞有原文讨论，Sallier IV 及其他新王国残片也见于吉凶历研究。可核某个历日的原断辞；将公历生日换回古历或套上十二个神祇均需另有依据。",
+      "sources": [
+        {
+          "id": "cairoword",
+          "title": "J. F. Borghouts，The Magical Texts of Papyrus Leiden I 348，注释引 Papyrus Cairo 86637 出生日条文",
+          "url": "https://www.rmo.nl/wp-content/uploads/2025/12/NR_51_1970_I-248_-_Borghouts_-_The_Magical_Texts_of_Papyrus_Leiden_I_348.reduced_Part1.pdf#page=81"
+        },
+        {
+          "id": "egycalhist",
+          "title": "Regulski 与 Beck，New Kingdom Hieratic Material at the British Museum，参照 Sallier IV 与历日断辞",
+          "url": "https://cipl-cloud51.segi.ulg.ac.be/wp-content/uploads/2024/03/2_11_3_NKH_London-BM_Final.pdf#page=18"
+        }
+      ],
+      "aliases": [
+        "Egyptian natal hemerology",
+        "Papyrus Cairo JE 86637",
+        "Papyrus Sallier IV"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:egypt"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "多件纸草保留按历日给出生者判断的文字。此法比现存埃及个人行星盘更早，输入和问题均不同。",
+          "source_ids": [
+            "cairoword",
+            "egycalhist"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "纸草规定某日出生者的命运属于历史文本内容，未取得逐人出生记录及独立结局。",
+        "source_ids": [
+          "cairoword",
+          "egycalhist"
+        ]
+      },
+      "note": "开罗纸草的出生日断辞有原文讨论，Sallier IV 及其他新王国残片也见于吉凶历研究。可核某个历日的原断辞；将公历生日换回古历或套上十二个神祇均需另有依据。"
+    },
+    {
+      "id": "mesopotamian-birth-month",
+      "name": "古两河的出生月份征兆与月令",
+      "register": "global",
+      "kind": "method",
+      "region": "西亚·巴比伦与亚述文献",
+      "input": "本地古历出生月份和所用文本；同名阴历月不能直接套当代公历月份。",
+      "assessment": "Marten Stol 汇集按月份判断的文本；新亚述泥板 KAR 223 及复本保留与首月 Nisannu 出生征兆相关的仪式。可考某文本所列判断和所用月份，仪式本身不构成独立应验。",
+      "sources": [
+        {
+          "id": "stolmonth",
+          "title": "Marten Stol，Birth in Babylonia and the Bible，纽约大学古代世界数字图书馆扫描本",
+          "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000047/brill_awdl000047_lo.pdf#page=109"
+        },
+        {
+          "id": "nisannu",
+          "title": "Stadhouders 与 Steinert，Two Rituals to Postpone an Ill-Omened Childbirth: An Edition of KAR 223 and Duplicates，2018",
+          "url": "https://medecinescuneiformes.fr/wordpress/wp-content/uploads/STADHOUDERS_STEINERT_2018_JMC_32.pdf"
+        }
+      ],
+      "aliases": [
+        "birth-month omens",
+        "Nisannu",
+        "Nisannu 月出生征兆"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:babylon"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "不同抄本和仪式文献都记录对特定出生月份的判断，年代和输入有别于晚期巴比伦个人天象记录。",
+          "source_ids": [
+            "stolmonth",
+            "nisannu"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "缺具名者的事前断词与后验生平，按传统文本登记。",
+        "source_ids": [
+          "stolmonth",
+          "nisannu"
+        ]
+      },
+      "note": "Marten Stol 汇集按月份判断的文本；新亚述泥板 KAR 223 及复本保留与首月 Nisannu 出生征兆相关的仪式。可考某文本所列判断和所用月份，仪式本身不构成独立应验。"
+    }
+  ],
+  "updates": [
+    {
+      "uid": "global:medieval",
+      "sources": [
+        {
+          "id": "wallen",
+          "title": "Acta Universitatis Carolinae，Kepler’s Wallenstein-Horoscopes，图1和1608／1625两版",
+          "url": "https://dml.cz/bitstream/handle/10338.dmlcz/143828/ActaCarolinae_046-2005-3_11.pdf#page=4"
+        },
+        {
+          "id": "rcp",
+          "title": "Royal College of Physicians Museum，《Horoscope of Johannes》，MS353",
+          "url": "https://history.rcp.ac.uk/blog/written-stars-horoscope-rcp-archives"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "开普勒1608年绘制华伦斯坦本命盘，1625年校订。论文图1展示盘面并讨论历史输入和现代复算差异；两个日期属于同一人。",
+          "source_ids": [
+            "wallen"
+          ]
+        },
+        {
+          "claim": "皇家内科医师学会馆藏 MS353 为出生于1538-04-12的 Johannes 保留折页本命盘及106页论述，推至1609年。人物和术者真实身份不明，盘面和论述可读，独立生平无从评分。",
+          "source_ids": [
+            "rcp"
+          ]
+        }
+      ]
+    }
+  ]
+}

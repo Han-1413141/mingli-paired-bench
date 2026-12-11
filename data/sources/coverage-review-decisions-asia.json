@@ -1,0 +1,1118 @@
+{
+  "schema": "system-coverage-decisions/1",
+  "as_of": "2026-12-11",
+  "description": "亚洲出生与年度方法、地区实现和历法证据。年龄表、星象图与寺院样本均保留原任务用途；无新增试卷或模型成绩。",
+  "additions": [
+    {
+      "register": "south-asia",
+      "id": "thai_seven_numbers",
+      "name": "泰国七数法",
+      "kind": "method",
+      "region": "泰国",
+      "input": "出生星期、泰历月、生肖年；换历需明确日期和换日规则。",
+      "assessment": "七栏的年月日数字及所配人生事项。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "เลขเจ็ดตัว",
+        "เลข ๗ ตัว",
+        "เลข 7 ตัว 9 ฐาน（九层版）"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "south-asia:thai_suriyayatra"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:thai_phrommachat"
+        }
+      ],
+      "note": "七个数字分行排布；能与 Phrommachat 合用。三行古例、四层和九层现代版本须分别标明，不能用一版验另一版。",
+      "sources": [
+        {
+          "id": "AS001",
+          "title": "诗琳通人类学中心《พระตำรับเลขเจ็ดตัว》，第1–2页",
+          "url": "https://manuscripts.sac.or.th/article-download.php?id=28#page=1",
+          "role": "寺院抄本转录、算例"
+        },
+        {
+          "id": "AS002",
+          "title": "素可泰坦玛提叻开放大学，วิชา เลข 7 ตัว",
+          "url": "https://ir.stou.ac.th/bitstream/123456789/1239/1/fulltext%20%2814%29.pdf#page=66",
+          "role": "大学论文章节"
+        },
+        {
+          "id": "AS003",
+          "title": "泰国国家科研 DOI，วิชาเลขเจ็ดตัวเก้าฐาน",
+          "url": "https://doi.nrct.go.th/ListDoi/Download/345785?Resolve_DOI=10.14457%2FTU.the.2006.213#page=10",
+          "role": "大学论文章节"
+        },
+        {
+          "id": "AS004",
+          "title": "Payakorn，โปรแกรมเลข ๗ ตัว ๙ ฐาน",
+          "url": "https://www.payakorn.com/seven_result.php",
+          "role": "现代公开盘例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "诗琳通人类学中心整理 Wat Tha Phut 寺手本。泰国大学研究专节介绍，另有九层实务程序。",
+          "source_ids": [
+            "AS001",
+            "AS002",
+            "AS003",
+            "AS004"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "手本教材页1–2：星期一、十月、马年，三行起数分别2、3、7。可用于核对基础三行。现代页面另有整张九层盘。",
+        "source_ids": [
+          "AS001",
+          "AS002",
+          "AS003",
+          "AS004"
+        ]
+      }
+    },
+    {
+      "register": "south-asia",
+      "id": "thai_thaksa",
+      "name": "泰国มหาทักษา八曜排法",
+      "kind": "method",
+      "region": "泰国",
+      "input": "出生星期和所用八曜表，星期三区分白昼/夜间按所用表。命名另给泰文字母或姓名；年度题另给年龄。",
+      "assessment": "从บริวาร起依次配置八种位置，含อายุ、ศรี、กาลกิณี等。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "มหาทักษา",
+        "ทักษาพยากรณ์",
+        "ทักษาปกรณ์"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "south-asia:myanmar_eight"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:thai_suriyayatra"
+        }
+      ],
+      "note": "以星期所主曜排八个位置；命名、年度推移分开。与缅甸八日出生共享星期与罗睺等构件，泰法另有八个带义位置。",
+      "sources": [
+        {
+          "id": "AS005",
+          "title": "泰国国家图书馆，ตำรามหาทักษาพยากรณ์",
+          "url": "https://digital.nlt.go.th/dlib/items/show/3002",
+          "role": "手稿目录"
+        },
+        {
+          "id": "AS006",
+          "title": "《ตำราทักษากับการตั้งชื่อของคนไทย》",
+          "url": "https://doi.nrct.go.th/admin/doc/doc_577838.pdf#page=7",
+          "role": "泰文研究、排序及命名图"
+        },
+        {
+          "id": "AS007",
+          "title": "泰国艺术厅国家图书馆呵叻分馆，นามทักษา",
+          "url": "https://www.finearts.go.th/storage/contents/2021/05/file/Frz02uYwghLKROZJOluJOmsSUohZr7zuXlJfwywh.pdf#page=22",
+          "role": "泰文馆刊"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "泰国国家图书馆收录独立手本，泰文研究刊载八曜图与命名表。",
+          "source_ids": [
+            "AS005",
+            "AS006",
+            "AS007"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "泰文论文含八曜图、方位与按生日轮排的例证。国图条目可检索，全文未在本次网页工具打开。",
+        "source_ids": [
+          "AS005",
+          "AS006",
+          "AS007"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "nine_luminaries_annual",
+      "name": "东亚九曜逐年配星",
+      "kind": "method",
+      "region": "韩国、日本、越南，参见中国文献",
+      "input": "出生年、目标年和当地计岁规则；韩国及越南版本还区分男女。",
+      "assessment": "目标年所配九曜之一。祭星仪式另列为文化用途。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "직성보기（韩）",
+        "当年属星・当年星供（日）",
+        "Cửu Diệu / sao chiếu mệnh（越）",
+        "九曜行年",
+        "九曜值年"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA12"
+        },
+        {
+          "type": "compare",
+          "target": "east-asia:EA11"
+        },
+        {
+          "type": "compare",
+          "target": "east-asia:EA09"
+        }
+      ],
+      "note": "中国文献《梵天火罗九曜》有岁数配曜，日韩越均有九曜岁星表。按版本分别保留年龄、男女起点和次序。有同名星曜的九星气学、二十七宿各有不同规则。",
+      "sources": [
+        {
+          "id": "AS008",
+          "title": "韩国学中央研究院《韩国民族文化大百科》，직성보기",
+          "url": "https://encykorea.aks.ac.kr/Article/E0054507",
+          "role": "岁俗、实例、年龄表"
+        },
+        {
+          "id": "AS009",
+          "title": "浄土宗《新纂浄土宗大辞典》，星祭",
+          "url": "https://jodoshuzensho.jp/daijiten/index.php/%E6%98%9F%E7%A5%AD",
+          "role": "宗派百科"
+        },
+        {
+          "id": "AS010",
+          "title": "千叶市数字地方史，星祭与九曜虚岁表",
+          "url": "https://adeac.jp/chiba-city/texthtml/d200030/mp000040-300010/ht000100",
+          "role": "地方史原表"
+        },
+        {
+          "id": "AS011",
+          "title": "越南政府报《Dâng sao giải hạn – Thực trạng đáng lo》",
+          "url": "https://baochinhphu.vn/dang-sao-giai-han-thuc-trang-dang-lo-102117942.htm",
+          "role": "现场风俗与规模"
+        },
+        {
+          "id": "AS012",
+          "title": "Nhật Nguyệt，Sao chiếu mệnh và Tam Tai",
+          "url": "https://nhatnguyet.org/tien-ich/sao-chieu-menh",
+          "role": "越南公开查表"
+        },
+        {
+          "id": "AS095",
+          "title": "法鼓文理学院经录规范资料库，梵天火罗九曜",
+          "url": "https://authority.dila.edu.tw/catalog/search.php?code=CA0000967",
+          "role": "古籍书目"
+        },
+        {
+          "id": "AS096",
+          "title": "CBETA《梵天火罗九曜》，T1311",
+          "url": "https://cbetaonline.dila.edu.tw/T1311",
+          "role": "历岁配星文本"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "韩国学中央研究院记录岁俗和男女表；日本浄土宗辞典区分七星本命供与九曜当年供；越南政府报有年初求解星厄的现场报道。",
+          "source_ids": [
+            "AS008",
+            "AS009",
+            "AS010",
+            "AS011",
+            "AS012",
+            "AS095",
+            "AS096"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "韩国条目正文：男十岁罗睺、女十岁木；原网页个别表格单元有重复，锁表时核原版。日本千叶市史有虚岁对照表，越南有独立查表页。",
+        "source_ids": [
+          "AS008",
+          "AS009",
+          "AS010",
+          "AS011",
+          "AS012",
+          "AS095",
+          "AS096"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "samjae_tam_tai",
+      "name": "韩国三灾与越南 Tam Tai",
+      "kind": "method",
+      "region": "韩国、越南",
+      "input": "出生年属相、待查年份的地支、本地换年。",
+      "assessment": "是否在三年区间及所处次序。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "삼재",
+        "들삼재·눌삼재·날삼재",
+        "hạn Tam Tai"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA09"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:vietnam_birth_year"
+        }
+      ],
+      "note": "依出生属相组在十二年中标出连续三年，和九曜逐年排星算法不同。两地表须逐项比对后才可合并答案。",
+      "sources": [
+        {
+          "id": "AS013",
+          "title": "韩国国立民俗博物馆，삼재",
+          "url": "https://folkency.nfm.go.kr/topic/detail/2302",
+          "role": "民俗百科"
+        },
+        {
+          "id": "AS014",
+          "title": "韩国保宁市地方志，岁时风俗",
+          "url": "https://www.brcn.go.kr/download/kor/sub01/9-2.pdf#page=5",
+          "role": "地方史"
+        },
+        {
+          "id": "AS015",
+          "title": "Tuệ Ứng《Phương Pháp Dâng Sao Giải Hạn》",
+          "url": "https://cdn.supo.vn/timsach/ebooks/9ecd381fcc7fc6a5abf1062fe950a83d/6b9011ed982c9a2ed136c560229e5f59/phuong-phap-dang-sao-giai-han-cu-sy-tue-ung.pdf#page=33",
+          "role": "越南实务规则"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "韩国国立民俗博物馆以独立词条收录，越南本土实务文献刊属相对照。",
+          "source_ids": [
+            "AS013",
+            "AS014",
+            "AS015"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "韩国岁俗志图文及越南分组三合表。可出查表题，粗粒度年度标签不足以逐事评分。",
+        "source_ids": [
+          "AS013",
+          "AS014",
+          "AS015"
+        ]
+      }
+    },
+    {
+      "register": "south-asia",
+      "id": "tamil_pancha_pakshi",
+      "name": "泰米尔五鸟法",
+      "kind": "method",
+      "region": "印度泰米尔地区",
+      "input": "本命宿，部分版本另计月相半月；择时另需目标日期、当地昼夜及所取时段。",
+      "assessment": "出生鸟；择时另读执政、进食、行走、睡眠、死亡等状态。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "பஞ்சபட்சி சாத்திரம்",
+        "Pañcapaṭci Cāttiram",
+        "Pañcapakṣī / Pancha Pakshi"
+      ],
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:muhurta"
+        }
+      ],
+      "note": "本命宿映射为五鸟；另一个用途是基于五鸟活动择时。本命鸟表与择时表需分开取证。",
+      "sources": [
+        {
+          "id": "AS016",
+          "title": "泰米尔大学／英国图书馆，Pañcapaṭci Cāttiram，EAP1217/1/2487",
+          "url": "https://searcharchives.bl.uk/catalog/040-004540275",
+          "role": "18世纪手稿、数字化页入口"
+        },
+        {
+          "id": "AS017",
+          "title": "Jatakaveda，The Five Birds",
+          "url": "https://jatakaveda.com/library/teachers/tamil-siddhars/the-five-birds/",
+          "role": "古印本解读"
+        },
+        {
+          "id": "AS018",
+          "title": "Jatakaveda，Five Birds",
+          "url": "https://jatakaveda.com/pakshi/",
+          "role": "现代实务排表"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "泰米尔大学棕榈叶手稿项目藏有18世纪泰米尔文原本，馆藏说明以出生宿选五鸟，另有19世纪版本的现代校读。",
+          "source_ids": [
+            "AS016",
+            "AS017",
+            "AS018"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "英国图书馆 EAP1217/1/2487，68幅数字化材料（目录亦列物理 extent 32）。可见索引及数字页入口；现代实现有表，本次未逐叶誊录，未核两本一致性。",
+        "source_ids": [
+          "AS016",
+          "AS017",
+          "AS018"
+        ]
+      }
+    },
+    {
+      "register": "south-asia",
+      "id": "lal_kitab",
+      "name": "旁遮普《红书》占星",
+      "kind": "branch",
+      "region": "南亚旁遮普文化区",
+      "input": "出生盘各曜落宫或足以起盘的时地。依手相符号判断时另需掌部影像。",
+      "assessment": "指定版本中的各宫解释、配置或对应补救条目。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "लाल किताब",
+        "لال کتاب",
+        "Lal Kitab / Lal Qitab"
+      ],
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:parashari"
+        }
+      ],
+      "note": "20世纪乌尔都文书系。以宫位用法、相法与特定补救规则见长；单人出生材料只支持其宫盘分支。",
+      "sources": [
+        {
+          "id": "AS019",
+          "title": "Himachal Publications，Our Books，Roop Chand Joshi 整理本",
+          "url": "https://himachalpublications.com/our-books/",
+          "role": "地区出版方书目"
+        },
+        {
+          "id": "AS020",
+          "title": "AstroAmerica，Lal Kitab by Goswami and Vashisth",
+          "url": "https://astroamerica.com/text/lalkitab.html",
+          "role": "独立发行书介"
+        },
+        {
+          "id": "AS021",
+          "title": "《लालकिताब 1952》整理本",
+          "url": "https://www.lalqitab.com/downloads/Updated-2025/LalQitab_1952.pdf#page=1",
+          "role": "著作转写本"
+        },
+        {
+          "id": "AS022",
+          "title": "LalKitab 各年乌尔都文版本索引",
+          "url": "https://astrostudents.ueuo.com/lalkitabs.html",
+          "role": "民间读者整理"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "不同出版方有整理版、原书转写及多版目录。流派传播有书目依据；未找到独立调查量化使用人数。",
+          "source_ids": [
+            "AS019",
+            "AS020",
+            "AS021",
+            "AS022"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "有1939–1952年各版读本索引及1952整理版。引用者的精确规则要回到具体页；目前无锁定的独立标准盘。",
+        "source_ids": [
+          "AS019",
+          "AS020",
+          "AS021",
+          "AS022"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "zero_gaku",
+      "name": "日本0学占术",
+      "kind": "method",
+      "region": "日本",
+      "input": "出生年月日，Yahoo历史实现同时取性别，按服务版本记录。",
+      "assessment": "支配星、0学星座、年/月周期。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "0学占い",
+        "ゼロ学",
+        "0学占術"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA13"
+        },
+        {
+          "type": "compare",
+          "target": "east-asia:EA01"
+        }
+      ],
+      "note": "以支配星、零学星座、时间周期分类。在核对实际对照表前与六星占术保持关联，不宣称谱系或数理独立。",
+      "sources": [
+        {
+          "id": "AS023",
+          "title": "Yahoo! JAPAN，0学占い开设公告，2001",
+          "url": "https://www.lycorp.co.jp/news/archive/Y/ja/ja20010205_A.pdf#page=1",
+          "role": "门户产品历史材料"
+        },
+        {
+          "id": "AS024",
+          "title": "Discover 21，0学占術系列出版目录",
+          "url": "https://d21.co.jp/pdf/mokuroku.pdf#page=80",
+          "role": "出版社"
+        },
+        {
+          "id": "AS025",
+          "title": "Zappallas，開祖★0学占術发布公告",
+          "url": "https://www.zappallas.com/wp-content/uploads/2006/03/pr_060320.pdf#page=1",
+          "role": "术派服务记录"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "日本全国门户2001年公告记录该独立栏目；商业出版社分星出版系列，并非仅凭流派自述。",
+          "source_ids": [
+            "AS023",
+            "AS024",
+            "AS025"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "Yahoo历史功能说明、12种支配星书目可定位。未锁定独立完整生日对照表。",
+        "source_ids": [
+          "AS023",
+          "AS024",
+          "AS025"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "dobutsu_uranai",
+      "name": "日本动物占卜",
+      "kind": "branch",
+      "region": "日本",
+      "input": "出生年月日。",
+      "assessment": "十二动物／六十性格类别之一。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "動物占い",
+        "動物キャラナビ",
+        "個性心理學"
+      ],
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "east-asia:EA01"
+        },
+        {
+          "type": "compare",
+          "target": "east-asia:EA10"
+        }
+      ],
+      "note": "其核心六十类借用六十干支。十二动物、六十性格类别为现代呈现，不重复计为另一套底层历算。",
+      "sources": [
+        {
+          "id": "AS026",
+          "title": "集英社《青春と読書》，动物与六十干支",
+          "url": "https://seidoku.shueisha.co.jp/2111/read04.html",
+          "role": "出版访谈"
+        },
+        {
+          "id": "AS027",
+          "title": "讲谈社《12動物60分類 完全版 マスコット占い》",
+          "url": "https://www.kodansha.co.jp/book/products/0000198644",
+          "role": "出版社"
+        },
+        {
+          "id": "AS028",
+          "title": "个性心理学研究所，60分類換算表",
+          "url": "https://www.noa-group.co.jp/uploads/materials/a81c413f24a225ff11b83dc9916e75c7.pdf#page=1",
+          "role": "方法方换算原表"
+        },
+        {
+          "id": "AS029",
+          "title": "个性心理学研究所，弦本將裕简历及本命分类",
+          "url": "https://www.noa-group.co.jp/assets/img/branchmanager/tsurumoto.pdf#page=1",
+          "role": "可见生日与对应类型"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "集英社说明六十干支改写为动物；国立国会图书馆展览资料、讲谈社和出版方作品可交叉核实传播。",
+          "source_ids": [
+            "AS026",
+            "AS027",
+            "AS028",
+            "AS029"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "官方六十分类年月换算表，公开个例（1957-04-29 对应狸型）；可核类别，性格断语没有独立人生结局。",
+        "source_ids": [
+          "AS026",
+          "AS027",
+          "AS028",
+          "AS029"
+        ]
+      }
+    },
+    {
+      "register": "south-asia",
+      "id": "ashtakavarga",
+      "name": "印度八分点数表",
+      "kind": "branch",
+      "region": "印度",
+      "input": "同一版本的恒星黄道本命七曜及升点星座、计点表。",
+      "assessment": "分曜与合计点数表。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "अष्टकवर्ग",
+        "Aṣṭakavarga",
+        "Bhinnāṣṭakavarga / Sarvāṣṭakavarga"
+      ],
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:parashari"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:jyotisa"
+        }
+      ],
+      "note": "以本命盘所列星座、升点按固定位置加点或划线；是盘面计算与推运技法，不另立一个印度占星家族。",
+      "sources": [
+        {
+          "id": "AS030",
+          "title": "VISTAS，MA Astrology syllabus，Ashtakavarga",
+          "url": "https://vistas.ac.in/wp-content/uploads/2024/10/MA-Astrology.pdf#page=14",
+          "role": "大学课程"
+        },
+        {
+          "id": "AS031",
+          "title": "印度中央梵语大学，अष्टकवर्गः",
+          "url": "https://opac.sanskrit.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=389198",
+          "role": "图书馆目录"
+        },
+        {
+          "id": "AS032",
+          "title": "Kundli Studio，Ashtakavarga calculator",
+          "url": "https://kundli.studio/ashtakavarga",
+          "role": "现代盘表实现"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "印度 VISTAS 硕士课程专列 bindu、rekha、分表与合表，中央梵语大学有独立研究著作。",
+          "source_ids": [
+            "AS030",
+            "AS031",
+            "AS032"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "有课程、馆目、在线点数表实现；本轮未将作者网页输出当作传统原盘。",
+        "source_ids": [
+          "AS030",
+          "AS031",
+          "AS032"
+        ]
+      }
+    },
+    {
+      "register": "south-asia",
+      "id": "bali_palintangan",
+      "name": "巴厘35格出生星图",
+      "kind": "branch",
+      "region": "印度尼西亚巴厘岛",
+      "input": "当地出生日期，按指定历表的五日与七日位置。",
+      "assessment": "当日相应格画、标志与传统解说。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "palintangan",
+        "palelintangan",
+        "plintangan"
+      ],
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:bali_pawukon"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:java_weton"
+        }
+      ],
+      "note": "七日与五日交会得到35格，以画面、星象名与象征解释生日。与210日 wuku 周数及爪哇 Neptu 数值不同，仍属共享历法。",
+      "sources": [
+        {
+          "id": "AS033",
+          "title": "澳大利亚博物馆，Palintangan Calendar，E74230",
+          "url": "https://australian.museum/learn/cultures/international-collection/balinese/palintangan-calendar-balinese-painting-e74230/",
+          "role": "原画与策展说明"
+        },
+        {
+          "id": "AS034",
+          "title": "南澳美术馆，Curator’s Insight，Star Calendar",
+          "url": "https://www.agsa.sa.gov.au/collection-publications/about/asian-art/curators-insight-star-calendar/",
+          "role": "独立藏品与图式"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "澳大利亚博物馆藏 E74230 并记述社区画师间的传习；南澳美术馆有第二件实物释读。",
+          "source_ids": [
+            "AS033",
+            "AS034"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "可见 Pan Seken 整张图及例格说明。原图版权另核，只作链接。",
+        "source_ids": [
+          "AS033",
+          "AS034"
+        ]
+      }
+    },
+    {
+      "register": "south-asia",
+      "id": "java_pawukon",
+      "name": "爪哇出生周的 Pawukon",
+      "kind": "branch",
+      "region": "印度尼西亚爪哇",
+      "input": "爪哇历当地生日和所用周期起点。",
+      "assessment": "30个 wuku 中的出生周及对应图说。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "Pakem Pawukon",
+        "Primbon Pawukon Bayi Lahir",
+        "wuku"
+      ],
+      "related": [
+        {
+          "type": "regional_variant",
+          "target": "south-asia:bali_pawukon"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:java_weton"
+        }
+      ],
+      "note": "同一组30个七日周，爪哇生周解释另于 Weton 五七合日和 Neptu。Primbon 是书籍类别，不将所有 Primbon 算作一种方法。",
+      "sources": [
+        {
+          "id": "AS035",
+          "title": "印尼教育文化部门《Primbon Pawukon Bayi Lahir》",
+          "url": "https://repositori.kemendikdasmen.go.id/26791/1/PRIMBON%20PAWUKON%20BAYI%20LAHIR.pdf#page=62",
+          "role": "当地出版的生周解释文本"
+        },
+        {
+          "id": "AS036",
+          "title": "英国图书馆，爪哇文 Pawukon，Or 3583",
+          "url": "https://searcharchives.bl.uk/catalog/032-004310840",
+          "role": "古籍目录"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "印尼官方文化出版物专列出生周及所配性情；英图爪哇语手稿 Or 3583 编入十六至十七世纪区间。",
+          "source_ids": [
+            "AS035",
+            "AS036"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "官方《Primbon Pawukon Bayi Lahir》可读。英图 Or 3583 目录可读，页面标注数字图目前不可用。",
+        "source_ids": [
+          "AS035",
+          "AS036"
+        ]
+      }
+    },
+    {
+      "register": "south-asia",
+      "id": "bhutan_kyetsi",
+      "name": "不丹出生书",
+      "kind": "branch",
+      "region": "不丹",
+      "input": "当地出生年月日及具体时刻，指定历书。",
+      "assessment": "出生征象、生肖与元素组合、出生轮所在位置。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "སྐྱེ་རྩིས་",
+        "kyetsi / ketsi",
+        "keytak khorlo（出生轮）"
+      ],
+      "related": [
+        {
+          "type": "regional_variant",
+          "target": "south-asia:tibetan_natal"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:tibetan_calendar"
+        }
+      ],
+      "note": "地方出生书可见出生轮对应人体位置；学理归入藏传历算，承认自身用语与实物。",
+      "sources": [
+        {
+          "id": "AS039",
+          "title": "Kyetsi: Astrology at the Time of Birth，Mandala/University of Virginia",
+          "url": "https://texts.mandala.library.virginia.edu/file/941/download?token=SfD8JUS_#page=1",
+          "role": "不丹田野资料与出生书图片"
+        },
+        {
+          "id": "AS040",
+          "title": "Wangdi，A Grammar of Brokpa，第1.5.4节",
+          "url": "https://www.dzongkha.gov.bt/uploads/files/articles/Wangdi_A_Grammar_of_Brokpa_PhD_Thesis_JCU_5adbaf24e3973b095a70df240dfe83fa.pdf#page=99",
+          "role": "不丹地方仪式语言研究"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "不丹文化田野项目收当地术者手写出生书；不丹政府部门托管的 Brokpa 语研究另述当地命名礼中的生盘计算。",
+          "source_ids": [
+            "AS039",
+            "AS040"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "Mandala/Shejun 图文有手写样张和出生轮的脚／肩／手／口解例，未见该婴儿的随访结局。",
+        "source_ids": [
+          "AS039",
+          "AS040"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "mongolia_suudal",
+      "name": "蒙古新年年龄、席位表",
+      "kind": "branch",
+      "region": "蒙古",
+      "input": "目标新年、当地虚岁、性别。",
+      "assessment": "当年席位以及相应方向。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "суудал",
+        "суудлын засал",
+        "зүг мөр гаргах"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA14"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:tibetan_natal"
+        }
+      ],
+      "note": "藏蒙元素历算的当地岁序与仪式。按年龄和性别查席位可与年俗行为分离；不延伸成完整终身盘。",
+      "sources": [
+        {
+          "id": "AS043",
+          "title": "iKon，甘丹寺 D. Цогтбаатар 授权的兔年 суудал/зүг мөр 表",
+          "url": "https://ikon.mn/visualdata/c/2sky",
+          "role": "当地术者年份对照"
+        },
+        {
+          "id": "AS044",
+          "title": "Урлаг，D. Цогтбаатар 羊年 төөрөг засал",
+          "url": "https://urlag.mn/post/18423",
+          "role": "另一年份资料"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "甘丹寺术者授权发布的癸卯年蒙古文规则与逐岁对照；另有不同年份、同术者记录。",
+          "source_ids": [
+            "AS043",
+            "AS044"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "2023年对照：男从火顺数、女从水逆数。公开表可核，不含逐人年度结局。",
+        "source_ids": [
+          "AS043",
+          "AS044"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "gosei_sanshin",
+      "name": "日本五星三心占卜",
+      "kind": "method",
+      "region": "日本",
+      "input": "出生年月日，年度解读另定年份。",
+      "assessment": "命数及金／银等细分类型。 引录来源未找到含客观人生结局的同卷原题。",
+      "aliases": [
+        "五星三心占い",
+        "ゲッターズ飯田の五星三心占い"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA13"
+        }
+      ],
+      "note": "以生日分类、命数及年运读法出版。日本现代商业占法中的独立出版系列；未取得可证明与六星、0学相同或不同的完整算法。",
+      "sources": [
+        {
+          "id": "AS051",
+          "title": "朝日新闻出版，ゲッターズ飯田の五星三心占い",
+          "url": "https://getters-asahi.com/",
+          "role": "出版社查询入口"
+        },
+        {
+          "id": "AS052",
+          "title": "东贩，2026年12月8日週間ベストセラー",
+          "url": "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf#page=3",
+          "role": "独立图书批发商周榜"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "朝日新闻出版有生日输入与分卷，独立图书批发商 Tohan 的2026年12月8日周榜列有该系列多卷。",
+          "source_ids": [
+            "AS051",
+            "AS052"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "官方生日查询公开，部分详细命数指引限书籍，未取得有外证的个人预测原卷。",
+        "source_ids": [
+          "AS051",
+          "AS052"
+        ]
+      }
+    }
+  ],
+  "updates": [
+    {
+      "uid": "south-asia:khmer_formula",
+      "sources": [
+        {
+          "id": "AS037",
+          "title": "Khin Sok，Un traité de magie cambodgien，EPHE 1974，第793页",
+          "url": "https://www.persee.fr/doc/ephe_0000-0001_1973_num_1_1_5946?pageId=T1_793",
+          "role": "手稿整理说明"
+        },
+        {
+          "id": "AS038",
+          "title": "Éveline Porée-Maspero，Le cycle des douze animaux dans la vie des Cambodgiens",
+          "url": "https://www.persee.fr/doc/befeo_0336-1519_1962_num_50_2_1536",
+          "role": "法国远东学院多手稿研究"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "高棉动物年、出生月占算。Khin Sok 的 EPHE 书目及方法说明明确区分两个生年月法与择时、婚配，法国远东学院刊物详比当地多手稿。 1974年报告第793页指明输入与方法；1962年研究有原手稿比较表。两份不同文本不拼成一套规则。",
+          "source_ids": [
+            "AS037",
+            "AS038"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:tibetan_calendar",
+      "sources": [
+        {
+          "id": "AS041",
+          "title": "Svante Janson，Tibetan Calendar Mathematics，附录A.3",
+          "url": "https://www2.math.uu.se/~svantejs/papers/calendars/tibet.pdf#page=40",
+          "role": "历算参数和公式"
+        },
+        {
+          "id": "AS042",
+          "title": "国际藏学会议，蒙古 Shri Kalachakra 历算专题摘要",
+          "url": "https://www.iats.info/wp/wp-content/uploads/2013/07/Abstracts-14-July-pp-152-450.pdf#page=85",
+          "role": "文献史"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "蒙古历 Төгс буянт。Janson 的数学论文专设蒙古历附录，蒙古学者亦讨论蒙古时轮历算传承。 附录A.3列公式、历元，可用来核历日；无个人事件题。",
+          "source_ids": [
+            "AS041",
+            "AS042"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:jyotisa",
+      "sources": [
+        {
+          "id": "AS045",
+          "title": "孟加拉国亚洲学会，Banglapedia：Astrology",
+          "url": "https://en.banglapedia.org/index.php?title=Astrology",
+          "role": "本土学术百科"
+        },
+        {
+          "id": "AS046",
+          "title": "孟加拉国亚洲学会，Banglapedia：Horoscope",
+          "url": "https://en.banglapedia.org/index.php/Horoscope",
+          "role": "本土学术百科"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "孟加拉出生星图。孟加拉国亚洲学会 Banglapedia 有 Horoscope、Astrology 两条本土条目。 机构概述列十二宫名称及各宫所指；本次没有收录可核对的个人原盘。",
+          "source_ids": [
+            "AS045",
+            "AS046"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:myanmar_zata",
+      "sources": [
+        {
+          "id": "AS047",
+          "title": "Burmese Horoscopes (Myanmar Zata)，ALVIN 数字馆藏",
+          "url": "https://www.alvin-portal.org/alvin/attachment/document/alvin-record%3A467927/ATTACHMENT-0010.pdf#page=1",
+          "role": "五份馆藏记录及原盘图"
+        },
+        {
+          "id": "AS048",
+          "title": "Myanmar Epigraphy，曼彻斯特都会大学作者存档本",
+          "url": "https://e-space.mmu.ac.uk/623548/3/Myanmar%20Epigraphy%20EFEO%20final.pdf#page=11",
+          "role": "独立铭文学研究"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "缅甸 Zata 原盘材料升级。馆藏研究记录英图收藏的五份生盘，另有学术铭文学研究讨论本地出生刻盘。 已见1840年 Ma Hnin（Or.12469a）正反面和1781年 Myat Tha Aung（Egerton 852C，缅历年1143、月上弦初五、星期日傍晚）。",
+          "source_ids": [
+            "AS047",
+            "AS048"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:laos_lunar",
+      "sources": [
+        {
+          "id": "AS049",
+          "title": "英国图书馆，老挝 EAP691/3/2/162",
+          "url": "https://searcharchives.bl.uk/catalog/040-003371070",
+          "role": "手稿目录"
+        },
+        {
+          "id": "AS050",
+          "title": "DREAMSEA，琅勃拉邦 msid=3364",
+          "url": "https://www.hmmlcloud.org/dreamsea/detail.php?msid=3364",
+          "role": "区域手稿目录"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "老挝阴历生辰占书补件。英国图书馆 EAP 与 DREAMSEA 各有资料。 EAP691/3/2/162 登记10叶，DREAMSEA 另件由琅勃拉邦采录。未把目录当作已转录的题库。",
+          "source_ids": [
+            "AS049",
+            "AS050"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:jyotisa",
+      "sources": [
+        {
+          "id": "AS053",
+          "title": "印度国际中心 SAMHiTA，Bṛhajjātaka，第1至28章",
+          "url": "https://samhitadev.iicdelhi.in/manuscripts/brhajjataka-adhyaya-1-28-ms-coll-390item-1786",
+          "role": "梵文手稿目录"
+        },
+        {
+          "id": "AS054",
+          "title": "K. V. Sarma，A History of the Kerala School of Hindu Astronomy",
+          "url": "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10153030067961675.pdf#page=51",
+          "role": "地区科学史"
+        },
+        {
+          "id": "AS055",
+          "title": "Bill M. Mak，Yavanajātaka，印度佛教学研究",
+          "url": "https://www.jstage.jst.go.jp/article/ibk/62/3/62_KJ00009323467/_pdf/-char/ja#page=1",
+          "role": "跨文化文本史"
+        },
+        {
+          "id": "AS056",
+          "title": "Bill M. Mak，《SCIAMVS》14，Sphujidhvaja 文本校勘",
+          "url": "https://www.sciamvs.org/files/SCIAMVS_14_059-148_Mak.pdf#page=1",
+          "role": "手本、争议与校勘"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "印度古典本命文献与喀拉拉注疏。印度国际中心目录存 Varāhamihira 28章抄本。K. V. Sarma 的喀拉拉传统史明确列出当地研习的本命书；Bill Mak 考校 Yavanajātaka 手本、年代争议与希腊语世界的交流。 有 Bṛhajjātaka 的梵文抄本索引与分章说明。古书中的断辞不当作命主生平实证。",
+          "source_ids": [
+            "AS053",
+            "AS054",
+            "AS055",
+            "AS056"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:panchanga",
+      "sources": [
+        {
+          "id": "AS057",
+          "title": "Kuppanna Sastri、Sarma，Vākyakaraṇa 1962年校本",
+          "url": "https://www.ebharatisampat.in/pdfs/ebharati-pdf-1644580379VakyaKarana-LaghuParkasikaVyakhya-Ed-KuppannaSastri-SarmaKV-1962.pdf#page=8",
+          "role": "梵文历算文献及导言"
+        },
+        {
+          "id": "AS058",
+          "title": "ePanchang，Vakya Panchangam Calendar",
+          "url": "https://www.epanchang.com/vakya-panchangam-calendar",
+          "role": "现代历表例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "泰米尔 Vākya 历表。Kuppanna Sastri 与 K. V. Sarma 校订的 Vākyakaraṇa 讨论泰米尔历书所据原典与改编本。 1962校本可读，现代日历另有实例。没有据此证明任何预言的准确度。",
+          "source_ids": [
+            "AS057",
+            "AS058"
+          ]
+        }
+      ]
+    }
+  ]
+}

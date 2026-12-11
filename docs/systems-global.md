@@ -81,4 +81,4 @@ Clark 原卷保留性别分组、职业线索、出生地和年份。若测试�
 
 对 Clark、Astrotest、Carlson、McGrew–McFall 及 Clearer Thinking，共同缺少的是同一试题、同一输入和同一计分规则下可复核的外部模型作答。公开真盘识别名人、计算星体位置、在指定规则下生成标签、用生辰预测人的现实结局，四种得分分别报告。
 
-[结构化体系、来源和题页索引](../data/sources/systems-global.json)
+[结构化体系、来源和题页索引](../data/sources/systems-global.json) · [保罗七点与比鲁尼法达两份可施测本命盘及原典](classical-natal-traditions.md)

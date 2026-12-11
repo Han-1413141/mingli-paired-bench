@@ -1,0 +1,85 @@
+{
+  "schema": "archive-southeast/1.1",
+  "rules": "docs/archive-southeast.md",
+  "base_protocol_sha256": "4df620ae3ff01b409e7232ca8c34027469a89b75520916db4f66758b7b2e6594",
+  "tzdata_version": "2025.2",
+  "parent_files": {
+    "summary.json": "a9cd7709307c8b68a3c99cb43cd5f96cd6e39e8ec0042e291c66891b0ebb5ef4",
+    "participant/no_chart/questions.jsonl": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
+    "judge/evidence.jsonl": "2bc1ffbbe3fc985f30d6ff44abfaffd3d63e0e8fcc888d447998dcae21602d09"
+  },
+  "geometry": {
+    "FR": {
+      "filename": "fr-100m.geojson.gz",
+      "url": "https://contours-administratifs.s3.rbx.io.cloud.ovh.net/2026/geojson/communes-100m.geojson.gz",
+      "source_catalog": "https://www.data.gouv.fr/datasets/contours-administratifs",
+      "file_bytes": 8237354,
+      "range_bytes": 131072,
+      "sha256": "4530cbf87a3af387c2da95935376f74b93eabd0a7595eacc5b7e0ed94a0b3778"
+    },
+    "BE": {
+      "filename": "brussels-city.json",
+      "url": "https://opendata.brussels.be/api/explore/v2.1/catalog/datasets/limites-administratives-des-communes-en-region-de-bruxelles-capitale/records?limit=1&where=national_code%3D%2721004%27",
+      "source_catalog": "https://opendata.brussels.be/explore/assets/limites-administratives-des-communes-en-region-de-bruxelles-capitale/",
+      "sha256": "1c39283ffda11b29272534bdeecce6603abbaba0905ae9098bb6a37341cebba6"
+    }
+  },
+  "selection": {
+    "nominal": "Validated archival civil clock and chart coordinates for all persons.",
+    "spatial": "Contemporary municipal bounding box expanded by 100 m plus registered chart and independently checked locations; solar conversion checks four corners and nominal chart.",
+    "windows_minutes": [
+      0,
+      15,
+      30
+    ],
+    "paired_rule": "All three charts stable over full municipal box and +/-30 minutes. Hours are sensitivity scenarios, not a known measurement error."
+  },
+  "implementations": {
+    "src/mingli_paired/southeast_calendars.py": "2cf756c94f20e5b2d56ce9bff6c5c14789b15d57aca10f64df2ad1668804b74e",
+    "scripts/build_archive_southeast.py": "ff07f6c79d6324babeff220208b2f22abf621fc4d2ddbe95c13076a083c1dec9"
+  },
+  "results": {
+    "nominal_per_track": 305,
+    "stable_per_track": {
+      "weton": {
+        "0": 305,
+        "15": 301,
+        "30": 292
+      },
+      "pawukon": {
+        "0": 305,
+        "15": 299,
+        "30": 293
+      },
+      "mahabote": {
+        "0": 305,
+        "15": 304,
+        "30": 296
+      }
+    },
+    "intersection": {
+      "0": 305,
+      "15": 294,
+      "30": 271
+    },
+    "minute_classes": {
+      "whole_hour": 220,
+      "half_hour": 57,
+      "other_minute": 28
+    },
+    "missing_municipal_outline": 0,
+    "source_key_sha256": "82f07a00df1adfefddd04d2ee6aff5942c6d461409967e3f2020d72ad8f78e37",
+    "file_sha256": {
+      "participant/weton/questions.jsonl": "133fc33747d2c494ac4158549537386662654dadf2b0dae942300359368f57fd",
+      "stable/participant/weton/questions.jsonl": "94df71b24ffdf5bb555f5571af6a5ab88df9611d6cb71b3ee117accf998e1465",
+      "paired/participant/weton/questions.jsonl": "1fd16dcc083903a3fb6bd26c2f7b97bb4dbd0978db767963fc6503403b5fb007",
+      "participant/pawukon/questions.jsonl": "ee31a1d79522b6f75ae16ffdf315859ff5244b08acef24f564704cb6fb07e4d8",
+      "stable/participant/pawukon/questions.jsonl": "b9db0a0e1128aa11c6cb89e97f26f36140ca7d8c1e71e5f16be85e5ec5c077a4",
+      "paired/participant/pawukon/questions.jsonl": "eb211cfcc36b557f0867243b6d4f6260367d7c7f0f2c8b1b574d768d3107e6a5",
+      "participant/mahabote/questions.jsonl": "da24ed610f498d07cea3b20b5516a7517cf1e03239b32cc874a2de540e6207de",
+      "stable/participant/mahabote/questions.jsonl": "ed20b32ddca19e4519f6b71ec5a529c0567a83672c3c4253b34ceaf3b3d9549a",
+      "paired/participant/mahabote/questions.jsonl": "cd1fa1e767eac82ba030ba6eca7bad468870ce686edf8052b4b8b30e252ef22b"
+    },
+    "summary_sha256": "83977081b5c84d4bcd18305c17ae4bbc3c37c1c893d53b3e89ba2aa1afb1fcfb"
+  }
+}

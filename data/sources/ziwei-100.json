@@ -1,0 +1,446 @@
+{
+  "schema": "baziqa_human100_ziwei_public.v1",
+  "study_date": "2026-12-11",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "host": "official OpenAI Responses API",
+  "repetitions": 1,
+  "cases": 20,
+  "questions": 100,
+  "years": [
+    2011,
+    2012,
+    2015,
+    2016
+  ],
+  "arm": "ziwei_cli_only",
+  "question_ids": [
+    "Q010–Q039",
+    "Q091–Q160"
+  ],
+  "four_option_questions": 85,
+  "five_option_questions": 15,
+  "question_source_commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+  "common_score_rule": "One point for a single valid accepted final answer, including either accepted choice for the 2015 dual-key item. All planned slots retained in denominator.",
+  "groups": {
+    "full100": {
+      "questions": 100,
+      "answered": 100,
+      "hits": 50,
+      "accuracy_all": 0.5,
+      "coverage": 1.0,
+      "accuracy_answered": 0.5,
+      "statuses": {
+        "answered": 100
+      },
+      "champion_hits": 54,
+      "delta_to_champion_pp": -4.0
+    },
+    "year_2011": {
+      "questions": 15,
+      "answered": 15,
+      "hits": 7,
+      "accuracy_all": 0.4666666666666667,
+      "coverage": 1.0,
+      "accuracy_answered": 0.4666666666666667,
+      "statuses": {
+        "answered": 15
+      },
+      "champion_hits": 8,
+      "delta_to_champion_pp": -6.666666666666667
+    },
+    "year_2012": {
+      "questions": 15,
+      "answered": 15,
+      "hits": 6,
+      "accuracy_all": 0.4,
+      "coverage": 1.0,
+      "accuracy_answered": 0.4,
+      "statuses": {
+        "answered": 15
+      },
+      "champion_hits": 8,
+      "delta_to_champion_pp": -13.333333333333334
+    },
+    "year_2015": {
+      "questions": 35,
+      "answered": 35,
+      "hits": 21,
+      "accuracy_all": 0.6,
+      "coverage": 1.0,
+      "accuracy_answered": 0.6,
+      "statuses": {
+        "answered": 35
+      },
+      "champion_hits": 15,
+      "delta_to_champion_pp": 17.142857142857142
+    },
+    "year_2016": {
+      "questions": 35,
+      "answered": 35,
+      "hits": 16,
+      "accuracy_all": 0.45714285714285713,
+      "coverage": 1.0,
+      "accuracy_answered": 0.45714285714285713,
+      "statuses": {
+        "answered": 35
+      },
+      "champion_hits": 23,
+      "delta_to_champion_pp": -20.0
+    },
+    "setter_ziwei": {
+      "questions": 20,
+      "answered": 20,
+      "hits": 14,
+      "accuracy_all": 0.7,
+      "coverage": 1.0,
+      "accuracy_answered": 0.7,
+      "statuses": {
+        "answered": 20
+      }
+    },
+    "setter_bazi": {
+      "questions": 50,
+      "answered": 50,
+      "hits": 23,
+      "accuracy_all": 0.46,
+      "coverage": 1.0,
+      "accuracy_answered": 0.46,
+      "statuses": {
+        "answered": 50
+      }
+    },
+    "setter_unspecified": {
+      "questions": 30,
+      "answered": 30,
+      "hits": 13,
+      "accuracy_all": 0.43333333333333335,
+      "coverage": 1.0,
+      "accuracy_answered": 0.43333333333333335,
+      "statuses": {
+        "answered": 30
+      }
+    },
+    "ziwei_setter_2015": {
+      "questions": 10,
+      "answered": 10,
+      "hits": 8,
+      "accuracy_all": 0.8,
+      "coverage": 1.0,
+      "accuracy_answered": 0.8,
+      "statuses": {
+        "answered": 10
+      },
+      "champion_hits": 4,
+      "delta_to_champion_pp": 40.0
+    },
+    "ziwei_setter_2016": {
+      "questions": 10,
+      "answered": 10,
+      "hits": 6,
+      "accuracy_all": 0.6,
+      "coverage": 1.0,
+      "accuracy_answered": 0.6,
+      "statuses": {
+        "answered": 10
+      }
+    },
+    "options_4": {
+      "questions": 85,
+      "answered": 85,
+      "hits": 43,
+      "accuracy_all": 0.5058823529411764,
+      "coverage": 1.0,
+      "accuracy_answered": 0.5058823529411764,
+      "statuses": {
+        "answered": 85
+      }
+    },
+    "options_5": {
+      "questions": 15,
+      "answered": 15,
+      "hits": 7,
+      "accuracy_all": 0.4666666666666667,
+      "coverage": 1.0,
+      "accuracy_answered": 0.4666666666666667,
+      "statuses": {
+        "answered": 15
+      }
+    }
+  },
+  "champion_raw_years": {
+    "2011": {
+      "hits": 8,
+      "questions": 15,
+      "source": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2011_winners_hkjfma.txt",
+      "source_sha256": "3ac7d6c14dd0369a0e8890f31a158e7b82de7226264b3d53e7359f0c64d7cfda"
+    },
+    "2012": {
+      "hits": 8,
+      "questions": 15,
+      "source": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2012_winners_hkjfma.txt",
+      "source_sha256": "39fbf8c128657b3c46583f2201f207101fe154382f3a23a04c5a2fa55cf430d8"
+    },
+    "2015": {
+      "hits": 15,
+      "questions": 35,
+      "source": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2015_winners_forum_tid32958.txt",
+      "source_sha256": "0596464ebd898126774988522148ddac9fecae110943dcc8249e362fcf0bb2aa"
+    },
+    "2016": {
+      "hits": 23,
+      "questions": 35,
+      "source": "https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2016_winners_hkjfma.txt",
+      "source_sha256": "55bef8e00fa8aa8d9f0064aecef1e4fa7940ef819b86a185feaf8a1953db809e"
+    }
+  },
+  "champion_ziwei_2015": {
+    "C022": 1,
+    "C023": 3,
+    "hits": 4,
+    "questions": 10
+  },
+  "champion_ziwei_2016": null,
+  "champion_ziwei_all20": null,
+  "cases_aggregated": [
+    {
+      "case_id": "C004",
+      "year": 2011,
+      "setter_method": "未注明",
+      "questions": 5,
+      "valid": 5,
+      "correct": 0
+    },
+    {
+      "case_id": "C005",
+      "year": 2011,
+      "setter_method": "未注明",
+      "questions": 5,
+      "valid": 5,
+      "correct": 3
+    },
+    {
+      "case_id": "C006",
+      "year": 2011,
+      "setter_method": "未注明",
+      "questions": 5,
+      "valid": 5,
+      "correct": 4
+    },
+    {
+      "case_id": "C007",
+      "year": 2012,
+      "setter_method": "未注明",
+      "questions": 5,
+      "valid": 5,
+      "correct": 1
+    },
+    {
+      "case_id": "C008",
+      "year": 2012,
+      "setter_method": "未注明",
+      "questions": 5,
+      "valid": 5,
+      "correct": 4
+    },
+    {
+      "case_id": "C009",
+      "year": 2012,
+      "setter_method": "未注明",
+      "questions": 5,
+      "valid": 5,
+      "correct": 1
+    },
+    {
+      "case_id": "C021",
+      "year": 2015,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 2
+    },
+    {
+      "case_id": "C022",
+      "year": 2015,
+      "setter_method": "紫微斗数",
+      "questions": 5,
+      "valid": 5,
+      "correct": 5
+    },
+    {
+      "case_id": "C023",
+      "year": 2015,
+      "setter_method": "紫微斗数",
+      "questions": 5,
+      "valid": 5,
+      "correct": 3
+    },
+    {
+      "case_id": "C024",
+      "year": 2015,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 3
+    },
+    {
+      "case_id": "C025",
+      "year": 2015,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 2
+    },
+    {
+      "case_id": "C026",
+      "year": 2015,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 4
+    },
+    {
+      "case_id": "C027",
+      "year": 2015,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 2
+    },
+    {
+      "case_id": "C028",
+      "year": 2016,
+      "setter_method": "紫微斗数",
+      "questions": 5,
+      "valid": 5,
+      "correct": 4
+    },
+    {
+      "case_id": "C029",
+      "year": 2016,
+      "setter_method": "紫微斗数",
+      "questions": 5,
+      "valid": 5,
+      "correct": 2
+    },
+    {
+      "case_id": "C030",
+      "year": 2016,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 1
+    },
+    {
+      "case_id": "C031",
+      "year": 2016,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 1
+    },
+    {
+      "case_id": "C032",
+      "year": 2016,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 2
+    },
+    {
+      "case_id": "C033",
+      "year": 2016,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 2
+    },
+    {
+      "case_id": "C034",
+      "year": 2016,
+      "setter_method": "八字",
+      "questions": 5,
+      "valid": 5,
+      "correct": 4
+    }
+  ],
+  "mixed_cli_first_pass": {
+    "questions": 100,
+    "hits": 36,
+    "valid": 90,
+    "technical_followup_only": {
+      "hits": 2,
+      "questions": 10
+    },
+    "with_followup": {
+      "hits": 38,
+      "valid": 100
+    }
+  },
+  "both_first_pass_valid": {
+    "questions": 90,
+    "counts": {
+      "neither": 40,
+      "ziwei_only": 14,
+      "both": 33,
+      "mixed_only": 3
+    }
+  },
+  "input_context_changed_cases": [
+    "C004"
+  ],
+  "registered_tool_count": {
+    "ziwei": 7,
+    "mixed": 12
+  },
+  "observed_tool_executions": {
+    "ziwei": {
+      "bazi": {
+        "calls": 0,
+        "successful": 0,
+        "cases": 0
+      },
+      "ziwei": {
+        "calls": 171,
+        "successful": 171,
+        "cases": 20
+      },
+      "python": {
+        "calls": 1,
+        "successful": 1,
+        "cases": 1
+      }
+    },
+    "mixed": {
+      "bazi": {
+        "calls": 149,
+        "successful": 149,
+        "cases": 19
+      },
+      "ziwei": {
+        "calls": 135,
+        "successful": 135,
+        "cases": 19
+      },
+      "python": {
+        "calls": 2,
+        "successful": 2,
+        "cases": 2
+      }
+    }
+  },
+  "tool_counts_unit": "locally logged first-pass tool executions on these 20 cases including tool errors; cases can use multiple families",
+  "native_requests": 85,
+  "token_cost_estimate_usd": "20.0460740",
+  "invoice_amount_usd": null,
+  "sha256": {
+    "scope": "a29681a0090793423dc63be89a88c0703ecb761acacbbaa57a955e2df7b970f3",
+    "ziwei_registration": "ce59f38e372a39b67de5b4458c2c83bd8c208351ba04da0cddf0ce3b6715564c",
+    "ziwei_materials": "8523df282069694e827ff7b590667782a99a0076c5ef26402b7ea94f6ed34039",
+    "ziwei_blind_intake": "e5232fc12eaa5793b23b0f62a577f4af3f3096c1feaa8db58474ca86642dfc37",
+    "ziwei_score_summary": "624e270f61abc5065c23374789b61c85efeb3440614b733e246035f2e79416d2",
+    "ziwei_adjudicator": "9be3b8e3f6cb342b29036661ed682439c8c36303f592f982f94e16941b97472f",
+    "frozen_key_mapping_procedure": "513113c33f079f3c368ac4ff7a0fde68afeb072c67898835e3145fc00f0e8c13",
+    "mixed_first_pass_summary": "9f95c733875518e33a2aa369a8895001244f7a7df45e5c2d08ef4dd27df5eb2e"
+  }
+}

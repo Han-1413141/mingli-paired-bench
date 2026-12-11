@@ -1,0 +1,101 @@
+{
+  "schema": "japanese-natal-release/1",
+  "protocol_sha256": "8894c65b221343e937388a11d7fb2b02f94268a941f7fcdd472e306c5c4a7fe1",
+  "hong_kong": {
+    "cases": 6,
+    "distinct_items": 30,
+    "tracks": [
+      "kyusei_kigaku",
+      "sukuyo_honmei"
+    ],
+    "shared_fields_match_no_chart": true
+  },
+  "archives": {
+    "1": {
+      "kyusei_kigaku": {
+        "items": 305,
+        "questions_sha256": "69c8c9f16375bc65c5ddda1a558024160f7f562c68e6fb6ec18721d58ff942e3"
+      },
+      "sukuyo_honmei": {
+        "items": 305,
+        "questions_sha256": "8d4d0fe199be62b2149c4f3bf57b460920923ba8380bd694356bb11fa617f633"
+      }
+    },
+    "1.1": {
+      "kyusei_kigaku": {
+        "items": 305,
+        "questions_sha256": "7382521dd3b52fde472f682dca7ec95835c4bb1e9bd74a29ae20c730c5d083ca"
+      },
+      "sukuyo_honmei": {
+        "items": 305,
+        "questions_sha256": "41302acc0d4f71d081cceb34c0a84d7f59a567610ed090fd447026909eca594a"
+      }
+    }
+  },
+  "sensitivity": {
+    "hong_kong": {
+      "leap_month": 1,
+      "different_date_at_fixed_utc_plus_9": 1,
+      "different_mansion_at_fixed_utc_plus_9": 1,
+      "quarter_hour_changes_ki": 0
+    },
+    "1": {
+      "leap_month": 10,
+      "different_date_at_fixed_utc_plus_9": 106,
+      "different_mansion_at_fixed_utc_plus_9": 106,
+      "quarter_hour_changes_ki": 0
+    },
+    "1.1": {
+      "leap_month": 11,
+      "different_date_at_fixed_utc_plus_9": 100,
+      "different_mansion_at_fixed_utc_plus_9": 100,
+      "quarter_hour_changes_ki": 0
+    }
+  },
+  "compiled_handoff_sha256": "39075452afa751d432dcda6fecbbe6eda077315294a5f4b8bbb9e6e0fe3e86fe",
+  "pilot_handoff_sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45",
+  "pilot_requests": {
+    "kyusei_kigaku": {
+      "packet_sha256": "b2a86b539b2a9b8e1c44d8b11694b0dc93460f676465fe69ee4b9e03a7ce8827",
+      "body_sha256": "4f7bd46d830ba94351d8e9e07d6a41218c30bb56fbe414956f249b111a53e54d",
+      "item_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "sukuyo_honmei": {
+      "packet_sha256": "e3895155bc66c40371ca162f7e40cd5b9dbbdf9bb7e76e9933dd3c3ef633481a",
+      "body_sha256": "336102886e3f0d6216da0c966a84b8fcc386c494ee48314550e42191c2cdcd77",
+      "item_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  "source_files": {
+    "1102174-canvas10.jpg": "4382c3e54f33162bbde7cecd60e5eacd2ff52893949cec8fac0e199085f5ed9b",
+    "953835-canvas55.jpg": "1c8a6de49b6c6722d7f2267b1ca6f8505f89e177413b871ac9e64d7af1c3cd0a",
+    "sutra.pdf": "9bd422736acf121fbbccda3f588026fccb536ca312ffd7195f496de87122e4de",
+    "naoj.html": "8d150d6853fb030bbe82a567339044780e2518744990c148216ac7634ab2b7ed",
+    "hutime/month-starts.json": "42b3e075fd2cc9192a1f35077ceb04d298d8fcd3c19d925bd7868a7d3dfcef18"
+  },
+  "source_identifiers": {
+    "1102174-canvas10.jpg": "https://dl.ndl.go.jp/api/iiif/1102174/R0000010/full/1350,/0/default.jpg",
+    "953835-canvas55.jpg": "https://dl.ndl.go.jp/api/iiif/953835/R0000055/full/1350,/0/default.jpg",
+    "sutra.pdf": "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/T/T21n1299.pdf",
+    "naoj.html": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C6F3BDBDC8ACBDC9.html",
+    "hutime/month-starts.json": "scripts/fetch_japanese_calendar.py"
+  },
+  "compiled_observations": {
+    "four_published_example_and_boundary_tests": "pass",
+    "matches_archived_question_fields": true,
+    "v1_1_unique_annual_month_pairs": 76,
+    "v1_1_unique_mansions": 27
+  }
+}

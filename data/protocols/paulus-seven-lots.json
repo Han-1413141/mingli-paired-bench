@@ -1,0 +1,40 @@
+{
+  "schema": "paulus-seven-lots-source/1",
+  "edition": "Paulus Alexandrinus, Elementa apotelesmatica, ch. 23, ed. A. Boer 1958",
+  "text": "https://eulogikon.org/works/paul-alexandria-astrology-sum-aa",
+  "edition_catalog": "https://pinakes.irht.cnrs.fr/notices/oeuvre/8855/",
+  "historic_chart": "https://archive.nyu.edu/handle/2451/49543",
+  "paper": "Greenbaum and Jones, ISAW Papers 12 (2017), P.Berl. 9825",
+  "schema_scope": "Seven astronomy-derived lots; modern tropical ephemeris, whole signs, seven traditional planets. Clock uncertainty is reported as sensitivity, not a probability.",
+  "hong_kong_source": {
+    "C011": {
+      "no_chart_sha256": "edfd59137fa7cf1c56b7631f09bb99df8361779a68f04e08a73a647248dc616a",
+      "utc_sha256": "d1128332e29eb8650a3cb57914b5d52ad090536fcada5adc7b5926311ef1be06"
+    },
+    "C012": {
+      "no_chart_sha256": "561399f0b44d8c93d79d38007b66c6fa78fbc1de89e241468796cb62c0ac9146",
+      "utc_sha256": "9696a90c4fe005fcacadf67b8fd4b42f627c974c7a4dc6e1a888f96b92c689f7"
+    },
+    "C086": {
+      "no_chart_sha256": "8ba027096192460a3bc155411e488d32008a78370fcb7dedeaf2f694022ef9da",
+      "utc_sha256": "5b892a068cdbc8f4df01a6edbab74c6359cfb53b1892e23af5e2fbfa8bd74a24"
+    },
+    "C092": {
+      "no_chart_sha256": "3a7f81d6ce5114aa7072fbf4ec06d65a25b2219eb889f81038ea32803c4fcffa",
+      "utc_sha256": "d653c89c35075b7b691ec08c09d199b031c73f2dc29244f0c2b80e409d9c5453"
+    },
+    "C110": {
+      "no_chart_sha256": "9c7cccd89d3b53e062081dde58f77d962e5ef76d649e84474359828fe1bf9530",
+      "utc_sha256": "571d437d1c2b5f7677c417fdcab845b5cf5118745ee70c7a7584e97910715117"
+    },
+    "C111": {
+      "no_chart_sha256": "5eb074bcec4f63469c68a18fdece80321afc3ddc613f936f64ea8879b146219f",
+      "utc_sha256": "0ccf2fd46e201cfcdfc926c6bc14361da86a2a200001a9b8574a9874a59d9497"
+    }
+  },
+  "archive_edition": "archive-integers-v1.1",
+  "archive_no_chart_sha256": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
+  "archive_evidence_sha256": "2bc1ffbbe3fc985f30d6ff44abfaffd3d63e0e8fcc888d447998dcae21602d09",
+  "ephemeris": "astronomy-engine==2.1.19",
+  "earth_orientation_library": "pyerfa==2.0.1.5"
+}

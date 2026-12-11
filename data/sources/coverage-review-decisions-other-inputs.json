@@ -1,0 +1,2683 @@
+{
+  "schema": "system-coverage-decisions/1",
+  "as_of": "2026-12-11",
+  "scope": "空间、问时、观测、姓名与双人输入。占卜版的赛事原题和同案重排列在各条来源及注记，不计入本项目香港单人生辰闭卷的制作、回执和得分。",
+  "additions": [
+    {
+      "register": "other-inputs",
+      "id": "landform",
+      "name": "峦头形势风水",
+      "kind": "family",
+      "region": "中国",
+      "input": "阳宅或阴宅位置、事前地形图或实地记录、观察点与北向、周边山脊水系及遮挡",
+      "assessment": "图上坡度、方向、围合或距离；与原专家对龙砂穴水的评定一致程度。中央研究院 SRDA 收录两次问卷，第一轮 63 地点、95 份有效问卷，第二轮 18 地点、70 份。两个阶段分母分开。专家评价是主观判断，若要测入住后事件需另有记录。 SRDA E94005 的 SPSS 数据向普通会员及中研院会员开放限定用途下载。本次只核目录、问卷入口与研究。",
+      "task_group": "空间测量",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.xingfa。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.xingfa"
+        ],
+        "interfaces": [
+          "landform_survey"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "峦头",
+        "形势派"
+      ],
+      "sources": [
+        {
+          "id": "OI-SRDA",
+          "title": "中央研究院学术调查研究资料库 E94005",
+          "url": "https://srda.sinica.edu.tw/search/metadata/detail/E94005",
+          "role": "primary"
+        },
+        {
+          "id": "OI-NCUT",
+          "title": "韩可宗《风水专家主观吉凶判断与客观地形特征关联性之实证研究》",
+          "url": "https://ir-lib.ncut.edu.tw/handle/987654321/5946",
+          "role": "independent"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为实测地形的几何计算，研究另有专家评分。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-SRDA"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "compass",
+      "name": "罗盘二十四山",
+      "kind": "method",
+      "region": "中国",
+      "input": "实测坐或向方位角、磁北或真北、指针版本及测量误差",
+      "assessment": "角度所属山位、临界度与原盘刻度。属于多种风水法共享的方位规则。占卜项目已发二十四山工具，无独立断事题。",
+      "task_group": "罗盘测量",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.mountain24。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.mountain24"
+        ],
+        "interfaces": [
+          "mountain24"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "二十四山",
+        "罗经"
+      ],
+      "sources": [
+        {
+          "id": "OI-COMPASS",
+          "title": "台湾历史博物馆罗盘藏品 2018.024.0235",
+          "url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2018.024.0235",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为二十四山方向换算。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-COMPASS"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "bazhai",
+      "name": "八宅宅卦与命卦",
+      "kind": "branch",
+      "region": "中国",
+      "input": "宅卦取建筑坐向及方位基准；命卦另取出生年、所据版本规定的性别及换年规则",
+      "assessment": "八方排序、宅卦与命卦；按房间位置比较时另给平面图。占卜项目已发宅卦及命卦程序，无该法赛事结局题。",
+      "task_group": "空间测量",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.bazhai。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.bazhai"
+        ],
+        "interfaces": [
+          "bazhai_house",
+          "bazhai_minggua"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "八宅明镜"
+      ],
+      "sources": [
+        {
+          "id": "OI-BAZHAI",
+          "title": "《八宅明镜》上卷",
+          "url": "https://www.diancangwang.cn/xuanxuewushu/a6472c5f22f7/9facc247640d.html",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为限定版本八宅宅卦与命卦。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-BAZHAI"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "flying",
+      "name": "玄空飞星",
+      "kind": "branch",
+      "region": "中国",
+      "input": "建筑建成或入伙所定元运及证据、测得向度、北向基准；另定下卦或替卦、年盘是否叠加",
+      "assessment": "特定元运和向度下的九宫运星、山星、向星。占卜项目收下卦程序；替星和临界向度另行处理。建筑不是个人病例。",
+      "task_group": "空间与建成年代",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.feixing。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.feixing"
+        ],
+        "interfaces": [
+          "xuankong_xiagua"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "玄空飞星",
+        "三元九运",
+        "飛星"
+      ],
+      "sources": [
+        {
+          "id": "OI-SHEN",
+          "title": "CiNii Books《増廣沈氏玄空學外一種》",
+          "url": "https://ci.nii.ac.jp/ncid/BA65226895",
+          "role": "primary"
+        },
+        {
+          "id": "OI-FLIGHT",
+          "title": "玄空飞星下卦与兼向公开排盘工具",
+          "url": "https://www.bazipu.com/feixing",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:compass"
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为玄空下卦飞星排盘。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-SHEN"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "palm",
+      "name": "历史手相图谱",
+      "kind": "method",
+      "region": "中印欧",
+      "input": "已许可的古籍图版、页码、左右手与视角、原图中线条或标签",
+      "assessment": "图例辨认、标签转录、掌线所标位置。限定历史图版或示意图标注，不收集真人掌纹作身份识别，也不推断个人经历。",
+      "task_group": "历史人体图谱",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.hand、eu.palm。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.hand",
+          "eu.palm"
+        ],
+        "interfaces": [
+          "palm_record"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "掌相",
+        "palmistry",
+        "chiromancy"
+      ],
+      "sources": [
+        {
+          "id": "OI-PALM",
+          "title": "Wellcome Collection，印度掌纹图",
+          "url": "https://wellcomecollection.org/works/nj4c7esb",
+          "role": "primary"
+        },
+        {
+          "id": "OI-LCC",
+          "title": "美国国会图书馆分类法 B–BJ（2024 版）",
+          "url": "https://www.loc.gov/aba/publications/Archived-LCC2024/LCC_B-BJ2024OUT.pdf#page=2",
+          "role": "independent"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "face",
+      "name": "历史面相与体相图谱",
+      "kind": "method",
+      "region": "中国与欧洲",
+      "input": "已许可的历史图版、版次、器官名目、视角及原有标注",
+      "assessment": "图谱部位名称与位置、不同译本术语对应。仅做书史、图例与形式辨识。不给真实个人的健康、性格、身份、犯罪倾向或命运打分。",
+      "task_group": "历史人体图谱",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.face、cn.body。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.face",
+          "cn.body"
+        ],
+        "interfaces": [
+          "face_record",
+          "cn.body"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "人相",
+        "physiognomy"
+      ],
+      "sources": [
+        {
+          "id": "OI-FACE",
+          "title": "《古今图书集成》艺术典卷六三二",
+          "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷",
+          "role": "primary"
+        },
+        {
+          "id": "OI-LCC",
+          "title": "美国国会图书馆分类法 B–BJ（2024 版）",
+          "url": "https://www.loc.gov/aba/publications/Archived-LCC2024/LCC_B-BJ2024OUT.pdf#page=2",
+          "role": "independent"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "wuge",
+      "name": "中日姓名笔画与五格剖象",
+      "kind": "method",
+      "region": "中日",
+      "input": "姓与名的原字、字形版本、单姓或复姓、约定的笔画表与补数规则",
+      "assessment": "逐字笔画、天格人格地格外格总格数值。熊崎健翁原著有日本国会图书馆书目和数字本；五格适配器已发布，无同卷人生结局。",
+      "task_group": "姓名文字",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.fivegrid。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.fivegrid"
+        ],
+        "interfaces": [
+          "name_wuge"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "五格剖象",
+        "熊崎式姓名判断"
+      ],
+      "sources": [
+        {
+          "id": "OI-NDL",
+          "title": "日本国立国会图书馆，熊崎健翁《最新姓名学》1939",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000651672",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为按版本计算五格。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-NDL"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "cezi",
+      "name": "测字、拆字与相字",
+      "kind": "method",
+      "region": "中国",
+      "input": "原问题、所取原字、当次笔迹或指定的印刷字、笔画或部件划分的传本",
+      "assessment": "保有原图时核笔形与拆分；断事题另需当次原断及可核揭晓。占卜项目有原始观测录入接口，无本法发行结局题。",
+      "task_group": "现场文字",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.glyph。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.glyph"
+        ],
+        "interfaces": [
+          "character_divination"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "相字",
+        "拆字",
+        "測字"
+      ],
+      "sources": [
+        {
+          "id": "OI-CEZI",
+          "title": "教育部《重编国语辞典修订本》“测字”",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=136279&ver=4",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "yizhan",
+      "name": "周易卦爻辞占",
+      "kind": "method",
+      "region": "中国及日本",
+      "input": "问事、原筮得的本卦与动爻或六次原值、由下至上爻序、选用的卦爻辞版本",
+      "assessment": "本变卦与引用爻辞；给定原卦后判断隐藏物或已知结局。占卜项目赛事版日本原易占射覆 9 案 9 项；同一原卦重排的其他术法保留原事件号。",
+      "task_group": "问事占卜",
+      "note": "占卜赛事版有断事题。目录编号 cn.yizhan。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "cn.yizhan"
+        ],
+        "interfaces": [
+          "yizhan"
+        ],
+        "scored_sets": [
+          {
+            "layer": "paired",
+            "method": "yizhan",
+            "manifest": "paired/yizhan/manifest.json",
+            "cases": 132,
+            "scored_slots": 132
+          },
+          {
+            "layer": "supplement",
+            "method": "yizhan_recorded",
+            "manifest": "supplements/jp-shooting/manifest.json",
+            "case_packets": 9,
+            "scored_slots": 9,
+            "human_condition": "ordinary_reader_own_draw_public_image_transcription"
+          },
+          {
+            "layer": "jp_views",
+            "method": "yizhan",
+            "manifest": "jp_views/manifest.json",
+            "cases": 9,
+            "scored_slots": 9,
+            "human_condition": "普通参赛者使用易占，其余三法由同卦重排"
+          }
+        ]
+      },
+      "aliases": [
+        "卦爻辞占",
+        "易筮"
+      ],
+      "sources": [
+        {
+          "id": "OI-YI",
+          "title": "《周易》",
+          "url": "https://zh.wikisource.org/wiki/周易",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "najia",
+      "name": "纳甲六爻",
+      "kind": "method",
+      "region": "中国",
+      "input": "当事人的问题与原卦或六爻动静、原载月日等时间信息、纳甲与六神版别",
+      "assessment": "干支装卦、六亲世应；赛事逐题事实揭晓。赛事 v1.4.0 有 132 个原案、132 项；各期冠军合计 90/132。原赛冠军可以随期次变动。",
+      "task_group": "问事占卜",
+      "note": "占卜赛事版有断事题。目录编号 cn.najia。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "cn.najia"
+        ],
+        "interfaces": [
+          "liuyao"
+        ],
+        "scored_sets": [
+          {
+            "layer": "original",
+            "method": "liuyao",
+            "manifest": "editions.json",
+            "cases": 132,
+            "scored_slots": 132
+          }
+        ]
+      },
+      "aliases": [
+        "六爻纳甲",
+        "納甲六爻"
+      ],
+      "sources": [
+        {
+          "id": "OI-NAJIA",
+          "title": "《卜筮全书》",
+          "url": "https://ctext.org/wiki.pl?if=gb&remap=gb&res=274431",
+          "role": "primary"
+        },
+        {
+          "id": "OI-TIANJI",
+          "title": "天机六爻论卦联赛主办方总帖",
+          "url": "https://tj.howzhan.com/post/g108t5998796",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为限定版六爻纳甲装盘。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-NAJIA"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "meihua",
+      "name": "梅花易数",
+      "kind": "method",
+      "region": "中国",
+      "input": "原问及所用取象，有的取问时，有的取实际报数或事前外应；记录取数、上下卦及动爻的规则",
+      "assessment": "本卦互卦变卦、动爻或已揭晓的事实。赛事版主要为同案重排；另有历史直连卷 16 个梅花断事项。两版不混算。",
+      "task_group": "问时或取数",
+      "note": "占卜赛事版有断事题。目录编号 cn.meihua。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "cn.meihua"
+        ],
+        "interfaces": [
+          "meihua"
+        ],
+        "scored_sets": [
+          {
+            "layer": "paired",
+            "method": "meihua_single",
+            "manifest": "paired/meihua_single/manifest.json",
+            "cases": 56,
+            "scored_slots": 56
+          },
+          {
+            "layer": "paired",
+            "method": "meihua_time",
+            "manifest": "paired/meihua_time/manifest.json",
+            "cases": 52,
+            "scored_slots": 52
+          },
+          {
+            "layer": "jp_views",
+            "method": "meihua_single",
+            "manifest": "jp_views/manifest.json",
+            "cases": 9,
+            "scored_slots": 9,
+            "human_condition": "普通参赛者使用易占，其余三法由同卦重排"
+          }
+        ]
+      },
+      "aliases": [
+        "梅花易",
+        "梅花心易"
+      ],
+      "sources": [
+        {
+          "id": "OI-MEIHUA",
+          "title": "《梅花易数》卷一",
+          "url": "https://zh.wikisource.org/zh-hans/梅花易",
+          "role": "primary"
+        },
+        {
+          "id": "OI-MEIHUAEX",
+          "title": "三数取卦实验，固定提交",
+          "url": "https://github.com/muyen/meihua-yishu/tree/53d23e8a99bc7ba05702b599a06bc2afa384c88a",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为由指定原数或原时生成本卦与动爻。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-MEIHUA"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "liuren",
+      "name": "大六壬问事",
+      "kind": "method",
+      "region": "中国",
+      "input": "原问、占日干支和时支、月将或可推月将的时区历日、昼夜贵人取法；保存原课",
+      "assessment": "天地盘、四课、三传或原案真实揭晓。赛事版有 9 个六壬原课 9 项；另有 51 案重排，不把重排计为原赛人答。 每案首份可判回答 3/9。",
+      "task_group": "问时占卜",
+      "note": "占卜赛事版有断事题。目录编号 cn.liuren。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "cn.liuren"
+        ],
+        "interfaces": [
+          "daliuren"
+        ],
+        "scored_sets": [
+          {
+            "layer": "paired",
+            "method": "daliuren",
+            "manifest": "paired/daliuren/manifest.json",
+            "cases": 51,
+            "scored_slots": 51
+          },
+          {
+            "layer": "supplement",
+            "method": "daliuren_recorded",
+            "manifest": "supplements/daliuren-recorded/manifest.json",
+            "case_packets": 9,
+            "scored_slots": 9,
+            "human_condition": "first_determinate_prior_public_reply"
+          }
+        ]
+      },
+      "aliases": [
+        "大六壬占事",
+        "六壬课"
+      ],
+      "sources": [
+        {
+          "id": "OI-LIUREN",
+          "title": "《六壬大全》四库本卷五",
+          "url": "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷05",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:liuren-natal"
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为按指定日时、月将和贵人规则排课。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-LIUREN"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "qimen",
+      "name": "时家奇门问事",
+      "kind": "method",
+      "region": "中国",
+      "input": "发问目的、实际占时或主办方指定的局时、时区、日界与拆补或置闰版；取真太阳时再加地点",
+      "assessment": "九宫排局与事件事实；同一局多问按事件归组。赛事版原奇门 6 案 29 项。综合项目 EA07 指出生终身局，同一人名不构成同一组题。 这六案各期冠军合计 13/29。",
+      "task_group": "问时占卜",
+      "note": "占卜赛事版有断事题。目录编号 cn.qimen。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "cn.qimen"
+        ],
+        "interfaces": [
+          "qimen"
+        ],
+        "scored_sets": [
+          {
+            "layer": "original",
+            "method": "qimen",
+            "manifest": "editions.json",
+            "cases": 6,
+            "scored_slots": 29
+          },
+          {
+            "layer": "paired",
+            "method": "qimen_time",
+            "manifest": "paired/qimen_time/manifest.json",
+            "cases": 51,
+            "scored_slots": 51
+          }
+        ]
+      },
+      "aliases": [
+        "时家奇门",
+        "问事奇门"
+      ],
+      "sources": [
+        {
+          "id": "OI-QIMEN",
+          "title": "《笺元遁甲句解烟波钓叟歌》",
+          "url": "https://www.shidianguji.com/book/HY3334/chapter/1l0hek0lshgy7",
+          "role": "primary"
+        },
+        {
+          "id": "OI-QIMENEX",
+          "title": "元亨利贞元旦奇门联赛",
+          "url": "https://bbs.china95.net/thread-3246608-1-1.html",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA07"
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为按限定时家版本立局。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-QIMEN"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "tarot",
+      "name": "抽牌塔罗",
+      "kind": "method",
+      "region": "欧美及东亚等地",
+      "input": "牌组版本、实际抽到的牌与次序、牌阵、各位置含义及该次是否记录正逆、问题",
+      "assessment": "牌身份及位置；在真实抽牌和揭晓均在时判事件。赛事版 31 案 41 项，人类参照依各附卷身份。生日推导的塔罗牌属于综合项目另一条目录。 波兰普通首答 1/5，西语普通首答 2/6。 另有 Blackmore（1983）的十份读解盲选实验，参与者辨认哪份读解写给自己，没有考察未来事件命中。",
+      "task_group": "抽牌占卜",
+      "note": "占卜赛事版有断事题。目录编号 eu.tarot。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "eu.tarot"
+        ],
+        "interfaces": [
+          "tarot_rws"
+        ],
+        "scored_sets": [
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/tarot-disc-round/manifest.json",
+            "case_packets": 1,
+            "scored_slots": 3,
+            "human_condition": "round_winner_own_draw_text_without_source_photo"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/tarot-hidden-object/manifest.json",
+            "case_packets": 1,
+            "scored_slots": 1,
+            "human_condition": "host_winner_own_draw_research_exact_location"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/tarot-reader-draw/manifest.json",
+            "case_packets": 2,
+            "scored_slots": 2,
+            "human_condition": "ordinary_reader_own_draw"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/contest-closest/manifest.json",
+            "case_packets": 1,
+            "scored_slots": 1,
+            "human_condition": "closest_reported_draw"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/contest-joint-winner/manifest.json",
+            "case_packets": 2,
+            "scored_slots": 5,
+            "human_condition": "joint_winner_reported_draw"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/contest-ordinary-illustrated/manifest.json",
+            "case_packets": 2,
+            "scored_slots": 2,
+            "human_condition": "ordinary_illustrated_reported_draw"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/contest-ordinary-text/manifest.json",
+            "case_packets": 1,
+            "scored_slots": 1,
+            "human_condition": "ordinary_text_reported_draw"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/contest-overall-winner/manifest.json",
+            "case_packets": 7,
+            "scored_slots": 11,
+            "human_condition": "overall_winner_reported_draw"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/contest-round-prize/manifest.json",
+            "case_packets": 4,
+            "scored_slots": 4,
+            "human_condition": "round_cup_reported_draw"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/tarot-polish-shared-text/manifest.json",
+            "case_packets": 4,
+            "scored_slots": 5,
+            "human_condition": "ordinary_first_reader_shared_text_cards"
+          },
+          {
+            "layer": "supplement",
+            "method": "tarot",
+            "manifest": "supplements/tarot-spanish-shared-icons/manifest.json",
+            "case_packets": 6,
+            "scored_slots": 6,
+            "human_condition": "ordinary_first_reader_shared_icons_transcribed"
+          }
+        ]
+      },
+      "aliases": [
+        "塔罗牌阵",
+        "Tarot",
+        "tarot reading"
+      ],
+      "sources": [
+        {
+          "id": "OI-TAROT",
+          "title": "A. E. Waite, The Pictorial Key to the Tarot",
+          "url": "https://en.wikisource.org/wiki/Pictorial_Key_to_the_Tarot",
+          "role": "primary"
+        },
+        {
+          "id": "OI-OXFORDCARDS",
+          "title": "French History：十九至二十世纪法国牌占史",
+          "url": "https://academic.oup.com/fh/article/37/4/379/7310795",
+          "role": "independent"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        },
+        {
+          "id": "OI-BLACKMORE",
+          "title": "Susan Blackmore，Divination with Tarot Cards: An Empirical Study",
+          "url": "https://www.susanblackmore.uk/wp-content/uploads/2017/05/JSPR-1983.pdf",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:birthcards"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "lenormand",
+      "name": "小雷诺曼",
+      "kind": "method",
+      "region": "欧洲及其他地区",
+      "input": "36 张牌组版本、真实抽得的牌号与序列、牌阵、格位、事前问题",
+      "assessment": "牌号图像和宫位、赛前牌阵对应的揭晓。赛事版 20 案 22 项，仅其中 1 项有原层冠军答卷。与塔罗分别查询。 其中后期共用牌阵的 15 案、17 问，留有 55 次同等题情的参与者整案作答，整案全中 21/55，按分问 24/64。",
+      "task_group": "抽牌占卜",
+      "note": "占卜赛事版有断事题。目录编号 eu.lenormand。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "eu.lenormand"
+        ],
+        "interfaces": [
+          "lenormand_grand_tableau",
+          "petit_lenormand"
+        ],
+        "scored_sets": [
+          {
+            "layer": "original",
+            "method": "petit_lenormand",
+            "manifest": "editions.json",
+            "cases": 1,
+            "scored_slots": 1
+          },
+          {
+            "layer": "supplement",
+            "method": "petit_lenormand",
+            "manifest": "supplements/lenormand-early/manifest.json",
+            "case_packets": 2,
+            "scored_slots": 2,
+            "human_condition": "common_spread"
+          },
+          {
+            "layer": "supplement",
+            "method": "petit_lenormand",
+            "manifest": "supplements/lenormand-late/manifest.json",
+            "case_packets": 15,
+            "scored_slots": 17,
+            "human_condition": "common_spread_time_matched"
+          },
+          {
+            "layer": "supplement",
+            "method": "petit_lenormand",
+            "manifest": "supplements/lenormand-common/manifest.json",
+            "case_packets": 2,
+            "scored_slots": 2,
+            "human_condition": "ordinary_readers_common_spread"
+          }
+        ]
+      },
+      "aliases": [
+        "小雷诺曼",
+        "Petit Lenormand"
+      ],
+      "sources": [
+        {
+          "id": "OI-LENORMAND",
+          "title": "Horniman Museum，36 张 Lenormand，1970.18",
+          "url": "https://www.horniman.ac.uk/object/1970.18/",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "geomancy",
+      "name": "欧洲点占（geomancy）",
+      "kind": "method",
+      "region": "欧洲",
+      "input": "原点列奇偶、四母图及方向、传本指定的盾盘顺序",
+      "assessment": "盾盘中诸图、证人与裁判图；历史实占可核文献所记图与判断。占卜项目已发盾盘工具，无此法发行断事题。剑桥留有 CASE2531 实盘与判断。",
+      "task_group": "随机点列",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 eu.geomancy。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "eu.geomancy"
+        ],
+        "interfaces": [
+          "geomantic_shield"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "西洋地占",
+        "geomantic shield"
+      ],
+      "sources": [
+        {
+          "id": "OI-PRINCETON",
+          "title": "Princeton，Medieval Geomancy: Step-by-Step",
+          "url": "https://swh.princeton.edu/~ezb/geomancy/geostep.html",
+          "role": "primary"
+        },
+        {
+          "id": "OI-GEOCASE",
+          "title": "剑桥大学 Casebooks，CASE2531",
+          "url": "https://casebooks.lib.cam.ac.uk/cases/CASE2531",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:raml"
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为由四个母图衍生盾盘。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-PRINCETON"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "horary",
+      "name": "西洋卜问占星",
+      "kind": "method",
+      "region": "欧洲及其他地区",
+      "input": "问事怎样到达占星师、由此确定的时地与时区、坐标、黄道和宫制、原问题",
+      "assessment": "上升点、宫位、相位等盘面及随后揭晓的事件。赛事版西洋原卜问 2 案 2 项；另作印度卜问同案对照，不增独立事件。剑桥文献中的问诊仅作历史盘例。 Lilly 的商船卜问留下原始盘和作者自报结局，同船去向的独立记录未核。 两道赛事原问中第二名和第三名各 1/2，第一名空缺。",
+      "task_group": "问时占星",
+      "note": "占卜赛事版有断事题。目录编号 eu.horary。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "eu.horary"
+        ],
+        "interfaces": [
+          "western_horary"
+        ],
+        "scored_sets": [
+          {
+            "layer": "supplement",
+            "method": "western_horary",
+            "manifest": "supplements/western-horary/manifest.json",
+            "case_packets": 2,
+            "scored_slots": 2,
+            "human_condition": "second_and_third_no_first_place_reconstructed_chart"
+          }
+        ]
+      },
+      "aliases": [
+        "卜卦占星",
+        "horary astrology"
+      ],
+      "sources": [
+        {
+          "id": "OI-CAMBRIDGE",
+          "title": "剑桥大学 Casebooks：Early modern astrology",
+          "url": "https://casebooks.lib.cam.ac.uk/astrological-medicine/early-modern-astrology",
+          "role": "primary"
+        },
+        {
+          "id": "OI-CASE634",
+          "title": "剑桥大学 Casebooks，CASE634",
+          "url": "https://casebooks.lib.cam.ac.uk/cases/CASE634",
+          "role": "primary"
+        },
+        {
+          "id": "OI-LILLY",
+          "title": "Lilly《Christian Astrology》商船卜问原图及转录，第162至164页",
+          "url": "https://www.skyscript.co.uk/shiphorary.html",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "south-asia:prasna"
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为限定星历版本的问时盘。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-CAMBRIDGE"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "synastry",
+      "name": "西方关系占星（比较盘与组合盘）",
+      "kind": "family",
+      "region": "欧洲及其他地区",
+      "input": "双方出生年月日、可用时刻和地点；确定双盘比较或中点组合、宫制及容许度",
+      "assessment": "两人交叉相位、叠宫或组合中点；若另测登记婚姻需独立关联双方并预设结局与时间窗。查到双人制图平台；所查三份综合登记表未单列该双人轨。瑞典研究只按太阳星座配对检验婚姻与离婚，未发现稳定支持，不能充当全盘合婚试卷。",
+      "task_group": "双人命盘",
+      "note": "占卜赛事版未查到本法独立题包。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版未查到本法独立题包",
+        "catalog_ids": [],
+        "interfaces": [],
+        "scored_sets": []
+      },
+      "aliases": [
+        "比较盘",
+        "合盘",
+        "关系盘",
+        "synastry",
+        "composite chart"
+      ],
+      "sources": [
+        {
+          "id": "OI-ASTROPAIR",
+          "title": "Astrodienst，Relationship Charts",
+          "url": "https://www.astro.com/prod/pr_relation_e.htm?lang=e",
+          "role": "primary"
+        },
+        {
+          "id": "OI-SWEDEN",
+          "title": "Helgertz 与 Scott，瑞典婚姻登记纵向研究",
+          "url": "https://link.springer.com/article/10.1186/s41118-020-00103-5",
+          "role": "independent"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为制图平台提供两张生盘的对照与组合盘。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-ASTROPAIR",
+          "OI-SWEDEN"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "cn-match",
+      "name": "八字合婚与庚帖",
+      "kind": "method",
+      "region": "中国",
+      "input": "双方出生年月日时、所据历法与排盘口径、原帖批语和日期；若只给年属，仅限该版本",
+      "assessment": "两造八字、原帖文字或已登记婚姻事件；合婚意见和后续事实分别留证。名为「合婚庚帖」的藏品可查用途；另有民国时期已填写的两造例。综合主卷以单人生辰出题，未见这些庚帖已入卷。",
+      "task_group": "双人生辰",
+      "note": "占卜赛事版未查到本法独立题包。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版未查到本法独立题包",
+        "catalog_ids": [],
+        "interfaces": [],
+        "scored_sets": []
+      },
+      "aliases": [
+        "合八字",
+        "合庚",
+        "庚帖"
+      ],
+      "sources": [
+        {
+          "id": "OI-GENGTIE",
+          "title": "台湾历史博物馆，合婚庚帖",
+          "url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2007.001.0029",
+          "role": "primary"
+        },
+        {
+          "id": "OI-GENGTIEUSED",
+          "title": "中国博物馆协会，民国合婚判帖与庚帖",
+          "url": "https://www.chinamuseum.org.cn/detail.html?contentId=2800&id=13",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA01"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "chinese-election",
+      "name": "通书择日与婚嫁择时",
+      "kind": "family",
+      "region": "中国",
+      "input": "要办的事项、地点、当地时区、候选日时及历本；合婚日课如载命主或父母八字须按原帖提供",
+      "assessment": "建除、值神、原日课上各环节时刻；择定日期与事后办事结果分别记录。占卜项目有两种历注程序。国家文化记忆库保存实际婚礼请期记录；同一张日课不含未选日期的结果。",
+      "task_group": "择时",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.jianchu、cn.huanghei。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.jianchu",
+          "cn.huanghei"
+        ],
+        "interfaces": [
+          "jianchu_day",
+          "huanghei_day"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "择日",
+        "通书择吉",
+        "黄历择日"
+      ],
+      "sources": [
+        {
+          "id": "OI-JIANCHU",
+          "title": "《钦定协纪辨方书》卷四",
+          "url": "https://www.shidianguji.com/book/SK1619/chapter/1l9llprtufm7o",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DATECASE",
+          "title": "国家文化记忆库，李府婚礼之「请期」",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=301891&indexCode=Culture_Object",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为建除、黄黑道各有原规则接口。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-JIANCHU"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "electional",
+      "name": "西洋择时占星",
+      "kind": "method",
+      "region": "欧洲及其他地区",
+      "input": "事件、地点、候选时段及约束、星历、宫制及事先约定的选择原则",
+      "assessment": "核候选时刻星位、原择时判断与规则符合度。独立占卜项目有排盘工具，无本法发行结局题。历史择时文书并无未选时段的反事实结果。",
+      "task_group": "择时",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 eu.elect。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "eu.elect"
+        ],
+        "interfaces": [
+          "western_electional"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "择时占星",
+        "electional astrology"
+      ],
+      "sources": [
+        {
+          "id": "OI-CAMBRIDGE",
+          "title": "剑桥大学 Casebooks：Early modern astrology",
+          "url": "https://casebooks.lib.cam.ac.uk/astrological-medicine/early-modern-astrology",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "south-asia:muhurta"
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为候选时地的星盘。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-CAMBRIDGE"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "temple",
+      "name": "庙签与签诗",
+      "kind": "method",
+      "region": "中国",
+      "input": "寺院、该庙签本、实际签号及该次抽签的问事，有确认筊时另留其结果",
+      "assessment": "签号与原文、不同寺院或版本的异同。独立项目有北港朝天宫及艋舺龙山寺的限定版本接口，无赛事版结局题。",
+      "task_group": "寺庙求签",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.lot。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.lot"
+        ],
+        "interfaces": [
+          "temple_lots"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "签诗",
+        "灵签"
+      ],
+      "sources": [
+        {
+          "id": "OI-TEMPLE",
+          "title": "北港朝天宫六十签",
+          "url": "https://www.matsu.org.tw/?act=jieqianyuandi&cmd=list",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "dream",
+      "name": "占梦与梦书",
+      "kind": "method",
+      "region": "中国",
+      "input": "当时记下的梦述和日期、选定的梦书版本、原页和对应词条",
+      "assessment": "抄本转录、按所选梦书对文本归类；事后补录的梦不进入前瞻事件比较。占卜项目可整理梦述；敦煌 P.3908 是书证，无同卷结局。",
+      "task_group": "梦述或历史文本",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.dream。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.dream"
+        ],
+        "interfaces": [
+          "oneiromancy"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "梦占",
+        "梦书",
+        "占夢"
+      ],
+      "sources": [
+        {
+          "id": "OI-DREAM",
+          "title": "法国国家图书馆 Pelliot chinois 3908",
+          "url": "https://iiif.biblissima.fr/collections/manifest/b632efbbf966df025dadbf6e0487c55083e4e296",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "rune",
+      "name": "现代卢恩符文占",
+      "kind": "method",
+      "region": "欧洲及其他地区",
+      "input": "实际所投符文、采用的符号表、朝向、次序与原问",
+      "assessment": "核符文及原赛事所问的事实。独立赛事版卢恩原赛 1 案 3 项。丹麦馆藏用于对照符文史，不能用作投符赛题的结果。",
+      "task_group": "实际投符",
+      "note": "占卜赛事版有断事题。目录编号 eu.runes。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "eu.runes"
+        ],
+        "interfaces": [
+          "runes",
+          "runes_old_english"
+        ],
+        "scored_sets": [
+          {
+            "layer": "supplement",
+            "method": "runes",
+            "manifest": "supplements/contest-overall-winner/manifest.json",
+            "case_packets": 1,
+            "scored_slots": 3,
+            "human_condition": "overall_winner_reported_draw"
+          }
+        ]
+      },
+      "aliases": [
+        "卢恩符文占",
+        "rune casting"
+      ],
+      "sources": [
+        {
+          "id": "OI-RUNES",
+          "title": "丹麦国家博物馆，Runes",
+          "url": "https://en.natmus.dk/historical-knowledge/historical-themes/runes/",
+          "role": "primary"
+        },
+        {
+          "id": "OI-RUNEEX",
+          "title": "俄语论坛 СПАСАТЕЛИ",
+          "url": "https://spasateli.ucoz.ru/",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "dodona",
+      "name": "古希腊多多纳神谕问简",
+      "kind": "branch",
+      "region": "古希腊",
+      "input": "神庙、铅片编号、两面图像、各次刻写及问句转录",
+      "assessment": "文字、发问者的事项和刻字边界；如无答辞仅核所问。雅典国立考古博物馆 Kar.865/1 主问是商人或手工业者是否继续经营和出行。只存问句，不赋事后成功标签。占卜项目登记希腊神谕，无发行题。",
+      "task_group": "历史问简",
+      "note": "占卜赛事版仅有目录，无本法断事题。目录编号 gr.oracle。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版仅有目录，无本法断事题",
+        "catalog_ids": [
+          "gr.oracle"
+        ],
+        "interfaces": [],
+        "scored_sets": []
+      },
+      "aliases": [
+        "多多纳神谕",
+        "Dodona"
+      ],
+      "sources": [
+        {
+          "id": "OI-GREECE",
+          "title": "雅典国家考古博物馆，Dodona 铅片 Kar.865/1",
+          "url": "https://www.namuseum.gr/en/monthly_artefact/seeking-answers-from-the-gods/",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "playing",
+      "name": "普通纸牌占",
+      "kind": "method",
+      "region": "欧洲及其他地区",
+      "input": "牌组规模与花色、实际抽得的牌序、原牌阵和问题",
+      "assessment": "核花色、点数与落位；不同地区规则要给出版本。占卜项目已发 52 张扑克牌接口，本版无此法断事卷。",
+      "task_group": "抽牌占卜",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 eu.playing。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "eu.playing"
+        ],
+        "interfaces": [
+          "playing_cards_52"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "扑克牌占",
+        "cartomancy"
+      ],
+      "sources": [
+        {
+          "id": "OI-OXFORDCARDS",
+          "title": "French History：十九至二十世纪法国牌占史",
+          "url": "https://academic.oup.com/fh/article/37/4/379/7310795",
+          "role": "independent"
+        },
+        {
+          "id": "OI-NORMALCARD",
+          "title": "Metropolitan Museum of Art，Suits and Decks",
+          "url": "https://www.metmuseum.org/perspectives/suits-and-decks",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:cardology"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "cup",
+      "name": "茶叶占与咖啡渣占",
+      "kind": "family",
+      "region": "欧洲、土耳其等地",
+      "input": "饮料、杯或碟、把手方向、事前残渣原图及当地读法",
+      "assessment": "图中形状、杯壁与杯底位置及原书符号；无独立事件结局时仅核原图。占卜项目程序能整理杯中观测与区域，不从问题生成残渣图。无发行结局题。",
+      "task_group": "杯中残渣",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 eu.tea。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "eu.tea"
+        ],
+        "interfaces": [
+          "eu.tea"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "茶渣占",
+        "咖啡渣占",
+        "tasseography"
+      ],
+      "sources": [
+        {
+          "id": "OI-TEA",
+          "title": "Tea-Cup Reading and the Art of Fortune-Telling by Tea Leaves",
+          "url": "https://www.gutenberg.org/cache/epub/18241/pg18241-images.html",
+          "role": "primary"
+        },
+        {
+          "id": "OI-CUP",
+          "title": "Museum of Witchcraft and Magic，占茶杯碟实物",
+          "url": "https://museumofwitchcraftandmagic.co.uk/object/cup-amp-saucer-2/",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "scry",
+      "name": "水晶凝视",
+      "kind": "method",
+      "region": "欧洲",
+      "input": "原用器物、当时所述图像、记录者及顺序",
+      "assessment": "辨认馆藏器具、复原记录者当时的描述与文本顺序。有英国科学博物馆藏品及占卜库录入程序，无发行结局题。",
+      "task_group": "器物与当时观察",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 eu.scry。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "eu.scry"
+        ],
+        "interfaces": [
+          "eu.scry"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "水晶球占",
+        "scrying"
+      ],
+      "sources": [
+        {
+          "id": "OI-SCRY",
+          "title": "Science Museum Group，John Dee's crystal",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co104490/john-dees-crystal-europe-1582-amulet",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "pendulum",
+      "name": "灵摆占与探测实践",
+      "kind": "method",
+      "region": "欧洲及其他地区",
+      "input": "当时所用器具、动作记录及预先约定的方向含义；物理探测实验另需随机设定的隐藏真值",
+      "assessment": "灵摆原轨迹；探水实验另按隐藏状态判对错。占卜项目只有灵摆动作整理接口。Kassel 探水试验为外部独立任务，19 人各 30 次判断水管状态，不计作本仓库灵摆牌局或冠军成绩。 伯克利统计教材记载该探水试验的人均命中率为 53.3%，个人答对 11 至 20 次（每人 30 次）。",
+      "task_group": "器物运动",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 eu.pendulum。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "eu.pendulum"
+        ],
+        "interfaces": [
+          "eu.pendulum"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "灵摆",
+        "pendulum divination"
+      ],
+      "sources": [
+        {
+          "id": "OI-PEND",
+          "title": "Powerhouse Collection，探测器具",
+          "url": "https://collection.powerhouse.com.au/object/71301",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DOWSE",
+          "title": "UC Berkeley，Kassel 探水实验与统计解释",
+          "url": "https://www.stat.berkeley.edu/~stark/SticiGui/Text/experiments.htm",
+          "role": "independent"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "jp-lot",
+      "name": "日本御神签",
+      "kind": "method",
+      "region": "日本",
+      "input": "寺社、签本、实际签号、签纸和等级",
+      "assessment": "该版签号、实有签文及吉凶标签。占卜项目有浅草寺签号程序；缺本条赛事结局卷。",
+      "task_group": "真实签号",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 jp.omikuji。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "jp.omikuji"
+        ],
+        "interfaces": [
+          "omikuji_sensoji"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "御神籤",
+        "おみくじ",
+        "omikuji"
+      ],
+      "sources": [
+        {
+          "id": "OI-JAPAN",
+          "title": "日本国学院大学博物馆，御神签",
+          "url": "https://jmapps.ne.jp/kokugakuin/det.html?data_id=77866",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:temple"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "kr-yut",
+      "name": "韩国掷柶占",
+      "kind": "method",
+      "region": "韩国",
+      "input": "按传统连投三次的实际结果、每次四根木柶朝向或投名、地方版本",
+      "assessment": "三位序号、传统表项与卦辞。占卜项目有程序，无赛事事实卷。",
+      "task_group": "投掷木柶",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 kr.yut。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "kr.yut"
+        ],
+        "interfaces": [
+          "korean_yutjeom"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "윷점",
+        "Yut Divination"
+      ],
+      "sources": [
+        {
+          "id": "OI-KOREA",
+          "title": "韩国学中央研究院，윷점",
+          "url": "https://encykorea.aks.ac.kr/Article/E0042795",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为三投所成上中下数。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-KOREA"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "ti-mo",
+      "name": "藏地骰卜 Mo",
+      "kind": "method",
+      "region": "藏地",
+      "input": "实际骰点或面音、投掷次序及该本的点音对应",
+      "assessment": "核该传本的行列、结果编号及对应文本。占卜项目收有麦彭本和记录接口，不能从生辰复原投骰。无赛事事实卷。",
+      "task_group": "投骰",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 ti.mo。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "ti.mo"
+        ],
+        "interfaces": [
+          "mo_mipham",
+          "tibetan_mo_manjushri"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "藏式骰卜",
+        "Mo"
+      ],
+      "sources": [
+        {
+          "id": "OI-TIBET",
+          "title": "东京外国语大学，古藏文骰卜材料",
+          "url": "https://tufs.repo.nii.ac.jp/record/11583/files/Old%20Tibetan3-11.pdf",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为所选麦彭版两掷六乘六索引。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-TIBET"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "mn-shagai",
+      "name": "蒙古四枚羊距骨占",
+      "kind": "method",
+      "region": "蒙古",
+      "input": "同一次实际投出的四骨各自朝上面、当地名称与记录顺序",
+      "assessment": "各畜面数量和指定传本的组合。占卜项目已有实物记录程序，无本条赛事题。",
+      "task_group": "投距骨",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 mn.shagai。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "mn.shagai"
+        ],
+        "interfaces": [
+          "mongol_shagai"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Shagai",
+        "шагай"
+      ],
+      "sources": [
+        {
+          "id": "OI-MONGOL",
+          "title": "Horniman Museum，蒙古距骨 1992.337",
+          "url": "https://www.horniman.ac.uk/object/1992.337/",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA14"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "in-kerala",
+      "name": "喀拉拉八吉数贝卜",
+      "kind": "branch",
+      "region": "印度喀拉拉",
+      "input": "八吉祥问占仪式中实分的左、前、右三堆数或当时所记余数",
+      "assessment": "八吉数、堆位与原记录；不将原仪式未记录步骤补齐。现场见证有 831；发布接口可复算三个数。无赛事结局卷。",
+      "task_group": "问事分贝",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 in.kerala。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "in.kerala"
+        ],
+        "interfaces": [
+          "kerala_ashtamangala"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Aṣṭamaṅgala Praśna"
+      ],
+      "sources": [
+        {
+          "id": "OI-KERALA",
+          "title": "Aṣṭamaṅgala Deva Praśna 喀拉拉实地记录",
+          "url": "https://veda.harekrsna.cz/library/Astamangala_deva_prasna.pdf",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "south-asia:prasna"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "tamil-porutham",
+      "name": "泰米尔地区十项婚配 Daśavidha Porutham",
+      "kind": "method",
+      "region": "印度南部泰米尔地区",
+      "input": "有顺序的双方出生月宿及所选十项版本；需现算时附双方时地、岁差约定",
+      "assessment": "对照十项各自判断，不同报告若省略或改变分项则另列。有大学课程与实际排盘报告；未在所查占卜赛事版找到独立本法题包。勿与北印度 36 分制或斯里兰卡婚配合并计分。",
+      "task_group": "双人月宿",
+      "note": "占卜赛事版未查到本法独立题包。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版未查到本法独立题包",
+        "catalog_ids": [],
+        "interfaces": [],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Dasavitha Porutham",
+        "பத்து பொருத்தம்"
+      ],
+      "sources": [
+        {
+          "id": "OI-TAMIL",
+          "title": "VISTAS，MA Astrology 课程专业讲授 Dasavitha Porutha",
+          "url": "https://vistas.ac.in/wp-content/uploads/2024/10/MA-Astrology.pdf#page=13",
+          "role": "primary"
+        },
+        {
+          "id": "OI-PORUTHAM",
+          "title": "Tamil 匹配报告原样例",
+          "url": "https://s0.nxstatic.com/astrology/reports/assets/pdf/tamil-en.pdf#page=12",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "south-asia:ashtakoota"
+        },
+        {
+          "type": "compare",
+          "target": "south-asia:lanka_porondam"
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "已注明的计算范围为来源展示十项婚配的分项算例。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-TAMIL",
+          "OI-PORUTHAM"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "malay-name",
+      "name": "马来姓名字母婚配占",
+      "kind": "method",
+      "region": "马来半岛",
+      "input": "实际所用爪夷文等原文拼写、双方及母亲姓名的取字规则、传本字值及除余方法",
+      "assessment": "核姓名字母总数、余数与该本所列解释。有当地学者编著书目及 Skeat 所收算例；三个地区原表和本次占卜版未见本法配对结局卷。",
+      "task_group": "姓名婚配",
+      "note": "占卜赛事版未查到本法独立题包。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版未查到本法独立题包",
+        "catalog_ids": [],
+        "interfaces": [],
+        "scored_sets": []
+      },
+      "aliases": [
+        "马来姓名婚配占",
+        "按姓名取字母数配婚"
+      ],
+      "sources": [
+        {
+          "id": "OI-MALAY",
+          "title": "Haron Daud, Kitab Ilmu Nujum Melayu，马来西亚国民大学",
+          "url": "https://www.ukm.my/atma/publication/kitab-ilmu-nujum-melayu/",
+          "role": "primary"
+        },
+        {
+          "id": "OI-SKEAT",
+          "title": "W. W. Skeat, Malay Magic，传统计算附录",
+          "url": "https://www.cyberlibrary.org/en/books/malay-magic-being-an-introduction-to-the-folklore-and-popular-r-a06771a2/chapters/17/",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "sixteen-cowries",
+      "name": "约鲁巴十六贝占",
+      "kind": "method",
+      "region": "西非及非洲文化传播地区",
+      "input": "同一次实际投掷各贝壳的朝向、传承、所计为开口面还是相反面",
+      "assessment": "十六贝计数及该传本所连到的签名。占卜项目有指定版本接口，无相应赛事题。与 Ifá 的棕榈果或卜链不同。",
+      "task_group": "投贝",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 yo.merindinlogun。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "yo.merindinlogun"
+        ],
+        "interfaces": [
+          "merindinlogun"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Mérìndínlógún",
+        "sixteen cowries"
+      ],
+      "sources": [
+        {
+          "id": "OI-BASCOM",
+          "title": "William Bascom，Sixteen Cowries",
+          "url": "https://www.jstor.org/stable/j.ctt16xwcgx",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:ifa"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "falnama",
+      "name": "波斯及奥斯曼 Falnāma 图书占",
+      "kind": "branch",
+      "region": "伊朗与奥斯曼文化圈",
+      "input": "所用占书、当次翻到的叶面、图文与原问题",
+      "assessment": "逐页录图题和解辞，追溯同书版本。史密森尼有占书展览。占卜项目登记该书占类，未给接口或赛事题。",
+      "task_group": "翻书占",
+      "note": "占卜赛事版仅有目录，无本法断事题。目录编号 is.fal。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版仅有目录，无本法断事题",
+        "catalog_ids": [
+          "is.fal"
+        ],
+        "interfaces": [],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Fālnāma",
+        "Book of Omens"
+      ],
+      "sources": [
+        {
+          "id": "OI-FAL",
+          "title": "Smithsonian，Falnama: The Book of Omens",
+          "url": "https://www.si.edu/exhibitions/falnama-book-omens%3Aevent-exhib-4588",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "spider",
+      "name": "喀麦隆 Somié 蜘蛛占",
+      "kind": "method",
+      "region": "喀麦隆 Somié",
+      "input": "发问、当地占具与布置、蜘蛛活动后物件位置及当地占者的说明",
+      "assessment": "在经同意公开的咨询中核对问句、解释及物件摆位；没有独立结局时仅作仪式记录。有实际咨询及读解档案；所核两项目未发现该法独立题包。",
+      "task_group": "仪式现场观察",
+      "note": "占卜赛事版未查到本法独立题包。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版未查到本法独立题包",
+        "catalog_ids": [],
+        "interfaces": [],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Nggam",
+        "spider divination"
+      ],
+      "sources": [
+        {
+          "id": "OI-SPIDER",
+          "title": "Nggamdu：The Spider’s Answers",
+          "url": "https://nggamdu.org/the-spiders-answers/",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "ande-coca",
+      "name": "安第斯古柯叶占",
+      "kind": "method",
+      "region": "安第斯地区",
+      "input": "当次叶片朝向、散落分布、重叠及当地术语和解释",
+      "assessment": "比较题载叶片的相对坐标、方向与原文。占卜项目能整理实投叶片观测，没有断事题。",
+      "task_group": "掷古柯叶",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 ande.coca。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "ande.coca"
+        ],
+        "interfaces": [
+          "andean_coca_qhaway"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "coca qhaway"
+      ],
+      "sources": [
+        {
+          "id": "OI-NATCOCA",
+          "title": "秘鲁安卡什古柯叶占田野记录",
+          "url": "https://revistas.unasam.edu.pe/index.php/llalliq/article/view/1200",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "caroline-knots",
+      "name": "加罗林群岛叶结占",
+      "kind": "method",
+      "region": "密克罗尼西亚加罗林群岛",
+      "input": "实际叶结、分段计数、方向与传承",
+      "assessment": "按本法核各组计数、余数和有序组合。占卜项目已提供 Yap 版本接口，没有断事题。",
+      "task_group": "叶结计数",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 caroline.knots。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "caroline.knots"
+        ],
+        "interfaces": [
+          "yap_palm_knots"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Yap leaf-knot divination"
+      ],
+      "sources": [
+        {
+          "id": "OI-KNOTS",
+          "title": "Digital Pasifik，加罗林叶结占民族志",
+          "url": "https://digitalpasifik.org/items/674598",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "raml",
+      "name": "阿拉伯沙占（ʿilm al-raml）",
+      "kind": "method",
+      "region": "中东、北非及传播区域",
+      "input": "原点列奇偶或四母图、各列的次序及指定版本",
+      "assessment": "由四母图复排衍生图，或对照存世器具的转盘与铭文。独立赛事版有十六图接口，无已公布的事件答案卷。",
+      "task_group": "随机点列",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 is.raml。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "is.raml"
+        ],
+        "interfaces": [
+          "is.raml"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "沙占",
+        "ʿilm al-raml"
+      ],
+      "sources": [
+        {
+          "id": "OI-RAML",
+          "title": "British Museum，Geomantic instrument",
+          "url": "https://islamicworld.britishmuseum.org/collection/RRM10451",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为由原点列或四母图生成十六图。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-RAML"
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "jiaobei",
+      "name": "筊杯占",
+      "kind": "method",
+      "region": "中国及海外华人社群",
+      "input": "事前所问、每投两枚筊的朝上面及投次、所用寺院仪轨",
+      "assessment": "按原投区分圣筊、阴筊、笑筊等，必要时核连续确认数。独立项目有程序，暂无赛事版结局题。",
+      "task_group": "掷筊",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.jiaobei。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.jiaobei"
+        ],
+        "interfaces": [
+          "jiaobei"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "杯筊",
+        "筊杯",
+        "掷圣筊"
+      ],
+      "sources": [
+        {
+          "id": "OI-JIAOBEI",
+          "title": "国家文化记忆库，筊",
+          "url": "https://tcmb.culture.tw/zh-tw/detail?id=247158&indexCode=Culture_Place",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "oraclecard",
+      "name": "神谕卡占卜",
+      "kind": "family",
+      "region": "欧洲及其他地区",
+      "input": "卡组及版次、实际抽到的卡、各位置及原问题",
+      "assessment": "按该卡组辨识牌面，或就独立揭晓事件判分。独立赛事版的满月神谕卡 1 案 1 项。它是该卡组的一道案例。",
+      "task_group": "抽牌占卜",
+      "note": "占卜赛事版有断事题。目录编号 eu.oraclecards。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有断事题",
+        "catalog_ids": [
+          "eu.oraclecards"
+        ],
+        "interfaces": [
+          "moon_oracle"
+        ],
+        "scored_sets": [
+          {
+            "layer": "supplement",
+            "method": "oracle_cards",
+            "manifest": "supplements/contest-ordinary-text/manifest.json",
+            "case_packets": 1,
+            "scored_slots": 1,
+            "human_condition": "ordinary_text_reported_draw"
+          }
+        ]
+      },
+      "aliases": [
+        "神谕卡",
+        "oracle cards"
+      ],
+      "sources": [
+        {
+          "id": "OI-RUNEEX",
+          "title": "俄语论坛 СПАСАТЕЛИ",
+          "url": "https://spasateli.ucoz.ru/",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "ifa",
+      "name": "约鲁巴 Ifá",
+      "kind": "method",
+      "region": "西非约鲁巴及传播地区",
+      "input": "原仪式由棕榈果或卜链得到的两列实际标记、方向和当地传承",
+      "assessment": "复原 Odù 符号及所对应的名称；口传诗节由具体传承的原记录核对。综合项目原表将 Ifá、Sikidy 并记在一项；独立项目已发 Ifá 接口，无该法赛事结局题。",
+      "task_group": "占具取象",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 yo.ifa。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "yo.ifa"
+        ],
+        "interfaces": [
+          "ifa",
+          "ifa_signature"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Ifá",
+        "伊法"
+      ],
+      "sources": [
+        {
+          "id": "OI-UNESCO",
+          "title": "联合国教科文组织，Ifá divination system",
+          "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "associated",
+          "target": "global:divination"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "sikidy",
+      "name": "马达加斯加 Sikidy 种子占",
+      "kind": "method",
+      "region": "马达加斯加",
+      "input": "实际起母阵的种子或原图、每列方向及当地版本",
+      "assessment": "按版本核余数、母阵和衍生图；结局须另有独立记录。综合项目原表将 Ifá、Sikidy 并记在一项；独立项目收 Antandroy 版本程序，无该法赛事结局题。",
+      "task_group": "种子布列",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 mg.sikidy。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "mg.sikidy"
+        ],
+        "interfaces": [
+          "sikidy_antandroy"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "Sikidy"
+      ],
+      "sources": [
+        {
+          "id": "OI-SIKIDY",
+          "title": "EHESS，La divination à Madagascar",
+          "url": "https://ehess.modelisationsavoirs.fr/marc/ens/projets/datamining/divination/divination.html",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "associated",
+          "target": "global:divination"
+        }
+      ]
+    },
+    {
+      "register": "other-inputs",
+      "id": "sanhe",
+      "name": "三合堪舆（双山水法）",
+      "kind": "branch",
+      "region": "中国",
+      "input": "坐向和水口实测角度、水的来去方向、盘针版本与北向基准",
+      "assessment": "指定双山水法的水口和方位归类。占卜项目有三合水法限定程序，无本法发行断事题。",
+      "task_group": "罗盘与水口测量",
+      "note": "占卜赛事版有程序，无本法断事题。目录编号 cn.sanhe。",
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有程序，无本法断事题",
+        "catalog_ids": [
+          "cn.sanhe"
+        ],
+        "interfaces": [
+          "sanhe_water_yang"
+        ],
+        "scored_sets": []
+      },
+      "aliases": [
+        "三合水法",
+        "双山水法"
+      ],
+      "sources": [
+        {
+          "id": "OI-SANHE",
+          "title": "《地理大全》二集卷九所收双山水法",
+          "url": "https://www.shidianguji.com/book/CADAL02055418/chapter/1l88dcl0wmkac",
+          "role": "primary"
+        },
+        {
+          "id": "OI-COMPASS",
+          "title": "台湾历史博物馆罗盘藏品 2018.024.0235",
+          "url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2018.024.0235",
+          "role": "primary"
+        },
+        {
+          "id": "OI-DIV-CAT",
+          "title": "独立占卜项目 v1.4.0 逐术法接口及评分卷",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "conditions": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:compass"
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "已注明的计算范围为双山水法部分字段。只据工具或原资料核实用途。",
+        "source_ids": [
+          "OI-DIV-CAT",
+          "OI-SANHE"
+        ]
+      }
+    }
+  ],
+  "updates": [
+    {
+      "uid": "global:numeric",
+      "sources": [
+        {
+          "id": "OI-NAMELETTER",
+          "title": "Numerology.com，Expression Number 计算示例",
+          "url": "https://www.numerology.com/articles/your-numerology-chart/expression-number/",
+          "role": "primary"
+        }
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:wuge"
+        }
+      ]
+    },
+    {
+      "uid": "global:ethiopic",
+      "sources": [
+        {
+          "id": "OI-ETH",
+          "title": "Beta maṣāḥǝft，Princeton Ethiopic 42",
+          "url": "https://betamasaheft.awhamburg.de/manuscripts/PULet042/main",
+          "role": "independent"
+        }
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:malay-name"
+        }
+      ]
+    },
+    {
+      "uid": "global:divination",
+      "sources": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:ifa"
+        },
+        {
+          "type": "compare",
+          "target": "other-inputs:sikidy"
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:ashtakoota",
+      "sources": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:tamil-porutham"
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:lanka_porondam",
+      "sources": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:tamil-porutham"
+        }
+      ]
+    },
+    {
+      "uid": "global:birthcards",
+      "sources": [],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:tarot"
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:prasna",
+      "sources": [
+        {
+          "id": "OI-CAMBRIDGE",
+          "title": "剑桥大学 Casebooks：Early modern astrology",
+          "url": "https://casebooks.lib.cam.ac.uk/astrological-medicine/early-modern-astrology",
+          "role": "primary"
+        },
+        {
+          "id": "OI-in.prasna",
+          "title": "独立占卜赛事版将原来两道西洋卜问按印度卜问重排，未新增独立事件。",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/prashna_pairs/README.md",
+          "role": "primary"
+        }
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:horary"
+        },
+        {
+          "type": "compare",
+          "target": "other-inputs:in-kerala"
+        }
+      ]
+    },
+    {
+      "uid": "south-asia:muhurta",
+      "sources": [
+        {
+          "id": "OI-CAMBRIDGE",
+          "title": "剑桥大学 Casebooks：Early modern astrology",
+          "url": "https://casebooks.lib.cam.ac.uk/astrological-medicine/early-modern-astrology",
+          "role": "primary"
+        },
+        {
+          "id": "OI-in.muhurta",
+          "title": "独立占卜赛事版实现印度择时计算，没有本法赛事结局题。",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:electional"
+        }
+      ]
+    }
+  ],
+  "conditions": {}
+}

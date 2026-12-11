@@ -1,0 +1,225 @@
+{
+  "schema": "modern-birth-methods-protocol/1",
+  "as_of": "2026-12-11",
+  "title": "当地公历生日起算的三种同题视图",
+  "inputs": {
+    "source_lock": "data/protocols/paulus-seven-lots.json",
+    "sha256": "f3f0f816cec1f09d23b753573dd412df648ae87ede90ee9cc6b68e8eb448aac2",
+    "common_form": "香港六份无盘包和 archive-integers-v1.1 的305道无盘整数题。保留原编号、顺序、共同资料、题干、选项及作答格式，沿用原裁判。"
+  },
+  "scope": "三种生日计算各自成卷，按照出生地登记的民用日期，午夜换日。模型与真人解读能力需用独立作答测量。此规约只登记计算、题面和首包交接。",
+  "references": [
+    {
+      "id": "decoz-course",
+      "title": "Hans Decoz，Numerology Course 第一册，第14至15页",
+      "url": "https://www.worldnumerology.com/numerology-course-classes/classes/numerology-workshop-part-1.pdf#page=14",
+      "scope": "年月日分项法和算法版本对照；含两项公开算例"
+    },
+    {
+      "id": "decoz-reading",
+      "title": "Hans Decoz，How to Do Your Own Numerology Reading",
+      "url": "https://newdesignim.worldnumerology.com/do-your-own-reading/",
+      "scope": "Computing the Life Path 一节的两项算例及11、22、33规则"
+    },
+    {
+      "id": "camp",
+      "title": "Robert Camp，1995年1月21日修订生日表",
+      "url": "https://groups.google.com/g/alt.tarot/c/Va2wA_A76WA",
+      "scope": "逐日列牌，包含2月29日及12月31日"
+    },
+    {
+      "id": "richmond",
+      "title": "Olney H. Richmond，The Mystic Test Book，1893",
+      "url": "https://www.loc.gov/item/11014327/",
+      "scope": "美国国会图书馆收藏的早期方法文献"
+    },
+    {
+      "id": "cardformula",
+      "title": "EsoTerrier 的 Cardology 计算说明",
+      "url": "https://esoterrier.com/free-chart/cardology",
+      "scope": "太阳值和花色、点数排列"
+    },
+    {
+      "id": "ladini-book",
+      "title": "Natalia Ladini，《Матрица судьбы: Первоисточник》",
+      "url": "https://bombora.ru/book/175564/",
+      "scope": "出版方所列作者和22种能量体系"
+    },
+    {
+      "id": "ladini-1987",
+      "title": "Matrix of Destiny 的两种约减法比较",
+      "url": "https://matrixdestiny.io/en/methodology",
+      "scope": "1987-11-28 的两版五点数值"
+    },
+    {
+      "id": "ladini-1992",
+      "title": "Destiny22 计算方法",
+      "url": "https://destiny22.com/methodology/",
+      "scope": "1992-06-23 的五点算例"
+    },
+    {
+      "id": "ladini-1990",
+      "title": "AstroWay 的 Ladini 接口规范及公开样例",
+      "url": "https://api.astroway.info/en/docs/api/operations/destiny-matrix_ladini/",
+      "scope": "1990-05-15 的 A 至 E 响应样例，仅使用公开规范，无须请求接口"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "modern_life_path",
+      "catalog_uid": "global:numeric",
+      "participant_fields": [
+        "方法",
+        "生命路径数"
+      ],
+      "reference_ids": [
+        "decoz-course",
+        "decoz-reading"
+      ],
+      "rule": "每个年月日分量分别逐位相加到1至9或11、22、33，再将三项相加，按同一规则约减。不加入姓名数、主数还原值、性格或事件。",
+      "published_examples": {
+        "1936-10-12": 5,
+        "1911-11-22": 9,
+        "1990-08-12": 3,
+        "1983-11-22": 9
+      }
+    },
+    {
+      "id": "modern_cardology",
+      "catalog_uid": "global:cardology",
+      "participant_fields": [
+        "方法",
+        "出生牌"
+      ],
+      "reference_ids": [
+        "camp",
+        "richmond",
+        "cardformula"
+      ],
+      "rule": "用55减公历月份的两倍和日数，得到0至52。1至52依次分为红桃、梅花、方块、黑桃，各13张，顺序A、2至10、J、Q、K。0是Joker。",
+      "reference_comparison": {
+        "publisher": "Robert Camp，1995年修订表",
+        "unique_dates": 366,
+        "matched": 366,
+        "canonical": "MM-DD 牌码，每日一行、ASCII、LF；点数A..K后接H/C/D/S，12-31写JOKER。",
+        "sha256": "d560090fa344572b9906a2d7976f27d3654b68f5840e3272033abf9373461e51"
+      }
+    },
+    {
+      "id": "modern_ladini",
+      "catalog_uid": "global:ladini",
+      "participant_fields": [
+        "方法",
+        "A 日点",
+        "B 月点",
+        "C 年点",
+        "D 底点",
+        "E 中心"
+      ],
+      "reference_ids": [
+        "ladini-book",
+        "ladini-1987",
+        "ladini-1992",
+        "ladini-1990"
+      ],
+      "rule": "R(n)保留1至22，超过22则逐位相加直到回到范围。A=R(日)，B=月，C=R(年份数字和)，D=R(A+B+C)，E=R(A+B+C+D)。只报五个位置的数值。",
+      "published_examples": {
+        "1987-11-28": [
+          10,
+          11,
+          7,
+          10,
+          11
+        ],
+        "1992-06-23": [
+          5,
+          6,
+          21,
+          5,
+          10
+        ],
+        "1990-05-15": [
+          15,
+          5,
+          19,
+          12,
+          6
+        ]
+      }
+    }
+  ],
+  "coverage": {
+    "hong_kong_people": 6,
+    "hong_kong_items_each": 30,
+    "archive_people_and_items_each": 305,
+    "archive_parent": "法国档案卷，304人出生在法国，1人在比利时。"
+  },
+  "date_sensitivity": {
+    "hong_kong": {
+      "previous_civil_day": {
+        "date_changed": 6,
+        "modern_life_path": 6,
+        "modern_cardology": 6,
+        "modern_ladini": 6
+      },
+      "next_civil_day": {
+        "date_changed": 6,
+        "modern_life_path": 6,
+        "modern_cardology": 6,
+        "modern_ladini": 6
+      },
+      "minus_15min": {
+        "date_changed": 0,
+        "modern_life_path": 0,
+        "modern_cardology": 0,
+        "modern_ladini": 0
+      },
+      "plus_15min": {
+        "date_changed": 0,
+        "modern_life_path": 0,
+        "modern_cardology": 0,
+        "modern_ladini": 0
+      },
+      "life_path_versions": {
+        "differs_from_1_to_9": 2
+      }
+    },
+    "archive": {
+      "previous_civil_day": {
+        "date_changed": 305,
+        "modern_life_path": 305,
+        "modern_cardology": 305,
+        "modern_ladini": 305
+      },
+      "next_civil_day": {
+        "date_changed": 305,
+        "modern_life_path": 305,
+        "modern_cardology": 305,
+        "modern_ladini": 305
+      },
+      "minus_15min": {
+        "date_changed": 0,
+        "modern_life_path": 0,
+        "modern_cardology": 0,
+        "modern_ladini": 0
+      },
+      "plus_15min": {
+        "date_changed": 1,
+        "modern_life_path": 1,
+        "modern_cardology": 1,
+        "modern_ladini": 1
+      },
+      "life_path_versions": {
+        "differs_from_1_to_9": 31
+      }
+    }
+  },
+  "private_artifact_layout": {
+    "hong_kong": "hong-kong/forms/<track>/packets/<case_id>.json",
+    "archive": "archive/participant/<track>/questions.jsonl",
+    "first_case_handoff": "first-case-handoff.json",
+    "manifest": "summary.json"
+  },
+  "rebuild": "scripts/build-modern-birth-methods.py",
+  "privacy": "只在树外保存有受试题目和个人盘面的文件。Ladini 的月点表示出生月，日点也可能给出原生日；共同出生年原题已有。该组盘面不应当作彻底去标识的人口档案。"
+}

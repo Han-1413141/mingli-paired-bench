@@ -1,0 +1,141 @@
+{
+  "schema": "mingli-qizheng-human-design-paired-archive/1",
+  "dataset": "thousand-exam-v1.1/archive",
+  "added_items": 0,
+  "source_clock": "Verified civil time and historical legal UTC offset; all coordinates are local archival reference coordinates.",
+  "coordinate_sources": {
+    "OGD_checked_against_commune": 228,
+    "official_commune_centre": 20,
+    "IANA_city_reference": 1
+  },
+  "engine_version": "Moira cef5425283a330c41db8860d0153ff9f53dba969 / Xunq 20261031.1",
+  "engine_supported_birth_years": [
+    1901,
+    2099
+  ],
+  "included_birth_years": [
+    1901,
+    1940
+  ],
+  "excluded_birth_years": [
+    1839,
+    1900
+  ],
+  "pre_1901_excluded": 56,
+  "rounded_offset_difference_seconds": 21,
+  "manifest": {
+    "schema": "mingli-archive-qizheng-moira/1",
+    "track": "qizheng_moira",
+    "parent_items": 305,
+    "charts": 249,
+    "excluded": 56,
+    "same_form_human_score": null,
+    "source_archive_sha256": "3858ec0f0100ddcd286fcd8f0aa295e0e7756facf3e999f368b5854e5eda33da",
+    "inputs_sha256": {
+      "archive-integers-v1.1/participant/no_chart/questions.jsonl": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
+      "archive-chinese-v1.1/private/time-audit.jsonl": "4a5e6f1c58744072f52118ed9dca914ddc662aac23a604999b0f7456356a84db",
+      "human-design-v1/archive/participant/questions.jsonl": "5f5794c9915372b50da7d12ee8f2724d6dbb02651ed957ac23dc00b425560517",
+      "human-design-v1/private/archive-precision-sensitivity.jsonl": "72cfefb58c4a712fab746bbcc819d93237bccf423a1578a4fc79249af217aefb",
+      "thousand-exam-v1.1/slot-index.jsonl": "81bad7bd783e024ce739717ee82570f2125e0ae063f3beabce231bc3d8fac8cc"
+    },
+    "questions_sha256": "3c134b546fc4d98bd2dcd40b5150c1121924a20e8fe4964119456873ebe93dc7"
+  },
+  "clock_comparison": {
+    "schema": "mingli-qizheng-archive-precision/1",
+    "eligible": 249,
+    "excluded": 56,
+    "shared_question_bytes": "same decoded base question and common fields per ID, original order",
+    "represented_exactly": 184,
+    "seconds_rounded": 65,
+    "represented_nominal_disagreement": 0,
+    "exact_ut_index_disagreement": 0,
+    "changed_discrete_fields_across_clock_grid": 101,
+    "total_sampled_minutes": 12449,
+    "max_planet_error_deg": 0.01111039,
+    "max_bound_error_deg": 0.00024048,
+    "max_life_error_deg": 0.00010951,
+    "human_design_nominal_disputed": 8,
+    "human_design_any_structure_changes": 31,
+    "human_design_any_activation_changes": 190,
+    "paired_count": {
+      "matched_nominal": 249,
+      "both_discrete_structure_stable": 126,
+      "both_including_all_human_design_activations_stable": 47
+    },
+    "clock_groups": {
+      "whole_hour": {
+        "items": 175,
+        "margin_minutes": 30,
+        "changed_any": 97,
+        "changed_by_field": {
+          "命宫": 94,
+          "命度所在宿": 94,
+          "曜所在宫支": 2,
+          "曜所在宿": 7
+        },
+        "joint_stable": 61
+      },
+      "half_hour": {
+        "items": 48,
+        "margin_minutes": 15,
+        "changed_any": 3,
+        "changed_by_field": {
+          "命宫": 0,
+          "命度所在宿": 0,
+          "曜所在宫支": 0,
+          "曜所在宿": 3
+        },
+        "joint_stable": 42
+      },
+      "other_minute": {
+        "items": 26,
+        "margin_minutes": 5,
+        "changed_any": 1,
+        "changed_by_field": {
+          "命宫": 0,
+          "命度所在宿": 0,
+          "曜所在宫支": 0,
+          "曜所在宿": 1
+        },
+        "joint_stable": 23
+      }
+    },
+    "human_design_nominal_audit_sha256": "ec852fe18ced7ec5bc9d7ed97055fd5e5e4c362a8a56aacb68a4eda98f39488f",
+    "paired_files_sha256": {
+      "matched_nominal": {
+        "qizheng_moira": "3c134b546fc4d98bd2dcd40b5150c1121924a20e8fe4964119456873ebe93dc7",
+        "human_design": "81a0fa6a961f30e5c483de8da10b1eabd59660364b483df30d9d7750affbf0e7"
+      },
+      "both_discrete_structure_stable": {
+        "qizheng_moira": "a1df708472e1787a59d1020ee5204b923ab7994aa63e8141a3c336ddeac6b4ed",
+        "human_design": "fe03027fc40ccca4e9e1a9a6824f5e17f70349965b131210a8cafb199b3f71a4"
+      },
+      "both_including_all_human_design_activations_stable": {
+        "qizheng_moira": "235f9c9713bdcde35b86f090fa5286eff8c827e06ae70c31a1153f96c111aefa",
+        "human_design": "69d9a051137a10ccbfe6abee152057843c8be4b9e87b9d3257d75c43064efc5b"
+      }
+    },
+    "events": {
+      "matched_nominal": {
+        "completed_age_at_death": 193,
+        "election_academie_francaise": 18,
+        "first_elected_lower_house_term_start": 10,
+        "first_olympic_athletics_start_for_france": 28
+      },
+      "both_discrete_structure_stable": {
+        "election_academie_francaise": 7,
+        "first_elected_lower_house_term_start": 7,
+        "completed_age_at_death": 99,
+        "first_olympic_athletics_start_for_france": 13
+      },
+      "both_including_all_human_design_activations_stable": {
+        "election_academie_francaise": 4,
+        "first_elected_lower_house_term_start": 1,
+        "completed_age_at_death": 37,
+        "first_olympic_athletics_start_for_france": 5
+      }
+    }
+  },
+  "local_manifest_sha256": "73986372fac9f30acb24ab6ac5396ea1b5aaba819201190b388b92575fad349b",
+  "local_comparison_sha256": "053d9f2fb68eba1fc97dcd0de0d027885328b026de6cccbf789d79198180996a"
+}

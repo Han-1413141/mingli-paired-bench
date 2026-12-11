@@ -1,0 +1,103 @@
+{
+  "schema": "japanese-natal-protocol/1",
+  "astro_time": "historical UT, derive two natal Ki stars at exact solar longitude; annual star 1 in solar year 1927 and count backwards",
+  "astronomy_engine": "2.1.19",
+  "calendar_sha256": "42b3e075fd2cc9192a1f35077ceb04d298d8fcd3c19d925bd7868a7d3dfcef18",
+  "calendar_source": "HuTime Japanese 1001.1 through 1872-12-31, modern old Japanese 1002.1 thereafter; month and day of birth city's registered Gregorian date",
+  "hk_birth_fields_sha256": "8fb48942733ab025304c7b0242ca990518e7b55409643eb556dba3b57cc862c1",
+  "archives": {
+    "mingli-archive-integers/1": {
+      "participant/no_chart/questions.jsonl": "16c4328ec6d359427d60b2af4d04a35ba5f0602037050d573be301c988ba495c",
+      "judge/evidence.jsonl": "7da32388a03f06e8421254595c8bc265eeefc16b93373467c86e2c486cca4b18"
+    },
+    "mingli-archive-integers/1.1": {
+      "participant/no_chart/questions.jsonl": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
+      "judge/evidence.jsonl": "2bc1ffbbe3fc985f30d6ff44abfaffd3d63e0e8fcc888d447998dcae21602d09"
+    }
+  },
+  "tracks": {
+    "kyusei_kigaku": {
+      "fields": [
+        "本命星",
+        "月命星"
+      ],
+      "notes": "Solar year changes at 315 degrees; twelve months at successive 30-degree Jie; no directional or daily reading."
+    },
+    "sukuyo_honmei": {
+      "fields": [
+        "本命宿"
+      ],
+      "notes": "27 mansions omitting Ox; leap months repeat the numbered month's first mansion; calendar lookup only, not a medieval planetary horoscope."
+    }
+  },
+  "examples": [
+    {
+      "name": "Sonoda 1934 p.8",
+      "civil": "1928-01-20",
+      "annual": 1,
+      "monthly": 6,
+      "url": "https://dl.ndl.go.jp/pid/1102174/1/10"
+    },
+    {
+      "name": "Mui Shinjin 1915 pp.86-87",
+      "civil": "1915-02-15",
+      "annual": 4,
+      "monthly": 8,
+      "url": "https://dl.ndl.go.jp/pid/953835/1/55"
+    },
+    {
+      "name": "Jingfeng in T1299",
+      "month": 2,
+      "day": 5,
+      "mansion": "毕宿",
+      "url": "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/T/T21n1299.pdf"
+    },
+    {
+      "name": "NAOJ feast days",
+      "month_day": [
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          13
+        ]
+      ],
+      "mansion": "娄宿",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C6F3BDBDC8ACBDC9.html"
+    },
+    {
+      "name": "Modern published worked example",
+      "civil": "1986-10-19",
+      "lunar_month": 9,
+      "lunar_day": 16,
+      "mansion": "毕宿",
+      "url": "https://www.senjutsu.jp/labo/shukuyou-uranai/labo_etc01"
+    }
+  ],
+  "pilot": {
+    "model": "gpt-6.2-astra",
+    "effort": "max",
+    "case_ids": [
+      "C011"
+    ],
+    "case_questions": [
+      "Q045",
+      "Q046",
+      "Q047",
+      "Q048",
+      "Q049"
+    ],
+    "anonymized_item_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "max_case_contexts_per_track": 1,
+    "authority": "Only the designated migration runner may register or send; two tracks each have one independent C011 request."
+  }
+}
+

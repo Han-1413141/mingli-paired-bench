@@ -1,0 +1,69 @@
+{
+  "schema": "qizheng-moira/1",
+  "track": "qizheng_moira",
+  "source_archive_sha256": "3858ec0f0100ddcd286fcd8f0aa295e0e7756facf3e999f368b5854e5eda33da",
+  "shared_cohort_sha256": "21a26c939aeeb523a9387c8ca9f471de1d21f61bf683da53e92ff3539de9930e",
+  "case_ids": [
+    "C011",
+    "C012",
+    "C086",
+    "C092",
+    "C110",
+    "C111"
+  ],
+  "question_count": 30,
+  "chart_sha256": {
+    "C011": "bbeadd4257a2a98cd33fbe2cdde4bbc4c045bbfdbfdc3763cecfa15d324bede2",
+    "C012": "d608222e14d31359ab2269a1ca7c39fca39fc7423fffa5e7d0dda3876d69efdd",
+    "C086": "f52ec792503dd93f56b42f3d31ec76a2ef3160d2a488e7fb289ee76cfe3d583a",
+    "C092": "c5da05cf0f6328d6a3388dccd23f39f4f6e90b6f33116eb335aa3e11546288db",
+    "C110": "73cfbce6b40ea1b53e9cf8386c5fe251ee1650b87bfe8213af4291d40118bbcd",
+    "C111": "7e0dab6626f19c82ac9f69acb9203a8a97f8e96656818dacd3c354cd352ca038"
+  },
+  "packet_file_sha256": {
+    "C011": "f8e76af0cbd1a45ea798ed56810761d48f99256f93698423c7297a607f1ecf3e",
+    "C012": "a272c38b2c66ac44c22f0285853d3fb4e7fb257ff41e9163a3da1302f47600f6",
+    "C086": "bb4317afd82dc46d5452e386fec1002e1e9f8be3ec03ebce542282eea462a449",
+    "C092": "8ab17f79936165e78641d7b0c040136fdc8657fca8a3cf9c6b135031ea6e8355",
+    "C110": "9141b1bbf82cc8180405d7547b34f930ea98b664bcf14b9ea6204ed60843a75e",
+    "C111": "99baac5b1f0c9f3628d90fa04752ca0b0ece10596beed49f3271e83ba514edde"
+  },
+  "first_case": "C011",
+  "source_url": "https://xunq.chat/qizheng/source?v=20261101.1",
+  "upstream_commit": "cef5425283a330c41db8860d0153ff9f53dba969",
+  "chart_engine": "Moira / Xunq 20261031.1",
+  "scope": "one registered tropical natal school; eleven luminaries",
+  "birth_data_published": false,
+  "scoring_scope": "Six Hong Kong cases, thirty matched questions. Chart material checks only.",
+  "manifest_sha256": "d0e653c92b1d71b51898192c4dd73bb4ee7dd500c82d81309a38906e352f3b8f",
+  "independent_numeric_checks": {
+    "seven": {
+      "comparisons": 42,
+      "max_abs_error_deg": 0.00213111
+    },
+    "node_pair": {
+      "comparisons": 12,
+      "max_abs_error_deg": 0.00866442
+    },
+    "apogee": {
+      "comparisons": 6,
+      "max_abs_error_deg": 6.97e-06
+    },
+    "purple": {
+      "comparisons": 6,
+      "max_abs_error_deg": 4.39e-06
+    },
+    "lodge_degree": {
+      "comparisons": 66,
+      "max_abs_error_deg": 0.00018738
+    },
+    "life": {
+      "comparisons": 6,
+      "max_abs_error_deg": 0.00050832
+    }
+  },
+  "life_palace_printed_time_30_seconds_city_bounds": {
+    "matches": 48,
+    "total": 48
+  }
+}

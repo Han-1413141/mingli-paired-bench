@@ -4,7 +4,7 @@
 
 **[挑一份试卷](docs/papers.md)　·　[看模型成绩](docs/results-100.md)　·　[在电脑上出题](docs/quickstart.md)**
 
-想看西洋占星、印度占星和韩国唐四柱能否做同样的题，可以从[六个命例、三十道题的跨体系比较](docs/systems-and-tests.md)开始。另有一份[排盘计算卷](docs/ai-chart-comparison.md)，专测模型能否从出生时地算对四柱、星位和宫头。
+想知道还有哪些命理，可以查[术数总目录](docs/coverage-index.md)。目录区分已有文献、能够排盘、已制成试卷和已经交回模型答卷。香港六例的同一批 30 道题已有[七政四余](docs/qizheng.md)、[人类图](docs/human-design.md)、西洋占星、印度占星、韩国唐四柱等多种盘面。另有一份[排盘计算卷](docs/ai-chart-comparison.md)，专测模型能否从出生时地算对四柱、星位和宫头。[跨体系同题比较](docs/systems-and-tests.md) · [我们如何查找和补录](docs/coverage-method.md)
 
 [阶跃 Step-5 的同盘答卷](docs/step.md)记录了同一模型通过 Step Code、Codex 和 DSH 三个客户端调用命理 CLI 的结果。
 

@@ -28,7 +28,14 @@
         "IN-ICAS",
         "IN-PUNE-AUTHOR",
         "IN-REPORT"
-      ]
+      ],
+      "prepared_comparison": {
+        "track": "jyotish_vimshottari",
+        "cases": 6,
+        "unique_shared_questions": 30,
+        "protocol": "data/protocols/tibetan-vimshottari.json",
+        "guide": "docs/tibetan-vimshottari.md"
+      }
     },
     {
       "id": "jaimini",
@@ -205,7 +212,14 @@
       "reference_ids": [
         "TIB-MTK",
         "TIB-INPUT"
-      ]
+      ],
+      "prepared_comparison": {
+        "track": "tibetan_phugpa_mewa",
+        "cases": 6,
+        "unique_shared_questions": 30,
+        "protocol": "data/protocols/tibetan-vimshottari.json",
+        "guide": "docs/tibetan-vimshottari.md"
+      }
     },
     {
       "id": "thai_suriyayatra",

@@ -1,0 +1,64 @@
+{
+  "schema": "archive-dangsaju-maya/1.1",
+  "source_people": 305,
+  "eligible_rows": {
+    "dangsaju": 305,
+    "maya_calendar": 305
+  },
+  "same_question_intersection": 305,
+  "archive_strata": {
+    "completed_age_at_death": 205,
+    "first_elected_lower_house_term_start": 44,
+    "election_academie_francaise": 27,
+    "first_olympic_athletics_start_for_france": 29
+  },
+  "birth_country": {
+    "FR": 304,
+    "BE": 1
+  },
+  "time_basis_counts": {
+    "PMT": 101,
+    "municipal_PMT": 15,
+    "WEST": 88,
+    "WET": 94,
+    "CEST": 1,
+    "CET": 1,
+    "documented_commune_mean_time": 5
+  },
+  "clock_effect_counts": {
+    "dst_removed": 89,
+    "dst_changed_civil_date": 2,
+    "late_zi_on_same_korean_date": 9
+  },
+  "thousand_exam_sha256": "86950b1e511adaa1bc22b10d900ad3d80d8831a44efaece7dd9d56522ad81297",
+  "archive_no_chart_sha256": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
+  "archive_evidence_sha256": "2bc1ffbbe3fc985f30d6ff44abfaffd3d63e0e8fcc888d447998dcae21602d09",
+  "participant_sha256": {
+    "dangsaju": "fe736c674e072dccb5ea21de8371cb3f53554add7eb92174455dd1b4c9a2bc86",
+    "maya_calendar": "a06ec92ecef7a36c7f5fdbdce21f462928f24abf186cd551fa0756f57127e0cf"
+  },
+  "common_fields_sha256": {
+    "dangsaju": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e",
+    "maya_calendar": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e"
+  },
+  "korean_lunar_calendar_version": "0.3.1",
+  "existing_and_added_forms_shared_digests": {
+    "western": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e",
+    "jyotish": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e",
+    "no_chart": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e",
+    "bazi": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e",
+    "ziwei": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e",
+    "dangsaju": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e",
+    "maya_calendar": "79dc708581f61d63d3ed11f6ad4357be4ca34cf2fdc9fec296862d1e2a0b847e"
+  },
+  "public_files": [
+    "scripts/build_archive_dangsaju_maya.py",
+    "docs/archive-dangsaju-maya.md"
+  ],
+  "methods": {
+    "dangsaju": "data/protocols/dangsaju.json",
+    "maya_calendar": "data/protocols/maya-calendar.json"
+  },
+  "rows_checked_against_all_seven_forms": 305,
+  "paid_calls_in_this_extension": 0
+}

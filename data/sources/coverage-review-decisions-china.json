@@ -1,0 +1,676 @@
+{
+  "schema": "system-coverage-decisions/1",
+  "as_of": "2026-12-11",
+  "scope": "中国生辰命理的文献补充及相关传本。文献收录、公众使用和本项目实算分开登记。非出生输入的事项见其他输入清单。",
+  "additions": [
+    {
+      "register": "east-asia",
+      "id": "lixuzhong",
+      "name": "古法禄命",
+      "kind": "family",
+      "region": "中国，唐宋以来",
+      "input": "按篇章取出生年、月、日；明载时柱部分另取时；所据纳音表",
+      "assessment": "干支及纳音、所依三元、用时条件。优先整理史料代表性强的规则，选定篇章再试算。",
+      "aliases": [
+        "三命古法",
+        "古法三命"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA01"
+        }
+      ],
+      "conditions": [],
+      "note": "《李虚中命书》上部以六十甲子等为主，后部又论四柱；纳音、干禄、支命的取法可与日主法比较。不得把今本完整追溯到唐代或给全书一概规定三柱。",
+      "sources": [
+        {
+          "id": "CN-LIXUZHONG-1",
+          "title": "《李虚中命书》四库提要辨后增内容",
+          "url": "https://zh.wikisource.org/zh-hant/%E6%9D%8E%E8%99%9B%E4%B8%AD%E5%91%BD%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-LIXUZHONG-2",
+          "title": "《李虚中命书》卷中纳音条",
+          "url": "https://www.shidianguji.com/zh/book/CADAL01036329/chapter/1lb9wyr4nltlz",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-LIXUZHONG-3",
+          "title": "政治大学《子平学之理论研究》",
+          "url": "https://thesis.lib.nccu.edu.tw/thesis/detail/f55bc057bbdefe8bf032062c9dc542ec/",
+          "role": "研究或使用记录"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "《四库》收《李虚中命书》，今有学位研究与校读文本；其历史承传可考，当代使用规模未核。",
+          "source_ids": [
+            "CN-LIXUZHONG-1",
+            "CN-LIXUZHONG-2",
+            "CN-LIXUZHONG-3"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "documented",
+        "note": "现存文本分层，含三柱与后来四柱材料。已登记纳音、三元等字段，未实现统一的古法排盘。",
+        "source_ids": [
+          "CN-LIXUZHONG-1",
+          "CN-LIXUZHONG-2",
+          "CN-LIXUZHONG-3"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "taiyi",
+      "name": "太乙人道命法",
+      "kind": "branch",
+      "region": "中国，清代类书所载",
+      "input": "出生年月日时；性别；按选本确定积算、阴阳顺逆",
+      "assessment": "命宫、身宫、当生卦、大限、小运。可选卷698明例作小样本；当代流行度未核。",
+      "aliases": [
+        "太乙人道论命"
+      ],
+      "related": [],
+      "conditions": [],
+      "note": "太乙为三式之一；人道命法专指按出生时点推命的这一支，区别太乙军事与国事占。",
+      "sources": [
+        {
+          "id": "CN-TAIYI-1",
+          "title": "《古今图书集成·艺术典》第698卷〈太乙人道命法二〉",
+          "url": "https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E5%8D%9A%E7%89%A9%E5%BD%99%E7%B7%A8/%E8%97%9D%E8%A1%93%E5%85%B8/%E7%AC%AC698%E5%8D%B7",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "《古今图书集成·艺术典》以专卷收录起例、当生卦和身命宫。",
+          "source_ids": [
+            "CN-TAIYI-1"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "卷698载定命宫、身宫、局数、大运与当生卦等起例。本项目尚未按该卷实现和复算。",
+        "source_ids": [
+          "CN-TAIYI-1"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "liuren-natal",
+      "name": "大六壬生时课",
+      "kind": "branch",
+      "region": "中国，维扬旧本",
+      "input": "生辰月将、出生日干支、生时；贵神和发传规则固定",
+      "assessment": "天地盘、四课、三传、贵神。保留出生课试算候选，先核原刊配图或算例。",
+      "aliases": [
+        "六壬生时课",
+        "《六壬银河棹》身命门生时课"
+      ],
+      "related": [],
+      "conditions": [],
+      "note": "同一六壬家族另有成人来占终身的占时法，两类原始时点不同。",
+      "sources": [
+        {
+          "id": "CN-LIUREN-NATAL-1",
+          "title": "中国哲学书电子化计划《六壬银河棹》",
+          "url": "https://ctext.org/wiki.pl?chapter=507495&if=gb",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-LIUREN-NATAL-2",
+          "title": "《六壬银河棹》身命门原文对照",
+          "url": "https://libokang.com/classics/liuren/the-silver-river-oar-of-liuren/",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "《六壬银河棹》有具名篇章，证明这一传本收录了生时课；当代使用规模未核。",
+          "source_ids": [
+            "CN-LIUREN-NATAL-1",
+            "CN-LIUREN-NATAL-2"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "所据〈身命门〉明确由出生月将、生时与生日干支起四课三传。已查到原文，本项目未据此实现。",
+        "source_ids": [
+          "CN-LIUREN-NATAL-1",
+          "CN-LIUREN-NATAL-2"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "yanqin",
+      "name": "演禽禄命",
+      "kind": "method",
+      "region": "中国，明清文献",
+      "input": "生年干支、阴历月日时；历元和闰月规则",
+      "assessment": "旬头所值宿、胎星、命宫、身宫、据算例逐项比对。适合历史选段复算；不自动派整卷。",
+      "aliases": [
+        "星禽推命"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "east-asia:EA03"
+        },
+        {
+          "type": "compare",
+          "target": "east-asia:EA12"
+        }
+      ],
+      "conditions": [],
+      "note": "取星禽、旬头、胎命与行限。和七政、宿曜有星宿名目的重合，规则和可核字段不同；《星禽直指》指下卷相关文字。",
+      "sources": [
+        {
+          "id": "CN-YANQIN-1",
+          "title": "《演禽通纂》四库提要",
+          "url": "https://www.shidianguji.com/book/SK1608/chapter/1m1e2d1nibf9m",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-YANQIN-2",
+          "title": "《演禽通纂》卷上，辛卯年八月初八日子时算例",
+          "url": "https://ctext.org/wiki.pl?chapter=603024&if=en",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "四库术数类以一家之法收录；卷上有具体干支、月日时的算例。",
+          "source_ids": [
+            "CN-YANQIN-1",
+            "CN-YANQIN-2"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "卷上载辛卯年八月初八日子时例，含起旬头和胎命等步骤。已定位原例，尚未独立重算。",
+        "source_ids": [
+          "CN-YANQIN-1",
+          "CN-YANQIN-2"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "fanwei",
+      "name": "范围数",
+      "kind": "method",
+      "region": "中国，明刊本",
+      "input": "生辰四柱、运法及选本；按所问层次另给岁运",
+      "assessment": "当生数、会数、中变、末变数。原书给有可复核的算例，先留资料层。",
+      "aliases": [
+        "範圍數"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "east-asia:EA06"
+        }
+      ],
+      "conditions": [],
+      "note": "依本书生数、会数、变数取值，与铁板、河洛有取数共性，不能当作同一算法。",
+      "sources": [
+        {
+          "id": "CN-FANWEI-1",
+          "title": "国家图书馆善本《范围数》目录及版本说明",
+          "url": "https://nclfile.ncl.edu.tw/files/201612/96a0e107-e081-4473-96c3-bb02f7fbf47c.pdf#page=70",
+          "role": "馆藏或出版资料"
+        },
+        {
+          "id": "CN-FANWEI-2",
+          "title": "赵迎《范围数》卷首具体算例",
+          "url": "https://www.shidianguji.com/zh/book/NCL06587A/chapter/1lystzz82u3ou",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "国家图书馆有赵迎六卷明刊本，索书号06587。原书给干支算例、当生数和中变数。",
+          "source_ids": [
+            "CN-FANWEI-1",
+            "CN-FANWEI-2"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "国家图书馆藏本06587卷首的四柱例载当生数、会数、中变数、末变数。仅登记见证，未在本项目实现。",
+        "source_ids": [
+          "CN-FANWEI-1",
+          "CN-FANWEI-2"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "onepalm",
+      "name": "看命一掌金",
+      "kind": "branch",
+      "region": "汉文佛典及台湾民间传本",
+      "input": "年支、阴历月日和时支；指定星表、顺逆和闰月规则",
+      "assessment": "年、月、日、时的星位、星名与顺逆、与EA08逐栏比较。优先和已实现唐四柱对盘，重合部分不算新体系。",
+      "aliases": [
+        "看命一掌金（汉文选本）"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA08"
+        }
+      ],
+      "conditions": [],
+      "note": "在掌上按年月日时取星，不看掌纹；汉文各传本可能有不同名目、推法和托名，和唐四柱须逐星比表。",
+      "sources": [
+        {
+          "id": "CN-ONEPALM-1",
+          "title": "CBETA《看命一掌金》X1043",
+          "url": "https://cbetaonline.dila.edu.tw/zh/X1043_001",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-ONEPALM-2",
+          "title": "台湾历史博物馆藏《达摩一掌金》",
+          "url": "https://collections.culture.tw/Object?RNO=MjAxOC4wMjQuMDI1Mg&SYSUID=11",
+          "role": "馆藏或出版资料"
+        },
+        {
+          "id": "CN-ONEPALM-KOREA",
+          "title": "韩国国立韩文博物馆，唐四柱写本（区域对照）",
+          "url": "https://www.hangeul.go.kr/webzine/202111/sub1_2.html",
+          "role": "区域传本馆藏"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "汉文续藏本、台湾历史博物馆文献实物与韩国唐四柱有对照价值。",
+          "source_ids": [
+            "CN-ONEPALM-1",
+            "CN-ONEPALM-2",
+            "CN-ONEPALM-KOREA"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "汉文选本说明由年推月、再据日和时取星，现有韩国唐四柱计算不移作汉文版本已验证的凭据。",
+        "source_ids": [
+          "CN-ONEPALM-1",
+          "CN-ONEPALM-2"
+        ]
+      }
+    },
+    {
+      "register": "east-asia",
+      "id": "liangtou",
+      "name": "鬼谷两头钳",
+      "kind": "method",
+      "region": "中国，台湾所见现代出版传本",
+      "input": "年干与时干确定百数标目；查标目下的四字评语还需要完整时柱。由出生年月日时换算干支时，须注明历法与换日。",
+      "assessment": "干干组合、表中卦、星名或判辞编号。先复核百组查表，再判断是否值得做人生题。",
+      "aliases": [
+        "两头钳",
+        "鬼谷子分定经"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "east-asia:EA01"
+        }
+      ],
+      "conditions": [],
+      "note": "使用四柱中的年干与时干组合查表，不依子平日主格局；题署不作鬼谷子本人著述的证据。",
+      "sources": [
+        {
+          "id": "CN-LIANGTOU-1",
+          "title": "花莲市立图书馆《鬼谷子分定经》电子书目",
+          "url": "https://reading.udn.com/udnlib/hlslib/B/175170",
+          "role": "馆藏或出版资料"
+        },
+        {
+          "id": "CN-LIANGTOU-2",
+          "title": "《鬼谷子两头钳论命》版本凡例",
+          "url": "https://www.ncc.com.tw/books/goods.php?id=7418",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "花莲市立图书馆电子书平台与另一版本凡例记载两头钳。它们证实当代出版流传，未给出全国使用率。",
+          "source_ids": [
+            "CN-LIANGTOU-1",
+            "CN-LIANGTOU-2"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "所见凡例载甲子年乙丑时查第二数、辛亥年癸巳时查第八十数。可核索引及四字评语；项目尚未建立完整查表程序。",
+        "source_ids": [
+          "CN-LIANGTOU-1",
+          "CN-LIANGTOU-2"
+        ]
+      }
+    }
+  ],
+  "updates": [
+    {
+      "uid": "east-asia:EA01",
+      "aliases": [],
+      "sources": [
+        {
+          "id": "CN-ZIPING-1",
+          "title": "政治大学《子平学之理论研究》",
+          "url": "https://thesis.lib.nccu.edu.tw/thesis/detail/f55bc057bbdefe8bf032062c9dc542ec/",
+          "role": "研究或使用记录"
+        },
+        {
+          "id": "CN-ZIPING-2",
+          "title": "台湾历史博物馆合婚印件",
+          "url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2007.001.0029",
+          "role": "馆藏或出版资料"
+        },
+        {
+          "id": "CN-ZIPING-3",
+          "title": "台湾财政部门统计通报第24号，2024年行业及传统服务范围",
+          "url": "https://service.mof.gov.tw/public/Data/statistic/bulletin/114/%E7%AC%AC24%E8%99%9F_ENG.pdf#page=1",
+          "role": "研究或使用记录"
+        },
+        {
+          "id": "CN-ZIPING-4",
+          "title": "Cheng Kuo 对早期大陆、港台网站内容调查的综述，列举四柱与紫微",
+          "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/56995/2/17544750903209010.pdf#page=4",
+          "role": "研究或使用记录"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "大陆、香港、台湾384个网站的早期内容调查将八字列入热门服务；台湾财政部门2025年通报亦具名。",
+          "source_ids": [
+            "CN-ZIPING-1",
+            "CN-ZIPING-2",
+            "CN-ZIPING-3",
+            "CN-ZIPING-4"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "east-asia:EA02",
+      "aliases": [],
+      "sources": [
+        {
+          "id": "CN-ZIWEI-1",
+          "title": "成功大学《成大中文学报》75期，紫微斗数各刊本比较",
+          "url": "https://chinese.ncku.edu.tw/var/file/142/1142/img/4253/7502.pdf#page=38",
+          "role": "研究或使用记录"
+        },
+        {
+          "id": "CN-ZIWEI-2",
+          "title": "紫微赛事主办方赛后题解",
+          "url": "https://iszntw.ezycourse.com/zh/blog/2023-international-purple-micro-society-second-numerologist-competition-exam/",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-ZIWEI-3",
+          "title": "台湾财政部门统计通报第24号，2024年行业及传统服务范围",
+          "url": "https://service.mof.gov.tw/public/Data/statistic/bulletin/114/%E7%AC%AC24%E8%99%9F_ENG.pdf#page=1",
+          "role": "研究或使用记录"
+        },
+        {
+          "id": "CN-ZIWEI-4",
+          "title": "Cheng Kuo 对早期大陆、港台网站内容调查的综述，列举四柱与紫微",
+          "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/56995/2/17544750903209010.pdf#page=4",
+          "role": "研究或使用记录"
+        },
+        {
+          "id": "CN-SHIBAFEI-1",
+          "title": "陈昭吟《道经中署名罗洪先之著作考辨》，刊本表",
+          "url": "https://chinese.ncku.edu.tw/var/file/142/1142/img/4253/7502.pdf#page=38",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-SHIBAFEI-2",
+          "title": "香港心一堂《地星会源》《斗数纲要》合刊介绍",
+          "url": "https://publish.sunyata.hk/product/967.html",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "大陆、香港、台湾384个网站的早期内容调查与台湾财政部门通报均具名，并有当代比赛档案。",
+          "source_ids": [
+            "CN-ZIWEI-1",
+            "CN-ZIWEI-2",
+            "CN-ZIWEI-3",
+            "CN-ZIWEI-4"
+          ]
+        },
+        {
+          "claim": "《续道藏》三卷本及《新刻合并十八飞星策天紫微斗数全集》有刊本可考。十八飞星保留为古本标记，勿与现代飞星四化混写。",
+          "source_ids": [
+            "CN-SHIBAFEI-1",
+            "CN-SHIBAFEI-2"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "east-asia:EA03",
+      "aliases": [
+        "七政四馀",
+        "十一曜星命（依传本）"
+      ],
+      "sources": [
+        {
+          "id": "CN-QIZHENG-1",
+          "title": "《古今律历考》卷六十四",
+          "url": "https://zh.wikisource.org/zh-hant/%E5%8F%A4%E4%BB%8A%E5%BE%8B%E5%8E%AF%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B764",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-QIZHENG-2",
+          "title": "《星学大成》四库提要",
+          "url": "https://ctext.org/wiki.pl?chapter=624851&if=gb",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-QIZHENG-3",
+          "title": "敦煌P.4071星位复算研究",
+          "url": "https://www.jstage.jst.go.jp/article/historiascientiarum/26/3/26_153/_article",
+          "role": "研究或使用记录"
+        },
+        {
+          "id": "CN-QINTANG-1",
+          "title": "《星学大成》卷八〈琴堂虚实〉",
+          "url": "https://zh.wikisource.org/wiki/%E6%98%9F%E5%AD%B8%E5%A4%A7%E6%88%90_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-QINTANG-2",
+          "title": "《星学大成》提要",
+          "url": "https://ctext.org/wiki.pl?chapter=624851&if=gb",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-GUOLAO-1",
+          "title": "《兴大中文学报》对张果星宗与十一曜成书的讨论",
+          "url": "https://chinese.nchu.edu.tw/files/users/189/36-3.pdf#page=36",
+          "role": "研究或使用记录"
+        },
+        {
+          "id": "CN-GUOLAO-2",
+          "title": "《星学大成》提要",
+          "url": "https://ctext.org/wiki.pl?chapter=624851&if=gb",
+          "role": "文献与原例"
+        },
+        {
+          "id": "CN-XINGPING-1",
+          "title": "《四库全书总目提要》〈星平会海〉影印页",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/NLC511-027032013020028-15178_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E7%B8%BD%E7%9B%AE%E6%8F%90%E8%A6%81_%E7%AC%AC21%E5%8D%B7.pdf#page=88",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "敦煌P.4071有具名星命文书，明代有《星学大成》集前说，古籍目录续有著录。",
+          "source_ids": [
+            "CN-QIZHENG-1",
+            "CN-QIZHENG-2",
+            "CN-QIZHENG-3"
+          ]
+        },
+        {
+          "claim": "《星学大成》收琴堂等家言，《四库全书总目提要》记《星平会海》兼论五星与子平。",
+          "source_ids": [
+            "CN-QINTANG-1",
+            "CN-QINTANG-2",
+            "CN-GUOLAO-1",
+            "CN-GUOLAO-2",
+            "CN-XINGPING-1"
+          ]
+        }
+      ],
+      "note": "本卷采用 Moira 回归黄道 360 度制。七政是日月五星，四余为罗睺、计都、月孛、紫气。琴堂、果老各有专门文本；《星平会海》兼收五星与子平，星平合参不作为五星星命的别名。敦煌十一曜及各传本应分别对盘。",
+      "related": [
+        {
+          "type": "compare",
+          "target": "east-asia:EA01"
+        }
+      ]
+    },
+    {
+      "uid": "east-asia:EA04",
+      "aliases": [
+        "袁天罡称骨"
+      ],
+      "sources": [
+        {
+          "id": "CN-CHENGGU-1",
+          "title": "台湾华文电子书库《大杂字不求人》",
+          "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/NTUL-9900007270/reader",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "日用通书《大杂字不求人》载年月日时分量表，指向实际使用的民间读物；未核今天使用规模。",
+          "source_ids": [
+            "CN-CHENGGU-1"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "east-asia:EA05",
+      "aliases": [],
+      "sources": [
+        {
+          "id": "CN-HELUO-1",
+          "title": "CiNii《河洛理数》书目",
+          "url": "https://ci.nii.ac.jp/ncid/BA60273537",
+          "role": "馆藏或出版资料"
+        },
+        {
+          "id": "CN-HELUO-2",
+          "title": "《河洛理数》书序和目录",
+          "url": "https://www.ncc.com.tw/books/goods.php?id=2959&to_cn=1",
+          "role": "馆藏或出版资料"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "有单行本联合书目和附目录版本。",
+          "source_ids": [
+            "CN-HELUO-1",
+            "CN-HELUO-2"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "east-asia:EA06",
+      "aliases": [
+        "铁版神数",
+        "鐵板神數"
+      ],
+      "sources": [
+        {
+          "id": "CN-TIEBAN-1",
+          "title": "台北市立图书馆《铁板神数（清刻足本）》",
+          "url": "https://tpml.ebook.hyread.com.tw/bookDetail.jsp?id=85832&webpacLang=en_US",
+          "role": "馆藏或出版资料"
+        },
+        {
+          "id": "CN-TIEBAN-2",
+          "title": "原登记所用现代试算和输入",
+          "url": "https://www.tiebanshenshuapp.com/trial",
+          "role": "特定实现"
+        },
+        {
+          "id": "CN-TIEBAN-HK",
+          "title": "香港公务员事务局公共刊物《铁版趣谈》",
+          "url": "https://www.csb.gov.hk/hkgcsb/ol/news/no31/p07_8.pdf#page=1",
+          "role": "香港公开刊物"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "有清刊十四卷本、民国版本以及香港影印出版物；台北市立图书馆提供书目。",
+          "source_ids": [
+            "CN-TIEBAN-1",
+            "CN-TIEBAN-2"
+          ]
+        },
+        {
+          "claim": "香港公共刊物《铁版趣谈》选释条文及其清代背景，记录该书在当地公开讨论中的影响。",
+          "source_ids": [
+            "CN-TIEBAN-HK"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "east-asia:EA07",
+      "aliases": [
+        "奇门命理",
+        "奇门出生局"
+      ],
+      "sources": [
+        {
+          "id": "CN-QIMEN-1",
+          "title": "李万福《奇门与四柱》出版书介",
+          "url": "https://www.taaze.tw/products/12100162662.html",
+          "role": "馆藏或出版资料"
+        },
+        {
+          "id": "CN-QIMEN-2",
+          "title": "出生局的实际排盘输入",
+          "url": "https://baihuamingli.com/tools/qimen-birth/",
+          "role": "文献与原例"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "《奇门与四柱》明确讨论“奇门终身局”；另有现代生辰排局实例。",
+          "source_ids": [
+            "CN-QIMEN-1",
+            "CN-QIMEN-2"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "schema": "system-coverage-decisions/1",
+  "as_of": "2026-12-11",
+  "scope": "现代个人命理的出生图、数字命理和生日牌。新增两种具体方法及六项已有传统的分支或制图技术，补充四个原目录条目。外部原盘、出版和计算工具分别记录，均未列为本项目新增的真人或模型答卷。",
+  "additions": [
+    {
+      "register": "global",
+      "id": "ladini",
+      "kind": "method",
+      "name": "Ladini 命运矩阵（Матрица судьбы）",
+      "region": "俄罗斯出版，现有多语种实现",
+      "aliases": [
+        "Матрица судьбы",
+        "Matrix of Destiny（Ladini）"
+      ],
+      "input": "完整出生日期；不需出生时刻、名字、城市。冻结超22时的化简规则。",
+      "assessment": "按逐位加总版，1987-11-28 的日、月、年、底点、中心分别为10、11、7、10、11；若约定超22则减22，中心变为18。扩展节点须另核公式。",
+      "scope": "Natalia Ladini 原著以22种能量解释出生日期；当代实现将图上位置与22个大阿卡那原型联系。",
+      "note": "只收 Ladini 的多节点生日图。生日牌的约减规则、点位和牌号另表处理。",
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "global:numeric"
+        },
+        {
+          "type": "compare",
+          "target": "global:birthcards"
+        }
+      ],
+      "sources": [
+        {
+          "id": "modern-ladinibook",
+          "title": "Ladini 的原著《Матрица судьбы: Первоисточник》，出版方 БОМБОРА",
+          "url": "https://bombora.ru/book/175564/",
+          "role": "作者原著出版记录"
+        },
+        {
+          "id": "modern-ladinimethod",
+          "title": "Matrix of Destiny 的版本与可核算的同日两种算法",
+          "url": "https://matrixdestiny.io/en/methodology",
+          "role": "计算规则、工作算例与版本差异"
+        },
+        {
+          "id": "modern-ladinireport",
+          "title": "Monika Tkaczyk 网站的出生日期与图表示例",
+          "url": "https://monikatkaczyk.com/wp-content/uploads/2025/02/example.pdf",
+          "role": "带日期的公开示例报告"
+        },
+        {
+          "id": "modern-astroway22",
+          "title": "AstroWay 的 Ladini 计算规范",
+          "url": "https://api.astroway.info/en/docs/api/operations/destiny-matrix_ladini/",
+          "role": "另一产品的接口字段说明"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "第三方软件公开了点位公式，另有从业者发布带出生日期的完整报告。两种来源可分别查算法与图面。",
+          "source_ids": [
+            "modern-ladinimethod",
+            "modern-ladinireport"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "数字相加约减至1至22。1987年11月28日的四个基本点为10、11、7、10，中心为11。按减22版会得出不同结果。",
+        "source_ids": [
+          "modern-ladinimethod"
+        ]
+      }
+    },
+    {
+      "register": "global",
+      "id": "cardology",
+      "kind": "method",
+      "name": "Cardology／Destiny Cards 普通扑克牌生日法",
+      "region": "美国及英语出版传统",
+      "aliases": [
+        "Cardology",
+        "Destiny Cards（普通扑克牌）"
+      ],
+      "input": "基本出生牌只用公历月、日。选择固定日期表；推年运才另给出生年和目标年龄。",
+      "assessment": "按月日判定扑克牌点数、花色以及12月31日的 Joker；不同年表先核版本，再出推运题。",
+      "scope": "Olney H. Richmond 的1893年《The Mystic Test Book》有美国国会图书馆原书扫描。Randall、Campbell 的《Sacred Symbols of the Ancients》和 Robert Lee Camp 后续著作属同一传承。",
+      "note": "Richmond、Randall 与 Campbell、Robert Lee Camp 的著作属于同一传承。早期公版书已有数字化原件。",
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:birthcards"
+        }
+      ],
+      "sources": [
+        {
+          "id": "modern-cardloc",
+          "title": "美国国会图书馆，Olney H. Richmond，The Mystic Test Book，1893，整本公版扫描",
+          "url": "https://www.loc.gov/item/11014327/",
+          "role": "1893年第一版及公版书扫描"
+        },
+        {
+          "id": "modern-cardassoc",
+          "title": "International Association of Cardology 对 Randall 和 Campbell 原书的版本及传承说明",
+          "url": "https://cardology.com/sacred-symbols",
+          "role": "传承、作者和版本"
+        },
+        {
+          "id": "modern-cardbooks",
+          "title": "International Association of Cardology 当代作者和书目",
+          "url": "https://cardology.com/cardology-books",
+          "role": "同一传承的书目"
+        },
+        {
+          "id": "modern-cardcalc",
+          "title": "Destiny Card System 从业者公开的按月日查牌表",
+          "url": "https://www.destinycardsystem.com/what-s-your-card",
+          "role": "从业者的生日查牌表"
+        },
+        {
+          "id": "modern-cardjoker",
+          "title": "EsoTerrier 的月日查表算法与12月31日特例",
+          "url": "https://esoterrier.com/free-chart/cardology",
+          "role": "可逐日核对的牌号算法"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "1893 年原书有美国国会图书馆整本扫描。1947 年 Randall、Campbell 的书和当代从业者的生日查牌表可分别定位。",
+          "source_ids": [
+            "modern-cardloc",
+            "modern-cardassoc",
+            "modern-cardcalc"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "基本牌依公历月日查点数及花色，12月31日单列 Joker。年运牌另需要目标年龄及所用年表。",
+        "source_ids": [
+          "modern-cardcalc",
+          "modern-cardjoker"
+        ]
+      }
+    },
+    {
+      "register": "global",
+      "id": "psychomatrix",
+      "kind": "branch",
+      "name": "Александров 数字心理矩阵（Psychomatrix）",
+      "region": "俄罗斯及相关译介",
+      "aliases": [
+        "Психоматрица Александрова",
+        "Pythagorean square（俄语数字命理）"
+      ],
+      "input": "公历出生日期，加作者版本；不同工具对2000年后日期等有不同约定。",
+      "assessment": "四个辅助数、各格次数及已填的线。原点数字、补数、零的处理均要随版本记录。",
+      "scope": "俄语数字命理作者 Александр Александров 的数字分析著作与当代实现。它从生日另算辅助数，再统计1至9在所有相关数字中出现的次数。",
+      "note": "生日数字与辅助数共同决定九格，格内记录数字出现次数。与 Ladini 的多节点、1至22取值方式分别记录。",
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "global:numeric"
+        },
+        {
+          "type": "compare",
+          "target": "global:ladini"
+        },
+        {
+          "type": "compare",
+          "target": "global:loshu"
+        }
+      ],
+      "sources": [
+        {
+          "id": "modern-psychobook",
+          "title": "РИПОЛ 出版社，Александров 的数字分析教材",
+          "url": "https://ripol.ru/books/30/1825/",
+          "role": "作者教材的出版社书目"
+        },
+        {
+          "id": "modern-psychocalc",
+          "title": "Tembrica 的 Alexandrov 心理矩阵计算器",
+          "url": "https://tembrica.com/en/pythagoras-square",
+          "role": "从业软件及版本选项"
+        },
+        {
+          "id": "modern-psychomethod",
+          "title": "外部计算器及四辅助数公式",
+          "url": "https://luminamur.com/numerology/pythagorean-square/",
+          "role": "第三方计算步骤"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "俄语出版物与两个公开工具都记有此法，其中 Tembrica 明列采用 Alexandrov 版本。",
+          "source_ids": [
+            "modern-psychobook",
+            "modern-psychocalc",
+            "modern-psychomethod"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "在指定版本下，可复核四个辅助数与1至9各格出现的次数。",
+        "source_ids": [
+          "modern-psychocalc",
+          "modern-psychomethod"
+        ]
+      }
+    },
+    {
+      "register": "global",
+      "id": "loshu",
+      "kind": "branch",
+      "name": "现代生日洛书九宫格",
+      "region": "现代跨国数字命理出版与软件",
+      "aliases": [
+        "Lo Shu Grid（生日数字）"
+      ],
+      "input": "出生日期及明确历法；固定是否换历、是否补生命数。仅生日数字版不加辅助数。",
+      "assessment": "各数出现次数、空格与指定连线。零和重复数字的处理随版本。",
+      "scope": "Richard Webster 的1998年《Chinese Numerology》收录生日与洛书格，现代工具按4-9-2／3-5-7／8-1-6排格。",
+      "note": "现代版本把生日数字放入洛书九宫。河洛理数的先后天卦与流年是另一种计算，两个方法分别计分。",
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "global:numeric"
+        },
+        {
+          "type": "compare",
+          "target": "east-asia:EA05"
+        }
+      ],
+      "sources": [
+        {
+          "id": "modern-loshubook",
+          "title": "Richard Webster，Chinese Numerology，1998，书目与书页索引",
+          "url": "https://books.google.com/books/about/Chinese_Numerology.html?hl=en&id=FqN9AAAAMAAJ",
+          "role": "1998年英文出版物及书页索引"
+        },
+        {
+          "id": "modern-loshucalc",
+          "title": "Numerology API 的生日洛书格说明",
+          "url": "https://apiforastrology.com/tools/lo-shu-grid-calculator",
+          "role": "九宫位置和输入说明"
+        },
+        {
+          "id": "modern-loshuvariant",
+          "title": "Astro Baby Name 对洛书格与另一种排格的对照",
+          "url": "https://astrobabyname.com/tools/lo-shu-grid-calculator",
+          "role": "另一排盘工具对不同数格的说明"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "英文教材与两个现代排盘工具均使用生日九宫。古洛书数阵本身不能确定现代生日填格规则的年代。",
+          "source_ids": [
+            "modern-loshubook",
+            "modern-loshucalc",
+            "modern-loshuvariant"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "按固定历法和版本，核对生日数字在4-9-2、3-5-7、8-1-6各格的次数。是否另添推导数字须说明。",
+        "source_ids": [
+          "modern-loshucalc",
+          "modern-loshuvariant"
+        ]
+      }
+    },
+    {
+      "register": "global",
+      "id": "huber",
+      "kind": "branch",
+      "name": "Huber 占星心理学的年龄点（Age Point）",
+      "region": "瑞士 Huber 学派及国际教学",
+      "aliases": [
+        "Huber Age Progression",
+        "Age Point",
+        "Life Clock"
+      ],
+      "input": "出生日期、钟时、地点，目标年龄或日期。指定本命图和宫制；Astrodienst 默认 Koch。",
+      "assessment": "判目标年龄对应宫、相应年龄点；若求度数，需完整盘和精确版本。",
+      "scope": "Bruno 与 Louise Huber 学派的 Life Clock 从上升点出发，以六年走一宫的方式标注年龄点，十二宫共72年。",
+      "note": "按年龄走宫的 Huber 占星心理学方法。Huber 本命图、宫位图、月交点图是同一学派的图式。",
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "global:psych"
+        },
+        {
+          "type": "compare",
+          "target": "global:munich"
+        }
+      ],
+      "sources": [
+        {
+          "id": "modern-huber",
+          "title": "Huber 学派讲解 Life Clock 的起点、方向和周期",
+          "url": "https://astrologicalpsychology.org/2022/10/04/the-life-clock-revisited/",
+          "role": "学派的年龄点算法"
+        },
+        {
+          "id": "modern-hubercases",
+          "title": "学派有关年龄点案例的记录",
+          "url": "https://astrologicalpsychology.org/2024/08/05/documenting-age-progression/",
+          "role": "学派案例记录"
+        },
+        {
+          "id": "modern-astrostyles",
+          "title": "Astrodienst 对各制图选项、Huber 宫制与年龄表的说明",
+          "url": "https://www.astro.com/faq/fq_fh_owstyle_g.htm?lang=e&nhor=19",
+          "role": "Astrodienst 的相关制图选项"
+        },
+        {
+          "id": "modern-huber-school",
+          "title": "Huber 学派机构史",
+          "url": "https://astrologicalpsychology.org/about/the-association/",
+          "role": "创办地及专业组织"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "学派外的 Astrodienst 提供 Huber/API 制图及72年年龄表。",
+          "source_ids": [
+            "modern-astrostyles"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "在指定本命图中从上升点起算，逆时针每六年走一宫。Astrodienst 的 Huber/API 默认 Koch 宫制。",
+        "source_ids": [
+          "modern-huber",
+          "modern-astrostyles"
+        ]
+      }
+    },
+    {
+      "register": "global",
+      "id": "munich",
+      "kind": "branch",
+      "name": "慕尼黑节律学派（Münchner Rhythmenlehre）",
+      "region": "德国慕尼黑，现代西方本命占星",
+      "aliases": [
+        "Münchner Rhythmenlehre",
+        "Munich Rhythm Method"
+      ],
+      "input": "精确出生资料、目标年龄、所用节律、方向和宫制。",
+      "assessment": "按指定节律核算年龄、宫位及通过宫界的日期；先与七年法以外的变体分开。",
+      "scope": "Wolfgang Döbereiner 的学派。其公开教学中有从上升点按顺时针每七年一宫的例子。",
+      "note": "Wolfgang Döbereiner 的慕尼黑节律法。所列顺时针七年节律是有来源的一个版本；其余节律需另定方向与步长。",
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:huber"
+        },
+        {
+          "type": "compare",
+          "target": "global:uranian"
+        }
+      ],
+      "sources": [
+        {
+          "id": "modern-munichsch",
+          "title": "Wolfgang Döbereiner 学校自述",
+          "url": "https://www.doebereiner.com/schule/",
+          "role": "创办者学校自述"
+        },
+        {
+          "id": "modern-munichuse",
+          "title": "慕尼黑独立教学机构对节律法教师的访谈",
+          "url": "https://astro-tarot-muenchen.de/go/de/15-268/",
+          "role": "另一学校的教师访谈与七年节律说明"
+        },
+        {
+          "id": "modern-astrostyles",
+          "title": "Astrodienst 对各制图选项、Huber 宫制与年龄表的说明",
+          "url": "https://www.astro.com/faq/fq_fh_owstyle_g.htm?lang=e&nhor=19",
+          "role": "Astrodienst 的慕尼黑制图选项"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "除创办者学校外，另一家慕尼黑学校在访谈中具体讲授七年法。Astrodienst 另列 Munich Rhythm 图式。",
+          "source_ids": [
+            "modern-munichuse",
+            "modern-astrostyles"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "给定本命盘和年龄后，采用从上升点顺时针每七年走一宫的版本，核对所到宫位与交界年龄。",
+        "source_ids": [
+          "modern-munichuse"
+        ]
+      }
+    },
+    {
+      "register": "global",
+      "id": "draconic",
+      "kind": "branch",
+      "name": "龙首黄道盘（Draconic chart）",
+      "region": "西方本命占星制图技术",
+      "aliases": [
+        "Draconic chart",
+        "Draconic zodiac"
+      ],
+      "input": "给出生资料或黄经表；固定平均或真交点及坐标约定。",
+      "assessment": "核对节点归零、变换后经度及相对角距不变。",
+      "scope": "将本命月球升交点置于白羊0度，所有黄经平移同一角量。",
+      "note": "以月球升交点为零点的本命盘坐标变换。可附着于不同西方本命流派，不另计传统。",
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:sidereal"
+        }
+      ],
+      "sources": [
+        {
+          "id": "modern-astrotypes",
+          "title": "Astrodienst 对龙首盘、迁居盘、Local Space 等制图选项的说明",
+          "url": "https://www.astro.com/faq/fq_fh_owtype_e.htm?nho2=2&nhor=3%2C&pa=nmo",
+          "role": "平台的制图方法说明"
+        },
+        {
+          "id": "modern-dracalc",
+          "title": "AstroChart 的龙首黄道公开计算器",
+          "url": "https://astroch.art/draconic-chart",
+          "role": "另一公开计算器"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Astrodienst 和 AstroChart 分别公开这种坐标变换及排盘入口。",
+          "source_ids": [
+            "modern-astrotypes",
+            "modern-dracalc"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "对各黄经减去指定升交点黄经并按360度取模，升交点变为白羊0度；两点间的黄经差不变。",
+        "source_ids": [
+          "modern-astrotypes",
+          "modern-dracalc"
+        ]
+      }
+    },
+    {
+      "register": "global",
+      "id": "sabian",
+      "kind": "branch",
+      "name": "萨比恩象征（Sabian Symbols）",
+      "region": "美国形成，现代西方占星的度数注释",
+      "aliases": [
+        "Sabian Symbols",
+        "萨比恩度数象征"
+      ],
+      "input": "指定本命黄经、文本版本、度数边界和取整方式。",
+      "assessment": "把位置归到白羊第1度至双鱼第30度中的一项；释义比较需固定版本并遵守著作权。",
+      "scope": "360个黄道度数配象征词，Jones／Wheeler、Rudhyar 和 Lynda Hill 版本保留各自文本。",
+      "note": "依已知黄道度数查表。出生星位上的符号注释归入本命技术；临时抽取象征占问另作登记。",
+      "related": [
+        {
+          "type": "associated",
+          "target": "global:psych"
+        }
+      ],
+      "sources": [
+        {
+          "id": "modern-sabstory",
+          "title": "Lynda Hill 对360度象征及其著作、传承的说明",
+          "url": "https://sabiansymbols.com/about/the-sabian-symbols-story/",
+          "role": "作者与教学者对传承、书目及360度表的说明"
+        },
+        {
+          "id": "modern-sabuse",
+          "title": "Lynda Hill 的出生图用法与度数示例",
+          "url": "https://sabiansymbols.com/using-the-sabian-symbols-in-astrology/",
+          "role": "出生星位的用法和度数示例"
+        },
+        {
+          "id": "modern-rudhyar",
+          "title": "Dane Rudhyar，《An Astrological Mandala》",
+          "url": "https://books.google.com/books/about/An_Astrological_Mandala.html?id=fwQvAAAAYAAJ",
+          "role": "另一作者版本的书目与图书索引"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Rudhyar 出版过逐度解释的《An Astrological Mandala》。Lynda Hill 后来以自己的版本教授出生度数的查表法。",
+          "source_ids": [
+            "modern-rudhyar",
+            "modern-sabuse"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "按固定版本将星位映到星座内1至30度的编号；说明边界及取整，象征文字随 Jones、Rudhyar 等版本。",
+        "source_ids": [
+          "modern-sabuse",
+          "modern-sabstory"
+        ]
+      }
+    }
+  ],
+  "updates": [
+    {
+      "uid": "global:hd",
+      "aliases": [
+        "BodyGraph（个人图）"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "global:gene"
+        }
+      ],
+      "note": "出生与出生前的第二组星位分别计算。回溯量是太阳黄经88度。可核闸门、爻线、通道、中心、类型及内在权威。",
+      "sources": [
+        {
+          "id": "modern-hdtool",
+          "title": "Jovian Archive 原排盘及输入",
+          "url": "https://jovianarchive.com/pages/get-your-human-design-chart",
+          "role": "创办方的排盘说明"
+        },
+        {
+          "id": "modern-hdchart",
+          "title": "Zen Human Design 为创始人制作的 BodyGraph",
+          "url": "https://www.humandesignsystem.com/archive/charts/HuRaUru.pdf",
+          "role": "另一制图服务公布的创始人命盘"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Jovian Archive 提供原体系排盘。Zen Human Design 另行发布了 Ra Uru Hu 的个人图，可见相同图式在其他制图服务中的使用。",
+          "source_ids": [
+            "modern-hdtool",
+            "modern-hdchart"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "global:gene",
+      "aliases": [
+        "Hologenetic Profile",
+        "Gene Keys Profile"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "global:hd"
+        }
+      ],
+      "note": "Richard Rudd 自述此法源于人类图。基本图按出生资料给11个领域分配1至64号及1至6线；共享的行星激活可按同一人合并核对。",
+      "sources": [
+        {
+          "id": "modern-generead",
+          "title": "Gene Keys 官方图谱读法",
+          "url": "https://genekeys.com/how-to-read-your-profile/",
+          "role": "官方图谱字段及读法"
+        },
+        {
+          "id": "modern-geneorig",
+          "title": "创始人讲述 Gene Keys 与 Human Design 的关系",
+          "url": "https://genekeys.com/human-design/",
+          "role": "作者对传承关系的说明"
+        },
+        {
+          "id": "modern-genepartner",
+          "title": "My Human Code 的授权及同源计算说明",
+          "url": "https://www.myhumancode.com/en/gene-keys",
+          "role": "授权产品及其与原站共用计算的说明"
+        },
+        {
+          "id": "modern-ruddbk",
+          "title": "Richard Rudd，《The Gene Keys》，Watkins，2013",
+          "url": "https://books.google.com/books?id=gA9PEAAAQBAJ",
+          "role": "出版书目"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Watkins 于2013年出版 Richard Rudd 的著作。My Human Code 另有获授权的产品，并说明使用与 Gene Keys 官方网站相同的计算引擎。",
+          "source_ids": [
+            "modern-ruddbk",
+            "modern-genepartner"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "global:numeric",
+      "aliases": [
+        "生命灵数",
+        "生命路径数",
+        "Life Path",
+        "姓名数字",
+        "Expression Number"
+      ],
+      "note": "生命数须固定主数和约减顺序。姓名数须固定出生名或常用名、原拼写、各名字的分组与字母值。Cheiro 和 Decoz 是不同版本。",
+      "sources": [
+        {
+          "id": "modern-numapa",
+          "title": "APA Dictionary of Psychology 的 numerology 词条",
+          "url": "https://dictionary.apa.org/numerology",
+          "role": "美国心理学会词典的词条"
+        },
+        {
+          "id": "modern-numdecoz",
+          "title": "Hans Decoz 姓名数规则",
+          "url": "https://www.worldnumerology.com/numerology-expression/",
+          "role": "作者的姓名规则和示例"
+        },
+        {
+          "id": "modern-numsample",
+          "title": "Hans Decoz 完整示例报告",
+          "url": "https://www.worldnumerology.com/pdf-sample-reports/PP-sample-for-download.pdf",
+          "role": "作者出具的示例报告"
+        },
+        {
+          "id": "modern-numweb",
+          "title": "Richard Webster 自述生命数规则",
+          "url": "https://www.llewellyn.com/journal/article/3243",
+          "role": "另一作者的生日规则"
+        },
+        {
+          "id": "modern-cheiro",
+          "title": "Cheiro 原著 Cheiro’s Book of Numbers 的字母表及示例",
+          "url": "https://www.deceptionary.com/ftp/Numerology-Cheiro.pdf#page=71",
+          "role": "Cheiro 著作的字母表和姓名样例"
+        },
+        {
+          "id": "modern-mudry",
+          "title": "Joseph Dlhopolsky，A Test of Numerology，原刊印刷页53–56",
+          "url": "https://skepticalinquirer.org/wp-content/uploads/sites/29/2019/03/Issue-03-4.pdf#page=55",
+          "role": "11人的原始自评数据和作者检验"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "APA 的词典分别举生日和姓名字母导出的数字为例。Decoz 与 Webster 均出版并讲解个人数字命理，采用时须保留作者版本。",
+          "source_ids": [
+            "modern-numapa",
+            "modern-numdecoz",
+            "modern-numweb"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "global:birthcards",
+      "aliases": [
+        "Tarot Birth Cards",
+        "塔罗出生牌"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:cardology"
+        },
+        {
+          "type": "compare",
+          "target": "global:ladini"
+        }
+      ],
+      "note": "The Tarot School 按指定分组约减生日，并明定19、10、1三牌特例。Mary K. Greer 的个人生日牌另有出版版本；制题时应给出所用算法和牌号。",
+      "sources": [
+        {
+          "id": "modern-tarotgreer",
+          "title": "Mary K. Greer，Archetypal Tarot，原出版方",
+          "url": "https://redwheelweiser.com/book/archetypal-tarot-9781578637485/",
+          "role": "Mary K. Greer 生日牌原著出版页"
+        },
+        {
+          "id": "modern-tarotlab",
+          "title": "Labyrinthos 公开生日牌计算器",
+          "url": "https://labyrinthos.co/pages/calculate-your-tarot-birth-card",
+          "role": "外部平台的公开计算器"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Mary K. Greer 的《Archetypal Tarot》与 Labyrinthos 的生日牌计算器分别记录了出版和实际应用。",
+          "source_ids": [
+            "modern-tarotgreer",
+            "modern-tarotlab"
+          ]
+        }
+      ]
+    }
+  ],
+  "public_source_notes": [
+    {
+      "subject": "常用姓名数的人格描述",
+      "relationship": "研究设计与公开数据",
+      "note": "Joseph Dlhopolsky（1983）在《A Test of Numerology》表2公布11人对九段描述的逐人评分。参与者在姓名数揭晓前评价描述与自己的吻合程度，1最贴合、5最不贴合。自身对应描述平均3.3，其他描述平均3.2，配对检验 p=.88。本题由参与者自评，不是命理师猜中率。",
+      "sources": [
+        {
+          "id": "modern-mudry",
+          "title": "Joseph Dlhopolsky，A Test of Numerology，原刊印刷页53–56",
+          "url": "https://skepticalinquirer.org/wp-content/uploads/sites/29/2019/03/Issue-03-4.pdf#page=55",
+          "role": "原刊印刷页53至56，表2为逐人数据"
+        }
+      ]
+    },
+    {
+      "subject": "出生数与诺奖获奖记录",
+      "relationship": "群体档案比较",
+      "note": "Jeremy Genovese（2017）考察1901至2010年诺奖得主的出生数。出生数分布与随机期望的差异 p=.77，各奖项类别间差异 p=.90。原研究没有命理师逐人施测。",
+      "sources": [
+        {
+          "id": "modern-nobel",
+          "title": "Jeremy Genovese，2017年诺奖获奖者出生数研究",
+          "url": "https://www.jasnh.com/pdf/Vol13-No2-article2.pdf",
+          "role": "原研究的设计与结果"
+        }
+      ]
+    },
+    {
+      "subject": "《The Secret Language of Birthdays》",
+      "relationship": "相关出版物，不新增方法行",
+      "note": "Gary Goldschneider 与 Joost Elffers 为公历闰年中每个月日编写描述。出版社称其为长期畅销书；同名产品按生日查表。出版及传播记录不作为能力测量。",
+      "sources": [
+        {
+          "id": "modern-birthdaybook",
+          "title": "Penguin Random House 刊载的原书介绍及畅销表述",
+          "url": "https://www.penguinrandomhouse.com/books/292603/the-secret-language-of-birthdays-by-gary-goldschneider/9780670032617/",
+          "role": "原书出版与畅销表述"
+        },
+        {
+          "id": "modern-birthdayapp",
+          "title": "Secret Language Network 的生日查阅入口及年月日字段",
+          "url": "https://sln.me/app/",
+          "role": "相关产品的输入说明"
+        }
+      ]
+    },
+    {
+      "subject": "生日起算的三周期说（biorhythm）",
+      "relationship": "相关出生日期算法，不新增方法行",
+      "note": "由出生日起算23、28、33天的固定周期，20世纪已有多语种出版与观察研究。1978年的工业事故研究未支持临界日与事故的关系；这与机体昼夜节律研究及读盘者的同题表现分别登记。",
+      "sources": [
+        {
+          "id": "modern-biobook",
+          "title": "法国国家图书馆，Bernard Gittelson《Vos biorythmes》法译本及原书名",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb34870237n",
+          "role": "法国国家图书馆原书与法译本记录"
+        },
+        {
+          "id": "modern-biocongress",
+          "title": "美国国会技术评估办公室，Biological Rhythms: Implications for the Worker",
+          "url": "https://govinfo.library.unt.edu/ota/Ota_2/DATA/1991/9108.PDF#page=35",
+          "role": "美国国会技术评估办公室的历史说明"
+        },
+        {
+          "id": "modern-biostudy",
+          "title": "1978年工业事故与生日起算三周期的原研究",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/662540/",
+          "role": "工业事故原研究"
+        }
+      ]
+    }
+  ]
+}

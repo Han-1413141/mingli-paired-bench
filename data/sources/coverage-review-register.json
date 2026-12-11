@@ -1,0 +1,1095 @@
+{
+  "schema": "system-coverage-review/1",
+  "as_of": "2026-12-11",
+  "description": "原表的编辑标注与公开证据指纹。冻结试卷和实际收件按具体配置登记。",
+  "classes": {
+    "east-asia": {
+      "family": [
+        "EA01",
+        "EA02",
+        "EA03"
+      ],
+      "method": [
+        "EA04",
+        "EA05",
+        "EA06",
+        "EA07",
+        "EA08",
+        "EA09",
+        "EA10",
+        "EA11",
+        "EA12",
+        "EA13"
+      ],
+      "collection": [
+        "EA14"
+      ]
+    },
+    "south-asia": {
+      "family": [
+        "jyotisa",
+        "tibetan_calendar",
+        "tibetan_natal"
+      ],
+      "method": [
+        "panchanga",
+        "ashtakoota",
+        "thai_suriyayatra",
+        "thai_phrommachat",
+        "myanmar_mahabote",
+        "myanmar_eight",
+        "myanmar_zata",
+        "bali_pawukon",
+        "java_weton",
+        "vietnam_birth_year"
+      ],
+      "branch": [
+        "parashari",
+        "jaimini",
+        "kp",
+        "tajika",
+        "prasna",
+        "muhurta",
+        "nadi_jataka",
+        "nadi_leaf",
+        "nepal_kundali",
+        "lanka_kendara",
+        "lanka_porondam",
+        "vietnam_tuvi"
+      ],
+      "collection": [
+        "laos_lunar",
+        "khmer_formula"
+      ]
+    },
+    "global": {
+      "family": [
+        "hellenic",
+        "mawalid",
+        "medieval",
+        "psych",
+        "numeric"
+      ],
+      "method": [
+        "talmud",
+        "harmonics",
+        "maya",
+        "nahua",
+        "mixtec",
+        "dreamspell",
+        "medicinewheel",
+        "vintana",
+        "akan",
+        "hd",
+        "gene",
+        "birthcards",
+        "tree"
+      ],
+      "branch": [
+        "hebrew",
+        "sidereal",
+        "uranian",
+        "cosmobiology",
+        "evolution"
+      ],
+      "collection": [
+        "babylon",
+        "egypt",
+        "persian",
+        "colonial",
+        "ethiopic",
+        "divination"
+      ]
+    }
+  },
+  "annotations": {
+    "east-asia:EA01": {
+      "aliases": [
+        "八字",
+        "四柱推命",
+        "사주명리",
+        "Tứ Trụ",
+        "Tử Bình"
+      ],
+      "conditions": [
+        "bazi"
+      ]
+    },
+    "east-asia:EA02": {
+      "aliases": [
+        "紫微斗數"
+      ],
+      "conditions": [
+        "ziwei"
+      ]
+    },
+    "east-asia:EA03": {
+      "aliases": [
+        "七政四餘"
+      ],
+      "note": "本卷采用 Moira 回归黄道 360 度制；敦煌十一曜、果老或琴堂的其他版本另考。",
+      "conditions": [
+        "qizheng"
+      ]
+    },
+    "east-asia:EA08": {
+      "aliases": [
+        "당사주",
+        "唐四柱"
+      ],
+      "conditions": [
+        "dangsaju"
+      ]
+    },
+    "global:hd": {
+      "aliases": [
+        "Human Design",
+        "人類圖"
+      ],
+      "note": "人格侧取出生时刻，设计侧以太阳黄经往前回溯 88°。",
+      "conditions": [
+        "human_design"
+      ]
+    },
+    "global:gene": {
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "global:hd"
+        }
+      ]
+    },
+    "global:cosmobiology": {
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:uranian"
+        }
+      ]
+    },
+    "global:dreamspell": {
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:maya"
+        }
+      ]
+    },
+    "south-asia:vietnam_tuvi": {
+      "aliases": [
+        "Tử Vi Đẩu Số"
+      ],
+      "related": [
+        {
+          "type": "regional_variant",
+          "target": "east-asia:EA02"
+        }
+      ]
+    },
+    "south-asia:lanka_porondam": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:lanka_kendara"
+        }
+      ]
+    },
+    "south-asia:parashari": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:jaimini": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:kp": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:tajika": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:panchanga": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:prasna": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:muhurta": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:nadi_jataka": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:nepal_kundali": {
+      "related": [
+        {
+          "type": "regional_variant",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:lanka_kendara": {
+      "related": [
+        {
+          "type": "regional_variant",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "south-asia:ashtakoota": {
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "south-asia:jyotisa"
+        }
+      ]
+    },
+    "global:divination": {
+      "note": "本行并列 Ifá 和 Sikidy 两种不同的实践，分别需要仪式产生的符号或种子布列。"
+    },
+    "south-asia:jyotisa": {
+      "conditions": [
+        "jyotish",
+        "vimshottari"
+      ]
+    },
+    "global:maya": {
+      "conditions": [
+        "maya"
+      ]
+    },
+    "south-asia:myanmar_mahabote": {
+      "conditions": [
+        "mahabote"
+      ]
+    },
+    "south-asia:java_weton": {
+      "conditions": [
+        "weton"
+      ]
+    },
+    "south-asia:bali_pawukon": {
+      "conditions": [
+        "pawukon"
+      ]
+    },
+    "global:hellenic": {
+      "conditions": [
+        "paulus-seven-lots"
+      ]
+    },
+    "global:mawalid": {
+      "conditions": [
+        "biruni-firdaria"
+      ]
+    },
+    "east-asia:EA11": {
+      "conditions": [
+        "kyusei_kigaku"
+      ]
+    },
+    "east-asia:EA12": {
+      "conditions": [
+        "sukuyo_honmei"
+      ]
+    },
+    "south-asia:tibetan_natal": {
+      "conditions": [
+        "tibetan_mewa"
+      ]
+    },
+    "global:numeric": {
+      "conditions": [
+        "modern_life_path"
+      ]
+    },
+    "global:cardology": {
+      "conditions": [
+        "modern_cardology"
+      ]
+    },
+    "global:ladini": {
+      "conditions": [
+        "modern_ladini"
+      ]
+    }
+  },
+  "conditions": {
+    "bazi": {
+      "name": "香港六例的子平八字盘",
+      "status": "received",
+      "public_guide": "docs/natal-migration.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/registration.json",
+          "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+        },
+        "receipt": {
+          "path": "migration/runs/bazi/C011/r1-01.receipt.json",
+          "sha256": "589f7d4b350393e7b3c48115e772d8005c94d60a94a5c28a0b7060341c519b71"
+        },
+        "answer": {
+          "path": "migration/runs/bazi/C011/answer.json",
+          "sha256": "8a3b76755c5dcde263e2668af5b3f8c281358bb16acac352f55d5efc27d24518"
+        }
+      },
+      "completed_cases": [
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C011",
+          "answer": {
+            "path": "migration/runs/bazi/C011/answer.json",
+            "sha256": "8a3b76755c5dcde263e2668af5b3f8c281358bb16acac352f55d5efc27d24518"
+          },
+          "receipt": {
+            "path": "migration/runs/bazi/C011/r1-01.receipt.json",
+            "sha256": "589f7d4b350393e7b3c48115e772d8005c94d60a94a5c28a0b7060341c519b71"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/bazi/C011/answer.json",
+            "sha256": "e7f9417bd3d18c213d56a1758537974ed3a1f0bffba17c4b2a3ba9ddaaf86cae"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/bazi/C011/native/receipt.json",
+            "sha256": "780571e5dfc225e4db5c240df5ce742a336c5cb934ae7b09b34b9947b82402e4"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/bazi/C012/answer.json",
+            "sha256": "342b3df7dbf899d06de1c5543a535387ef33d176471a70cf29b79405cfbe642d"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/bazi/C012/native/receipt.json",
+            "sha256": "892c5299f470793a7dc98ef0fe77e893a12eeb8c923a6bb47fe26023b9ff4f47"
+          }
+        }
+      ]
+    },
+    "ziwei": {
+      "name": "香港六例的紫微斗数盘",
+      "status": "received",
+      "public_guide": "docs/natal-migration.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/registration.json",
+          "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+        },
+        "receipt": {
+          "path": "migration/runs/ziwei/C011/r1-01.receipt.json",
+          "sha256": "b9f7332ec07ef5d33e4dc95b3ba66c341e223f04928a522255ad0cf3297fee25"
+        },
+        "answer": {
+          "path": "migration/runs/ziwei/C011/answer.json",
+          "sha256": "46b27f6f1348fef01935a0812816aa9133576585b1a4ad6d7b659236cbbfc31d"
+        }
+      },
+      "completed_cases": [
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C011",
+          "answer": {
+            "path": "migration/runs/ziwei/C011/answer.json",
+            "sha256": "46b27f6f1348fef01935a0812816aa9133576585b1a4ad6d7b659236cbbfc31d"
+          },
+          "receipt": {
+            "path": "migration/runs/ziwei/C011/r1-01.receipt.json",
+            "sha256": "b9f7332ec07ef5d33e4dc95b3ba66c341e223f04928a522255ad0cf3297fee25"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/ziwei/C011/answer.json",
+            "sha256": "0b5b5966ec94aee0e746e3df9bee9dbe8aeace83d0d17b0ece363792dc849466"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/ziwei/C011/native/receipt.json",
+            "sha256": "7e43f94a7afd516c9a7e99eef20d2c273a393e86e0227ed7ab3004ada5927cdf"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/ziwei/C012/answer.json",
+            "sha256": "d0a62e2ca6f23b3ef58c3063b066f4abba54eb393cfcd9f25e4a4950a8780460"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/ziwei/C012/native/receipt.json",
+            "sha256": "3f18189c58e60bf26e009935eb0e888a77cdfebb8570d9f38273b032993b758c"
+          }
+        }
+      ]
+    },
+    "western": {
+      "name": "香港六例的西洋回归黄道整宫盘",
+      "status": "received",
+      "public_guide": "docs/natal-migration.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/registration.json",
+          "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+        },
+        "receipt": {
+          "path": "migration/runs/western/C011/r1-01.receipt.json",
+          "sha256": "b5914afa4c30693621b74cce0e19406e356c47f1efe1b6a653e9a3c4a2709a56"
+        },
+        "answer": {
+          "path": "migration/runs/western/C011/answer.json",
+          "sha256": "515c2c07658154b0ff9178191b79aeb77444176266b67bcbc38ea2881dfb7427"
+        }
+      },
+      "completed_cases": [
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C011",
+          "answer": {
+            "path": "migration/runs/western/C011/answer.json",
+            "sha256": "515c2c07658154b0ff9178191b79aeb77444176266b67bcbc38ea2881dfb7427"
+          },
+          "receipt": {
+            "path": "migration/runs/western/C011/r1-01.receipt.json",
+            "sha256": "b5914afa4c30693621b74cce0e19406e356c47f1efe1b6a653e9a3c4a2709a56"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C012",
+          "answer": {
+            "path": "migration/runs/western/C012/answer.json",
+            "sha256": "01c59cc360d02a7a9248f1cc7f3c996ab693d94dbf55f678e33b9fd0681ac007"
+          },
+          "receipt": {
+            "path": "migration/runs/western/C012/r1-01.receipt.json",
+            "sha256": "6cb41752f1f1ac05ff629f8b7664f4e0cdb24b85c4b89a1102b18aa310f99d70"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/western/C012/answer.json",
+            "sha256": "ca5e658ad8fef56e2c2806cda40219e472c4e159f69108761cb5503ac211506f"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/western/C012/native/receipt.json",
+            "sha256": "3800dc8381aaaa5efc658800b6ce0a0652ce63f2d4172b3afd494e1bb1742245"
+          }
+        }
+      ]
+    },
+    "jyotish": {
+      "name": "香港六例的印度 Lahiri 本命盘",
+      "status": "received",
+      "public_guide": "docs/natal-migration.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/registration.json",
+          "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+        },
+        "receipt": {
+          "path": "migration/runs/jyotish/C011/r1-01.receipt.json",
+          "sha256": "99ae38f12e2634154fe43cb8734cfea2bc1ab95164492b59ddae99fb834f5767"
+        },
+        "answer": {
+          "path": "migration/runs/jyotish/C011/answer.json",
+          "sha256": "2c90fc4df02551ef020b03a8aea977f64f8be56d579a71a16224ee4cba0fa6d9"
+        }
+      },
+      "completed_cases": [
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C011",
+          "answer": {
+            "path": "migration/runs/jyotish/C011/answer.json",
+            "sha256": "2c90fc4df02551ef020b03a8aea977f64f8be56d579a71a16224ee4cba0fa6d9"
+          },
+          "receipt": {
+            "path": "migration/runs/jyotish/C011/r1-01.receipt.json",
+            "sha256": "99ae38f12e2634154fe43cb8734cfea2bc1ab95164492b59ddae99fb834f5767"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/jyotish/C012/answer.json",
+            "sha256": "e82e04dea8555162dace2af9ef691f201b3ba731b3432eac444914954b7fe9bf"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/jyotish/C012/native/receipt.json",
+            "sha256": "8960e9228c584773205f692db4eb4e4916f3e3872ac8d3da5100e501907ded63"
+          }
+        }
+      ]
+    },
+    "dangsaju": {
+      "name": "韩国唐四柱四星",
+      "status": "received",
+      "public_guide": "docs/systems-east-asia.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/calendar/dangsaju/registration.json",
+          "sha256": "7bbbc82f0125dd23f23538bbdd13d4a6d92baa6b3cc8a7f06480af9aa86cc80e"
+        },
+        "receipt": {
+          "path": "migration/calendar/dangsaju/runs/C011/r1-01.receipt.json",
+          "sha256": "b5cbac7472ebbe61b543e95399b2c6d24b04a144026d94a58e7c1e9350ce13a8"
+        },
+        "answer": {
+          "path": "migration/calendar/dangsaju/runs/C011/answer.json",
+          "sha256": "669b9dbe24834ca446087fc7f766fd6fc9a9b35b180c74cfbf3c02b171cf070a"
+        }
+      },
+      "completed_cases": [
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C011",
+          "answer": {
+            "path": "migration/calendar/dangsaju/runs/C011/answer.json",
+            "sha256": "669b9dbe24834ca446087fc7f766fd6fc9a9b35b180c74cfbf3c02b171cf070a"
+          },
+          "receipt": {
+            "path": "migration/calendar/dangsaju/runs/C011/r1-01.receipt.json",
+            "sha256": "b5cbac7472ebbe61b543e95399b2c6d24b04a144026d94a58e7c1e9350ce13a8"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C012",
+          "answer": {
+            "path": "migration/calendar/dangsaju/runs/C012/answer.json",
+            "sha256": "dcc8d712daf7b05f8ffd76b3186197b7598cffd0779e6b8ffa283f79f61af699"
+          },
+          "receipt": {
+            "path": "migration/calendar/dangsaju/runs/C012/r1-01.receipt.json",
+            "sha256": "613934529f38b264305b3cf8e097db9f92d47707702dc012f7692b2b34adfea6"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C086",
+          "answer": {
+            "path": "migration/calendar/dangsaju/runs/C086/answer.json",
+            "sha256": "370a5c6303a1cc5149cb5985cae314577bc37bfb5ffffce52be68b26931bcc4c"
+          },
+          "receipt": {
+            "path": "migration/calendar/dangsaju/runs/C086/r1-01.receipt.json",
+            "sha256": "5f085dbd4ed8a13b900064dbeb3983f23bb5092e5683259eaa5413477286a5a9"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C092",
+          "answer": {
+            "path": "migration/calendar/dangsaju/runs/C092/answer.json",
+            "sha256": "0b08144bc44d573c8f88738f6c4c082e827eeedf83cf78464109064d4006d63b"
+          },
+          "receipt": {
+            "path": "migration/calendar/dangsaju/runs/C092/r1-01.receipt.json",
+            "sha256": "7b6a9b87b0a88991264e168ec1c0ffd4afacb69fe9e7b98c4f55e277f06e26d9"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C110",
+          "answer": {
+            "path": "migration/calendar/dangsaju/runs/C110/answer.json",
+            "sha256": "d1b8fbda7c389e408a80c1163493259d1cbd92bc23f9acab82c042e62871458b"
+          },
+          "receipt": {
+            "path": "migration/calendar/dangsaju/runs/C110/r1-01.receipt.json",
+            "sha256": "35a0f293f36bd4ce568f7af3eb178aba798265f6ecbceede57a416cfb0acc5d5"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C011/answer.json",
+            "sha256": "117e36eb1f90316295c69e045856bfd243594e2faf82fb147c4660a42103c78d"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C011/native/receipt.json",
+            "sha256": "64dd613a7126844d05d18eb0367dfe2ae3ac3603e8e3731115c79c93c949b37a"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C012/answer.json",
+            "sha256": "af68d3954e3d0d5096c379caecc5d21a502cc6d4b6b15150a6c45ee30d652ccf"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C012/native/receipt.json",
+            "sha256": "c7df7dc71ee789a36093252d684a938438feffc22d057ec4b238f279213cd628"
+          }
+        }
+      ]
+    },
+    "maya": {
+      "name": "玛雅历日",
+      "status": "received",
+      "public_guide": "docs/maya-calendar.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/maya/official/registration.json",
+          "sha256": "af1ce188890b01cfe6592178f3a63154ecf782dc57b3be0521fffdca6dfb96b2"
+        },
+        "receipt": {
+          "path": "migration/maya/official/runs/C011/r1-01.receipt.json",
+          "sha256": "1521cae8a3253639c26f4bc56ed7e6cff9e1acc6f8056f8d5e5985458e2e009c"
+        },
+        "answer": {
+          "path": "migration/maya/official/runs/C011/answer.json",
+          "sha256": "67ba92a1b00eae10fd57e6f22cc9e510477fc27df634fa46fccf9da29a541306"
+        }
+      },
+      "note": "这份完整收件中的五题均为显式弃答。",
+      "completed_cases": [
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C011",
+          "answer": {
+            "path": "migration/maya/official/runs/C011/answer.json",
+            "sha256": "67ba92a1b00eae10fd57e6f22cc9e510477fc27df634fa46fccf9da29a541306"
+          },
+          "receipt": {
+            "path": "migration/maya/official/runs/C011/r1-01.receipt.json",
+            "sha256": "1521cae8a3253639c26f4bc56ed7e6cff9e1acc6f8056f8d5e5985458e2e009c"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C012",
+          "answer": {
+            "path": "migration/maya/official/runs/C012/answer.json",
+            "sha256": "ae5cbe438bff62b7a1b91cfaad0cff36f0a3bb39562e79facb9ec274a7b91426"
+          },
+          "receipt": {
+            "path": "migration/maya/official/runs/C012/r1-01.receipt.json",
+            "sha256": "400258a77b246cc433cc66827bf4e436a484b83e56ebafb070e5d15ec74a1f6d"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C086",
+          "answer": {
+            "path": "migration/maya/official/runs/C086/answer.json",
+            "sha256": "f52f85cd97760ce1d5421db4eef064ce12bd62ff2365b4dd9b4ae3f764f7428d"
+          },
+          "receipt": {
+            "path": "migration/maya/official/runs/C086/r1-01.receipt.json",
+            "sha256": "d3532d915194fb2141f78bc9ac43dae64e76abd5db09691227b152e365f22f1d"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C092",
+          "answer": {
+            "path": "migration/maya/official/runs/C092/answer.json",
+            "sha256": "35dbfd22fb8428e4ff204e46f90a827b18b2914921a6572026e563004729fe10"
+          },
+          "receipt": {
+            "path": "migration/maya/official/runs/C092/r1-01.receipt.json",
+            "sha256": "0b22844fca63c1059687e36270305c813fdff0fe7c7502594b7443ba862f195e"
+          }
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C110",
+          "answer": {
+            "path": "migration/maya/official/runs/C110/answer.json",
+            "sha256": "89b1794e3f67d40a3973971518768131e8f4063f68b52c92b0b50b0df42b70f9"
+          },
+          "receipt": {
+            "path": "migration/maya/official/runs/C110/r1-01.receipt.json",
+            "sha256": "0f2812cf27cce31a41b23a435e4036795bd2502037979489a12df6a970cbc73b"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/maya/C011/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/maya/C011/native/receipt.json",
+            "sha256": "0f62d130dd14f76498944f119c4b269266be0b54eed80d7c675dca4555c49217"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/maya/C012/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/maya/C012/native/receipt.json",
+            "sha256": "fb99cd949adf16f580a19b4480364554b6942f8d602de3bd16f4c2dbee233dd2"
+          }
+        }
+      ]
+    },
+    "mahabote": {
+      "name": "缅甸 Mahabote 七类生日",
+      "status": "received",
+      "public_guide": "docs/southeast-calendars.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/south-asia/official-astra/mahabote/registration.json",
+          "sha256": "848a2a4ae4e03a862204d97a798d9d629a249c7557f9cda658cb64ad586c5623"
+        },
+        "receipt": {
+          "path": "migration/south-asia/official-astra/mahabote/runs/C011/r1-01.receipt.json",
+          "sha256": "70c1de6e9a618f472b3688f8d20130bf3a73a31932346778ac1986f454465001"
+        },
+        "answer": {
+          "path": "migration/south-asia/official-astra/mahabote/runs/C011/answer.json",
+          "sha256": "f7bd5aaa7aa24d3f9fc53709c220c00aa706a89c6b67f39bdebb8bb57bad75a5"
+        }
+      },
+      "completed_cases": [
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C011",
+          "answer": {
+            "path": "migration/south-asia/official-astra/mahabote/runs/C011/answer.json",
+            "sha256": "f7bd5aaa7aa24d3f9fc53709c220c00aa706a89c6b67f39bdebb8bb57bad75a5"
+          },
+          "receipt": {
+            "path": "migration/south-asia/official-astra/mahabote/runs/C011/r1-01.receipt.json",
+            "sha256": "70c1de6e9a618f472b3688f8d20130bf3a73a31932346778ac1986f454465001"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C011/answer.json",
+            "sha256": "1d478729a72c6672d9e772f0fac1375bcd9a66dcd61f000a4e72789ec353ce80"
+          },
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C011/native/receipt.json",
+            "sha256": "4b489ccd2aa56988fc54008e0c7e7950d12bf13d6f18a8d11af1c886558ca1fb"
+          }
+        }
+      ]
+    },
+    "weton": {
+      "name": "爪哇 Weton 日落换日",
+      "status": "received",
+      "public_guide": "docs/southeast-calendars.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/south-asia/official-step/registration.json",
+          "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
+        },
+        "receipt": {
+          "path": "migration/south-asia/official-step/runs/weton/C011/native/receipt.json",
+          "sha256": "0f2f84ffb95fdd98bcea385d06dc9e4ebb9066b887dda65b2cdf0c4d8f14033e"
+        },
+        "answer": {
+          "path": "migration/south-asia/official-step/runs/weton/C011/answer.json",
+          "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+        }
+      },
+      "note": "这份完整收件中的五题均为显式弃答。",
+      "completed_cases": [
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/weton/C011/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          },
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/weton/C011/native/receipt.json",
+            "sha256": "0f2f84ffb95fdd98bcea385d06dc9e4ebb9066b887dda65b2cdf0c4d8f14033e"
+          }
+        }
+      ]
+    },
+    "pawukon": {
+      "name": "巴厘 Pawukon 日出换日",
+      "status": "frozen",
+      "public_guide": "docs/southeast-calendars.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/south-asia/official-step/registration.json",
+          "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
+        },
+        "chart_manifest": {
+          "path": "migration/south-asia/hkg-v1/handoff.json",
+          "sha256": "28e9e8c2cc3ad6ee6781280224df0eaccd980488db64977ec9de148f0c90c2d9"
+        }
+      },
+      "completed_cases": []
+    },
+    "qizheng": {
+      "name": "七政四余 Moira 回归黄道 360 度制",
+      "status": "handoff",
+      "public_guide": "data/protocols/qizheng-moira.json",
+      "proofs": {
+        "protocol": {
+          "path": "migration/qizheng/hong-kong-v1/manifest.json",
+          "sha256": "d0e653c92b1d71b51898192c4dd73bb4ee7dd500c82d81309a38906e352f3b8f"
+        },
+        "field_check": {
+          "path": "migration/qizheng/verification.json",
+          "sha256": "5f77fc3a712434227e4def466d7061dbb3360b32bccb25db9f44cbb76b76f201"
+        }
+      },
+      "note": "香港六例共 30 题。每盘含十一曜，独立复核的 66 个宿名全部一致。首盘已交调度。"
+    },
+    "paulus-seven-lots": {
+      "name": "保罗七点",
+      "status": "handoff",
+      "public_guide": "data/protocols/paulus-seven-lots.json",
+      "proofs": {
+        "protocol": {
+          "path": "paulus-seven-lots-v1/first-case-handoff.json",
+          "sha256": "8b4b55e9c8b3456ae805b9a21d71ee25339c6974bf454f608ae702c1df11e0b8"
+        }
+      },
+      "note": "香港六例沿用 30 道原题，另制 305 个档案例。首盘已交调度。"
+    },
+    "biruni-firdaria": {
+      "name": "比鲁尼法达",
+      "status": "handoff",
+      "public_guide": "data/protocols/biruni-firdaria.json",
+      "proofs": {
+        "protocol": {
+          "path": "biruni-firdaria-v1/first-case-handoff.json",
+          "sha256": "38ecbf2ee1cf0a6c2b9d29b99f741dab5d83e7d3e3e83ca6adc763dc19211d6a"
+        }
+      },
+      "note": "香港六例沿用 30 道原题，另制 305 个档案例。首盘已交调度。"
+    },
+    "kyusei_kigaku": {
+      "name": "日本九星气学本命星和月命星",
+      "status": "frozen",
+      "public_guide": "docs/japanese-natal.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/east-asia/japanese-natal-v1/handoff.json",
+          "sha256": "39075452afa751d432dcda6fecbbe6eda077315294a5f4b8bbb9e6e0fe3e86fe"
+        },
+        "first_handoff": {
+          "path": "migration/east-asia/japanese-pilot-v1/handoff.json",
+          "sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45"
+        }
+      },
+      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。"
+    },
+    "sukuyo_honmei": {
+      "name": "日本宿曜二十七宿本命宿",
+      "status": "frozen",
+      "public_guide": "docs/japanese-natal.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/east-asia/japanese-natal-v1/handoff.json",
+          "sha256": "39075452afa751d432dcda6fecbbe6eda077315294a5f4b8bbb9e6e0fe3e86fe"
+        },
+        "first_handoff": {
+          "path": "migration/east-asia/japanese-pilot-v1/handoff.json",
+          "sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45"
+        }
+      },
+      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。"
+    },
+    "tibetan_mewa": {
+      "name": "藏式年属与年九宫数",
+      "status": "frozen",
+      "public_guide": "docs/tibetan-vimshottari.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/south-asia/tibetan-vimshottari-v1/handoff.json",
+          "sha256": "aa19a29b732655771962fe0deef4b2f33ae18d5153b922332603b9717963000f"
+        }
+      },
+      "note": "香港六例共 30 题。"
+    },
+    "vimshottari": {
+      "name": "印度 Vimśottarī 大运与分运",
+      "status": "frozen",
+      "public_guide": "docs/tibetan-vimshottari.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/south-asia/tibetan-vimshottari-v1/handoff.json",
+          "sha256": "aa19a29b732655771962fe0deef4b2f33ae18d5153b922332603b9717963000f"
+        }
+      },
+      "note": "香港六例共 30 题。"
+    },
+    "human_design": {
+      "name": "人类图双时点闸门及爻位",
+      "status": "handoff",
+      "public_guide": "docs/human-design.md",
+      "proofs": {
+        "protocol": {
+          "path": "human-design-v1/hong-kong/manifest.json",
+          "sha256": "f8a3c56c239eb337127acc53fcf689d7c86e74b6046256b3a27faebc761f4418"
+        }
+      },
+      "note": "香港六例的 156 个激活位置经两套计算核对一致。法国 305 盘中的 12 项边界结果降低精度或留空。首盘 C011 已交调度。"
+    },
+    "modern_life_path": {
+      "name": "现代生命灵数",
+      "status": "handoff",
+      "public_guide": "docs/modern-birth-methods.md",
+      "proofs": {
+        "protocol": {
+          "path": "modern-birth-methods-v1/summary.json",
+          "sha256": "b07f14439d85be78ee499d4a7154773407cb0eb1574a9b123a7fab21350d3813"
+        },
+        "first_handoff": {
+          "path": "modern-birth-methods-v1/first-case-handoff.json",
+          "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
+        }
+      },
+      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。"
+    },
+    "modern_cardology": {
+      "name": "Cardology 生日牌",
+      "status": "handoff",
+      "public_guide": "docs/modern-birth-methods.md",
+      "proofs": {
+        "protocol": {
+          "path": "modern-birth-methods-v1/summary.json",
+          "sha256": "b07f14439d85be78ee499d4a7154773407cb0eb1574a9b123a7fab21350d3813"
+        },
+        "first_handoff": {
+          "path": "modern-birth-methods-v1/first-case-handoff.json",
+          "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
+        }
+      },
+      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。"
+    },
+    "modern_ladini": {
+      "name": "Ladini 命运矩阵",
+      "status": "handoff",
+      "public_guide": "docs/modern-birth-methods.md",
+      "proofs": {
+        "protocol": {
+          "path": "modern-birth-methods-v1/summary.json",
+          "sha256": "b07f14439d85be78ee499d4a7154773407cb0eb1574a9b123a7fab21350d3813"
+        },
+        "first_handoff": {
+          "path": "modern-birth-methods-v1/first-case-handoff.json",
+          "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
+        }
+      },
+      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。"
+    }
+  },
+  "controls": {
+    "no_chart": {
+      "name": "无盘对照",
+      "status": "received",
+      "public_guide": "docs/natal-migration.md",
+      "proofs": {
+        "protocol": {
+          "path": "migration/registration.json",
+          "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+        },
+        "receipt": {
+          "path": "migration/runs/no_chart/C011/r1-01.receipt.json",
+          "sha256": "b559b66355843c2b64620f1c299b3c4150a4a92ac25ad3239fca520ba1a7ef31"
+        },
+        "answer": {
+          "path": "migration/runs/no_chart/C011/answer.json",
+          "sha256": "1e0c3efbdbd6fc68a708da0ff107679d783d2f655c700119f736b68426da402a"
+        }
+      },
+      "completed_cases": [
+        {
+          "model": "gpt-6.2-astra",
+          "case": "C011",
+          "answer": {
+            "path": "migration/runs/no_chart/C011/answer.json",
+            "sha256": "1e0c3efbdbd6fc68a708da0ff107679d783d2f655c700119f736b68426da402a"
+          },
+          "receipt": {
+            "path": "migration/runs/no_chart/C011/r1-01.receipt.json",
+            "sha256": "b559b66355843c2b64620f1c299b3c4150a4a92ac25ad3239fca520ba1a7ef31"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/no_chart/C011/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/no_chart/C011/native/receipt.json",
+            "sha256": "0e9fb2cf4cc5e06ae790dc4bbfcdb986ddd424e2e1b0802ca923051b8bf74614"
+          }
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/no_chart/C012/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/no_chart/C012/native/receipt.json",
+            "sha256": "3ae6764b9835eb8c07e065a590d802c2f7e3135888ac71e3901636b720fd7ac4"
+          }
+        }
+      ]
+    }
+  },
+  "receipt_snapshot": "2026-12-11 14:56（北京时间）"
+}

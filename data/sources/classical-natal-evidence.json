@@ -1,0 +1,170 @@
+{
+  "schema": "classical-natal-evidence/1",
+  "date": "2026-12-11",
+  "tracks": [
+    {
+      "track": "paulus_seven_lots",
+      "private_build_directory": "paulus-seven-lots-v1",
+      "builder": "scripts/build_paulus_lots.py",
+      "source_lock": "data/protocols/paulus-seven-lots.json",
+      "summary_sha256": "8d82de75dc10a124f44ee8fd6c59b5c7513ff236e606ea90e188eabf14e4252f",
+      "hong_kong_original_items": 30,
+      "hong_kong_people": 6,
+      "archive_items": 305,
+      "archive_people": 305,
+      "no_chart_equality_excluding_chart": "Verified all six case packets and 305 questions in order",
+      "hong_kong_packet_hashes": {
+        "C011": "32cba60dbb07074b116a49f211142c359771bd5a30b34bed80a13f7775e0d168",
+        "C012": "bbf6845811bbbfd4018254cd8d0dd0373fde9d6ffd125abcda5fd3090d7e2080",
+        "C086": "0f6515d9783e7befc562984ec2219647b03d9fd9a0674b600e2694d1264d4dd7",
+        "C092": "c34b37e2e400287f58a554d6ef8337ebcdaa8d61be357648d39baeded3183ec1",
+        "C110": "d5a70d2f977fc2ff2120d078f41f38dae07cb5b36c47982e74041e3f340dccfe",
+        "C111": "2ba612d46cdf4b9492e71dcdc3fba1b857abfd8c66d6690e1ab99e00dc152b30"
+      },
+      "archive_packet_hash": "e87ddbe5db79bf999e0040120d799e2b5c180286b340e5d8b6724d754fd75171"
+    },
+    {
+      "track": "biruni_firdaria",
+      "private_build_directory": "biruni-firdaria-v1",
+      "builder": "scripts/build_biruni_firdaria.py",
+      "source_lock": "data/protocols/biruni-firdaria.json",
+      "summary_sha256": "bb4b9f2b7bc7349fa652a60d236ba2a40787fbff8d5a25884ef3af027c09c55c",
+      "hong_kong_original_items": 30,
+      "hong_kong_people": 6,
+      "archive_items": 305,
+      "archive_people": 305,
+      "no_chart_equality_excluding_chart": "Verified all six case packets and 305 questions in order",
+      "hong_kong_packet_hashes": {
+        "C011": "984c2800edd1ffb87115c11d8bf26873df91393c65808b343f2fc69ba1e4f70c",
+        "C012": "aa2cade771c2fdb12b1671ba66a12d366a2b395db08f8977eebc0b85ed4817da",
+        "C086": "05fb9ea54e52f67e82f75519a10889ed8496156fcdab70b378ef5e33358642dd",
+        "C092": "9a6b152f62a7344bdc9b4c0ee134065ceb2428c20b531dbfc72580791a7d1abd",
+        "C110": "6f5cb186be0614c63902389da79d29c0a3dabb407f560a6e5b05ead60f11dd8c",
+        "C111": "0dc9d4f7c191a3084e02490804baf7f9276831b258126a527f000dbb18de1fdf"
+      },
+      "archive_packet_hash": "5e7cbb588cf3368a71f07279f089e1925d311796d98bb814b4d1ddfb5fbbc7b9"
+    }
+  ],
+  "historical_checks": [
+    {
+      "id": "paulus-introductory-matters-23",
+      "method": "Seven lots with nocturnal reversal of each arc. Author's independent day example for Fortune.",
+      "original_greek": "https://eulogikon.org/works/paul-alexandria-astrology-sum-aa",
+      "edition_catalog": "https://pinakes.irht.cnrs.fr/notices/oeuvre/8855/",
+      "example_translation": "https://zodiac.stream/library/paulus/23-23-on-the-seven-lots-in-the-panaretos/"
+    },
+    {
+      "id": "p-berl-9825",
+      "type": "surviving historical natal chart, partially restored; no independently verified life event",
+      "object": "P.Berl. 9825",
+      "reconstructed_chart_date": "319-11-19",
+      "publication": "Dorian Greenbaum and Alexander Jones, ISAW Papers 12 (2017)",
+      "results": "All seven lots match the critical edition to the nearest arcminute; the reconstructed solar-lunar elongation and Saturn position use the lots themselves. The corrected Jupiter has multiple constraints. Venus, Mercury and Mars survive and allow three additional lots to be checked conditional on the base lots.",
+      "location_note": "Computations use the parallel through Syene; the person's name is lost.",
+      "rights": "NYU lists the article text as Creative Commons Attribution. No papyrus image redistributed.",
+      "url": "https://archive.nyu.edu/handle/2451/49543"
+    },
+    {
+      "id": "al-biruni-tafhim",
+      "type": "medieval text with independent table of diurnal and nocturnal time periods",
+      "parts": "Kitab al-tafhim, sections 395, 438–439. British Library Or 8349; R. Ramsay Wright translation, 1934, pp. 239, 255.",
+      "duration_years": {
+        "Sun": 10,
+        "Venus": 8,
+        "Mercury": 13,
+        "Moon": 9,
+        "Saturn": 11,
+        "Jupiter": 12,
+        "Mars": 7,
+        "ascending_node": 3,
+        "descending_node": 2
+      },
+      "age_boundaries_day": [
+        0,
+        10,
+        18,
+        31,
+        40,
+        51,
+        63,
+        70,
+        73,
+        75
+      ],
+      "age_boundaries_night": [
+        0,
+        9,
+        20,
+        32,
+        39,
+        49,
+        57,
+        70,
+        73,
+        75
+      ],
+      "diagram_source": "https://www.skyscript.co.uk/pdf/pubs/texts/albiruni/docs/albiruni.pdf#page=49",
+      "listed_manuscript": "https://www.qdl.qa/en/archive/81055/vdc_100022596633.0x000001",
+      "translation_excerpt_pdf_sha256": "b5b15d3a25842072d680dd6e6d341c992bff0c2a43141d36b47e6a7e2cc761d2"
+    },
+    {
+      "id": "iskandar-sultan",
+      "object": "Wellcome MS Persian 474. Horoscope of Iskandar Sultan; produced in 1411, natal illustration on ff. 18–19.",
+      "use": "Independent named historical Persian horoscope; this project's firdaria calculation checks use al-Biruni's own text.",
+      "url": "https://wellcomecollection.org/works/ua87equq",
+      "publication": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/horoscope-of-iskandar-sultan/CEDC2318C359BC8B16C0621E18FAEAF2"
+    }
+  ],
+  "clock_sensitivity_nominal_plus_or_minus_15_minutes": {
+    "hong_kong": {
+      "people": 6,
+      "sect": {
+        "夜生": 4,
+        "昼生": 2
+      },
+      "sect_changes_at_15min": 0,
+      "lot_sign_changes_at_15min": 5
+    },
+    "archive": {
+      "people": 305,
+      "sect": {
+        "昼生": 162,
+        "夜生": 143
+      },
+      "sect_changes_at_15min": 12,
+      "lot_sign_changes_at_15min": 278
+    }
+  },
+  "hong_kong_birth_evidence": "Contest organizer records",
+  "archive_Ogd_birth_time_grade": {
+    "2 – Birth Certificate": 1,
+    "5 – To check": 304
+  },
+  "divination_handoff": [
+    {
+      "id": "lilly-1647-ii-p162",
+      "original_input": {
+        "place": "London",
+        "date_as_printed": "28 December 1644 (English Old Style)",
+        "local_time_as_printed": "3 h. 20 P.M.",
+        "consultation": "A friend asks whether the London merchant's trading vessel has sunk.",
+        "figure": "original chart on p. 162 (PDF image 96)"
+      },
+      "input_only_figure_private_path": "migration/global/consultation-cases/lilly-p162-original-chart.png",
+      "figure_sha256": "dc02b09fa7ee5b6c5138633cd90e69e505be88e067fd04d3c205131d5d56d614",
+      "original_scan_pdf_sha256": "e0748c20f2bac7b8732755ce320e40a5245bfd6b96cc27d7c4e1af892f2b95e2",
+      "original_scan": "https://benebellwen.com/wp-content/uploads/2014/06/william-lilly-christian-astrology-all-three-books.pdf#page=96",
+      "reading": "https://www.skyscript.co.uk/shiphorary.html",
+      "outcome_evidence": "Author retrospective in the same book reports ship in western harbour; external corroboration not identified.",
+      "role": "historical author reconstruction only"
+    },
+    {
+      "id": "dodona-kar-865-1",
+      "object": "Lead tablet, Kar. 865/1, National Archaeological Museum, Athens, fourth–third century BCE",
+      "original_input": "Surviving inscribed question concerning travel, trade and continuation of the questioner's craft; specific oracle response and business outcome unrecorded in the museum entry.",
+      "source": "https://www.namuseum.gr/en/monthly_artefact/seeking-answers-from-the-gods/",
+      "role": "original question only",
+      "score_key": null
+    }
+  ]
+}

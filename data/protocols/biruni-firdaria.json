@@ -1,0 +1,14 @@
+{
+  "schema": "biruni-firdaria/1",
+  "parent_summary_sha256": "8d82de75dc10a124f44ee8fd6c59b5c7513ff236e606ea90e188eabf14e4252f",
+  "source_text": "Al-Biruni, Kitab al-tafhim, sections 395, 438–439; R. Ramsay Wright, English ed. 1934, pp. 239, 255.",
+  "manuscript": "https://www.qdl.qa/en/archive/81055/vdc_100022596633.0x000001",
+  "reference_translation": "https://www.skyscript.co.uk/pdf/pubs/texts/albiruni/docs/albiruni.pdf",
+  "table_comparison": "https://cellariushoroscope.com/en-us/firdaria-calculator",
+  "span_in_years": [
+    0,
+    75
+  ],
+  "subdivisions": "Seven equal parts of a planetary period; the first is ruled solely by the main planet; ascending and descending nodes have no secondary rulers.",
+  "input": "Use the frozen, common modern ephemeris, horizon day/night and ascending degree for the same six Hong Kong births and 305 v1.1 archive persons. Exclude all Paulus lots."
+}

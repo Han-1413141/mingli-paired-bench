@@ -1,0 +1,187 @@
+{
+  "schema": "human-design/1",
+  "case_sets": {
+    "hong_kong": {
+      "cases": 6,
+      "questions": 30,
+      "summary": {
+        "records": 6,
+        "offset_minutes": [
+          -15,
+          -10,
+          -5,
+          0,
+          5,
+          10,
+          15
+        ],
+        "any_disputed_nominal": 0,
+        "disputed_nominal_activations": 0,
+        "solar_arc_max_abs_error": 9.634959496906959e-12,
+        "design_time_max_delta_seconds": 54.06539413984865,
+        "design_days_range": [
+          86.87304445725658,
+          90.684383945847
+        ],
+        "max_longitude_difference_degrees": 0.008925014828633948,
+        "sensitivity": {
+          "类型": 0,
+          "人生角色": 0,
+          "通道": 0,
+          "已定义中心": 0
+        },
+        "sensitivity_any_activation": 4,
+        "source_clock_classes": {
+          "reported_minute": 6
+        }
+      }
+    },
+    "archive_v1_1": {
+      "cases": 305,
+      "questions": 305,
+      "summary": {
+        "records": 305,
+        "offset_minutes": [
+          -15,
+          -10,
+          -5,
+          0,
+          5,
+          10,
+          15
+        ],
+        "any_disputed_nominal": 9,
+        "disputed_nominal_activations": 12,
+        "solar_arc_max_abs_error": 6.632205895584775e-11,
+        "design_time_max_delta_seconds": 57.5772708049044,
+        "design_days_range": [
+          86.5962887611131,
+          92.01301567449991
+        ],
+        "max_longitude_difference_degrees": 0.01361284607665425,
+        "sensitivity": {
+          "类型": 3,
+          "人生角色": 6,
+          "通道": 16,
+          "已定义中心": 10
+        },
+        "sensitivity_any_activation": 176,
+        "source_clock_classes": {
+          "whole_hour": 220,
+          "half_hour": 57,
+          "other_minute": 28
+        }
+      }
+    }
+  },
+  "archive_record_precision": {
+    "grid_step_minutes": 1,
+    "groups": {
+      "whole_hour": {
+        "margin_minutes": 30,
+        "records": 220,
+        "changed_fields": {
+          "类型": 6,
+          "人生角色": 14,
+          "通道": 23,
+          "已定义中心": 15
+        },
+        "changed_activations": 197
+      },
+      "half_hour": {
+        "margin_minutes": 15,
+        "records": 57,
+        "changed_fields": {
+          "类型": 0,
+          "人生角色": 3,
+          "通道": 0,
+          "已定义中心": 0
+        },
+        "changed_activations": 33
+      },
+      "other_minute": {
+        "margin_minutes": 5,
+        "records": 28,
+        "changed_fields": {
+          "类型": 0,
+          "人生角色": 0,
+          "通道": 0,
+          "已定义中心": 0
+        },
+        "changed_activations": 4
+      }
+    }
+  },
+  "reference_charts": {
+    "Ra Uru Hu": 26,
+    "Barack Obama": 26,
+    "Joe Biden": 26
+  },
+  "independent_solar_reference": {
+    "source_commit": "c2d9c442b9e2057dc34867fb2fe0ae5b7a01ea43",
+    "cases": [
+      {
+        "case": "einstein",
+        "design_delta_seconds": 7.692,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "monroe",
+        "design_delta_seconds": 4.741,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "jfk",
+        "design_delta_seconds": 23.201,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "obama",
+        "design_delta_seconds": 19.881,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "musk",
+        "design_delta_seconds": 27.052,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "sydney_2010",
+        "design_delta_seconds": 38.291,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "ny_dst_fall",
+        "design_delta_seconds": 15.583,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "rave-new-year-2024",
+        "design_delta_seconds": 13.397,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "design-line-edge",
+        "design_delta_seconds": 17.59,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      },
+      {
+        "case": "personality-line-edge",
+        "design_delta_seconds": 12.97,
+        "design_within_60s": true,
+        "discrete_matches": 9
+      }
+    ]
+  },
+  "observed_model_score_at_packet_handoff": null,
+  "human_same_method_same_items": null
+}
