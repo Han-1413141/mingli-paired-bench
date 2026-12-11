@@ -1,0 +1,61 @@
+{
+  "schema": "mingli-step-host-pilots/1",
+  "year": 2011,
+  "model": "step-5",
+  "reasoning_effort": "max",
+  "condition": "self_cli",
+  "source": "independent_single_case_judging",
+  "cases": [
+    {
+      "case_id": "C005",
+      "questions": 5,
+      "hosts": {
+        "step_code": {
+          "valid": 5,
+          "hits": 1
+        },
+        "codex": {
+          "valid": 5,
+          "hits": 2
+        },
+        "dsh": {
+          "valid": 0,
+          "hits": null,
+          "status": "no_final_response"
+        }
+      },
+      "judge_summary_sha256": "1d2eaae197762a45cd006fb84652e42470e1e8517871bab65c7886ad349a58e4"
+    },
+    {
+      "case_id": "C006",
+      "questions": 5,
+      "hosts": {
+        "step_code": {
+          "valid": 5,
+          "hits": 1
+        },
+        "codex": {
+          "valid": 5,
+          "hits": 0
+        },
+        "dsh": {
+          "valid": 5,
+          "hits": 0
+        }
+      },
+      "judge_summary_sha256": "974003740a0ab8d05f14fd1560f157f3d6947f6fc9a900001753964c42af767a",
+      "choice_agreement": {
+        "all_three_same": 3,
+        "two_same_one_different": 0,
+        "all_three_different": 2,
+        "unanimous_correct": 0
+      },
+      "correct_host_counts": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      }
+    }
+  ]
+}
