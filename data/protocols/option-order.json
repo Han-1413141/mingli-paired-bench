@@ -1,0 +1,57 @@
+{
+  "schema": "champion-order-effects/1",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "tool_condition": "self_cli",
+  "created": "2026-12-11T05:41:44.144887+00:00",
+  "selection": "Per contest year retain complete original receipts, choose smallest SHA256(order-study-20261211|case_id), no hit or answer consulted for selection.",
+  "cases": [
+    "C006",
+    "C008",
+    "C025",
+    "C031"
+  ],
+  "questions": 20,
+  "new_cases_by_condition": {
+    "original_repeat": 4,
+    "rot1": 4,
+    "rot2": 4,
+    "rot3": 4,
+    "rot4": 1
+  },
+  "prior_sealed_cases": 4,
+  "end_points": "20 unique questions in 4 cases. Reference chronological first pass; first vs original repeat is natural variation. For each item mean accuracy/semantic agreement vs the original across all shifted positions (3 or 4 shifts), then mean over items and report per-case. Also report hit flips, displayed/original positions, valid coverage and abstention, invalid, technical missing, and all-position consistency. Do not substitute makeup.",
+  "selection_seed": "order-study-20261211",
+  "question_order": "Source order throughout each case",
+  "historical_original_hits": 7,
+  "historical_original_valid": 20,
+  "original_100_baseline_denominator": 100,
+  "private_registration_sha256": "41c25bd8e3b91dbccd6f2ced34d9c73f8d4cf2e92fb352d19928b01306d94028",
+  "release_sha256": "8bcead65a5720df553d2f46bc3b316e26e57b59e7f9af1961dbd5f11a256a3f4",
+  "no_claim_of_results_at_registration": true,
+  "historical_non_identical_protocol_comparison": {
+    "all": {
+      "n": 15,
+      "both_valid": 15,
+      "agree": 10,
+      "original_hits": 5,
+      "shuffled_hits": 6
+    },
+    "changed": {
+      "n": 13,
+      "both_valid": 13,
+      "agree": 8,
+      "original_hits": 4,
+      "shuffled_hits": 5
+    },
+    "unchanged": {
+      "n": 2,
+      "both_valid": 2,
+      "agree": 2,
+      "original_hits": 1,
+      "shuffled_hits": 1
+    },
+    "scope": "Descriptive only: two-stage vs single prompt, tool schema and question identifiers also change. Outside the preregistered primary analysis."
+  },
+  "local_historical_comparison_sha256": "2a0f32df26f967d3344d6b8716624871852861a8d2720fd0c22663de695f86e0"
+}
