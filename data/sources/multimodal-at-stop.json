@@ -1,0 +1,661 @@
+{
+  "schema_version": 1,
+  "study": "BaziQA four-edition public questionnaire, official Audio, Realtime and Live API comparison",
+  "collection_stop": {
+    "time": "2026-12-11T15:11:30+08:00",
+    "reason": "credit_balance_exhausted",
+    "complete_100_item_conditions": 0
+  },
+  "scope": {
+    "years": [
+      2011,
+      2012,
+      2015,
+      2016
+    ],
+    "cases_per_condition": 20,
+    "items_per_condition": 100,
+    "separate_context_per_case": true,
+    "maximum_passes_per_case_per_condition": 1,
+    "participant_tools": [],
+    "internet_search_available_to_participants": false,
+    "ratings_use_received_final_only": true
+  },
+  "input_output_conditions": {
+    "audio_chat_native_speech": "文字题面，原生语音和随附转写",
+    "realtime_text": "Realtime 文字输入与文字输出",
+    "live_spoken_transcript": "Live 文字题面和静音输入，等待语音与转写",
+    "audio_chat_text": "Chat Audio 纯文字试投",
+    "control_ordinary": "普通两轮题面的纯文字参照",
+    "control_live": "Live 两轮题面的纯文字参照"
+  },
+  "counts": {
+    "group_conditions": 16,
+    "planned_slots": 1600,
+    "claimed_cases": 21,
+    "received_final_cases": 15,
+    "distinct_received_cases": 5,
+    "distinct_received_question_ids": 25,
+    "received_slots": 75,
+    "valid_choices": 63,
+    "hits": 13,
+    "explicit_X": 2,
+    "other_no_valid_choice_in_final": 10,
+    "empty_final_cases": 1,
+    "unknown_cases": 3,
+    "first_turn_only_cases": 1,
+    "rejected_cases": 1,
+    "unsubmitted_cases": 299
+  },
+  "score_denominators": {
+    "correct_per_received": {
+      "correct": 13,
+      "denominator": 75
+    },
+    "correct_per_valid_choice": {
+      "correct": 13,
+      "denominator": 63
+    },
+    "empty_or_missing_native_final": "Listed individually by status. Excluded from the received-final denominator.",
+    "never_submitted": "Excluded from observed performance.",
+    "same_question_repeated_across_conditions": "Each received group-item contributes once, so the 75 item slots cover 25 distinct questions."
+  },
+  "model_conditions": [
+    {
+      "group": "audio_chat_native_speech",
+      "model": "gpt-audio-1.5",
+      "planned_case_count": 20,
+      "claimed_case_count": 4,
+      "received_final_case_count": 4,
+      "received_item_slots": 20,
+      "valid_choices": 15,
+      "correct": 3,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 5,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 16,
+      "archived_file_count": 68,
+      "archived_bytes": 77671658,
+      "archive_inventory_sha256": "ae370ccda546fe36e10c06e77117c29459f895841938a7a43a6600bd978de384"
+    },
+    {
+      "group": "audio_chat_native_speech",
+      "model": "gpt-audio-2025-08-28",
+      "planned_case_count": 20,
+      "claimed_case_count": 3,
+      "received_final_case_count": 3,
+      "received_item_slots": 15,
+      "valid_choices": 15,
+      "correct": 2,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 17,
+      "archived_file_count": 51,
+      "archived_bytes": 107777316,
+      "archive_inventory_sha256": "cb279e51c928536e6a6e627bd48d16738b6f6aaedf1fb4dacdf67b0c75fe87bd"
+    },
+    {
+      "group": "audio_chat_native_speech",
+      "model": "gpt-audio-mini-2025-12-15",
+      "planned_case_count": 20,
+      "claimed_case_count": 4,
+      "received_final_case_count": 4,
+      "received_item_slots": 20,
+      "valid_choices": 18,
+      "correct": 8,
+      "explicit_X": 2,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 16,
+      "archived_file_count": 68,
+      "archived_bytes": 52113300,
+      "archive_inventory_sha256": "0d0638978895e3827213af43d13cc7c4a0edb9e869292ff0b7fe8bd1d2cfb8be"
+    },
+    {
+      "group": "realtime_text",
+      "model": "gpt-realtime-1.5",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 1,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 2,
+      "archived_bytes": 1238,
+      "archive_inventory_sha256": "745ddcd2cf7f9323d68015362268c9b50070e9b552854301ba2ff2471c561e7c"
+    },
+    {
+      "group": "realtime_text",
+      "model": "gpt-realtime-2",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 1,
+      "received_item_slots": 5,
+      "valid_choices": 5,
+      "correct": 0,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 7,
+      "archived_bytes": 1051722,
+      "archive_inventory_sha256": "fe8b123e033a6a68cfe52f004b8b96715e9c755ca688f1db61c5c57ff16f6f70"
+    },
+    {
+      "group": "realtime_text",
+      "model": "gpt-realtime-2.1",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 1,
+      "received_item_slots": 5,
+      "valid_choices": 5,
+      "correct": 0,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 7,
+      "archived_bytes": 951657,
+      "archive_inventory_sha256": "a3ae7c206c2ed5474c50b8f19817357ee34b090cb3f97e1ca1362cb59b6dd360"
+    },
+    {
+      "group": "realtime_text",
+      "model": "gpt-realtime-2.1-mini",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 1,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 5,
+      "archived_bytes": 977322,
+      "archive_inventory_sha256": "bdae363e3ff4b292682e4fbba4d65080791c5a3a1c539f7c1d915c26dfdf68c5"
+    },
+    {
+      "group": "realtime_text",
+      "model": "gpt-realtime-2025-08-28",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 1,
+      "received_item_slots": 5,
+      "valid_choices": 5,
+      "correct": 0,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 7,
+      "archived_bytes": 4589568,
+      "archive_inventory_sha256": "0effc1baa458a888702a5a4aba67f3e92edd53826f8778d7770ea70c54a45172"
+    },
+    {
+      "group": "realtime_text",
+      "model": "gpt-realtime-mini-2025-12-15",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 1,
+      "received_item_slots": 5,
+      "valid_choices": 0,
+      "correct": 0,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 5,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 7,
+      "archived_bytes": 1355475,
+      "archive_inventory_sha256": "ebabc29cbea99b053bd011b50f208b154834318f45ab5b31a4f60cf05f345600"
+    },
+    {
+      "group": "live_spoken_transcript",
+      "model": "gpt-live-1",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 1,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 9,
+      "archived_bytes": 77315572,
+      "archive_inventory_sha256": "72f3474876e6d7c6f9547156db73a24b1a09966dff310e2b9e7f35b32f4b7d21"
+    },
+    {
+      "group": "live_spoken_transcript",
+      "model": "gpt-live-1.1",
+      "planned_case_count": 20,
+      "claimed_case_count": 0,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 20,
+      "archived_file_count": 0,
+      "archived_bytes": 0,
+      "archive_inventory_sha256": null
+    },
+    {
+      "group": "audio_chat_text",
+      "model": "gpt-audio-1.5",
+      "planned_case_count": 20,
+      "claimed_case_count": 0,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 20,
+      "archived_file_count": 0,
+      "archived_bytes": 0,
+      "archive_inventory_sha256": null
+    },
+    {
+      "group": "audio_chat_text",
+      "model": "gpt-audio-2025-08-28",
+      "planned_case_count": 20,
+      "claimed_case_count": 0,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 20,
+      "archived_file_count": 0,
+      "archived_bytes": 0,
+      "archive_inventory_sha256": null
+    },
+    {
+      "group": "audio_chat_text",
+      "model": "gpt-audio-mini-2025-12-15",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 0,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 1,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 5,
+      "archived_bytes": 6411,
+      "archive_inventory_sha256": "1f5eb34530af41a95dd6704e038ebf8654347935384ea1375d99026456dd1018"
+    },
+    {
+      "group": "control_ordinary",
+      "model": "gpt-5.6-luna",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 1,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 3,
+      "archived_bytes": 1978,
+      "archive_inventory_sha256": "16f26108c54c9a37cccced98df8ee314491dc30db1e563d34e0b169ee19cd382"
+    },
+    {
+      "group": "control_live",
+      "model": "gpt-5.6-luna",
+      "planned_case_count": 20,
+      "claimed_case_count": 1,
+      "received_final_case_count": 0,
+      "received_item_slots": 0,
+      "valid_choices": 0,
+      "correct": null,
+      "explicit_X": 0,
+      "other_missing_choices_in_received_finals": 0,
+      "empty_final_cases": 0,
+      "unknown_cases": 1,
+      "first_turn_only_cases": 0,
+      "rejected_cases": 0,
+      "unsubmitted_cases": 19,
+      "archived_file_count": 3,
+      "archived_bytes": 2294,
+      "archive_inventory_sha256": "9b9f7262a7730a13e7edae8134e9b0718a62f8f49d65debd0d7993f940298fff"
+    }
+  ],
+  "exact_human_comparisons": [
+    {
+      "model": "gpt-audio-1.5",
+      "group": "audio_chat_native_speech",
+      "year": 2011,
+      "matched_case_ids": [
+        "C004",
+        "C005",
+        "C006"
+      ],
+      "same_items": 15,
+      "human_champion_correct": 8,
+      "model_correct": 1,
+      "covers_all_received_by_model_in_condition": false
+    },
+    {
+      "model": "gpt-audio-2025-08-28",
+      "group": "audio_chat_native_speech",
+      "year": 2011,
+      "matched_case_ids": [
+        "C004",
+        "C005",
+        "C006"
+      ],
+      "same_items": 15,
+      "human_champion_correct": 8,
+      "model_correct": 2,
+      "covers_all_received_by_model_in_condition": true
+    }
+  ],
+  "human_comparator_limit": "The available reference for 2011 is the complete champion raw score, 8/15. Annual scores are not attributed to unobserved subsets; no exact champion score is available for the audio-mini subset of 20 items.",
+  "text_control_limit": "Neither matched text-only condition produced a final response. The modality effect cannot be isolated.",
+  "review_method": "The grader scored a sealed packet of anonymous condition codes using the frozen reference; model identities were joined after the anonymous result was frozen. The grader had previously seen limited aggregate collection progress.",
+  "archive_evidence": {
+    "file_count": 242,
+    "byte_count": 323815511,
+    "algorithm": "SHA-256",
+    "inventory_digest_method": "Sort the multiset of [lowercase SHA-256 of exact file bytes, byte count] lexicographically, including duplicates; hash the UTF-8 JSON array with no optional whitespace. Per-condition digests use the same rule.",
+    "inventory_sha256": "a8431358c8f82a2fa82e135faa86393f23d2a7ce90ddcc6d494e190a56608884",
+    "sealed_anonymous_choices_sha256": "d0bca2fd0df2360e8078eb820581e0cecc076527b178757a764e1bcdd44b4b42",
+    "sealed_mapping_sha256": "c6100cc790bbb9c56013926d6cdf512859403ef566be307ca63842a4e262db35",
+    "anonymous_score_table_sha256": "2893b92932c837f7fddda5f91ba1429e16cc6b9ec845a8da9d0e9bf8e2972e75",
+    "anonymous_item_judgments_sha256": "92b9cb645e864a6f400a7961d315db26c0e7d78438af3c1d4b1e67a1eb0817ea",
+    "study_scope_sha256": "a29681a0090793423dc63be89a88c0703ecb761acacbbaa57a955e2df7b970f3",
+    "unblinded_results_sha256": "94a07b493267d52261bb1d5a36f86041fda1a3f28a9e92876f140671ece0e8b2",
+    "same_year_human_editions_csv_sha256": "0f25266f59b556abac1e7010320b9e9c1c29ddb406a3cfeb8a71aad8c76297fc",
+    "original_media_and_stream_fingerprints": [
+      {
+        "model": "gpt-audio-1.5",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "1b6442c580da712c411e5ee4593deed15e127647b70504886aa70bb4c4ce4cc3"
+      },
+      {
+        "model": "gpt-audio-1.5",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "2c63a49ccebcabf24a27c12e90324241107c15b7629a7b15b34087af4bbd36f2"
+      },
+      {
+        "model": "gpt-audio-1.5",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "72809771d71c0d1704cd9c0fa272cbbc767fb8760e3c1c15e6a56402fd877455"
+      },
+      {
+        "model": "gpt-audio-1.5",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "79828f5b755ba3f3e394dc5233800e31b4e5c8d4c6d0f050c20e7db7bdeb83ed"
+      },
+      {
+        "model": "gpt-audio-1.5",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "81cff4b2603c1683c390fe97d4c2699312041ede781565de3ca3c23fc982f81f"
+      },
+      {
+        "model": "gpt-audio-1.5",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "bf2c0df472564dde6ac6a741b8dbeda83a987fd563db0aaea7423ecf89dd3108"
+      },
+      {
+        "model": "gpt-audio-1.5",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "de54eda321739a17424b741295aba669b63b1b038157548219ad1ee810dcfcc5"
+      },
+      {
+        "model": "gpt-audio-1.5",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "f0b4fcb86b4a7bbd5718e1b19236b68bc3f8e2be2afaeeaa7e42da00577cb14e"
+      },
+      {
+        "model": "gpt-audio-2025-08-28",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "48ed5e4043a981b42f61f8c57d06b74833717cafe8891e965b79bd3a0af44fd9"
+      },
+      {
+        "model": "gpt-audio-2025-08-28",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "7ee7bbc4e4673edfbcf3bd47399cbf62cd66664c7e2de10f9e579eb9f5164d21"
+      },
+      {
+        "model": "gpt-audio-2025-08-28",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "b54f38b2c183b613f3c04ad7b1df58efe9280bf1a7ead881b97b5d1789cd0d0f"
+      },
+      {
+        "model": "gpt-audio-2025-08-28",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "cf7fc4d898bd9f2634a790af9f172b230e4f2fc6faa510df431bf8ccf68a73d8"
+      },
+      {
+        "model": "gpt-audio-2025-08-28",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "d236f7f168f44a8cb7aac70e0c01524682383cfbfc40228087e4a2adbfb27f2b"
+      },
+      {
+        "model": "gpt-audio-2025-08-28",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "fe65eb3fa4df24c3818e27110a7946f5c4df8965b6cee4708ebff3d03435d0cc"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "00ad3c653b28facfb03d916001c252a40fe3f4e1100aaa350b45d56697231949"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "027b9a193d7593b7bc281cff1cb1676f2bb991a572d210549f5a90801858820e"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "2298fc341355950a0a0ec998da4338625666a784303fa5e28c47d0e5ae216d7e"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "24b130ee7453083a476f84a7375d1a0bdcef0ba76cfda7356fc1bafbf0c3340f"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "26af75a661749b7e32344e597998d1ee827529ecd7297bbcd08e668fc209aaa3"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "4cfce8f225d0b5b687aed226497abe958783dfdc09d702d0c4ff59d11f13ce8f"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "88a2507f1321ac655b95560ac7adc61654743e53a2d227bae99924f519ba7a4e"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_native_speech",
+        "media_type": "original_chat_audio_wav",
+        "sha256": "fec64ecf3944a25dee1f3683b23564bae50549af1755d89724519b55f1bd667f"
+      },
+      {
+        "model": "gpt-audio-mini-2025-12-15",
+        "group": "audio_chat_text",
+        "media_type": "application_event_log",
+        "sha256": "cc8eac9c05e8cfeeb4f12185357816d738c1cb0b3f4f05c61d89080e672bbdc1"
+      },
+      {
+        "model": "gpt-live-1",
+        "group": "live_spoken_transcript",
+        "media_type": "application_event_log",
+        "sha256": "efe390bef5518faec954250798ad0cd047796947e93a9805e5406cc5d2b283cf"
+      },
+      {
+        "model": "gpt-live-1",
+        "group": "live_spoken_transcript",
+        "media_type": "playable_live_pcm_copy",
+        "sha256": "e86daa2efdaadf2c82ea771d6fba88b692fdac0b933f844c76842fd318f0731e"
+      },
+      {
+        "model": "gpt-live-1",
+        "group": "live_spoken_transcript",
+        "media_type": "websocket_packet_log",
+        "sha256": "86a66fff6e67fbbf7ede07e16ae7ceb91c9f5add34b6d2f7ce73c1e8e55673af"
+      },
+      {
+        "model": "gpt-realtime-1.5",
+        "group": "realtime_text",
+        "media_type": "application_event_log",
+        "sha256": "c4c22ed0aa4bc62343b0e6264244ce000e4f4320090f10ad4caff6b4410d9767"
+      },
+      {
+        "model": "gpt-realtime-2",
+        "group": "realtime_text",
+        "media_type": "application_event_log",
+        "sha256": "8c25b0551c07b6715c6d5ba7ca5cd2c79abccd3e216bef261e8dfdfeb9a591ac"
+      },
+      {
+        "model": "gpt-realtime-2",
+        "group": "realtime_text",
+        "media_type": "websocket_packet_log",
+        "sha256": "6351c8a245db469e0ea6a154f10f30b0122ccc38b2d5c817befd637ff82954fd"
+      },
+      {
+        "model": "gpt-realtime-2.1",
+        "group": "realtime_text",
+        "media_type": "application_event_log",
+        "sha256": "da7dd1c37f79cba5e83e724b502acca43b4298dd21d2c2cfdfcacb0321c0f239"
+      },
+      {
+        "model": "gpt-realtime-2.1",
+        "group": "realtime_text",
+        "media_type": "websocket_packet_log",
+        "sha256": "de5c89695766f3b7f9e471176cc373269e2b8a082ce46ffab36bcb94552c6bfd"
+      },
+      {
+        "model": "gpt-realtime-2.1-mini",
+        "group": "realtime_text",
+        "media_type": "application_event_log",
+        "sha256": "956f6bb5b38eee773563b40e0a121f7a23107d2cb1f7c612b7c62a6bc6eac164"
+      },
+      {
+        "model": "gpt-realtime-2.1-mini",
+        "group": "realtime_text",
+        "media_type": "websocket_packet_log",
+        "sha256": "80f8c785f0e9bfc5d2893446a5d95e8c9c5903d43a5c2e122b2f7463ca1d479b"
+      },
+      {
+        "model": "gpt-realtime-2025-08-28",
+        "group": "realtime_text",
+        "media_type": "application_event_log",
+        "sha256": "8dede27d0222f8260f42d99b3931bf02d0b9ec3572208d87dae1d8dbb5ce5892"
+      },
+      {
+        "model": "gpt-realtime-2025-08-28",
+        "group": "realtime_text",
+        "media_type": "websocket_packet_log",
+        "sha256": "24456f2273ce02e872130604f3262be8ece251403ea1d5adb8b1c0cd1eb9575d"
+      },
+      {
+        "model": "gpt-realtime-mini-2025-12-15",
+        "group": "realtime_text",
+        "media_type": "application_event_log",
+        "sha256": "572e5ded1a5192bd42775821f6a18594fc1c5052ed577edfc96e4cc99b91cc2a"
+      },
+      {
+        "model": "gpt-realtime-mini-2025-12-15",
+        "group": "realtime_text",
+        "media_type": "websocket_packet_log",
+        "sha256": "c0ea34d4fc085be9f2f6f7d17e5ff24bd1101f495f8a02695258780a29eb78bc"
+      }
+    ],
+    "retention": "Locally retained raw requests, provider messages, received response bodies or partial bytes, native transcripts, audio, and errors as applicable. This release contains aggregate data and fingerprints only."
+  },
+  "source_links": {
+    "same_year_human_scores": "../human/editions.csv",
+    "public_report": "../../docs/multimodal-at-stop.md"
+  }
+}

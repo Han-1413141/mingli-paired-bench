@@ -1,0 +1,1381 @@
+{
+  "schema": "text-models-at-account-stop/1",
+  "stop_utc": "2026-12-11T07:11:30.323770+00:00",
+  "stop_reason": "credit_balance_exhausted",
+  "analysis": "Descriptive analysis defined after the billing stop. No 100-item panel scores were released.",
+  "population": "27 additional OpenAI Responses model representatives, one self_cli arm, 20 cases each",
+  "scope_sha256": "a29681a0090793423dc63be89a88c0703ecb761acacbbaa57a955e2df7b970f3",
+  "queue_sha256": "5f019186304b5e3e77e1b6cd3174ea313365931723715b52cdd1377089098e55",
+  "collection_sha256": "ff9cca781d039b052bc4066d5439056f70fe30e6e67ecd49da0b6682c7b761b5",
+  "blind_packet_sha256": "f7f2991c8794eb318a1f6b5a5b99c060eed12b6fe6cf3b4e30b84dd4915c4b5e",
+  "anonymous_judgment_sha256": "3a3332a27d25e1838f23a66bbd5b407fcc8a481b1641031ef80417ccf1fe8f15",
+  "private_item_judgment_sha256": "ffea2481aa310b9294bb92c97a8f4e6198cdf87b1d75460f3dca990caca500ce",
+  "independent_judge_prior_exposure": "The grader had earlier seen some aggregate operational progress while indexing other projects. No anonymous code-to-model mapping was accessed.",
+  "scoring_rule": "Only verified, nonempty final responses are scored, using one-based integer IDs and exact option letters. Missing and invalid items inside such a final earn zero. Unsent and unverified attempts remain outside received performance. Stopped incomplete 100-question runs have no formal full-paper score.",
+  "upstream_key_blobs": {
+    "data/hkjfma_2011.json": "3406e62c32f4306705d6d0d79f850a4fa62b36d8",
+    "data/hkjfma_2012.json": "972f56e6547ca373a600445bbef9e81619215e78",
+    "data/hkjfma_2015.json": "174dbfd2ce2868ec5c0f4487c23510cc4055f9c8",
+    "data/hkjfma_2016.json": "b4ba546ae19dc84e28e009f8cd0dc430aa53c9dd"
+  },
+  "human_reference_sha256": {
+    "editions.csv": "0f25266f59b556abac1e7010320b9e9c1c29ddb406a3cfeb8a71aad8c76297fc",
+    "item_scores_2015.json": "169ecb1a4190414ec00f67c20b44be6ed99c58700d0dd2e5d44f1c4116685ecb"
+  },
+  "total": {
+    "planned_cases": 540,
+    "planned_slots": 2700,
+    "claimed_cases": 26,
+    "submitted_cases": 26,
+    "submitted_case_slots": 130,
+    "verified_final_cases": 23,
+    "received_slots": 115,
+    "valid_choices": 115,
+    "hits": 23,
+    "abstained": 0,
+    "missing_item": 0,
+    "refused": 0,
+    "invalid": 0,
+    "groups_with_valid_choices": 19,
+    "unique_received_question_ids": 25,
+    "undispatched_items": 2570,
+    "submitted_without_verified_final_items": 15
+  },
+  "common_among_models_with_valid_choices": {
+    "question_ids": [
+      "Q010",
+      "Q011",
+      "Q012",
+      "Q013",
+      "Q014"
+    ],
+    "models": 19,
+    "hits": 17,
+    "valid": 95,
+    "same_question_champion_score": null
+  },
+  "case_question_ids": {
+    "C004": [
+      "Q010",
+      "Q011",
+      "Q012",
+      "Q013",
+      "Q014"
+    ],
+    "C005": [
+      "Q015",
+      "Q016",
+      "Q017",
+      "Q018",
+      "Q019"
+    ],
+    "C006": [
+      "Q020",
+      "Q021",
+      "Q022",
+      "Q023",
+      "Q024"
+    ],
+    "C007": [
+      "Q025",
+      "Q026",
+      "Q027",
+      "Q028",
+      "Q029"
+    ],
+    "C008": [
+      "Q030",
+      "Q031",
+      "Q032",
+      "Q033",
+      "Q034"
+    ],
+    "C009": [
+      "Q035",
+      "Q036",
+      "Q037",
+      "Q038",
+      "Q039"
+    ],
+    "C021": [
+      "Q091",
+      "Q092",
+      "Q093",
+      "Q094",
+      "Q095"
+    ],
+    "C022": [
+      "Q096",
+      "Q097",
+      "Q098",
+      "Q099",
+      "Q100"
+    ],
+    "C023": [
+      "Q101",
+      "Q102",
+      "Q103",
+      "Q104",
+      "Q105"
+    ],
+    "C024": [
+      "Q106",
+      "Q107",
+      "Q108",
+      "Q109",
+      "Q110"
+    ],
+    "C025": [
+      "Q111",
+      "Q112",
+      "Q113",
+      "Q114",
+      "Q115"
+    ],
+    "C026": [
+      "Q116",
+      "Q117",
+      "Q118",
+      "Q119",
+      "Q120"
+    ],
+    "C027": [
+      "Q121",
+      "Q122",
+      "Q123",
+      "Q124",
+      "Q125"
+    ],
+    "C028": [
+      "Q126",
+      "Q127",
+      "Q128",
+      "Q129",
+      "Q130"
+    ],
+    "C029": [
+      "Q131",
+      "Q132",
+      "Q133",
+      "Q134",
+      "Q135"
+    ],
+    "C030": [
+      "Q136",
+      "Q137",
+      "Q138",
+      "Q139",
+      "Q140"
+    ],
+    "C031": [
+      "Q141",
+      "Q142",
+      "Q143",
+      "Q144",
+      "Q145"
+    ],
+    "C032": [
+      "Q146",
+      "Q147",
+      "Q148",
+      "Q149",
+      "Q150"
+    ],
+    "C033": [
+      "Q151",
+      "Q152",
+      "Q153",
+      "Q154",
+      "Q155"
+    ],
+    "C034": [
+      "Q156",
+      "Q157",
+      "Q158",
+      "Q159",
+      "Q160"
+    ]
+  },
+  "raw_material": "Local research archive only",
+  "models": [
+    {
+      "model": "chat-latest",
+      "effort": null,
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 0,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 0,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 0,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 3,
+        "usage_receipts": 3,
+        "input_tokens": 28877,
+        "output_tokens": 5973,
+        "total_tokens": 34850,
+        "standard_estimate_usd": "0.267127",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-4.1-2025-04-14",
+      "effort": null,
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 5,
+      "submitted_cases": [
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008"
+      ],
+      "verified_final_cases": [
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008"
+      ],
+      "undispatched_items": 75,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 25,
+      "valid_choices": 25,
+      "correct_on_valid_choices": 7,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        },
+        {
+          "case": "C005",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        },
+        {
+          "case": "C006",
+          "hits": 0,
+          "valid": 5,
+          "slots": 5
+        },
+        {
+          "case": "C007",
+          "hits": 4,
+          "valid": 5,
+          "slots": 5
+        },
+        {
+          "case": "C008",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 5,
+        "undispatched": 15
+      },
+      "exact_champion_comparisons": [
+        {
+          "year": 2011,
+          "source": "complete edition",
+          "question_ids": [
+            "Q010",
+            "Q011",
+            "Q012",
+            "Q013",
+            "Q014",
+            "Q015",
+            "Q016",
+            "Q017",
+            "Q018",
+            "Q019",
+            "Q020",
+            "Q021",
+            "Q022",
+            "Q023",
+            "Q024"
+          ],
+          "slots": 15,
+          "model_hits": 2,
+          "model_valid": 15,
+          "champion_hits": 8
+        }
+      ],
+      "valid_items_without_exact_champion_score": 10,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 15,
+        "usage_receipts": 15,
+        "input_tokens": 157767,
+        "output_tokens": 8208,
+        "total_tokens": 165975,
+        "standard_estimate_usd": "0.318798",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-4.1-mini-2025-04-14",
+      "effort": null,
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 3,
+        "usage_receipts": 3,
+        "input_tokens": 20791,
+        "output_tokens": 1008,
+        "total_tokens": 21799,
+        "standard_estimate_usd": "0.0071644",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "effort": null,
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 2,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 2,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 2,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 3,
+        "usage_receipts": 3,
+        "input_tokens": 34459,
+        "output_tokens": 808,
+        "total_tokens": 35267,
+        "standard_estimate_usd": "0.0743875",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-4o-2024-11-20",
+      "effort": null,
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 4,
+        "usage_receipts": 4,
+        "input_tokens": 26477,
+        "output_tokens": 1110,
+        "total_tokens": 27587,
+        "standard_estimate_usd": "0.0689725",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "effort": null,
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 3,
+        "usage_receipts": 3,
+        "input_tokens": 13019,
+        "output_tokens": 598,
+        "total_tokens": 13617,
+        "standard_estimate_usd": "0.00176445",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5-2025-08-07",
+      "effort": "high",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 0,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 0,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 0,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": {
+        "http": 200,
+        "state": "ready",
+        "observed_at": "2026-12-11T04:49:01.490471+00:00"
+      },
+      "native_usage": {
+        "requests": 3,
+        "usage_receipts": 3,
+        "input_tokens": 120916,
+        "output_tokens": 18387,
+        "total_tokens": 139303,
+        "standard_estimate_usd": "0.3350150",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5-mini-2025-08-07",
+      "effort": "high",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 5,
+      "received_items": 0,
+      "valid_choices": 0,
+      "correct_on_valid_choices": null,
+      "case_counts": [],
+      "common_case_correct": null,
+      "common_case_valid": null,
+      "states": {
+        "stage1_only": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 0,
+      "latest_pre_stop_model_lookup": {
+        "http": 200,
+        "state": "ready",
+        "observed_at": "2026-12-11T04:49:14.559996+00:00"
+      },
+      "native_usage": {
+        "requests": 12,
+        "usage_receipts": 12,
+        "input_tokens": 198141,
+        "output_tokens": 9317,
+        "total_tokens": 207458,
+        "standard_estimate_usd": "0.03444445",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5-nano-2025-08-07",
+      "effort": "high",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 0,
+      "submitted_cases": [],
+      "verified_final_cases": [],
+      "undispatched_items": 100,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 0,
+      "valid_choices": 0,
+      "correct_on_valid_choices": null,
+      "case_counts": [],
+      "common_case_correct": null,
+      "common_case_valid": null,
+      "states": {
+        "undispatched": 20
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 0,
+      "latest_pre_stop_model_lookup": {
+        "http": 200,
+        "state": "ready",
+        "observed_at": "2026-12-11T04:49:29.667889+00:00"
+      },
+      "native_usage": {
+        "requests": 0,
+        "usage_receipts": 0,
+        "standard_estimate_usd": null,
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5-pro-2025-10-06",
+      "effort": "high",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 0,
+      "submitted_cases": [],
+      "verified_final_cases": [],
+      "undispatched_items": 100,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 0,
+      "valid_choices": 0,
+      "correct_on_valid_choices": null,
+      "case_counts": [],
+      "common_case_correct": null,
+      "common_case_valid": null,
+      "states": {
+        "undispatched": 20
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 0,
+      "latest_pre_stop_model_lookup": {
+        "http": 200,
+        "state": "ready",
+        "observed_at": "2026-12-11T04:49:44.977496+00:00"
+      },
+      "native_usage": {
+        "requests": 0,
+        "usage_receipts": 0,
+        "standard_estimate_usd": null,
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.1-2025-11-13",
+      "effort": "high",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 3,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 3,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 3,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 8,
+        "usage_receipts": 8,
+        "input_tokens": 556467,
+        "output_tokens": 38264,
+        "total_tokens": 594731,
+        "standard_estimate_usd": "0.65083175",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.2-2025-12-11",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 9,
+        "usage_receipts": 9,
+        "input_tokens": 562189,
+        "output_tokens": 59479,
+        "total_tokens": 621668,
+        "standard_estimate_usd": "1.29237675",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.2-pro-2025-12-11",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 5,
+        "usage_receipts": 5,
+        "input_tokens": 274489,
+        "output_tokens": 50105,
+        "total_tokens": 324594,
+        "standard_estimate_usd": "14.181909",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.3-codex",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 0,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 0,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 0,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 10,
+        "usage_receipts": 10,
+        "input_tokens": 739597,
+        "output_tokens": 33688,
+        "total_tokens": 773285,
+        "standard_estimate_usd": "1.02605475",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 8,
+        "usage_receipts": 8,
+        "input_tokens": 544119,
+        "output_tokens": 32561,
+        "total_tokens": 576680,
+        "standard_estimate_usd": "1.1840085",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 4,
+        "usage_receipts": 4,
+        "input_tokens": 243016,
+        "output_tokens": 64302,
+        "total_tokens": 307318,
+        "standard_estimate_usd": "0.42436020",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.4-nano-2026-03-17",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 5,
+      "received_items": 0,
+      "valid_choices": 0,
+      "correct_on_valid_choices": null,
+      "case_counts": [],
+      "common_case_correct": null,
+      "common_case_valid": null,
+      "states": {
+        "stage1_only": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 0,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 12,
+        "usage_receipts": 12,
+        "input_tokens": 292230,
+        "output_tokens": 42738,
+        "total_tokens": 334968,
+        "standard_estimate_usd": "0.06403746",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.4-pro-2026-03-05",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 5,
+      "received_items": 0,
+      "valid_choices": 0,
+      "correct_on_valid_choices": null,
+      "case_counts": [],
+      "common_case_correct": null,
+      "common_case_valid": null,
+      "states": {
+        "submitted_final_without_native_completion": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 0,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 4,
+        "usage_receipts": 3,
+        "input_tokens": 170069,
+        "output_tokens": 27740,
+        "total_tokens": 197809,
+        "standard_estimate_usd": "10.09527",
+        "invoice_matched_rounds": 0
+      },
+      "failure_evidence": {
+        "case_id": "C004",
+        "stage": 2,
+        "http": 200,
+        "event": "error",
+        "service_code": "rate_limit_exceeded",
+        "original_frame_sha256": "845585207e401b29bde6878d5b0b8b75154c92c5d87550f248ea748aa1fac006"
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 11,
+        "usage_receipts": 11,
+        "input_tokens": 622209,
+        "output_tokens": 19288,
+        "total_tokens": 641497,
+        "standard_estimate_usd": "1.834965",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.5-pro-2026-04-23",
+      "effort": "xhigh",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 5,
+        "usage_receipts": 5,
+        "input_tokens": 290443,
+        "output_tokens": 25693,
+        "total_tokens": 316136,
+        "standard_estimate_usd": "13.33803",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "effort": "max",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 7,
+        "usage_receipts": 7,
+        "input_tokens": 868339,
+        "output_tokens": 43352,
+        "total_tokens": 911691,
+        "standard_estimate_usd": "0.11386484",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "effort": "max",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 0,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 0,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 0,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 11,
+        "usage_receipts": 11,
+        "input_tokens": 792660,
+        "output_tokens": 36769,
+        "total_tokens": 829429,
+        "standard_estimate_usd": "2.32510475",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "effort": "max",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 1,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 1,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 1,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 5,
+        "usage_receipts": 5,
+        "input_tokens": 396766,
+        "output_tokens": 26628,
+        "total_tokens": 423394,
+        "standard_estimate_usd": "0.6848269",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "max",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 1,
+      "submitted_cases": [
+        "C004"
+      ],
+      "verified_final_cases": [
+        "C004"
+      ],
+      "undispatched_items": 95,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 5,
+      "valid_choices": 5,
+      "correct_on_valid_choices": 0,
+      "case_counts": [
+        {
+          "case": "C004",
+          "hits": 0,
+          "valid": 5,
+          "slots": 5
+        }
+      ],
+      "common_case_correct": 0,
+      "common_case_valid": 5,
+      "states": {
+        "native_final": 1,
+        "undispatched": 19
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 5,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 8,
+        "usage_receipts": 8,
+        "input_tokens": 281498,
+        "output_tokens": 16373,
+        "total_tokens": 297871,
+        "standard_estimate_usd": "1.8998440",
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "max",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 0,
+      "submitted_cases": [],
+      "verified_final_cases": [],
+      "undispatched_items": 100,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 0,
+      "valid_choices": 0,
+      "correct_on_valid_choices": null,
+      "case_counts": [],
+      "common_case_correct": null,
+      "common_case_valid": null,
+      "states": {
+        "undispatched": 20
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 0,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 0,
+        "usage_receipts": 0,
+        "standard_estimate_usd": null,
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "effort": "max",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 0,
+      "submitted_cases": [],
+      "verified_final_cases": [],
+      "undispatched_items": 100,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 0,
+      "valid_choices": 0,
+      "correct_on_valid_choices": null,
+      "case_counts": [],
+      "common_case_correct": null,
+      "common_case_valid": null,
+      "states": {
+        "undispatched": 20
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 0,
+      "latest_pre_stop_model_lookup": null,
+      "native_usage": {
+        "requests": 0,
+        "usage_receipts": 0,
+        "standard_estimate_usd": null,
+        "invoice_matched_rounds": 0
+      }
+    },
+    {
+      "model": "o3-2025-04-16",
+      "effort": "high",
+      "arm": "self_cli",
+      "planned_items": 100,
+      "claimed_cases": 0,
+      "submitted_cases": [],
+      "verified_final_cases": [],
+      "undispatched_items": 100,
+      "submitted_without_verified_final_items": 0,
+      "received_items": 0,
+      "valid_choices": 0,
+      "correct_on_valid_choices": null,
+      "case_counts": [],
+      "common_case_correct": null,
+      "common_case_valid": null,
+      "states": {
+        "undispatched": 20
+      },
+      "exact_champion_comparisons": [],
+      "valid_items_without_exact_champion_score": 0,
+      "latest_pre_stop_model_lookup": {
+        "http": 200,
+        "state": "ready",
+        "observed_at": "2026-12-11T04:50:00.569173+00:00"
+      },
+      "native_usage": {
+        "requests": 0,
+        "usage_receipts": 0,
+        "standard_estimate_usd": null,
+        "invoice_matched_rounds": 0
+      }
+    }
+  ],
+  "billing": {
+    "requests": 153,
+    "native_usage_receipts": 152,
+    "standard_estimate_usd": "50.22315720",
+    "actual_invoice_matched_rounds": 0,
+    "rate_source_sha256": "c78ae71a88b175dad7559ac2afe9a6eddf60f3ef320c51db43527d22303a6aca"
+  }
+}
