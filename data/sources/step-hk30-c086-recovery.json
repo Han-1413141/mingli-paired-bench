@@ -1,0 +1,29 @@
+{
+  "schema": "step-hk30/c086-recovery/1",
+  "case_id": "C086",
+  "scope": "Existing Step-5 answer retrieval only. No model POST and no new score.",
+  "jyotish": {
+    "first_posted": false,
+    "makeup_http": 200,
+    "makeup_terminal_answer": false,
+    "makeup_observed_tokens": 20308,
+    "readback": {
+      "time": "2026-12-11T12:28:40.863674+00:00",
+      "method": "GET",
+      "http_status": 404,
+      "bytes": 19,
+      "entity_sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+      "recovered": false
+    },
+    "readback_record_sha256": "bdb8e15f20524c27c0871b6953489658880c084b00d1c0642e20163ac5d329ab"
+  },
+  "tibetan_phugpa_mewa": {
+    "request_body_written": true,
+    "provider_http": null,
+    "provider_response_id": null,
+    "provider_usage": null,
+    "terminal_answer": false,
+    "state": "unknown_held",
+    "readback_performed": false
+  }
+}

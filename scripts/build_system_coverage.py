@@ -257,8 +257,9 @@ def doc(index):
            "| 美洲、非洲及太平洋地区的传统 | [玛雅圣历](#sys-global-maya)、[纳瓦历日](#sys-global-nahua)、[马达加斯加 vintana](#sys-global-vintana)、[夏威夷出生天象](#sys-global-hawaii-omen) |",
            "| 占问、姓名、合婚及风水 | [六爻](#sys-other-inputs-najia)、[塔罗](#sys-other-inputs-tarot)、[Ifá](#sys-other-inputs-ifa)、[姓名笔画](#sys-other-inputs-wuge)、[合婚](#sys-other-inputs-cn-match)、[玄空飞星](#sys-other-inputs-flying) |", "",
            "想找真实卦例、抽牌记录或起问时刻，可以查[占卜试卷与术数对照](divination-crosswalk.md)。其中列出另一个公开题库收录的原案、可做同案重排的方法，以及能与参赛者直接比较的题目。", "",
-           "## 香港闭卷目前测到哪里", "",
+           "## 香港六例的试卷与实测进度", "",
            "香港六例沿用同一批 30 道经历题。每个配置分别核对冻结题包、原生完成回执和同盘终答。显式弃答也计为收件。同一人的同一道题在不同卷出现，仍按一道原题统计。", "",
+           "Step-5 已收齐 18 种盘面或生日算法的六例答卷。[完整逐题成绩、独立补测和余下缺答](step-hk30-six-case-results.md)。下面保留开跑时的首答快照，方便核对各组早期的实际回包。", "",
            f"截至 {index['receipt_snapshot']}，{len(conditions)} 种有盘或生日算法的条件共登记 {totals['planned']} 个模型与命盘组合，已确认提交 {totals['submitted']} 个。其中 {len(received_conditions)} 种条件收到完整首答，共 {full_answers} 盘，每盘五题。无盘对照和技术补测单列。","",
            f"OpenAI 账户因余额耗尽于 {index['account_stop']['at']}停止派发 Astra。表中每盘只统计第一次尝试，已提交含完整首答及有服务端收件证据的其他状态。未取得服务端收件证据的尝试列入“提交未确认”。“未派”包括有记录证实在提交前中断的 {totals['pre_submission_failure']} 盘。","",
            "|具体配置|登记盘次|已提交|完整首答|流中断|服务端失败|内容过滤|长度上限|在途|提交未确认|未派|依据|","|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"]

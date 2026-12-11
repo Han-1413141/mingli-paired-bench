@@ -230,6 +230,7 @@ def render(data):
                 if c in g["makeups"]: detail += "，补测"+LABELS[g["makeups"][c]["status"]]
                 missing.append(f"{c} {detail}")
         lines.append(f"|{g['name']}|{g['first_totals']['cases']}/6|{n}/6|{'。'.join(missing)}|")
+    lines.extend(["", "C086 的印度 Lahiri 补测曾收到 HTTP 200，流中断时没有终答。20:28 通过已有响应 ID 回读一次，官方返回 404。藏式组的请求体已经发出，等候响应头时断开，未取得服务端状态或响应 ID。两份原件已保留，现有成绩未增加答卷。[只读回收记录](../data/sources/step-hk30-c086-recovery.json)"])
     lines.extend(["","以上统计只含这六例 30 道原题。85 题、100 题等独立卷另计。运行 `python scripts/build_step_hk30_six_case_results.py --check` 可从公开 JSON 核对本页及[逐题成绩 CSV](../data/sources/step-hk30-six-case-items.csv)。"])
     return "\n".join(lines)+"\n"
 

@@ -1,0 +1,53 @@
+{
+  "schema": "step-classic-rag/first-intake/1",
+  "case_id": "C005",
+  "model": "step-5",
+  "effort": "max",
+  "status": "completed",
+  "study_sha256": "463533176ed3fe1e28c932c71bdd6a9eb933f8cdf3e170bed6b1d45909d5abe9",
+  "runtime_sha256": "77671d41b9d6e666744790c25189aac88c412bc5e2db8b61af60cfdd06bbefb4",
+  "appendix_sha256": "375274dfe2622789e5570cbb9d221831577bc620ab7545230ede42ecfb55f62b",
+  "tool_count": 15,
+  "native_completed_rounds": 4,
+  "valid_answers": 5,
+  "at": "2026-12-11T12:18:56.107599+00:00",
+  "rag_calls": 0,
+  "transport_receipt_sha256": "89bfe60040d14000f58f9fc15ff8e864575b920e338ab380b19b5492570911d0",
+  "blind_verification_sha256": "01ec41bdbcd05a550ea753c4fe60dc214713119b9b18ac43cba9da66056f5146",
+  "outcome_sha256": "82fee0679173e5f860d6ee0b185dbff4b80546f3db6cdd7036be06f8656ef88a",
+  "private_scored_csv_sha256": "f7ad78d1facd5484ce7ff7111a4b49f0436eead5881695da211b1d2744807144",
+  "correct": 2,
+  "same_runtime_control_answer_available": false,
+  "choices": [
+    {
+      "item_id": "Q015",
+      "choice": "C",
+      "accepted": "E",
+      "correct": false
+    },
+    {
+      "item_id": "Q016",
+      "choice": "B",
+      "accepted": "B",
+      "correct": true
+    },
+    {
+      "item_id": "Q017",
+      "choice": "B",
+      "accepted": "A",
+      "correct": false
+    },
+    {
+      "item_id": "Q018",
+      "choice": "C",
+      "accepted": "C",
+      "correct": true
+    },
+    {
+      "item_id": "Q019",
+      "choice": "B",
+      "accepted": "A",
+      "correct": false
+    }
+  ]
+}
