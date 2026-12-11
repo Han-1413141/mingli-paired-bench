@@ -1,0 +1,95 @@
+{
+  "purpose": "独立公开证据复核，单列于被测答卷与赛事判分",
+  "official_stream": {
+    "start_utc": "2026-12-11T12:44:17.042849+00:00",
+    "end_utc": "2026-12-11T12:49:29.741143+00:00",
+    "status": "completed",
+    "done": true,
+    "http_status": 200,
+    "native_model": "step-5",
+    "requested_effort": "max",
+    "finish_reason": "stop",
+    "frames": 14899,
+    "response_bytes": 6838444,
+    "usage": {
+      "completion_tokens": 36524,
+      "completion_tokens_details": {
+        "reasoning_tokens": 31516
+      },
+      "prompt_tokens": 12180,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 48704
+    },
+    "request_sha256": "abf20c6cedd760d10f08bfe78a7746b41877e8991fc4b5d692e2c3db396bc5e3",
+    "response_sha256": "5318058ac5fe63368de1da59b5a0f1ea2879feb171792397f32e18ad85a0de0c",
+    "answer_sha256": "28b964c8e0e7adfca8b91606092ab10186215fcced8d71e02dedb759ed704d06"
+  },
+  "snapshot": {
+    "data/protocols/option-order.json": {
+      "public_source_sha256": "3f58c2b9e27d76eee469e9076d182d811b2254fa1370046deb5b3989a98e12e2",
+      "sent_excerpt_sha256": "fc73d6c6a2877e4b856a794f42d7b914ec2d6c8ccdb5be2398661682974c9744"
+    },
+    "data/step-native-products/results/README.md": {
+      "public_source_sha256": "0327119d37b95ccc50fa62e1eac35a13fdb2600e81f97fa9f022acf70ab04438",
+      "sent_excerpt_sha256": "376d312d17aa293876a9ae1f061d42b593f2b8540cdd659cc801d90fbae66f41"
+    },
+    "data/step-native-products/results/choices.csv": {
+      "public_source_sha256": "d0b6033600711eb74eee23e33b3270b7bd45fdfb5cd9e57fb83a0e9b96541baa",
+      "sent_excerpt_sha256": "d0b6033600711eb74eee23e33b3270b7bd45fdfb5cd9e57fb83a0e9b96541baa"
+    },
+    "docs/classic-rag-100-stage.md": {
+      "public_source_sha256": "32b8dc5c597f379ca27871b565a9c01b5506177d2c563bb8e84450b3a2a76437",
+      "sent_excerpt_sha256": "5eabec94ede141422f639248d7d9080a0aa7cc387c98d9db232941ba0e9ca8fb"
+    },
+    "docs/option-order-results.md": {
+      "public_source_sha256": "d36d220367e28a15790c1331af344e7cdec95a786d72ec6bbe0d96c47f25ef3f",
+      "sent_excerpt_sha256": "d36d220367e28a15790c1331af344e7cdec95a786d72ec6bbe0d96c47f25ef3f"
+    }
+  },
+  "findings": {
+    "旧规约": {
+      "组盘单位": 41,
+      "有效题": 140,
+      "计划题": 205,
+      "正确": 27
+    },
+    "新规约": {
+      "组盘单位": 15,
+      "有效题": 35,
+      "计划题": 75,
+      "正确": 12
+    },
+    "同规约C022": [
+      4,
+      0,
+      12,
+      4
+    ],
+    "跨规约C009": [
+      1,
+      0,
+      1,
+      8
+    ],
+    "配对计数顺序": [
+      "双方正确",
+      "产品独对",
+      "自研独对",
+      "双方错误"
+    ],
+    "技术缺答": "C021 四组本地 SQLite 中断，C008/C021 自研在 TLS 阶段中断且零 POST。",
+    "RAG": "C005 2/5、零古籍检索及零同规约有效配对，未提供可归因的 RAG 效果。",
+    "换序": "按原题选项ID还原语义，原序复答和换序分别统计。公布的三种对照为 5/35/10 次有效配对，快照只支持汇总复算。"
+  },
+  "schema": "step-native-products/direct-model-review/1",
+  "exact_choices_commit": "c05936bafb3fe76d58953ff152e1c20adedb338e",
+  "request_roles": [
+    "user"
+  ],
+  "request_tools": 0,
+  "paid_review_requests": 1,
+  "scored_subject": false,
+  "intake_sha256": "f5dc88d18ad0f1686d2e530c4ab5c3a89b7a4cda2e3a41fde12d823dc59ae35e"
+}

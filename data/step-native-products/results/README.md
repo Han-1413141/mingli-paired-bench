@@ -1,6 +1,6 @@
 # Step-5 七组工具的同盘首答
 
-这是当前试测的动态快照，七组首试均已结束的命例才列入。同一研究的归档版本以发布时的快照为准。每组计划参加四届赛事的 20 盘、100 道题。目前有 8 盘的七组首试均已结束，命例编号为 C004、C005、C006、C007、C008、C009、C021、C022。
+这是当前试测的动态快照，七组首试均已结束的命例才列入。同一研究的归档版本以发布时的快照为准。每组计划参加四届赛事的 20 盘、100 道题。目前有 9 盘的七组首试均已结束，命例编号为 C004、C005、C006、C007、C008、C009、C021、C022、C023。
 
 模型和题卷保持原登记。第一版每盘最多调用工具 40 次，每阶段最多请求模型 12 次。旧版已领取的 41 个首试保留原件。后续版本撤销这两类次数上限，按实际收件分列。
 
@@ -13,13 +13,13 @@
 | 第一版 | [bazi-ziwei（八字、紫微合盘）](https://github.com/dzcmemory-web/bazi-ziwei-skills/tree/2cde65c2b289666dec5924a3086f3c86386bcbc3) | 6 | 10/30 | 1 | 3 |
 | 第一版 | [mingyu-mcp 0.4.3](https://github.com/Brhiza/mingyu) | 6 | 20/30 | 2 | 2 |
 | 第一版 | 自研命理 CLI | 4 | 0/20 | — | 4 |
-| 无次数上限版 | [Cantian bazi-mcp 0.1.0](https://github.com/cantian-ai/bazi-mcp) | 1 | 5/5 | 2 | 0 |
-| 无次数上限版 | [bazi-pai-pan（八字排盘）](https://github.com/jinchenma94/bazi-skill/tree/112a5d84cd1a001a0038cafca3be68d93e4c0cc9) | 2 | 5/10 | 1 | 1 |
-| 无次数上限版 | [mingli-skills（奇门模块）](https://github.com/weizeW/mingli-skills/tree/c16eca0964ec79268aa20415c09a9ce242b8c009) | 2 | 5/10 | 1 | 1 |
-| 无次数上限版 | [taibu-divination（八字模块）](https://github.com/hhszzzz/taibu/tree/4b2a51a97390179ebe219ecbfb6646047b8aaba4) | 2 | 5/10 | 0 | 1 |
-| 无次数上限版 | [bazi-ziwei（八字、紫微合盘）](https://github.com/dzcmemory-web/bazi-ziwei-skills/tree/2cde65c2b289666dec5924a3086f3c86386bcbc3) | 2 | 0/10 | — | 2 |
-| 无次数上限版 | [mingyu-mcp 0.4.3](https://github.com/Brhiza/mingyu) | 2 | 5/10 | 3 | 1 |
-| 无次数上限版 | 自研命理 CLI | 4 | 10/20 | 5 | 2 |
+| 无次数上限版 | [Cantian bazi-mcp 0.1.0](https://github.com/cantian-ai/bazi-mcp) | 2 | 10/10 | 4 | 0 |
+| 无次数上限版 | [bazi-pai-pan（八字排盘）](https://github.com/jinchenma94/bazi-skill/tree/112a5d84cd1a001a0038cafca3be68d93e4c0cc9) | 3 | 10/15 | 4 | 1 |
+| 无次数上限版 | [mingli-skills（奇门模块）](https://github.com/weizeW/mingli-skills/tree/c16eca0964ec79268aa20415c09a9ce242b8c009) | 3 | 5/15 | 1 | 2 |
+| 无次数上限版 | [taibu-divination（八字模块）](https://github.com/hhszzzz/taibu/tree/4b2a51a97390179ebe219ecbfb6646047b8aaba4) | 3 | 10/15 | 3 | 1 |
+| 无次数上限版 | [bazi-ziwei（八字、紫微合盘）](https://github.com/dzcmemory-web/bazi-ziwei-skills/tree/2cde65c2b289666dec5924a3086f3c86386bcbc3) | 3 | 5/15 | 4 | 2 |
+| 无次数上限版 | [mingyu-mcp 0.4.3](https://github.com/Brhiza/mingyu) | 3 | 10/15 | 5 | 1 |
+| 无次数上限版 | 自研命理 CLI | 5 | 15/25 | 8 | 2 |
 
 ### 已有原件可核对的未交卷情况
 

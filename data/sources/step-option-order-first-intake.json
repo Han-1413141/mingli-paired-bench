@@ -1,0 +1,55 @@
+{
+  "schema": "step-option-order/first-intake/1",
+  "as_of": "2026-12-11T20:43:43+08:00",
+  "model": "step-5",
+  "effort": "max",
+  "case_id": "C006",
+  "form": "rot1",
+  "planned_new_forms": 17,
+  "valid_choices": 5,
+  "correct": 0,
+  "evidence": {
+    "operations_sha256": "39d949f579c0564882940a5432db9a7b81cdbe2dac629369b0cb0223f16e2d6e",
+    "research_sha256": "1f638e48cc3c9d6e45a1a92ad47d80b84dcdd01cd4368a53ccc3fdf66cd15efa",
+    "outcome_sha256": "7667082425b35b2a84dd87a3aee127ca9b6a6c61da07744e768a2a2c35d086f8",
+    "evidence_sha256": "6e1da766acd27d190612a28b326eb4873c64361f756d529380247abdc574deca",
+    "result_sha256": "889bc2ff19e96e6d06c802fef970431c1300df04a0e9f5b7605b6b54737a64b3",
+    "native_completed_rounds": 8,
+    "tool_count": 46
+  },
+  "stage_analysis_sha256": "1d102081a68c44bfadd6f6f6982f7b19a8af314df176eedf91564a85d5fb8804",
+  "stage_receipts_sha256": "b5e1a69a477d49e8256b090876c65bc4a159587c583d9a55c8223fea36e2ce89",
+  "item_choices": [
+    {
+      "item_id": "Q020",
+      "displayed_option": "B",
+      "original_option": "A",
+      "correct": false
+    },
+    {
+      "item_id": "Q021",
+      "displayed_option": "D",
+      "original_option": "C",
+      "correct": false
+    },
+    {
+      "item_id": "Q022",
+      "displayed_option": "E",
+      "original_option": "A",
+      "correct": false
+    },
+    {
+      "item_id": "Q023",
+      "displayed_option": "A",
+      "original_option": "B",
+      "correct": false
+    },
+    {
+      "item_id": "Q024",
+      "displayed_option": "E",
+      "original_option": "D",
+      "correct": false
+    }
+  ],
+  "paired_original_repeat_available_at_snapshot": false
+}

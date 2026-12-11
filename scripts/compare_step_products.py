@@ -72,6 +72,12 @@ def snapshot(choices_path, receipts_path, registration_path):
     for arm in sorted(arms - {CONTROL}):
         mixed = {case for case in closed if cells[case, arm]["protocol_version"]
                  != cells[case, CONTROL]["protocol_version"]}
+        operating_revisions = []
+        for case in sorted(closed):
+            product = cells[case, arm].get("operations_sha256")
+            control = cells[case, CONTROL].get("operations_sha256")
+            operating_revisions.append(dict(case_id=case, product=product, control=control,
+                                            both_documented_and_equal=bool(product and product == control)))
         strata = []
         for version in VERSIONS:
             same_version = {case for case in closed - mixed
@@ -85,7 +91,8 @@ def snapshot(choices_path, receipts_path, registration_path):
                         right.append(choices[case, arm][item])
                 contrast = paired_contrast(left, right, True, SEED, DRAWS)
                 strata.append(dict(protocol_version=version, scope=label, **contrast))
-        comparisons.append(dict(arm=arm, mixed_protocol_cases=sorted(mixed), strata=strata))
+        comparisons.append(dict(arm=arm, mixed_protocol_cases=sorted(mixed),
+                                operating_revisions=operating_revisions, strata=strata))
 
     return dict(
         schema="step-native-products/paired-comparison/1",

@@ -1,0 +1,15 @@
+{
+  "schema": "step-native-products/concurrency-observed/1",
+  "samples": 25,
+  "first_sample_at": "2026-12-11T12:34:00.849987+00:00",
+  "last_sample_at": "2026-12-11T12:44:01.062050+00:00",
+  "peak_at": "2026-12-11T12:43:30.512150+00:00",
+  "peak_concurrent_confirmed_processes": 12,
+  "workers_at_peak": {
+    "tool_product_comparison": 6,
+    "classic_retrieval": 5,
+    "option_order": 1
+  },
+  "free_physical_memory_mib_at_peak": 2624,
+  "local_trace_sha256": "351aa87cdbd4c74803012496e608c64ff1414d0aa40ccde322cb553ca558a68e"
+}
