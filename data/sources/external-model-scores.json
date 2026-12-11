@@ -8734,5 +8734,107 @@
     "LookFate's five generic models cite the BaziQA early report. They are represented once in the baziqa-original-report rows.",
     "AuraMate's article gives product percentages without public item predictions or a repetition count. Its historical champion percentages use another denominator.",
     "The exact subset score for a champion is not available. No annual human score was projected onto that subset."
+  ],
+  "new_measurements_2023": [
+    {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "arm": "self_cli",
+      "repetition": 1,
+      "all": {
+        "questions": 40,
+        "valid": 40,
+        "hits": 14
+      },
+      "strict": {
+        "questions": 15,
+        "valid": 15,
+        "hits": 3
+      },
+      "strict_with_common_birth": {
+        "questions": 5,
+        "valid": 5,
+        "hits": 1
+      },
+      "contest_rule": {
+        "points": 11,
+        "maximum": 30
+      },
+      "source_batch_sha256": "5d38316c066c78e5ae321f229e8ed7a84dea6540d718f06cabfe466e88e22861",
+      "registration_sha256": "aaa77e8803a94f09d96ef91fa42278b712d54b2e28111e6d9da7302756de18d3",
+      "raw_diff_vs_each_winner": [
+        -7,
+        -6,
+        -5,
+        -5,
+        -5,
+        -4,
+        -4
+      ],
+      "contest_rule_diff_vs_each_winner": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "raw_diff_vs_gpt6_bazi_thick_runs": [
+        2,
+        -1,
+        1
+      ]
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "arm": "self_cli",
+      "repetition": 1,
+      "all": {
+        "questions": 40,
+        "valid": 40,
+        "hits": 18
+      },
+      "strict": {
+        "questions": 15,
+        "valid": 15,
+        "hits": 3
+      },
+      "strict_with_common_birth": {
+        "questions": 5,
+        "valid": 5,
+        "hits": 0
+      },
+      "contest_rule": {
+        "points": 14,
+        "maximum": 30
+      },
+      "source_batch_sha256": "81a42e06d8bcaf971092c6a14fad5f3b415e89b02dfc4e316c4e55e57a08bfee",
+      "registration_sha256": "aaa77e8803a94f09d96ef91fa42278b712d54b2e28111e6d9da7302756de18d3",
+      "raw_diff_vs_each_winner": [
+        -3,
+        -2,
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "contest_rule_diff_vs_each_winner": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "raw_diff_vs_gpt6_bazi_thick_runs": [
+        6,
+        3,
+        5
+      ]
+    }
   ]
 }
