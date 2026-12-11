@@ -8,12 +8,14 @@
     "coverage-review-register.json": "3e6f45c6b9bc2aee06a80b68eb96883673c395022cc8e1ed95581dac7c9644ad",
     "coverage-review-decisions-asia.json": "d62c67731c2521b8d044fb4a61cf1230c49655587cd2b7438349973b623c1b67",
     "coverage-review-decisions-china.json": "6ef6e7a8a01070fbe97cba0b295ec5de4b0cd30f31e3824cf6a3ee4877b136ef",
+    "coverage-review-decisions-liuren.json": "5f5e6a707d1524f8845ee07e3b4bf55d2bdbcd22c6ebd9e6d8443344c3086f75",
     "coverage-review-decisions-modern.json": "ed4678e50b2a724e65813a3217179d506adea436d7a5af11e5834b9fa363a843",
     "coverage-review-decisions-other-inputs.json": "473b53c2f9da831451d7a27aacbfe8fe9e6659d6e0e90c4415516bca39b1763b",
+    "coverage-review-decisions-popular-zodiac.json": "319b1fb932d82c6d6151ee272ef8183970a2a64342fcc6b9d4b8071a0a07f134",
     "coverage-review-decisions-world.json": "b00f5898fd4d60fbb3712f67e9918a0fa5b82c71d2e67374a83b3e929fe5eeb8"
   },
   "original_rows": 70,
-  "total_rows": 155,
+  "total_rows": 159,
   "kinds": {
     "family": "体系家族",
     "method": "具体方法",
@@ -5177,6 +5179,193 @@
       "review_sources": []
     },
     {
+      "register": "other-inputs",
+      "id": "xiaoliuren",
+      "name": "小六壬",
+      "kind": "method",
+      "region": "中国",
+      "input": "起问时的农历月、日和时支。按所据版本注明初一从哪一位起算，遇闰月注明所取月序。",
+      "assessment": "核对月、日、时依次落在哪一位。赛事版用六爻原案的起问时间重排了52盘，每盘一道题，未收这些原案的小六壬人类答卷。",
+      "task_group": "问时占卜",
+      "aliases": [
+        "报时起课法",
+        "小六壬课时"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:liuren"
+        },
+        {
+          "type": "compare",
+          "target": "east-asia:onepalm"
+        }
+      ],
+      "conditions": [],
+      "note": "依次在大安、留连、速喜、赤口、小吉、空亡六位轮数，所占的是起问当时的事。大六壬问事另排四课三传；《看命一掌金》依出生年支、月、日、时排命。",
+      "sources": [
+        {
+          "id": "OI-XLR-MING",
+          "title": "《多能鄙事》卷八〈小六壬课时〉，影印本第196页",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Shanghai_%E5%A4%9A%E8%83%BD%E9%84%99%E4%BA%8B%E5%8D%81%E4%BA%8C%E5%8D%B7.pdf#page=196",
+          "role": "primary"
+        },
+        {
+          "id": "OI-XLR-DICT",
+          "title": "教育部《重编国语辞典修订本》「小六壬」",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=106732&la=0&powerMode=0",
+          "role": "independent"
+        },
+        {
+          "id": "OI-XLR-TRANS",
+          "title": "中国哲学书电子化计划《多能鄙事》卷八，正月初一起留连例",
+          "url": "https://ctext.org/wiki.pl?chapter=837964&if=gb",
+          "role": "primary"
+        },
+        {
+          "id": "OI-XLR-CODE",
+          "title": "独立占卜赛事版 v1.4.0，小六壬排课函数 small",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/chart_plugins/liuren.py#L257-L276",
+          "role": "primary"
+        },
+        {
+          "id": "OI-XLR-PAIRED",
+          "title": "独立占卜赛事版 v1.4.0，小六壬重排题卷清单",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/paired/xiaoliuren/manifest.json",
+          "role": "primary"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "《多能鄙事》专列小六壬课时，举失物、行人等问事。《重编国语辞典修订本》单列「小六壬」，释为在三指上轮数月、日、时。",
+          "source_ids": [
+            "OI-XLR-MING",
+            "OI-XLR-DICT"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "赛事版取初一与本月同位、闰月沿用本月序，正月初一子时落大安。《多能鄙事》同一时点落留连。两种起数法须分别核对。",
+        "source_ids": [
+          "OI-XLR-CODE",
+          "OI-XLR-MING",
+          "OI-XLR-TRANS"
+        ]
+      },
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有52案同案重排",
+        "catalog_ids": [
+          "cn.xiaoliuren"
+        ],
+        "interfaces": [
+          "xiaoliuren"
+        ],
+        "scored_sets": [
+          {
+            "layer": "paired",
+            "method": "xiaoliuren",
+            "manifest": "paired/xiaoliuren/manifest.json",
+            "cases": 52,
+            "scored_slots": 52
+          }
+        ]
+      },
+      "uid": "other-inputs:xiaoliuren",
+      "origin": "coverage-review-decisions-liuren.json",
+      "previous_notes": [],
+      "review_sources": []
+    },
+    {
+      "register": "other-inputs",
+      "id": "jinkoujue",
+      "name": "六壬神课金口诀",
+      "kind": "branch",
+      "region": "中国",
+      "input": "原问、占日干支、时支、月将、昼夜贵神取法及问者当时所立或所坐的方位（地分）。",
+      "assessment": "从地分、占时等资料排出四位，逐项对照原书。用于现实事件题时，需要事前记下地分并保留独立的结局记录。",
+      "task_group": "问时与方位占卜",
+      "aliases": [
+        "金口诀",
+        "大六壬金口诀",
+        "神课金口诀"
+      ],
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "other-inputs:liuren"
+        }
+      ],
+      "conditions": [],
+      "note": "〈入式歌解〉从来人所在方位立地分，取月将、贵神和人元组成四位。明刊内封题名载有「大六壬」，据其书名和起课规则列作大六壬问事分支。",
+      "sources": [
+        {
+          "id": "OI-JK-NCL",
+          "title": "国家图书馆中文古籍联合目录，新加坡国立大学图书馆藏《神课金口诀》明万历三十四年刻本，E3004",
+          "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=e32c82571f894c0ca015e9ca9354c1ebfDkwMjEyNA2.8JoDp0OCtvVuSe2J2Dgjs6YcIlTE2UQyFtcpaZYM3fo_&page=7534&sourceWhereString=&whereString=IChOVUxMSUYoQ3JlYXRlcl9OYW1lLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9Xcml0ZXIsICcgJykgaXMgTlVMTCBhbmQgTlVMTElGKEpvdXJuYWxfV3JpdGVyLCAnICcpIGlzIE5VTEwgKSA1.cHNKVlDaZLqmac_B_QboEZhR4vv4gJ8MEx7vCx6fK8U_",
+          "role": "primary"
+        },
+        {
+          "id": "OI-JK-CINII",
+          "title": "CiNii Books《六壬神課金口訣》，东京外国语大学附属图书馆藏上海校经山房三卷石印本",
+          "url": "https://ci.nii.ac.jp/ncid/BB23467247",
+          "role": "independent"
+        },
+        {
+          "id": "OI-JK-RULE",
+          "title": "《六壬神课金口诀》卷上〈入式歌解〉影印本，第19至20页",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/SSID-13003471_%E5%85%AD%E5%A3%AC%E7%A5%9E%E8%AA%B2_%E4%B8%8A%E3%80%81%E4%B8%8B.pdf#page=20",
+          "role": "primary"
+        },
+        {
+          "id": "OI-JK-VALID",
+          "title": "独立占卜赛事版 v1.4.0，四位古例对校记录",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/chinese_special_v13/validation.json",
+          "role": "primary"
+        },
+        {
+          "id": "OI-JK-CAT",
+          "title": "独立占卜赛事版 v1.4.0，cn.jinkou 的程序和评分卷登记",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "新加坡国立大学图书馆藏1606年金陵富春堂六卷本，另有别录一卷；东京外国语大学藏上海校经山房三卷石印本。",
+          "source_ids": [
+            "OI-JK-NCL",
+            "OI-JK-CINII"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "独立占卜赛事版公开了四位排课程序。据该版对校，54组古例中40组的四位全部相合，14组至少一位有异。该版未收本法的断事评分卷。",
+        "source_ids": [
+          "OI-JK-RULE",
+          "OI-JK-VALID",
+          "OI-JK-CAT"
+        ]
+      },
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有四位排课与古例对校，无本法断事题",
+        "catalog_ids": [
+          "cn.jinkou"
+        ],
+        "interfaces": [
+          "jinkoujue"
+        ],
+        "scored_sets": []
+      },
+      "uid": "other-inputs:jinkoujue",
+      "origin": "coverage-review-decisions-liuren.json",
+      "previous_notes": [],
+      "review_sources": []
+    },
+    {
       "register": "global",
       "id": "ladini",
       "kind": "method",
@@ -8535,6 +8724,154 @@
       "uid": "other-inputs:sanhe",
       "origin": "coverage-review-decisions-other-inputs.json",
       "influence": [],
+      "previous_notes": [],
+      "review_sources": []
+    },
+    {
+      "register": "east-asia",
+      "id": "birth-year-animal",
+      "name": "生肖年命与生肖运程",
+      "kind": "method",
+      "region": "中国民俗及当代中文出版物",
+      "input": "按出生日期和所用历法确定出生年属相。查流年运程还需目标年份及所据刊物。先注明以农历正月初一还是立春换年。",
+      "assessment": "可核对出生属相、目标年是否本命年，以及读者在指定刊物中对应哪一段。生肖年命用出生属相谈人生，年度专栏按属相谈某年的事业、感情等事项。",
+      "aliases": [
+        "生肖算命",
+        "属相算命",
+        "十二生肖运程",
+        "生肖流年运势",
+        "本命年运势"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "east-asia:EA01"
+        }
+      ],
+      "conditions": [],
+      "note": "十二生肖在历法中配十二地支纪年。将出生属相用于解释个人命运，才属本条用途。这里的年命指按属相论命；六十甲子纳音和子平四柱另有条目。",
+      "sources": [
+        {
+          "id": "PZ-CALENDAR",
+          "title": "香港天文台《十二生肖》",
+          "url": "https://www.hko.gov.hk/tc/gts/time/12animals.htm",
+          "role": "历法资料，列生肖与地支的对应"
+        },
+        {
+          "id": "PZ-NEWYEAR",
+          "title": "新华社《何时出生为“马宝宝”？》，南开大学转载",
+          "url": "https://news.nankai.edu.cn/mtnk/system/2014/02/07/000165214.shtml",
+          "role": "民俗与天文专家说明农历生肖年界"
+        },
+        {
+          "id": "PZ-ANNUAL",
+          "title": "香港《东方日报》2025年1月29日生肖运程，含蛇、马、羊三段",
+          "url": "https://hk.on.cc/hk/bkn/cnt/entertainment/20250129/bkn-20250129110028214-0129_00862_001.html",
+          "role": "按出生属相刊出流年断辞的原例，作者以立春换年"
+        },
+        {
+          "id": "PZ-DRAGON",
+          "title": "Mocan 与 Yu，Can Superstition Create a Self-Fulfilling Prophecy? School Outcomes of Dragon Children in China",
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/712476",
+          "role": "研究生肖年命信念及其与父母期望、教育投入的联系"
+        },
+        {
+          "id": "PZ-REPEAT",
+          "title": "Fisman 等，Superstition and Risk Taking: Evidence from “Zodiac Year” Beliefs in China",
+          "url": "https://doi.org/10.1287/mnsc.2022.4594",
+          "role": "研究本命年信念与风险选择"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "香港《东方日报》的蛇年专栏按属相分述运势。另有实证研究分别考察龙年出生者家庭的教育期望，以及人们在本命年的风险选择。",
+          "source_ids": [
+            "PZ-ANNUAL",
+            "PZ-DRAGON",
+            "PZ-REPEAT"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "按所选年界查年支，再以年支取属相。出生年与目标年属相相同即为本命年，每十二年重逢。专栏的吉凶断辞随作者和年份而异，引用时保留原刊。",
+        "source_ids": [
+          "PZ-CALENDAR",
+          "PZ-NEWYEAR",
+          "PZ-ANNUAL",
+          "PZ-REPEAT"
+        ]
+      },
+      "uid": "east-asia:birth-year-animal",
+      "origin": "coverage-review-decisions-popular-zodiac.json",
+      "previous_notes": [],
+      "review_sources": []
+    },
+    {
+      "register": "global",
+      "id": "sun-sign-columns",
+      "name": "太阳星座占星与报刊星座运程",
+      "kind": "branch",
+      "region": "近现代英美报刊及西方大众占星",
+      "input": "读者按出生月日对照指定刊物的十二星座日期表，查运程时另取所读期次。精确判定出生时太阳所在的热带黄道宫，换宫日还需出生年份、时刻和时区。",
+      "assessment": "可核对所读栏目、所属太阳星座与所引期次。同一星座的读者在同一期读到同一段运程。个人全盘另需月亮、行星等位置，计算上升点与宫位还需出生时刻和地点。",
+      "aliases": [
+        "太阳星座",
+        "报刊星座",
+        "星座运程",
+        "十二星座运势",
+        "sun-sign astrology",
+        "sun sign astrology",
+        "newspaper horoscopes"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:psych"
+        }
+      ],
+      "conditions": [],
+      "note": "1930年《Sunday Express》为玛格丽特公主刊出的个人出生星盘，是报刊占星传播史中的一例。美国《American Astrology》从1933年3月创刊号起，定期刊出分为十二段的运程，供读者按出生日期查阅。",
+      "sources": [
+        {
+          "id": "PZ-CAMPION",
+          "title": "Nicholas Campion，Prophecy, Cosmology and the New Age Movement，第7章 Sun Sign Astrology，尤见正文第145–147页",
+          "url": "https://researchspace.bathspa.ac.uk/1453/1/Nicholas%20Campion%20-%202004.pdf#page=149",
+          "role": "大学学位论文，查考英美早期杂志与报纸的栏名、期次和分段方式"
+        },
+        {
+          "id": "PZ-PRESS",
+          "title": "Smithsonian Magazine，How Are Horoscopes Still a Thing?",
+          "url": "https://www.smithsonianmag.com/history/how-are-horoscopes-still-thing-180957701/",
+          "role": "报刊史与专栏作者访谈，区分个人出生星盘和按太阳星座分组的读者栏目"
+        },
+        {
+          "id": "PZ-INGRESS",
+          "title": "Cafe Astrology，Sun Sign Changes: Cusp",
+          "url": "https://cafeastrology.com/sunsignbornonacusp.html",
+          "role": "从业网站的太阳换宫时刻与时区对照说明"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Campion 对照1930年代英美刊物，记载十二段式星座运程从占星杂志进入大众报刊。《Smithsonian Magazine》另访谈了英国报刊的专栏作者和编辑。",
+          "source_ids": [
+            "PZ-CAMPION",
+            "PZ-PRESS"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "查旧报刊用当期印出的日期范围。若按星历定太阳星座，则将热带黄道从春分点起均分十二宫，每宫30度，取出生时太阳所在的一宫。换宫当天按时刻判定。这一步给出所属星座，专栏文字另据原刊。",
+        "source_ids": [
+          "PZ-CAMPION",
+          "PZ-PRESS",
+          "PZ-INGRESS"
+        ]
+      },
+      "uid": "global:sun-sign-columns",
+      "origin": "coverage-review-decisions-popular-zodiac.json",
       "previous_notes": [],
       "review_sources": []
     },

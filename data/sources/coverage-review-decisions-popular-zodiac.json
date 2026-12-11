@@ -1,0 +1,147 @@
+{
+  "schema": "system-coverage-decisions/1",
+  "as_of": "2026-12-11",
+  "scope": "中文生肖年命、生肖运程与近现代西方太阳星座报刊专栏。两项均为资料与规则登记。",
+  "additions": [
+    {
+      "register": "east-asia",
+      "id": "birth-year-animal",
+      "name": "生肖年命与生肖运程",
+      "kind": "method",
+      "region": "中国民俗及当代中文出版物",
+      "input": "按出生日期和所用历法确定出生年属相。查流年运程还需目标年份及所据刊物。先注明以农历正月初一还是立春换年。",
+      "assessment": "可核对出生属相、目标年是否本命年，以及读者在指定刊物中对应哪一段。生肖年命用出生属相谈人生，年度专栏按属相谈某年的事业、感情等事项。",
+      "aliases": [
+        "生肖算命",
+        "属相算命",
+        "十二生肖运程",
+        "生肖流年运势",
+        "本命年运势"
+      ],
+      "related": [
+        {
+          "type": "shares_concepts",
+          "target": "east-asia:EA01"
+        }
+      ],
+      "conditions": [],
+      "note": "十二生肖在历法中配十二地支纪年。将出生属相用于解释个人命运，才属本条用途。这里的年命指按属相论命；六十甲子纳音和子平四柱另有条目。",
+      "sources": [
+        {
+          "id": "PZ-CALENDAR",
+          "title": "香港天文台《十二生肖》",
+          "url": "https://www.hko.gov.hk/tc/gts/time/12animals.htm",
+          "role": "历法资料，列生肖与地支的对应"
+        },
+        {
+          "id": "PZ-NEWYEAR",
+          "title": "新华社《何时出生为“马宝宝”？》，南开大学转载",
+          "url": "https://news.nankai.edu.cn/mtnk/system/2014/02/07/000165214.shtml",
+          "role": "民俗与天文专家说明农历生肖年界"
+        },
+        {
+          "id": "PZ-ANNUAL",
+          "title": "香港《东方日报》2025年1月29日生肖运程，含蛇、马、羊三段",
+          "url": "https://hk.on.cc/hk/bkn/cnt/entertainment/20250129/bkn-20250129110028214-0129_00862_001.html",
+          "role": "按出生属相刊出流年断辞的原例，作者以立春换年"
+        },
+        {
+          "id": "PZ-DRAGON",
+          "title": "Mocan 与 Yu，Can Superstition Create a Self-Fulfilling Prophecy? School Outcomes of Dragon Children in China",
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/712476",
+          "role": "研究生肖年命信念及其与父母期望、教育投入的联系"
+        },
+        {
+          "id": "PZ-REPEAT",
+          "title": "Fisman 等，Superstition and Risk Taking: Evidence from “Zodiac Year” Beliefs in China",
+          "url": "https://doi.org/10.1287/mnsc.2022.4594",
+          "role": "研究本命年信念与风险选择"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "香港《东方日报》的蛇年专栏按属相分述运势。另有实证研究分别考察龙年出生者家庭的教育期望，以及人们在本命年的风险选择。",
+          "source_ids": [
+            "PZ-ANNUAL",
+            "PZ-DRAGON",
+            "PZ-REPEAT"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "按所选年界查年支，再以年支取属相。出生年与目标年属相相同即为本命年，每十二年重逢。专栏的吉凶断辞随作者和年份而异，引用时保留原刊。",
+        "source_ids": [
+          "PZ-CALENDAR",
+          "PZ-NEWYEAR",
+          "PZ-ANNUAL",
+          "PZ-REPEAT"
+        ]
+      }
+    },
+    {
+      "register": "global",
+      "id": "sun-sign-columns",
+      "name": "太阳星座占星与报刊星座运程",
+      "kind": "branch",
+      "region": "近现代英美报刊及西方大众占星",
+      "input": "读者按出生月日对照指定刊物的十二星座日期表，查运程时另取所读期次。精确判定出生时太阳所在的热带黄道宫，换宫日还需出生年份、时刻和时区。",
+      "assessment": "可核对所读栏目、所属太阳星座与所引期次。同一星座的读者在同一期读到同一段运程。个人全盘另需月亮、行星等位置，计算上升点与宫位还需出生时刻和地点。",
+      "aliases": [
+        "太阳星座",
+        "报刊星座",
+        "星座运程",
+        "十二星座运势",
+        "sun-sign astrology",
+        "sun sign astrology",
+        "newspaper horoscopes"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "global:psych"
+        }
+      ],
+      "conditions": [],
+      "note": "1930年《Sunday Express》为玛格丽特公主刊出的个人出生星盘，是报刊占星传播史中的一例。美国《American Astrology》从1933年3月创刊号起，定期刊出分为十二段的运程，供读者按出生日期查阅。",
+      "sources": [
+        {
+          "id": "PZ-CAMPION",
+          "title": "Nicholas Campion，Prophecy, Cosmology and the New Age Movement，第7章 Sun Sign Astrology，尤见正文第145–147页",
+          "url": "https://researchspace.bathspa.ac.uk/1453/1/Nicholas%20Campion%20-%202004.pdf#page=149",
+          "role": "大学学位论文，查考英美早期杂志与报纸的栏名、期次和分段方式"
+        },
+        {
+          "id": "PZ-PRESS",
+          "title": "Smithsonian Magazine，How Are Horoscopes Still a Thing?",
+          "url": "https://www.smithsonianmag.com/history/how-are-horoscopes-still-thing-180957701/",
+          "role": "报刊史与专栏作者访谈，区分个人出生星盘和按太阳星座分组的读者栏目"
+        },
+        {
+          "id": "PZ-INGRESS",
+          "title": "Cafe Astrology，Sun Sign Changes: Cusp",
+          "url": "https://cafeastrology.com/sunsignbornonacusp.html",
+          "role": "从业网站的太阳换宫时刻与时区对照说明"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "Campion 对照1930年代英美刊物，记载十二段式星座运程从占星杂志进入大众报刊。《Smithsonian Magazine》另访谈了英国报刊的专栏作者和编辑。",
+          "source_ids": [
+            "PZ-CAMPION",
+            "PZ-PRESS"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "specified",
+        "note": "查旧报刊用当期印出的日期范围。若按星历定太阳星座，则将热带黄道从春分点起均分十二宫，每宫30度，取出生时太阳所在的一宫。换宫当天按时刻判定。这一步给出所属星座，专栏文字另据原刊。",
+        "source_ids": [
+          "PZ-CAMPION",
+          "PZ-PRESS",
+          "PZ-INGRESS"
+        ]
+      }
+    }
+  ]
+}

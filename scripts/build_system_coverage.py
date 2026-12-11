@@ -194,13 +194,22 @@ def doc(index):
     entries = index["rows"]
     conditions = index["condition_evidence"]
     counts = Counter(e["kind"] for e in entries)
+    received_conditions = [item for item in conditions.values() if item.get("completed_cases")]
+    full_answers = sum(len(item["completed_cases"]) for item in received_conditions)
     lines=["# 术数普查索引","",
            f"截至 {index['as_of']}，三份地区原表共有 {index['original_rows']} 行，当前索引共 {len(entries)} 行。按每行在原表中的主要用途，分为"+
            "、".join(f"{label} {counts[key]} 行" for key,label in KINDS.items())+"。同一传统可以有多个分支，一行馆藏也可以记录多种实践。条目数不能当作已制成试卷的方法数。",
-           "", "按 ID、中文名称、原文别名或地区查找条目。原 ID 保留在所属地区表内，机器索引用“地区表名:原 ID”唯一定位。来源号链接到原表登记的文献、机构或软件说明。", "",
+           "", "可以直接搜索中文名或当地名称。每项附有来源，并列出排盘或出题需要哪些资料。", "",
+           "| 想查哪一类 | 直接打开条目 |", "|---|---|",
+           "| 中国传统命理 | [八字](#sys-east-asia-EA01)、[紫微斗数](#sys-east-asia-EA02)、[七政四余](#sys-east-asia-EA03)、[生肖年命](#sys-east-asia-birth-year-animal)、[铁板神数](#sys-east-asia-EA06)、[奇门终身局](#sys-east-asia-EA07) |",
+           "| 亚洲各地的出生盘 | [韩国唐四柱](#sys-east-asia-EA08)、[日本九星气学](#sys-east-asia-EA11)、[印度本命占星](#sys-south-asia-parashari)、[藏地年命](#sys-south-asia-tibetan_natal)、[泰国七数法](#sys-south-asia-thai_seven_numbers) |",
+           "| 西洋占星与现代生日法 | [西洋本命占星](#sys-global-psych)、[报刊太阳星座](#sys-global-sun-sign-columns)、[人类图](#sys-global-hd)、[Gene Keys](#sys-global-gene)、[生命灵数](#sys-global-numeric)、[命运矩阵](#sys-global-ladini) |",
+           "| 美洲、非洲及太平洋地区的传统 | [玛雅圣历](#sys-global-maya)、[纳瓦历日](#sys-global-nahua)、[马达加斯加 vintana](#sys-global-vintana)、[夏威夷出生天象](#sys-global-hawaii-omen) |",
+           "| 占问、姓名、合婚及风水 | [六爻](#sys-other-inputs-najia)、[塔罗](#sys-other-inputs-tarot)、[Ifá](#sys-other-inputs-ifa)、[姓名笔画](#sys-other-inputs-wuge)、[合婚](#sys-other-inputs-cn-match)、[玄空飞星](#sys-other-inputs-flying) |", "",
+           "想找真实卦例、抽牌记录或起问时刻，可以查[占卜试卷与术数对照](divination-crosswalk.md)。其中列出另一个公开题库收录的原案、可做同案重排的方法，以及能与参赛者直接比较的题目。", "",
            "## 香港闭卷目前测到哪里", "",
            "香港六例沿用同一批 30 道经历题。每个配置分别核对冻结题包、原生完成回执和同盘终答。显式弃答也计为收件。同一人的同一道题在不同卷出现，仍按一道原题统计。", "",
-           f"香港卷收件核对至 {index['receipt_snapshot']}。下表按模型和命盘计完整终答，每盘含五个题位。","",
+           f"截至 {index['receipt_snapshot']}，香港卷已准备 {len(conditions)} 种有盘或生日算法的测试条件，其中 {len(received_conditions)} 种已收到模型的完整答复，共 {full_answers} 份，每份五题。无盘对照另计。","",
            "|具体配置|进度|完整终答盘数|依据|","|---|---|---|---|"]
     for item in conditions.values():
         lines.append(f"|{cell(item['name'])}|{STAGES[item['status']]}|{len(item.get('completed_cases',[]))}|{cell(item.get('note',''))} [方法或规约](../{item['public_guide']})|")

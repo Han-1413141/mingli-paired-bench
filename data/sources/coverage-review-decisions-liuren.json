@@ -1,0 +1,187 @@
+{
+  "schema": "system-coverage-decisions/1",
+  "as_of": "2026-12-11",
+  "scope": "中国问时占卜中的小六壬与六壬神课金口诀。所引排课程序和重排案例属于独立占卜赛事版 v1.4.0，香港生辰闭卷另计。",
+  "additions": [
+    {
+      "register": "other-inputs",
+      "id": "xiaoliuren",
+      "name": "小六壬",
+      "kind": "method",
+      "region": "中国",
+      "input": "起问时的农历月、日和时支。按所据版本注明初一从哪一位起算，遇闰月注明所取月序。",
+      "assessment": "核对月、日、时依次落在哪一位。赛事版用六爻原案的起问时间重排了52盘，每盘一道题，未收这些原案的小六壬人类答卷。",
+      "task_group": "问时占卜",
+      "aliases": [
+        "报时起课法",
+        "小六壬课时"
+      ],
+      "related": [
+        {
+          "type": "compare",
+          "target": "other-inputs:liuren"
+        },
+        {
+          "type": "compare",
+          "target": "east-asia:onepalm"
+        }
+      ],
+      "conditions": [],
+      "note": "依次在大安、留连、速喜、赤口、小吉、空亡六位轮数，所占的是起问当时的事。大六壬问事另排四课三传；《看命一掌金》依出生年支、月、日、时排命。",
+      "sources": [
+        {
+          "id": "OI-XLR-MING",
+          "title": "《多能鄙事》卷八〈小六壬课时〉，影印本第196页",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Shanghai_%E5%A4%9A%E8%83%BD%E9%84%99%E4%BA%8B%E5%8D%81%E4%BA%8C%E5%8D%B7.pdf#page=196",
+          "role": "primary"
+        },
+        {
+          "id": "OI-XLR-DICT",
+          "title": "教育部《重编国语辞典修订本》「小六壬」",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=106732&la=0&powerMode=0",
+          "role": "independent"
+        },
+        {
+          "id": "OI-XLR-TRANS",
+          "title": "中国哲学书电子化计划《多能鄙事》卷八，正月初一起留连例",
+          "url": "https://ctext.org/wiki.pl?chapter=837964&if=gb",
+          "role": "primary"
+        },
+        {
+          "id": "OI-XLR-CODE",
+          "title": "独立占卜赛事版 v1.4.0，小六壬排课函数 small",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/chart_plugins/liuren.py#L257-L276",
+          "role": "primary"
+        },
+        {
+          "id": "OI-XLR-PAIRED",
+          "title": "独立占卜赛事版 v1.4.0，小六壬重排题卷清单",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/paired/xiaoliuren/manifest.json",
+          "role": "primary"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "《多能鄙事》专列小六壬课时，举失物、行人等问事。《重编国语辞典修订本》单列「小六壬」，释为在三指上轮数月、日、时。",
+          "source_ids": [
+            "OI-XLR-MING",
+            "OI-XLR-DICT"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "赛事版取初一与本月同位、闰月沿用本月序，正月初一子时落大安。《多能鄙事》同一时点落留连。两种起数法须分别核对。",
+        "source_ids": [
+          "OI-XLR-CODE",
+          "OI-XLR-MING",
+          "OI-XLR-TRANS"
+        ]
+      },
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有52案同案重排",
+        "catalog_ids": [
+          "cn.xiaoliuren"
+        ],
+        "interfaces": [
+          "xiaoliuren"
+        ],
+        "scored_sets": [
+          {
+            "layer": "paired",
+            "method": "xiaoliuren",
+            "manifest": "paired/xiaoliuren/manifest.json",
+            "cases": 52,
+            "scored_slots": 52
+          }
+        ]
+      }
+    },
+    {
+      "register": "other-inputs",
+      "id": "jinkoujue",
+      "name": "六壬神课金口诀",
+      "kind": "branch",
+      "region": "中国",
+      "input": "原问、占日干支、时支、月将、昼夜贵神取法及问者当时所立或所坐的方位（地分）。",
+      "assessment": "从地分、占时等资料排出四位，逐项对照原书。用于现实事件题时，需要事前记下地分并保留独立的结局记录。",
+      "task_group": "问时与方位占卜",
+      "aliases": [
+        "金口诀",
+        "大六壬金口诀",
+        "神课金口诀"
+      ],
+      "related": [
+        {
+          "type": "branch_of",
+          "target": "other-inputs:liuren"
+        }
+      ],
+      "conditions": [],
+      "note": "〈入式歌解〉从来人所在方位立地分，取月将、贵神和人元组成四位。明刊内封题名载有「大六壬」，据其书名和起课规则列作大六壬问事分支。",
+      "sources": [
+        {
+          "id": "OI-JK-NCL",
+          "title": "国家图书馆中文古籍联合目录，新加坡国立大学图书馆藏《神课金口诀》明万历三十四年刻本，E3004",
+          "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=e32c82571f894c0ca015e9ca9354c1ebfDkwMjEyNA2.8JoDp0OCtvVuSe2J2Dgjs6YcIlTE2UQyFtcpaZYM3fo_&page=7534&sourceWhereString=&whereString=IChOVUxMSUYoQ3JlYXRlcl9OYW1lLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9Xcml0ZXIsICcgJykgaXMgTlVMTCBhbmQgTlVMTElGKEpvdXJuYWxfV3JpdGVyLCAnICcpIGlzIE5VTEwgKSA1.cHNKVlDaZLqmac_B_QboEZhR4vv4gJ8MEx7vCx6fK8U_",
+          "role": "primary"
+        },
+        {
+          "id": "OI-JK-CINII",
+          "title": "CiNii Books《六壬神課金口訣》，东京外国语大学附属图书馆藏上海校经山房三卷石印本",
+          "url": "https://ci.nii.ac.jp/ncid/BB23467247",
+          "role": "independent"
+        },
+        {
+          "id": "OI-JK-RULE",
+          "title": "《六壬神课金口诀》卷上〈入式歌解〉影印本，第19至20页",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/SSID-13003471_%E5%85%AD%E5%A3%AC%E7%A5%9E%E8%AA%B2_%E4%B8%8A%E3%80%81%E4%B8%8B.pdf#page=20",
+          "role": "primary"
+        },
+        {
+          "id": "OI-JK-VALID",
+          "title": "独立占卜赛事版 v1.4.0，四位古例对校记录",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/chinese_special_v13/validation.json",
+          "role": "primary"
+        },
+        {
+          "id": "OI-JK-CAT",
+          "title": "独立占卜赛事版 v1.4.0，cn.jinkou 的程序和评分卷登记",
+          "url": "https://github.com/Han-1413141/divination-arena-bench/blob/v1.4.0/method_support/catalog.json",
+          "role": "primary"
+        }
+      ],
+      "influence": [
+        {
+          "claim": "新加坡国立大学图书馆藏1606年金陵富春堂六卷本，另有别录一卷；东京外国语大学藏上海校经山房三卷石印本。",
+          "source_ids": [
+            "OI-JK-NCL",
+            "OI-JK-CINII"
+          ]
+        }
+      ],
+      "calculation": {
+        "status": "implemented",
+        "note": "独立占卜赛事版公开了四位排课程序。据该版对校，54组古例中40组的四位全部相合，14组至少一位有异。该版未收本法的断事评分卷。",
+        "source_ids": [
+          "OI-JK-RULE",
+          "OI-JK-VALID",
+          "OI-JK-CAT"
+        ]
+      },
+      "external_project": {
+        "edition": "divination-arena-bench v1.4.0",
+        "status": "占卜赛事版有四位排课与古例对校，无本法断事题",
+        "catalog_ids": [
+          "cn.jinkou"
+        ],
+        "interfaces": [
+          "jinkoujue"
+        ],
+        "scored_sets": []
+      }
+    }
+  ],
+  "updates": []
+}
