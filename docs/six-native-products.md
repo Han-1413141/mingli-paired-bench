@@ -41,6 +41,12 @@ Step-5/max 也参加这项比较。六个产品各占一组，自研命理 CLI �
 
 在同规约的配对分析中，各组按命盘计算的分差区间均覆盖 0。进一步要求传输修订相同，Cantian 的共同题由 30 道缩至 25 道。现有首答可用于核对具体命中与失收，稳定的工具排名还缺足够共同题。技术补测另行封存。[配对明细与区间](../data/step-native-products/results/first-attempt-summary.json)
 
+### 直连复核与技术补测
+
+20:49，Step-5/max 经官方 API 完成一次独立复核。模型按冻结的 8 盘快照核得 175 个有效选项、39 题正确，与程序复算一致。21:54 发出的全量复核未收到 HTTP 回执或答文，700 个题位以独立的本地程序核验为准。[8 盘复核回执](../data/step-native-products/protocol-changes/api-review-01.json) · [全量直连回执](../data/step-native-products/protocol-changes/complete-firsts-direct-review.json)
+
+22:13，自研 CLI 的 C004 在无次数上限的规约下补测。第一轮请求发出后连接重置，未收到 HTTP 状态、答卷或用量。原首试记录保留。七组还有 22 份补测未发出，其中 21 份的首试在首次 POST 前停止。[C004 补测回执](../data/step-native-products/results/technical-followup-c004.json)
+
 ## OpenAI 模型的工具实测
 
 六款产品保留此前实测的版本与入口。GitHub REST API 的星数查于 2026 年 12 月 11 日北京时间 13:37。旧批使用原生 Codex 和 gpt-6-luna/max，每组 10 盘、50 题。“有效”指提交了可判的选项，“缺项”包括回执未知或不完整的题位。
