@@ -1,0 +1,66 @@
+{
+  "schema": "step-native-products-public-protocol/1",
+  "provider": "StepThesis",
+  "model": "step-5",
+  "effort": "max",
+  "host": "codex",
+  "arms": [
+    "mcp_cantian",
+    "skill_bazi_paipan",
+    "skill_mingli",
+    "skill_taibu",
+    "skill_bazi_ziwei",
+    "mcp_mingyu",
+    "self_cli"
+  ],
+  "case_ids": [
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C008",
+    "C009",
+    "C021",
+    "C022",
+    "C023",
+    "C024",
+    "C025",
+    "C026",
+    "C027",
+    "C028",
+    "C029",
+    "C030",
+    "C031",
+    "C032",
+    "C033",
+    "C034"
+  ],
+  "stages": [
+    "analysis",
+    "answer"
+  ],
+  "units": 140,
+  "repetitions": [
+    1
+  ],
+  "options_per_item": {
+    "4": 85,
+    "5": 15
+  },
+  "registration_sha256": "aed3d725081fac7f6b7123d22c7dbc9b6aab4f14efb1aa74b99ed9229279cac6",
+  "analysis_registration_sha256": "75e85c8b280ebe70e4c35a40712e664ce3b40262de4272ffb76a25aef50259e0",
+  "first_case": {
+    "arm": "mcp_cantian",
+    "case_id": "C004",
+    "format_valid_items": 5,
+    "upstream_requests_per_stage": [
+      2,
+      1
+    ],
+    "complete_sse": true,
+    "product_call_status": "product_success",
+    "independent_receipt_review": true,
+    "review_sha256": "69a660ffe9a75e1960cbce6c6e66cb67b9cfd4bac909b9a97b0232e7761e8b19"
+  },
+  "series_release_sha256": "f6d301c4440983fdeab0e2ab2a61abb4d6bb1c16ea3704b95a8426fe88e6119d"
+}
