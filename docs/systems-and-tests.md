@@ -13,6 +13,8 @@
 
 [冠军百题及分术数卷](papers.md) · [六例迁移卷和钟点误差](natal-migration.md) · [韩国唐四柱](systems-east-asia.md) · [玛雅历法](maya-calendar.md) · [AI 排盘计算题](ai-chart-comparison.md) · [2023 年原赛和模型成绩](external-model-comparison.md)
 
+六例另有三组追加卷，采用爪哇 Weton、巴厘 Pawukon 和缅甸 Mahabote。爪哇按出生地日落换日，六人中有三人的日期要向后推一天。巴厘按日出换日，一人沿用前一天。三组沿用原来那 30 道题，题数不累加。[东南亚三种历法的算例与复现](southeast-calendars.md)
+
 有些题最能暴露盘面差异。西洋和印度盘都要用出生地和历史时区算上升点。一次香港夏令时修正就可能让命例跨过中国时辰的分界。即使题面写到分钟，也应看看时间稍有出入会怎样。六例中有一例把出生钟点前后移动 15 分钟，印度盘的上升星座和行星落宫随之改变。韩国唐四柱用农历年月日和时支；这里的玛雅组则只换算当地民用日期，有些社群采用日落换日。比较这些组时，要把盘里究竟给了模型哪些资料交代清楚。[香港天文台历年夏令时表](https://www.hko.gov.hk/en/gts/time/Summertime.htm) · [六例的时间敏感性](natal-migration.md) · [玛雅历日的换日约定](maya-calendar.md)
 
 ## 除了香港赛事，还能和哪些真人比？
@@ -24,7 +26,7 @@
 | Clearer Thinking 2024 | 主分析纳入 152 人，12 道五选一题合计答对 379/1,824（20.78%），随机期望 20%。 | 匿名成绩可在本地重建。公开导出缺志愿者资料和候选盘组，目前无法在这个项目里重开一份条件相同的模型卷。 |
 | 法国出生档案与获奖名录 | 四位历史人物各有一份可核对出生钟点的登记，也有机构记录可查的获奖事实。 | 可以比较同一题在不同盘下的作答。四位均为获奖者，这份补充卷衡量的是选定档案人物的辨认能力，尚无同题人类成绩。 |
 
-[Clark 原刊第 19–39 页](https://cosmocritic.com/wp-content/uploads/2023/12/clark_vernon_three_articles.pdf#page=19) · [浦那试验报告](https://skepticalinquirer.org/2013/03/an-indian-test-of-indian-astrology/) · [Clearer Thinking 原数据及复现](clearer-astrology.md) · [法国档案与比赛主办方](documented-cases.md)
+[Clark 原刊第 19–39 页](https://cosmocritic.com/wp-content/uploads/2023/12/clark_vernon_three_articles.pdf#page=19) · [Clark 原卷和改编材料有何差异](clark-test.md) · [浦那试验报告](https://skepticalinquirer.org/2013/03/an-indian-test-of-indian-astrology/) · [Clearer Thinking 原数据及复现](clearer-astrology.md) · [法国档案与比赛主办方](documented-cases.md)
 
 ## 地区资料怎样查
 

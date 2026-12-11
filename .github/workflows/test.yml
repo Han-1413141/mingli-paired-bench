@@ -40,6 +40,7 @@ jobs:
           python -m mingli_paired.build --source "$BAZIQA_SOURCE" --output "$MINGLI_LOCAL_DATA"
           python -m mingli_paired.charts --cases "$MINGLI_LOCAL_DATA/cases.jsonl" --output "$MINGLI_LOCAL_DATA/charts" --node-dir .
           python -m mingli_paired.tracks --install "$MINGLI_LOCAL_DATA"
+          python -m mingli_paired.southeast_calendars validate
           python -m mingli_paired.views prepare --root "$MINGLI_LOCAL_DATA" --out "$RUNNER_TEMP/bazi80" --subset human_native_bazi --track bazi --form original
           python -m mingli_paired.views prepare --root "$MINGLI_LOCAL_DATA" --out "$RUNNER_TEMP/ziwei45" --subset human_native_ziwei --track ziwei --form original
           python -m pytest -q

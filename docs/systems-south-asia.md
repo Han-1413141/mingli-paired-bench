@@ -6,6 +6,8 @@
 
 ## 哪些资料能换成另一种盘
 
+爪哇 Weton、巴厘 Pawukon 和缅甸 Mahabote 已按同一批香港六例生成题包，各覆盖 30 道原题。历法的独立算例、换日规则和复现命令见[东南亚三种历法对照](southeast-calendars.md)。
+
 | 体系 | 同一份出生资料能生成什么 | 缺项和分歧怎样处理 |
 | --- | --- | --- |
 | 印度 Jyotiṣa 本命占星 | Horā 中的 Jātaka 处理个人出生。Parāśarī 可取上升点 Lagna、行星星座、宫位、月宿、分盘和 Vimśottarī 大运。Jaimini 另有指标星 Kāraka、星座相位、Arūḍha 和自身的运限。 | 两派可用相同时地。先定恒星黄道岁差值（如 Lahiri）、宫制、月交点、分盘及运限版本，并分别给出各派所需字段。相同出生资料画成南北印度两种方格布局，仍是同一盘。[Calicut 大学教材](https://sde.uoc.ac.in/sites/default/files/sde_videos/SKT2C08%28General%29.pdf)、[ICAS 进阶课程](https://icasindia.org/ICAS/JyotishVisharada.html) |

@@ -1,0 +1,153 @@
+{
+  "schema": "southeast-calendars/hkg/1",
+  "astronomy_engine": "2.1.19",
+  "parent_protocol_sha256": "7ccf7f7898ad5cb27eb6c9618646c94adf769ddbf65c68179b57b0da55e1a9ca",
+  "handoff_sha256": "0f3bd06c2af2a5dae664f1ce7519f35d85143a21faf03a5e41dad5b431a76fce",
+  "source_audit_sha256": "78c441c7d4f4ce8ea1fec43a23a8fe9f09ed2a30b08c2a0445979c0385021a9f",
+  "hong_kong_extent": {
+    "latitude": [
+      22.133333333333333,
+      22.583333333333332
+    ],
+    "longitude": [
+      113.81666666666666,
+      114.51666666666667
+    ],
+    "altitude_m": 0
+  },
+  "boundaries": {
+    "weton": "出生地日落起次日，太阳视上缘、标准折射、水平地平线。",
+    "pawukon": "出生地日出启用当民用日的日名；午夜至日出前沿用前一日。",
+    "mahabote": "冻结七宫教学变体，按出生地所记民用星期。4月16日换年，周三过12:00用Rahu替Mercury。"
+  },
+  "sources": {
+    "java_kraton": "https://www.kratonjogja.id/en/ragam/21-kalender-jawa-sultan-agungan/",
+    "java_setneg": "https://setneg.go.id/baca/index/membuka_catatan_sejarah_detik_detik_proklamasi_17_agustus_1945",
+    "java_bmkg": "https://content.bmkg.go.id/wp-content/uploads/Almanak-2024_compressed.pdf#page=17",
+    "java_sunset": "https://www.kratonjogja.id/hajad-dalem/13-memperingati-lailatul-qadar-dengan-malem-selikuran/",
+    "java_values": "https://jurnal.staialhidayahbogor.ac.id/index.php/am/article/download/1597/860/3923",
+    "bali_denpasar": "https://denpasarkota.go.id/berita/walikota-jaya-negara-dan-wawali-arya-wibawa-ucapkan-selamat-hari-suci-galungan-dan-kuningan",
+    "bali_kemenag": "https://bimashindu.kemenag.go.id/berita-pusat/makna-mendalam-hari-suci-kuningan-bagi-umat-hindu-dan-jadwal-2025-74LiK",
+    "bali_senari": "https://repository.bbg.ac.id/bitstream/402/1/SENARI-2014.pdf#page=115",
+    "bali_wuku": "https://download.garuda.kemdikbud.go.id/article.php?article=1759276&title=Pengembangan+Aplikasi+Kalender+Saka+Bali+pada+Sistem+Operasi+Machintos&val=905#page=4",
+    "mm_asita": "https://www.sageasita.com/mahabote-part-one.html",
+    "mm_dirah": "https://www.dirah.org/mahabote.htm"
+  },
+  "checks": [
+    {
+      "track": "weton",
+      "effective_day_or_local_time": "1633-07-08",
+      "source_id": "java_kraton",
+      "expected": {
+        "weekday": "Jumat",
+        "pasaran": "Legi"
+      }
+    },
+    {
+      "track": "weton",
+      "effective_day_or_local_time": "1945-08-17",
+      "source_id": "java_setneg",
+      "expected": {
+        "weekday": "Jumat",
+        "pasaran": "Legi"
+      }
+    },
+    {
+      "track": "weton",
+      "effective_day_or_local_time": "2024-01-02",
+      "source_id": "java_bmkg",
+      "expected": {
+        "weekday": "Selasa",
+        "pasaran": "Pon"
+      }
+    },
+    {
+      "track": "pawukon",
+      "effective_day_or_local_time": "2024-09-25",
+      "source_id": "bali_denpasar",
+      "expected": {
+        "saptawara": "Budha",
+        "pancawara": "Kliwon",
+        "wuku": "Dungulan"
+      }
+    },
+    {
+      "track": "pawukon",
+      "effective_day_or_local_time": "2024-10-05",
+      "source_id": "bali_denpasar",
+      "expected": {
+        "saptawara": "Saniscara",
+        "pancawara": "Kliwon",
+        "wuku": "Kuningan"
+      }
+    },
+    {
+      "track": "pawukon",
+      "effective_day_or_local_time": "2025-05-03",
+      "source_id": "bali_kemenag",
+      "expected": {
+        "saptawara": "Saniscara",
+        "pancawara": "Kliwon",
+        "wuku": "Kuningan"
+      }
+    },
+    {
+      "track": "pawukon",
+      "effective_day_or_local_time": "2014-08-16",
+      "source_id": "bali_senari",
+      "expected": {
+        "saptawara": "Saniscara",
+        "pancawara": "Paing",
+        "wuku": "Menail"
+      }
+    },
+    {
+      "track": "mahabote",
+      "effective_day_or_local_time": "1997-01-01T10:00",
+      "source_id": "mm_asita",
+      "expected": {
+        "houses_1_to_7": [
+          "Saturn",
+          "Mars",
+          "Venus",
+          "Moon",
+          "Jupiter",
+          "Sun",
+          "Mercury"
+        ],
+        "birth_house": 7
+      }
+    },
+    {
+      "track": "mahabote",
+      "effective_day_or_local_time": "1985-02-20T10:00",
+      "source_id": "mm_dirah",
+      "expected": {
+        "houses_1_to_7": [
+          "Moon",
+          "Jupiter",
+          "Sun",
+          "Mercury",
+          "Saturn",
+          "Mars",
+          "Venus"
+        ]
+      }
+    }
+  ],
+  "case_example_notes": {
+    "bali_senari": "原例为民用 2014-08-17 01:05，生于日出前，计算日为 8月16日。",
+    "mm_asita": "原文以 1997-01-01 演示整盘；采用上午的 Mercury 版本。10:00 仅为选择上午分支的测试输入。",
+    "mm_dirah": "原文根据 1985-02-20 列七宫。随后另举假设的周四生人，故此例只校七宫，不对该假设作出生星期核验。10:00 仅为选择上午分支的测试输入。"
+  },
+  "effective_material_sha256": "7e58906cd42ff859efc57b07fc4ae012c3bb2ddd1b6e2ec17021f425f34fc684",
+  "case_order": [
+    "C011",
+    "C012",
+    "C086",
+    "C092",
+    "C110",
+    "C111"
+  ],
+  "handoff_sha256_description": "冻结追加卷所据的旧母包。开放母包重建时按 effective_material_sha256 核实实际使用的题目、出生字段和来源。"
+}
