@@ -1,0 +1,96 @@
+{
+  "schema": "step-option-order/paired-stage/1",
+  "as_of": "2026-12-11T20:58:03+08:00",
+  "model": "step-5",
+  "reasoning_effort": "max",
+  "planned_new_forms": 17,
+  "complete_forms_at_snapshot": 9,
+  "paired_distinct_items": 10,
+  "cases": {
+    "C006": {
+      "completed_forms": 5,
+      "original_repeat_correct": 0,
+      "original_repeat_items": 5,
+      "rotated_correct": 5,
+      "paired_comparisons": 20,
+      "same_original_content": 9,
+      "same_display_letter": 3
+    },
+    "C008": {
+      "completed_forms": 4,
+      "original_repeat_correct": 1,
+      "original_repeat_items": 5,
+      "rotated_correct": 8,
+      "paired_comparisons": 15,
+      "same_original_content": 8,
+      "same_display_letter": 3
+    }
+  },
+  "choices_sha256": "518f7fcf72217c39e18f1bc2eda861ad8edf996bd78907b5282fcf5b924947d3",
+  "scoring_sha256": "fc84d59360c8aae30692a44b227accdcb8340a70aa09602657e07cbb1a48d814",
+  "receipts": {
+    "C006/rot1": {
+      "native_completed_rounds": 8,
+      "tool_count": 46,
+      "result_sha256": "889bc2ff19e96e6d06c802fef970431c1300df04a0e9f5b7605b6b54737a64b3",
+      "outcome_sha256": "7667082425b35b2a84dd87a3aee127ca9b6a6c61da07744e768a2a2c35d086f8",
+      "evidence_sha256": "6e1da766acd27d190612a28b326eb4873c64361f756d529380247abdc574deca"
+    },
+    "C008/rot3": {
+      "native_completed_rounds": 6,
+      "tool_count": 20,
+      "result_sha256": "e202301af748c95a3b99b6c1eec7a68d98a383a54ecafa19bc57a75d5fd20e80",
+      "outcome_sha256": "ed4cb432c72ca706631752c985b92286d7aed26882077b25931433f67edce5a4",
+      "evidence_sha256": "87becbd4be7ef384d5aebd06904c2f31ce4a90b9b0d30a5f919c1696b5b9bdd7"
+    },
+    "C006/rot4": {
+      "native_completed_rounds": 5,
+      "tool_count": 18,
+      "result_sha256": "33bf3e571a3b6301ddb756816477ceecb68b66beae7f9636940d47d0605e5b68",
+      "outcome_sha256": "41b67525476166d32cbba0c95ce9a1483f8f87b24ce683dea734074e5c4f4a8d",
+      "evidence_sha256": "b0b8811be5b0e191732f857b65a26ac2c434f176d27991376837bce7c1d68948"
+    },
+    "C008/original_repeat": {
+      "native_completed_rounds": 7,
+      "tool_count": 20,
+      "result_sha256": "55c4b95a12d0f546904a316ebd296be2468beca7c6e66dba612dce18e05858de",
+      "outcome_sha256": "36daa60b4deb38443c43221f1d1a8bec1831086f5395f4c57709a0e43948893d",
+      "evidence_sha256": "1bf205d385ecfbace02fb4289601ec3f60a35cc1532588ef59145af4680f304f"
+    },
+    "C006/rot2": {
+      "native_completed_rounds": 8,
+      "tool_count": 49,
+      "result_sha256": "fb55389234ba80b098fd193568f855674ff0b5a80520993afe813f3271ca752b",
+      "outcome_sha256": "b71bdbd7deafdcdec11c890215ee74900cd9b4a134f30fd49d600d0b44bca1d6",
+      "evidence_sha256": "8188637a2fd5567cc8d2fcfeceeacb55623d829e7c1f66589ea9ac490bf2b6ab"
+    },
+    "C008/rot1": {
+      "native_completed_rounds": 5,
+      "tool_count": 20,
+      "result_sha256": "79c9465516f54577fd6649be45727049d3deadf8eb4c234c6174537da4372c6e",
+      "outcome_sha256": "520c784711a3e964227ae51052d622f8d08cb456ad4306cc2fecc84ef2f6ab33",
+      "evidence_sha256": "27bdcf67cf252348c4003df4f54c048119b88d6ee89775f31c4b70e6aedb46bd"
+    },
+    "C006/rot3": {
+      "native_completed_rounds": 4,
+      "tool_count": 12,
+      "result_sha256": "895a6e6c8cfe5d662d1a30515638a9dcd7562d019344f82db19dfd36953cf57b",
+      "outcome_sha256": "e4fd55754a38d922ba60d7acd888ca7455efad0686b8fa491a97f1d467eab7f5",
+      "evidence_sha256": "6aaf2d7fd110dd11eb225dfed9a511f4d026f12a2629b1e64f40be78fc535444"
+    },
+    "C008/rot2": {
+      "native_completed_rounds": 5,
+      "tool_count": 22,
+      "result_sha256": "57ede10234354b6f7f988280db9b7936b0559515fdaf358d0c179b2bb39a4d1a",
+      "outcome_sha256": "396d02ccb962b4ec2fad1cc2a9a957e63b169fd0899be1d6d0b63820af9f38a3",
+      "evidence_sha256": "4d81667742c6eb1863c0308e014e474f7ec752261025315e1d83adbd76b52ae7"
+    },
+    "C006/original_repeat": {
+      "native_completed_rounds": 6,
+      "tool_count": 26,
+      "result_sha256": "76f87bc937f9e7e6236de3fc8d76b07621db713384f1893c5382e24ac2999e24",
+      "outcome_sha256": "1012b077c7352cf1cf343a2338be63355ca67ba3c5146831dd4811902d87b0e5",
+      "evidence_sha256": "1b1fc3cf4486a0ddc78d659f74df48c142e29c7cc5a93e3d51acc262a8ff3ea0"
+    }
+  }
+}

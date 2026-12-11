@@ -11,5 +11,17 @@
     "option_order": 1
   },
   "free_physical_memory_mib_at_peak": 2624,
-  "local_trace_sha256": "351aa87cdbd4c74803012496e608c64ff1414d0aa40ccde322cb553ca558a68e"
+  "local_trace_sha256": "351aa87cdbd4c74803012496e608c64ff1414d0aa40ccde322cb553ca558a68e",
+  "later_observation": {
+    "at": "2026-12-11T12:54:36.140321+00:00",
+    "concurrent_confirmed_processes": 16,
+    "workers": {
+      "classic_retrieval": 5,
+      "tool_product_comparison": 7,
+      "option_order": 4
+    },
+    "free_physical_memory_mib": 3154,
+    "active_capacity_target": 16,
+    "local_trace_sha256": "61dd3d17f4e5e5c9c14c62b1252751d84bcc32cb77a2e8c44c3ca109a982d507"
+  }
 }
