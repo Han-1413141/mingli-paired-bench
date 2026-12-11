@@ -1,0 +1,10 @@
+1A<br />
+2C<br />
+3B<br />
+4C<br />
+5C<br />
+6B<br />
+7B<br />
+8B<br />
+9B<br />
+10B

@@ -1,0 +1,538 @@
+{
+  "title": "Astrology: The Astrologers’ Quarterly — reader contests, 1930–1938",
+  "issuing_body": "Astrological Lodge of London",
+  "editor": "Charles E. O. Carter",
+  "archive": "International Association for the Preservation of Spiritualist and Occult Periodicals (IAPSOP)",
+  "catalog": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/index.html",
+  "archive_policy": "https://iapsop.com/practices.html",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "attributions": {
+    "R1": "Charles E. O. Carter（主编与裁判）；命主来信，优胜答卷 Florence E. Smith。",
+    "R2": "Charles E. O. Carter（主编与裁判）；Mrs. W. G. Burt（命题和事件报告）；各投稿按原刊署名。",
+    "R3": "Charles E. O. Carter 主编，揭晓刊于编辑栏；题面未另列署名。",
+    "R4": "题面由学会会员提供；揭晓作者署名 “Leo B”；Charles E. O. Carter 主编。",
+    "R5": "Charles E. O. Carter 主编；题面及揭晓均未另列作者。",
+    "R6": "Charles E. O. Carter 主编；获奖答卷署名 W. G. Gilby。"
+  },
+  "originals": [
+    {
+      "file": "astrologers_quarterly_1930_v4_n2_jun-aug.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n2_jun-aug.pdf",
+      "bytes": 19027974,
+      "sha256": "5383c5edf4c67f7031306d13949347219b8dcd1eed4bcd2752dc161a8cdf85aa",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1930_v4_n3_sep-nov.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n3_sep-nov.pdf",
+      "bytes": 19291303,
+      "sha256": "ae3e22093808ccc07a2eb1b073e6dd49bbd5e0795b646296b868567c0a6a0c03",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1933-34_v7_n4_dec-feb.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933-34_v7_n4_dec-feb.pdf",
+      "bytes": 17644005,
+      "sha256": "503c87c8cd7f03845b4af47d3f68b3488a1d2f152fb001e21d12100dd107d9f1",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1933_v7_n1_mar-may.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n1_mar-may.pdf",
+      "bytes": 18660382,
+      "sha256": "25f83f66170d8b822b47296f4fa51a2dc852e88ccd44ae6abac88da3b6e42bb5",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1933_v7_n2_jun-aug.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n2_jun-aug.pdf",
+      "bytes": 17649426,
+      "sha256": "3d5fa428d7a9f9d4773db3cfae7cada82d453c011f6e6071e62ea4441b9865b7",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1933_v7_n3_sep-nov.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n3_sep-nov.pdf",
+      "bytes": 17385499,
+      "sha256": "a0a71d3be47a3c2484e052d313aaf2d24c834643f024e0ac1c27b938cc321e82",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1936-37_v10_n4_dec-feb.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1936-37_v10_n4_dec-feb.pdf",
+      "bytes": 16914003,
+      "sha256": "7de61af0c3c047838635b1d9138c6f7e9de68d4b362fd5b7fb9c37f8b3a51c37",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1937_v11_n1_mar-may.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n1_mar-may.pdf",
+      "bytes": 15092112,
+      "sha256": "a3777b748b922df9db2007ef306189a8029c89f6875cc3552a698a3e17ad44e7",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1937_v11_n2_jun-aug.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n2_jun-aug.pdf",
+      "bytes": 13343700,
+      "sha256": "0065aaf429272f454bdaef986334958771daccca525f7bceff3feb401f923a32",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1938_v12_n2_jun-aug.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1938_v12_n2_jun-aug.pdf",
+      "bytes": 15917056,
+      "sha256": "6a4a9bdd203c18bc7aca88f331cfe5b8913dd85a805903d19dbcd2a15d110106",
+      "distribution": "original_at_archive_and_local_private_copy"
+    },
+    {
+      "file": "astrologers_quarterly_1938_v12_n3_sep-nov.pdf",
+      "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1938_v12_n3_sep-nov.pdf",
+      "bytes": 15861035,
+      "sha256": "48e81b18c0355092b51b3ba6527385c5548d0ccae29f32eeff864b2285ceb21f",
+      "distribution": "original_at_archive_and_local_private_copy"
+    }
+  ],
+  "scan_excerpts": [
+    {
+      "round": "R1",
+      "role": "questions",
+      "file": "questions/R1a.png",
+      "original_issue": "astrologers_quarterly_1930_v4_n2_jun-aug.pdf",
+      "pdf_page": 24,
+      "issue_print_page": "80",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n2_jun-aug.pdf#page=24",
+      "crop_points_top_left": [
+        83,
+        470,
+        390,
+        557
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 297981,
+      "sha256": "5a2279b52a9c24887357ec6905ce26a34e8a0556e779dd46e0838367ee3ed2ef",
+      "description": "原刊题面扫描区域"
+    },
+    {
+      "round": "R1",
+      "role": "questions",
+      "file": "questions/R1b.png",
+      "original_issue": "astrologers_quarterly_1930_v4_n2_jun-aug.pdf",
+      "pdf_page": 25,
+      "issue_print_page": "81",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n2_jun-aug.pdf#page=25",
+      "crop_points_top_left": [
+        27,
+        62,
+        335,
+        220
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 549577,
+      "sha256": "d6b166b53ec9ace2d736c9a1b65a301fd543c698808a505e8f1aa590e88c90c8",
+      "description": "原刊题面扫描区域"
+    },
+    {
+      "round": "R2",
+      "role": "questions",
+      "file": "questions/R2.png",
+      "original_issue": "astrologers_quarterly_1933_v7_n1_mar-may.pdf",
+      "pdf_page": 8,
+      "issue_print_page": "5",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n1_mar-may.pdf#page=8",
+      "crop_points_top_left": [
+        43,
+        54,
+        346,
+        287
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 877707,
+      "sha256": "40a5db94835861c67d5dbe5e2468edcd7252d0faa5f1737cba6aae4cfa1f7d4a",
+      "description": "原刊题面扫描区域"
+    },
+    {
+      "round": "R3",
+      "role": "questions",
+      "file": "questions/R3.png",
+      "original_issue": "astrologers_quarterly_1933_v7_n3_sep-nov.pdf",
+      "pdf_page": 10,
+      "issue_print_page": "111",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n3_sep-nov.pdf#page=10",
+      "crop_points_top_left": [
+        42,
+        177,
+        347,
+        310
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 365861,
+      "sha256": "4f1ee581f758f389f7e87751b462dff61466d684802dd174b7599beab019f577",
+      "description": "原刊题面扫描区域"
+    },
+    {
+      "round": "R4",
+      "role": "questions",
+      "file": "questions/R4.png",
+      "original_issue": "astrologers_quarterly_1936-37_v10_n4_dec-feb.pdf",
+      "pdf_page": 44,
+      "issue_print_page": "188",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1936-37_v10_n4_dec-feb.pdf#page=44",
+      "crop_points_top_left": [
+        32,
+        39,
+        340,
+        545
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 1651753,
+      "sha256": "dbba755c4b3ba24227fe7b3144615369d1a080d9024a7242b260922206dacc1d",
+      "description": "原刊题面扫描区域"
+    },
+    {
+      "round": "R5",
+      "role": "questions",
+      "file": "questions/R5.png",
+      "original_issue": "astrologers_quarterly_1937_v11_n1_mar-may.pdf",
+      "pdf_page": 35,
+      "issue_print_page": "34",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n1_mar-may.pdf#page=35",
+      "crop_points_top_left": [
+        23,
+        20,
+        324,
+        565
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 90,
+      "bytes": 1869049,
+      "sha256": "7369d0dc909a9011dafd3b3e2208c8093dcbfafbe9d992ea2a677af5241ba181",
+      "description": "原刊题面扫描区域"
+    },
+    {
+      "round": "R6",
+      "role": "questions",
+      "file": "questions/R6.png",
+      "original_issue": "astrologers_quarterly_1938_v12_n2_jun-aug.pdf",
+      "pdf_page": 5,
+      "issue_print_page": "44",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1938_v12_n2_jun-aug.pdf#page=5",
+      "crop_points_top_left": [
+        52,
+        99,
+        356,
+        239
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 493957,
+      "sha256": "dca34480994a1bc07e8d8af3db596ffede39cbd9909fdf8773c88a02ff34a895",
+      "description": "原刊题面扫描区域"
+    },
+    {
+      "round": "R1",
+      "role": "answers",
+      "file": "answers/R1-01.png",
+      "original_issue": "astrologers_quarterly_1930_v4_n3_sep-nov.pdf",
+      "pdf_page": 9,
+      "issue_print_page": "122",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n3_sep-nov.pdf#page=9",
+      "crop_points_top_left": [
+        58,
+        463,
+        368,
+        554
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 275888,
+      "sha256": "9d9c19675b7ac32fe961815475be687278f4baf30f239fc3c306812493516ebe",
+      "description": "人类答卷前两层计数"
+    },
+    {
+      "round": "R1",
+      "role": "answers",
+      "file": "answers/R1-02.png",
+      "original_issue": "astrologers_quarterly_1930_v4_n3_sep-nov.pdf",
+      "pdf_page": 10,
+      "issue_print_page": "123",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n3_sep-nov.pdf#page=10",
+      "crop_points_top_left": [
+        40,
+        48,
+        350,
+        102
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 174960,
+      "sha256": "65187154a67d1684ad97e93f4e57a61afe06ae412aed8823bbbb10733731bc2e",
+      "description": "关于落水危险的答卷计数"
+    },
+    {
+      "round": "R1",
+      "role": "answers",
+      "file": "answers/R1-03.png",
+      "original_issue": "astrologers_quarterly_1930_v4_n3_sep-nov.pdf",
+      "pdf_page": 10,
+      "issue_print_page": "123",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n3_sep-nov.pdf#page=10",
+      "crop_points_top_left": [
+        41,
+        148,
+        348,
+        326
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 777095,
+      "sha256": "cc554489e9f9938181014e1a4e0f37db37a02aabd5253afd2df593862615b774",
+      "description": "当事人事件经过，不附姓名缩写和通信区域"
+    },
+    {
+      "round": "R1",
+      "role": "answers",
+      "file": "answers/R1-04.png",
+      "original_issue": "astrologers_quarterly_1930_v4_n3_sep-nov.pdf",
+      "pdf_page": 10,
+      "issue_print_page": "123",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n3_sep-nov.pdf#page=10",
+      "crop_points_top_left": [
+        44,
+        357,
+        351,
+        531
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 725149,
+      "sha256": "a120e72edf82d705d6973f7a0def4d6de1d1430eb721d845c733c75b5475547d",
+      "description": "优胜判定及获奖者答卷"
+    },
+    {
+      "round": "R2",
+      "role": "answers",
+      "file": "answers/R2-01.png",
+      "original_issue": "astrologers_quarterly_1933_v7_n2_jun-aug.pdf",
+      "pdf_page": 8,
+      "issue_print_page": "59",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n2_jun-aug.pdf#page=8",
+      "crop_points_top_left": [
+        35,
+        363,
+        339,
+        537
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 670000,
+      "sha256": "625e69cead7c5cb02f7725d0e8e8d1f2a253e676273833489b43b574f9745439",
+      "description": "投稿数和编辑概述"
+    },
+    {
+      "round": "R2",
+      "role": "answers",
+      "file": "answers/R2-02.png",
+      "original_issue": "astrologers_quarterly_1933_v7_n2_jun-aug.pdf",
+      "pdf_page": 9,
+      "issue_print_page": "60",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n2_jun-aug.pdf#page=9",
+      "crop_points_top_left": [
+        55,
+        39,
+        365,
+        543
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 2152263,
+      "sha256": "b5692edbe5a4cf1e8154d970d72c82879d9b64c65948c6402e6f2eec36264359",
+      "description": "命题人揭晓和参赛者判断"
+    },
+    {
+      "round": "R2",
+      "role": "answers",
+      "file": "answers/R2-03.png",
+      "original_issue": "astrologers_quarterly_1933_v7_n2_jun-aug.pdf",
+      "pdf_page": 10,
+      "issue_print_page": "61",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n2_jun-aug.pdf#page=10",
+      "crop_points_top_left": [
+        39,
+        30,
+        343,
+        535
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 2185128,
+      "sha256": "c0f9a5a03d81467bbc994ca7c489b0e934e895fb81ecad6241018ff0b8ac0a90",
+      "description": "接上页的参赛判断和优胜者详解"
+    },
+    {
+      "round": "R2",
+      "role": "answers",
+      "file": "answers/R2-04.png",
+      "original_issue": "astrologers_quarterly_1933_v7_n2_jun-aug.pdf",
+      "pdf_page": 11,
+      "issue_print_page": "62",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933_v7_n2_jun-aug.pdf#page=11",
+      "crop_points_top_left": [
+        65,
+        397,
+        366,
+        537
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 533324,
+      "sha256": "d0bef14288135a43c55f90fa3e58b17d594a0d1e8ef72a1f57406725e342fd3e",
+      "description": "最终评奖及合作者说明"
+    },
+    {
+      "round": "R3",
+      "role": "answers",
+      "file": "answers/R3-01.png",
+      "original_issue": "astrologers_quarterly_1933-34_v7_n4_dec-feb.pdf",
+      "pdf_page": 6,
+      "issue_print_page": "157",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1933-34_v7_n4_dec-feb.pdf#page=6",
+      "crop_points_top_left": [
+        40,
+        125,
+        344,
+        263
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 533277,
+      "sha256": "5d6cc70ccac7e3b9ee2509d4f45bebcbdc94ed60d2c7e0f17976a68f92ff886a",
+      "description": "揭晓和两份作答的结果"
+    },
+    {
+      "round": "R4",
+      "role": "answers",
+      "file": "answers/R4-01.png",
+      "original_issue": "astrologers_quarterly_1937_v11_n1_mar-may.pdf",
+      "pdf_page": 37,
+      "issue_print_page": "36",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n1_mar-may.pdf#page=37",
+      "crop_points_top_left": [
+        17,
+        282,
+        321,
+        540
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 1015832,
+      "sha256": "e13436f7a0ea143a9460374d08056e701c43e1bf81e1a4550e4cda5291f713fe",
+      "description": "公布投稿数、优胜者及第一题"
+    },
+    {
+      "round": "R4",
+      "role": "answers",
+      "file": "answers/R4-02.png",
+      "original_issue": "astrologers_quarterly_1937_v11_n1_mar-may.pdf",
+      "pdf_page": 38,
+      "issue_print_page": "37",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n1_mar-may.pdf#page=38",
+      "crop_points_top_left": [
+        39,
+        32,
+        346,
+        538
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 2196043,
+      "sha256": "8a673b2f13347ce5d114090c3e95556b67b9bc84c1c9a07c9f55bf2710caf65e",
+      "description": "续第一题及第二至第六个职业"
+    },
+    {
+      "round": "R4",
+      "role": "answers",
+      "file": "answers/R4-03.png",
+      "original_issue": "astrologers_quarterly_1937_v11_n1_mar-may.pdf",
+      "pdf_page": 39,
+      "issue_print_page": "38",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n1_mar-may.pdf#page=39",
+      "crop_points_top_left": [
+        17,
+        81,
+        320,
+        168
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 392581,
+      "sha256": "3be5d722d39c7dc44f273707543bd7d35d7ba77eed91e025cc6f90e4c74e2cfe",
+      "description": "获奖者整卷情况及迟卷说明"
+    },
+    {
+      "round": "R5",
+      "role": "answers",
+      "file": "answers/R5-01.png",
+      "original_issue": "astrologers_quarterly_1937_v11_n2_jun-aug.pdf",
+      "pdf_page": 31,
+      "issue_print_page": "78",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1937_v11_n2_jun-aug.pdf#page=31",
+      "crop_points_top_left": [
+        17,
+        441,
+        319,
+        520
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 253020,
+      "sha256": "507df60e48bb94a2942eba600b3d6a5568ce094dd0b4df7cf2dc9087bc331f44",
+      "description": "两个编号及正确解回复情况；未附揭晓时才发布的出生日期表"
+    },
+    {
+      "round": "R6",
+      "role": "answers",
+      "file": "answers/R6-01.png",
+      "original_issue": "astrologers_quarterly_1938_v12_n3_sep-nov.pdf",
+      "pdf_page": 9,
+      "issue_print_page": "90",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1938_v12_n3_sep-nov.pdf#page=9",
+      "crop_points_top_left": [
+        43,
+        329,
+        348,
+        542
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 781129,
+      "sha256": "4efdb225c9db8d0359f8d5150e7934c043183f5c1370c1d31d24e58c577c5aab",
+      "description": "匿名双例和命题人公布的病况"
+    },
+    {
+      "round": "R6",
+      "role": "answers",
+      "file": "answers/R6-02.png",
+      "original_issue": "astrologers_quarterly_1938_v12_n3_sep-nov.pdf",
+      "pdf_page": 10,
+      "issue_print_page": "91",
+      "source_url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1938_v12_n3_sep-nov.pdf#page=10",
+      "crop_points_top_left": [
+        45,
+        33,
+        347,
+        127
+      ],
+      "dpi": 288,
+      "rotation_after_crop_degrees_clockwise": 0,
+      "bytes": 307400,
+      "sha256": "e3e68526150a7d182ddbea7ce4ed9a2ee3e318d816bcc4a688f03de826196d8b",
+      "description": "优胜者和原答；保留与实际记录的部位区别"
+    }
+  ]
+}

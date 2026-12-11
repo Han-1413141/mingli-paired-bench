@@ -1,0 +1,301 @@
+{
+  "repository": "ChenJiangxi/BaziQA",
+  "commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+  "tag_commit": "c62ca451ef53e1e2599f515864625e6df532c698",
+  "years": [
+    {
+      "year": 2010,
+      "source": "data/hkjfma_2010.json",
+      "git_blob": "68ae36d6d99e74254cac1c2b3c30d77652414a68",
+      "sha256": "68907802eca37af9a1bde17ca4f92f7dba7db8c21d4b8c6df8ebca45932a3055",
+      "bytes": 6621,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2010.json"
+    },
+    {
+      "year": 2011,
+      "source": "data/hkjfma_2011.json",
+      "git_blob": "3406e62c32f4306705d6d0d79f850a4fa62b36d8",
+      "sha256": "f4a7465088f0eeb4661d0f87d277b246cc8bf51635e8bdbfd81f892b4c36df68",
+      "bytes": 9376,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2011.json"
+    },
+    {
+      "year": 2012,
+      "source": "data/hkjfma_2012.json",
+      "git_blob": "972f56e6547ca373a600445bbef9e81619215e78",
+      "sha256": "9bd8bbf703a54d8a1558451ff11f2b3562bef2f1fa4565f231e8c3f57ba036d5",
+      "bytes": 9274,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2012.json"
+    },
+    {
+      "year": 2013,
+      "source": "data/hkjfma_2013.json",
+      "git_blob": "2bdc18379ddf9b6da81e002e8f2fc81bb526aa19",
+      "sha256": "143de78794f2b2642a817450c92d6a20280a793c465e3d49bd8762d522792885",
+      "bytes": 10908,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2013.json"
+    },
+    {
+      "year": 2014,
+      "source": "data/hkjfma_2014.json",
+      "git_blob": "6114b4378c3db8a901cb944f13989862f62b49ad",
+      "sha256": "69ea67c7a7d5f29cf59b2148edd3cb915a4d2a620f28bf86c404e871b256a3ea",
+      "bytes": 20749,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2014.json"
+    },
+    {
+      "year": 2015,
+      "source": "data/hkjfma_2015.json",
+      "git_blob": "174dbfd2ce2868ec5c0f4487c23510cc4055f9c8",
+      "sha256": "31f2b51fd72d02f73e547339348ab13c7118439eb5e4e90090df3c19b87de855",
+      "bytes": 21286,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2015.json"
+    },
+    {
+      "year": 2016,
+      "source": "data/hkjfma_2016.json",
+      "git_blob": "b4ba546ae19dc84e28e009f8cd0dc430aa53c9dd",
+      "sha256": "3c15a005a745cb92867f42c409d53c2131eb017effd1bb0047eea872d79c0dcb",
+      "bytes": 20202,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2016.json"
+    },
+    {
+      "year": 2017,
+      "source": "data/hkjfma_2017.json",
+      "git_blob": "d897bac4a0c1fefd3a95fb6c25bbd6137426644f",
+      "sha256": "1f800dcc02b307f66eeb0037503015180aebdfea888052b034231a6ceca3eef2",
+      "bytes": 22628,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2017.json"
+    },
+    {
+      "year": 2018,
+      "source": "data/hkjfma_2018.json",
+      "git_blob": "ef50df0dcf308b61b3c99a0a07031dc5b8789e15",
+      "sha256": "739c4e6433c4add96100256c8b45ebb8eb3cee2298729b65b9bc679ff99df337",
+      "bytes": 25121,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2018.json"
+    },
+    {
+      "year": 2019,
+      "source": "data/hkjfma_2019.json",
+      "git_blob": "20e9b0a44bf7f0e5daf9007b61f1e512e36df1c1",
+      "sha256": "a2caa7115e5ad915aaeb28282951f2f346049b5b8b9e0ef10e5bab05ddd0e597",
+      "bytes": 26399,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2019.json"
+    },
+    {
+      "year": 2020,
+      "source": "data/hkjfma_2020.json",
+      "git_blob": "466f88be22db869b33fe82671285b95be1cae3cc",
+      "sha256": "d9e9d9a65db9102f2644518d978530473d1c2c725a2a7b271dd4b6ba22991a3e",
+      "bytes": 25572,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2020.json"
+    },
+    {
+      "year": 2021,
+      "source": "data/contest8_2021.json",
+      "git_blob": "3d33f0756b8e1949ad10e27b223928d678d33da8",
+      "sha256": "ca2173a2f598407f8e60dfca6e16b40089ff729f53b5753feff7460735485c57",
+      "bytes": 24782,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/contest8_2021.json"
+    },
+    {
+      "year": 2022,
+      "source": "data/contest8_2022.json",
+      "git_blob": "16220fa842f1f86ef3b48bae164ac694b65cc361",
+      "sha256": "f966d11b6e1752200e877bf583779625f6a85c694a033dce88a1acb4d0bfb1d8",
+      "bytes": 22246,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/contest8_2022.json"
+    },
+    {
+      "year": 2023,
+      "source": "data/contest8_2023.json",
+      "git_blob": "a347660fcb7918be5ba2d6c2948cde5e4995d2ad",
+      "sha256": "04c51196ca9ac69e00e1eb372cb95a53ed2a09ff7af5f2ec4fc1ccde8818f44a",
+      "bytes": 21923,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/contest8_2023.json"
+    },
+    {
+      "year": 2024,
+      "source": "data/contest8_2024.json",
+      "git_blob": "82ac7f20e5b699fbe811b12ee11cfb8e86c75604",
+      "sha256": "64e01fc7b572cb81afc788e1b9685b38232ed8832074239f4cba2ef9d977620e",
+      "bytes": 24161,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/contest8_2024.json"
+    },
+    {
+      "year": 2025,
+      "source": "data/contest8_2025.json",
+      "git_blob": "10c688523b7c274c296e5211ce706e48ad1514dc",
+      "sha256": "e10cd870ef10b71ce1b91d6b8e1dd1fac4b39ba6908d99bc192e8437c7487736",
+      "bytes": 25211,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/contest8_2025.json"
+    },
+    {
+      "year": 2026,
+      "source": "data/contest8_2026.json",
+      "git_blob": "157469fdb04462132852dc9ae13fc8019bcd4c31",
+      "sha256": "bab40d87ad7021964c33b8292c40d5d01aa6ec8edad19078775b4d67019905a2",
+      "bytes": 23618,
+      "url": "https://raw.githubusercontent.com/ChenJiangxi/BaziQA/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/contest8_2026.json"
+    }
+  ],
+  "predictions": [
+    {
+      "arm": "gpt6_bazi_thick",
+      "source": "results/v2.3.0/preds/gpt6_bazi_thick.jsonl",
+      "git_blob": "495221d5ab8e2af537c0b97ee53559fa21f90c2c",
+      "sha256": "8197d413be91998998036e89ed34006e3ee6d84138d9be9ae6d98ee1419d6666",
+      "bytes": 151925,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "gpt6_bazi_thin",
+      "source": "results/v2.3.0/preds/gpt6_bazi_thin.jsonl",
+      "git_blob": "5be267cd32d6275e5cbbf5d73bf90bb66e230bbd",
+      "sha256": "efb07c9261eca2f8dac3ee0fcfd6084f07dd7c955e5fc8fc201580c88540e069",
+      "bytes": 151917,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "gpt6_combined",
+      "source": "results/v2.3.0/preds/gpt6_combined.jsonl",
+      "git_blob": "72b91d82a09464ce3f4fb598225cc4495c42b4bc",
+      "sha256": "afd2b19a4bd02d832431bcc82dcbfcd45dde366abb76c958df077fd570fd0d3f",
+      "bytes": 151917,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "gpt6_ziwei_thick",
+      "source": "results/v2.3.0/preds/gpt6_ziwei_thick.jsonl",
+      "git_blob": "6fc30206b175feb4887adca1ddf3f5356a1c549b",
+      "sha256": "761b527569a13bf413f15acc57705ec2f80a542dcde82881385f921c00b2f032",
+      "bytes": 151918,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "gpt6_ziwei_thin",
+      "source": "results/v2.3.0/preds/gpt6_ziwei_thin.jsonl",
+      "git_blob": "597699bdb4af27cc34daadb4df998d2147e61861",
+      "sha256": "90b8730d9163655a5460c4f13568efc11b29021869d6b3f681f4dd8b883e2bb4",
+      "bytes": 151925,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "kimi_k31pro_bazi_thick",
+      "source": "results/v2.3.0/preds/kimi_k31pro_bazi_thick.jsonl",
+      "git_blob": "dec0ba6bc66066725551e54bc008074d699ca872",
+      "sha256": "830489e6d08aadf049666f2f24b54b711cba6b26cff7096340b4920a08f2e6eb",
+      "bytes": 146931,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "kimi_k31pro_combined",
+      "source": "results/v2.3.0/preds/kimi_k31pro_combined.jsonl",
+      "git_blob": "86b55abf4770db3eb0f9abbad3c773727446c111",
+      "sha256": "d849724ab8492e15ffca2b93c9366a2c99db567bc79e491cae5e677fc5a132c9",
+      "bytes": 146931,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "opus55_baseline",
+      "source": "results/v2.3.0/preds/opus55_baseline.jsonl",
+      "git_blob": "59504ce8b76cdd5675089bff68bface897fef33f",
+      "sha256": "87f63c3c509d168ae64ab69ea4c3f1795f36a87f58ff022ec948ad34eede87ed",
+      "bytes": 158586,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "opus55_bazi_thick",
+      "source": "results/v2.3.0/preds/opus55_bazi_thick.jsonl",
+      "git_blob": "586d0e09aafdc05eaac516ad5b0025ceab130e38",
+      "sha256": "7ef1f64e6803894b427a6f8f0857c4290ca1000b71e32e55e822fbea553f5535",
+      "bytes": 158586,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "opus55_combined",
+      "source": "results/v2.3.0/preds/opus55_combined.jsonl",
+      "git_blob": "05c15b5df688e20d264a81b64fffa973e6237cd0",
+      "sha256": "13d113532e39c0a74f22aff3ad2c4b4511036bfecf3f709fa29436dd3e9603eb",
+      "bytes": 158586,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "opus55_ziwei_halfthick",
+      "source": "results/v2.3.0/preds/opus55_ziwei_halfthick.jsonl",
+      "git_blob": "408767aa6b62a3e97df14e6663a22f3890b40b55",
+      "sha256": "60bef9f2d2ac076d30f4b3e3a0c84cb08f0b56c167fcb9121fbbb0b08c841771",
+      "bytes": 158586,
+      "records": 1665,
+      "verbatim_records": 360
+    },
+    {
+      "arm": "opus55_ziwei_thick",
+      "source": "results/v2.3.0/preds/opus55_ziwei_thick.jsonl",
+      "git_blob": "822dabed558a686d2e5688da6229e94566189313",
+      "sha256": "cc1f6340dbfebae003e8dce56b598b193116ec50f94a58c0d1a72f4772f24b6b",
+      "bytes": 158586,
+      "records": 1665,
+      "verbatim_records": 360
+    }
+  ],
+  "trees": {
+    "charts": "5b10bcdb3f19f4b6ebbdbbf2eff4a92db3f992e0",
+    "results/v2.3.0/inputs": "ea20d176941c00da0594e2feb04e12ad103c325b",
+    "results/v2.3.0/preds": "e74b6933370699d77a457baa1f42175f49a8c46a"
+  },
+  "verbatim_files": {
+    "LICENSE": {
+      "git_blob": "64cc9f62ea0d8b98dc30b18462e1821119d8987e",
+      "sha256": "06225ade7e3fe445162466c4b4ad888fcb7d1ae5812efc53ccfa9945c3828ff9",
+      "bytes": 1380
+    },
+    "tools/make_champion_chart.py": {
+      "git_blob": "e684eb4a0676905b3ece5a2e32bca6d1cda3897b",
+      "sha256": "f31fe548015d5ac516008eb2a9f049075abe7e3bbab3ba12cf449a0b9dd9e7c6",
+      "bytes": 3498
+    }
+  },
+  "outputs": {
+    "upstream/LICENSE": "06225ade7e3fe445162466c4b4ad888fcb7d1ae5812efc53ccfa9945c3828ff9",
+    "upstream/tools/make_champion_chart.py": "f31fe548015d5ac516008eb2a9f049075abe7e3bbab3ba12cf449a0b9dd9e7c6",
+    "editions.jsonl": "a6540038b1bcc47dbc1f4726e5097be15a2fc90d331fc19cc999cd276b6aea77",
+    "reference_options.jsonl": "9fd6100b06e4af7e444fdef6b70d93126814c713c13835f9b314a9dd9947228b",
+    "predictions/gpt6_bazi_thick.jsonl": "dab01c1df1f836e8561c84f7ccd2ef8bf2e0dfe12ee2a71e1223c9dcc558688b",
+    "verbatim_rows/gpt6_bazi_thick.jsonl": "f351600c29edf4a779d46eba10bd313feb10b64c4a6d72db2a31094890ce6409",
+    "predictions/gpt6_bazi_thin.jsonl": "989a4791abd0c9d47913cc2f4af8404d28bb40bee3d3b39e8e80332a0468f8e5",
+    "verbatim_rows/gpt6_bazi_thin.jsonl": "ce386442e72e39cb6250eac4d1bbdfc1dc38f8450ccaa33d9c93e7f64ed704bd",
+    "predictions/gpt6_combined.jsonl": "2cdbc98c1facd2188822e20125e189cb3a40589f7d26fa263da67f7c15e3d760",
+    "verbatim_rows/gpt6_combined.jsonl": "38dc73c4bde0999774ee8800924955da023339cf849ec9b285cfa9119950e4fe",
+    "predictions/gpt6_ziwei_thick.jsonl": "6fc2b7d8ed976d5d520cbc6519cb705a6e95e613b9755e5df9bd3e4461e93d0a",
+    "verbatim_rows/gpt6_ziwei_thick.jsonl": "c0f3842d297b1b9e7b3753c3f8a6d632545172937627db57f10f33716262302c",
+    "predictions/gpt6_ziwei_thin.jsonl": "60062c18ac21b9e5d285d2d841f1c13df9f2376939e5363901658276d747e47c",
+    "verbatim_rows/gpt6_ziwei_thin.jsonl": "ee116497f0a5498d0b0bf6f47e81589ce2ce4c880b4641f1f13cee7dd8562096",
+    "predictions/kimi_k31pro_bazi_thick.jsonl": "6829966e9c20794b5b65abe808fb744a3e4f6f8a5d104b5404ee9fb0e3db4ab3",
+    "verbatim_rows/kimi_k31pro_bazi_thick.jsonl": "089924c9c496f3151cdf39475afafc473abe6bd2fff4db7cb38fe9993679e67c",
+    "predictions/kimi_k31pro_combined.jsonl": "8d40ada9bfc31eab482c0d75dd6fe6bf028d39a53dbc3fef1278ab3f5894bb83",
+    "verbatim_rows/kimi_k31pro_combined.jsonl": "9920845b888ec7a33e194e7f7f1c26b8cfcfb38140d589eafe2dd10e746c4086",
+    "predictions/opus55_baseline.jsonl": "b5cfcdcc115526a18b15032716459313da1831f08a274227a9994ec8a1053d0c",
+    "verbatim_rows/opus55_baseline.jsonl": "9e710b5470298222dcf5a17424322cbe46642f2f3ed4d8ad0efd477d20580f90",
+    "predictions/opus55_bazi_thick.jsonl": "945fe5e2af97d97054d385efba273abe44351fb17e1b976fc539b1640eb9ef6b",
+    "verbatim_rows/opus55_bazi_thick.jsonl": "ffd05214c5a232d028d08e9c66c19b5b6e3aff8e13fc561c45f83433e8bc51d9",
+    "predictions/opus55_combined.jsonl": "a03bcc09d8db3e0538a4f4a56d12fd58bce6ab3618e889c5fc7149e86f05f32e",
+    "verbatim_rows/opus55_combined.jsonl": "724b163977633e0772fb8e40a745c98713324a4a56702810fb58863804dd56dc",
+    "predictions/opus55_ziwei_halfthick.jsonl": "9504955e7d401d582058fd019bb1834efc437c2bed2b07433d90147912ab4517",
+    "verbatim_rows/opus55_ziwei_halfthick.jsonl": "7138c5db8faf1fbdaa3b746df17b310cc94cbad9c9d1023668f85cf4760242bc",
+    "predictions/opus55_ziwei_thick.jsonl": "0c3faf20a21b48edf4288912f7de91394594e186ead822b2a859101c7264ffdd",
+    "verbatim_rows/opus55_ziwei_thick.jsonl": "fd5779f36ba05cbe2896517e17a065df764a4476fab99eff80d3d64766645269",
+    "champion100_gpt6_bazi_thick.csv": "054c67becbe776f46e2cac64332a216e5b4012daec32cd7bc97a7b71c2cf4119"
+  }
+}

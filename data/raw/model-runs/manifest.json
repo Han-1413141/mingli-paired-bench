@@ -1,0 +1,374 @@
+{
+  "schema": "observed-model-choices/1",
+  "unit": "case/question/condition/phase",
+  "rows": 1255,
+  "answers_sha256": "255af306c6862b10eee2b0baacbaa19158e59bd20bf117020109fe546d2291fa",
+  "distinct_public_blobs": 144,
+  "tool_calls": 3101,
+  "tool_calls_sha256": "f8746afff0fba6f041fc732b51a3a332fdd8cfc8bc06a338dc79e46c9c291fbb",
+  "host_snapshot": "2026-12-11T17:40:00+08:00",
+  "host_intake_lock_sha256": "2290ba6640a2b2c9a480a8a63d691f20d611d5d2830f9c83279398e2850f8caa",
+  "hk30_scoring_snapshot": "2026-12-11T17:31:16+08:00",
+  "counts": [
+    {
+      "suite": "champion100",
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "condition": "no_self_cli_python",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "answered": 100,
+        "whole_file": 90,
+        "with_item_grade": 100,
+        "verbatim_json_fragment": 10
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "unconfirmed": 5,
+        "with_item_grade": 100,
+        "interrupted": 15,
+        "answered": 80,
+        "whole_file": 40,
+        "verbatim_json_fragment": 40
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 20,
+        "answered": 20,
+        "whole_file": 15,
+        "verbatim_json_fragment": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "condition": "self_cli_optimized",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "unconfirmed": 5,
+        "with_item_grade": 100,
+        "answered": 95,
+        "verbatim_json_fragment": 90,
+        "whole_file": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "condition": "self_cli_optimized",
+      "host": "official_api",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 5,
+        "answered": 5,
+        "verbatim_json_fragment": 5,
+        "with_item_grade": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "answered": 100,
+        "verbatim_json_fragment": 90,
+        "with_item_grade": 100,
+        "whole_file": 10
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6.1-terra",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "answered": 95,
+        "verbatim_json_fragment": 95,
+        "with_item_grade": 100,
+        "unconfirmed": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6.1-terra",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 5,
+        "answered": 5,
+        "verbatim_json_fragment": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "unconfirmed": 5,
+        "with_item_grade": 100,
+        "interrupted": 5,
+        "answered": 90,
+        "whole_file": 90
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 10,
+        "answered": 10,
+        "whole_file": 10
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "condition": "ziwei_cli_only",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "answered": 100,
+        "verbatim_field": 100
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6.2-sol",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "interrupted": 10,
+        "with_item_grade": 100,
+        "answered": 90,
+        "whole_file": 70,
+        "verbatim_json_fragment": 20
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "gpt-6.2-sol",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "official_api",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 10,
+        "answered": 10,
+        "verbatim_json_fragment": 10
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "codex",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "interrupted": 15,
+        "answered": 35,
+        "verbatim_field": 35,
+        "with_item_grade": 25,
+        "no_intake_in_snapshot": 50
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "codex",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 5,
+        "not_submitted": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "codex",
+      "phase": "technical_presend_recovery_v1",
+      "counts": {
+        "rows": 5,
+        "interrupted": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "dsh",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "interrupted": 20,
+        "answered": 20,
+        "verbatim_field": 20,
+        "with_item_grade": 10,
+        "unconfirmed": 5,
+        "no_intake_in_snapshot": 55
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "dsh",
+      "phase": "service_only",
+      "counts": {
+        "rows": 10,
+        "answered": 10,
+        "verbatim_stream_text": 10
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "dsh",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 10,
+        "answered": 10,
+        "verbatim_field": 10
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "step_code",
+      "phase": "first",
+      "counts": {
+        "rows": 100,
+        "interrupted": 20,
+        "answered": 20,
+        "verbatim_field": 20,
+        "with_item_grade": 20,
+        "refused": 5,
+        "no_intake_in_snapshot": 50,
+        "unconfirmed": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "step_code",
+      "phase": "service_only",
+      "counts": {
+        "rows": 5,
+        "answered": 5,
+        "verbatim_stream_text": 5
+      }
+    },
+    {
+      "suite": "champion100",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "self_cli",
+      "host": "step_code",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 5,
+        "interrupted": 5
+      }
+    },
+    {
+      "suite": "hong_kong30",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "human_design",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 30,
+        "answered": 15,
+        "whole_file": 30,
+        "with_item_grade": 10,
+        "abstain": 15
+      }
+    },
+    {
+      "suite": "hong_kong30",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "qizheng_moira",
+      "host": "official_api",
+      "phase": "first",
+      "counts": {
+        "rows": 30,
+        "interrupted": 5,
+        "answered": 25,
+        "whole_file": 25,
+        "with_item_grade": 20
+      }
+    },
+    {
+      "suite": "hong_kong30",
+      "model": "step-5",
+      "effort": "max",
+      "condition": "qizheng_moira",
+      "host": "official_api",
+      "phase": "technical_makeup_v1",
+      "counts": {
+        "rows": 5,
+        "answered": 5,
+        "whole_file": 5,
+        "with_item_grade": 5
+      }
+    }
+  ]
+}

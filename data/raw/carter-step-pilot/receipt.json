@@ -1,0 +1,32 @@
+{
+  "native_model": "step-5",
+  "requested_effort": "max",
+  "status": "completed",
+  "start_utc": "2026-12-11T09:34:11.173540+00:00",
+  "end_utc": "2026-12-11T09:46:46.937802+00:00",
+  "http_status": 200,
+  "finish_reason": "stop",
+  "done": true,
+  "usage": {
+    "completion_tokens": 89402,
+    "completion_tokens_details": {
+      "reasoning_tokens": 89300
+    },
+    "prompt_tokens": 257,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 89659
+  },
+  "response_bytes": 15214728,
+  "request_sha256": "d6e7dac43734d8cf957ed9894070280d52e1affd755e091d1d641f82b4fa524e",
+  "response_sha256": "ff4f6dd959d9169d1512a7f7225077c3f537536c1620d234c77c5333880de353",
+  "answer_sha256": "beaab6961e6ee24f7a4113c5443147e057cbdba8bb7ede82472f4b3aeb7f471f",
+  "submissions": 1,
+  "paid_resubmissions": 0,
+  "tools": [],
+  "retrieval": false,
+  "blind_answer_sealed_utc": "2026-12-11T09:46:46.993418+00:00",
+  "registration_sha256": "d000d7269e7a18cd3962e1dd088270ed24fb16ffcc75df9ef7ae4b7995befbee",
+  "published_scoring_rules_sha256": "c97409cb448cd8d4c2db5321ca87937d9d1f468225854be7d5a5a57f57310dbd"
+}

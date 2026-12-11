@@ -1,0 +1,21 @@
+{
+  "accident": 9,
+  "adverse": 13,
+  "danger_from_drowning": 3,
+  "entry_count": 13,
+  "independent_units": 1,
+  "reference": {
+    "original_print_pages": "122–125",
+    "pdf": "astrologers_quarterly_1930_v4_n3_sep-nov.pdf",
+    "pdf_pages": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "pdf_sha256": "ae3e22093808ccc07a2eb1b073e6dd49bbd5e0795b646296b868567c0a6a0c03",
+    "url": "https://iapsop.com/archive/materials/astrology_astrologers_quarterly/astrologers_quarterly_1930_v4_n3_sep-nov.pdf#page=9"
+  },
+  "source_index_sha256": "6affeb9da0f298433298d1c85b459d307edb691a606fd3b5c3b4283f3c6b0c68",
+  "unit_note": "Published counts refer to entries, including joint entries. Full individual answer sheets are not available here."
+}

@@ -1,0 +1,36 @@
+{
+  "ogd-db-stats.sql": {
+    "sha256": "70f2225296b1f8695405de540a6fb341cf2aee7c944668dcdc78623f3642c742",
+    "bytes": 2873,
+    "source": "migration/global-deceased/sources/ogdb-pg-dump.zip",
+    "member": "ogdb-pg-dump",
+    "extract": "COPY public.stats header through its terminator; original bytes",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Open Gauquelin Database, Thierry Graff"
+  },
+  "insee-description-des-champs.csv": {
+    "sha256": "9d2cc65a50d20875b0e927ad9324be623210cfdf47128527bb9d7f19cc91bed0",
+    "bytes": 861,
+    "url": "https://static.data.gouv.fr/resources/agregation-des-fichiers-des-personnes-decedees/20241009-102433/description-des-champs.csv",
+    "publisher_sha1": "7e34e950eab89913fe01dde9c75e46fd0508a82a",
+    "extract": "complete source file",
+    "license": "Licence Ouverte 2.0",
+    "attribution": "data.gouv.fr, based on Insee registers"
+  },
+  "archive-research-key-v1.1.jsonl": {
+    "sha256": "82f07a00df1adfefddd04d2ee6aff5942c6d461409967e3f2020d72ad8f78e37",
+    "bytes": 29144,
+    "source": "archive-integers-v1.1/judge/key.jsonl",
+    "extract": "complete original research scoring file; no publisher document"
+  },
+  "ziweicn-2022-09-q02.htmlfrag": {
+    "sha256": "b36a43bfc80ed11b90ac220fb5d145ce952dee830b5603e9f3c02a1386d71ee8",
+    "bytes": 2795,
+    "source": "external/3970.html",
+    "byte_start": 34398,
+    "byte_stop_exclusive": 37193,
+    "url": "https://www.ziweicn.com/mingpanjiexie/3970.html",
+    "attribution": "紫微斗数学堂",
+    "license": "来源页面的署名转载条件"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "R1",
+  "grading_basis": "预登记原刊三层命中标准；只依据先封存的完整可见答文。",
+  "graded_utc": "2026-12-11T09:47:11.799861+00:00",
+  "answer_sha256": "beaab6961e6ee24f7a4113c5443147e057cbdba8bb7ede82472f4b3aeb7f471f",
+  "visible_disposition": "answered",
+  "refusal": false,
+  "no_answer": false,
+  "model_claim": "男子死于机动车交通事故。",
+  "historical_outcome": "小帆船倾覆，三人落水后均游泳脱险。",
+  "indicators": [
+    {
+      "indicator": "不利事件",
+      "model_hit": 1,
+      "historical_hits": 13,
+      "historical_entries": 13,
+      "rationale": "答文明断遭遇不利事件。"
+    },
+    {
+      "indicator": "事故",
+      "model_hit": 1,
+      "historical_hits": 9,
+      "historical_entries": 13,
+      "rationale": "明确称为机动车事故，符合事故这一上位类别。"
+    },
+    {
+      "indicator": "落水危险",
+      "model_hit": 0,
+      "historical_hits": 3,
+      "historical_entries": 13,
+      "rationale": "明确指道路车辆事故，未提翻船、落水或溺水危险。"
+    }
+  ],
+  "asserts_subject_died": true,
+  "death_assertion_accurate": false,
+  "identified_actual_event": false,
+  "exact_event_explanation": "事故类型和生死结果均与当事人后来公开的经过不符。",
+  "scoring_rules_sha256": "c97409cb448cd8d4c2db5321ca87937d9d1f468225854be7d5a5a57f57310dbd",
+  "unit": "一个事件。三个指标分别报告。"
+}

@@ -1,0 +1,351 @@
+{
+  "local_root": "mingli-paired-bench-local",
+  "files": {
+    "archive-integers-v1.1/judge/evidence.jsonl": {
+      "bytes": 569548,
+      "sha256": "2bc1ffbbe3fc985f30d6ff44abfaffd3d63e0e8fcc888d447998dcae21602d09"
+    },
+    "archive-integers-v1.1/judge/key.jsonl": {
+      "bytes": 29144,
+      "sha256": "82f07a00df1adfefddd04d2ee6aff5942c6d461409967e3f2020d72ad8f78e37"
+    },
+    "archive-integers-v1.1/participant/no_chart/questions.jsonl": {
+      "bytes": 79196,
+      "sha256": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b"
+    },
+    "archive-integers-v1.1/slot-index.jsonl": {
+      "bytes": 41122,
+      "sha256": "9ef66f1dff3e3c491c196f829e10fea7c44d31646b36e212a77c56a4c528bc0b"
+    },
+    "archive-integers-v1.1/summary.json": {
+      "bytes": 2974,
+      "sha256": "a9cd7709307c8b68a3c99cb43cd5f96cd6e39e8ec0042e291c66891b0ebb5ef4"
+    },
+    "catalog/joined-index.json": {
+      "bytes": 199529,
+      "sha256": "eb7d397eb48758b35dbf9604a02c174423512933bbac3d1c57a5dbf61acb884e"
+    },
+    "external/3939.html": {
+      "bytes": 71600,
+      "sha256": "1f12e3fbeb51b4bb45820daa062dc02124b4221f0821f2c1a06dad6af07cdd81",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3939.html"
+    },
+    "external/3940.html": {
+      "bytes": 84613,
+      "sha256": "fed95e9e85204ae8521b57aa08d591539fef6fed45ca7879fd20a3f6d27d0aa1",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3940.html"
+    },
+    "external/3942.html": {
+      "bytes": 79595,
+      "sha256": "2fae1b6c145d4e95a3d7887499209c55c5b8eb2370f85185b3a38acabb6db947",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3942.html"
+    },
+    "external/3943.html": {
+      "bytes": 119405,
+      "sha256": "4101d6eb76920b9af1982d0138c21e120f52ab5acb0ae692be02c8ec851c5581",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3943.html"
+    },
+    "external/3944.html": {
+      "bytes": 89522,
+      "sha256": "40f2da2736b68edcb106a8f0899da89653db4fef9076213964cd9f448852dbc1",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3944.html"
+    },
+    "external/3945.html": {
+      "bytes": 129301,
+      "sha256": "277c53c9e839882d421eb509db77aa51ec5a65dd36b3ccb106887e9d7d5898e6",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3945.html"
+    },
+    "external/3952.html": {
+      "bytes": 61655,
+      "sha256": "1082c33b36812fb95a4b898d99a5cd1713eca0b9f43a07a1ddccb860bd8bb7f4",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3952.html"
+    },
+    "external/3955.html": {
+      "bytes": 65793,
+      "sha256": "8c80d273812ab03292f900ae3275be0436c0c44fb1cd9ea6fefcbf04f2cc269d",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3955.html"
+    },
+    "external/3970.html": {
+      "bytes": 76540,
+      "sha256": "e7ab8e8840219f9ea54bc729c82b403f62ad3a62445cf1629873ec1dcdbeb73a",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3970.html"
+    },
+    "external/3971.html": {
+      "bytes": 70617,
+      "sha256": "485df3916a77036354ec0132a12ce6ccf60ce650ac33e4ce350be6a169684089",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3971.html"
+    },
+    "external/3979.html": {
+      "bytes": 76504,
+      "sha256": "e7ef64e5eca0fba8385148233be8490a1e4aa30cd90478f462ee1c9d1b7bc01b",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3979.html"
+    },
+    "external/3987.html": {
+      "bytes": 74202,
+      "sha256": "12112476eb42d6537dcd292b964ae55a922927f946947f38c1f5cff31399a7de",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3987.html"
+    },
+    "external/3993.html": {
+      "bytes": 67831,
+      "sha256": "0b343de2b855599da91c15644d7ad7d2918cfcba6b3e12856edad3eaada4541f",
+      "url": "https://www.ziweicn.com/mingpanjiexie/3993.html"
+    },
+    "external/4243.html": {
+      "bytes": 42290,
+      "sha256": "c2dbba5ac9249bcaa539076418a63b42942826df25c0a98570a56426857e60c3",
+      "url": "https://www.ziweicn.com/mingpanjiexie/4243.html"
+    },
+    "external/4243_2.html": {
+      "bytes": 41461,
+      "sha256": "b3ae8decfb14528b29c4e9159ffdd467cb0f0947fbb36486084cb07fb6038b2a",
+      "url": "https://www.ziweicn.com/mingpanjiexie/4243_2.html"
+    },
+    "external/built/items.jsonl": {
+      "bytes": 13219,
+      "sha256": "a59c4a70e4086e606d9e6e54598724bdb5bb113c794d6fe26c349122663402fa"
+    },
+    "external/built/keys.jsonl": {
+      "bytes": 6450,
+      "sha256": "a2ce7e081ac1a5e41f087ff0e54b382f2f3e5d15e6abea1d1e2cf580f812802c"
+    },
+    "external/built/qianyi_open.jsonl": {
+      "bytes": 7101,
+      "sha256": "3f27fe405d2febaf6472ba6c6dd1c0014a1317d3ac2c9428aabf0a6136414d9e"
+    },
+    "external/iszn/bundle/judge/key.json": {
+      "bytes": 3043,
+      "sha256": "c8448ff15b06b18759336ea275f2c92bf3c9f6ee9146e14d9546eaa53eced8b6"
+    },
+    "external/iszn/p03.jpg": {
+      "bytes": 425602,
+      "sha256": "6956d212533fbbd2055b69bbd11a718cc1e2c2fbd2b6dbc3be0e2f91ce083190",
+      "url": "https://letcheck.b-cdn.net/3397/33e65cd0-105a-4699-9136-134610bf563901-1724651863188.jpg"
+    },
+    "external/iszn/p04.jpg": {
+      "bytes": 402116,
+      "sha256": "9f9e3436abad21436e55461e065c376f3b2edaf55fd50969dea0e056c2b494de",
+      "url": "https://letcheck.b-cdn.net/3397/a7fc99d4-0fb2-46d2-a439-895756423a83-1724652025913.jpg"
+    },
+    "external/iszn/p05.jpg": {
+      "bytes": 181453,
+      "sha256": "10668fc0e5f7e7dc8e5763eee582bfbe78d6c8858d18dc21e76861b56d41b15b",
+      "url": "https://letcheck.b-cdn.net/3397/eeaee583-4736-421f-8f0b-04c73ee87189-1724652101062.jpg"
+    },
+    "external/iszn/p06.jpg": {
+      "bytes": 343692,
+      "sha256": "efc678f1db769233d8729613aabcc5925280fe949472622bf2cec4d167764c6d",
+      "url": "https://letcheck.b-cdn.net/3397/b75e395f-ed20-4bcb-bde5-f3262e0c924a-1724652119900.jpg"
+    },
+    "external/iszn/p07.jpg": {
+      "bytes": 255447,
+      "sha256": "74fdd46c7fb5273adb2b4629647048fa2ca92ec8148fcb3d426aea90c7a528c8",
+      "url": "https://letcheck.b-cdn.net/3397/ed2b3b38-21b5-45b0-bca3-1f0ba92b9673-1724652154275.jpg"
+    },
+    "external/iszn/p08.jpg": {
+      "bytes": 466557,
+      "sha256": "f9c02fb9c5e9058f4ea2f257c872c03bca923d76728a9e2af52f41e8e5f647a3",
+      "url": "https://letcheck.b-cdn.net/3397/b31ca650-42c3-4f8f-a67c-9b965b07c852-1724652247134.jpg"
+    },
+    "external/iszn/p09.jpg": {
+      "bytes": 422941,
+      "sha256": "72113296c3fdfd9b8223865007763264c479829c2391b058643bb8fbf8e41ed5",
+      "url": "https://letcheck.b-cdn.net/3397/6143da75-bb7b-4dd1-a071-d4da03d190f4-1724652273723.jpg"
+    },
+    "external/iszn/p10.jpg": {
+      "bytes": 460968,
+      "sha256": "63f5861b07b9035ed5be6aa0e966fc5a76c8cf3d1b7f24ad10ddb1d50edc6812",
+      "url": "https://letcheck.b-cdn.net/3397/9f976d30-53c7-4f2f-ad14-f96c0962321e-1724652293715.jpg"
+    },
+    "external/iszn/p11.jpg": {
+      "bytes": 473223,
+      "sha256": "b2ba516ad2bc1975a11debf40af3431a98a281ca4cbd0876210ea19a3815672f",
+      "url": "https://letcheck.b-cdn.net/3397/6c34e208-022a-4cfc-a364-b73e6652d359-1724652369701.jpg"
+    },
+    "external/iszn/p12.jpg": {
+      "bytes": 439607,
+      "sha256": "b6eeaa6a9259f666a94f243c0348056d8cb4305ec2b7a10e243671aebeeb42e8",
+      "url": "https://letcheck.b-cdn.net/3397/b871a4fc-9c8f-421d-a3ac-b0f44e72cb90-1724652388654.jpg"
+    },
+    "external/iszn/p13.jpg": {
+      "bytes": 486614,
+      "sha256": "963cae43fd71d740a35e9c6db3c5f56de31e558f833763072d640bc618672456",
+      "url": "https://letcheck.b-cdn.net/3397/0827e878-bdfe-449a-8f9b-3f25171eb9d6-1724652405339.jpg"
+    },
+    "external/iszn/p14.jpg": {
+      "bytes": 359253,
+      "sha256": "24521245a4277ed2050b7649e9002627086ba948167fad6ee3d1edfb6eaa430a",
+      "url": "https://letcheck.b-cdn.net/3397/79c5d4dc-89d0-4e36-9d71-736a1c9d12bc-1724652460530.jpg"
+    },
+    "external/iszn/p15.jpg": {
+      "bytes": 405529,
+      "sha256": "0ae99af109512b389cc4d0ba5a7c1cb116d95b1716fae727d8348699d915f71a",
+      "url": "https://letcheck.b-cdn.net/3397/24ab3bb8-9349-4941-9dc9-7e872177538c-1724652626854.jpg"
+    },
+    "external/iszn/p16.jpg": {
+      "bytes": 257123,
+      "sha256": "81c5bd293590065b99192540fbb862ca9cccd898398da5d7d6c8e4a3bca813d6",
+      "url": "https://letcheck.b-cdn.net/3397/410b0df4-1925-4f61-8055-ba38754b7d2f-1724652836881.jpg"
+    },
+    "external/iszn/p17.jpg": {
+      "bytes": 382922,
+      "sha256": "e0aa795f97c5d115c17b503930b8a15083a82f7a1239944bf20a24ce55cb8067",
+      "url": "https://letcheck.b-cdn.net/3397/956c7c5f-ac4c-483c-ae13-63e6b65a4d1f-1724652756528.jpg"
+    },
+    "external/iszn/p18.jpg": {
+      "bytes": 275682,
+      "sha256": "b766abb512cf60f83a142d7fe39e0367e9a8fc09794ad8ff2c06e11f0b19a157",
+      "url": "https://letcheck.b-cdn.net/3397/7f098f25-ee22-439a-9781-d74a87a4a1a7-1724652793526.jpg"
+    },
+    "external/iszn/p19.jpg": {
+      "bytes": 425014,
+      "sha256": "70787ca9300951ee35bd368c279229a893668f52719e6c8040cd667d4fcb396d",
+      "url": "https://letcheck.b-cdn.net/3397/cf8f5928-829d-49feee-1724652927158.jpg"
+    },
+    "external/iszn/p20.jpg": {
+      "bytes": 229406,
+      "sha256": "4bf9cf4b594cc5c53051b66cfdcdd774de76f3d47ef21f76aed3bc56e9bde56c",
+      "url": "https://letcheck.b-cdn.net/3397/92866f9e-9d95-48db-a8a018-1724652949541.jpg"
+    },
+    "external/iszn/p21.jpg": {
+      "bytes": 332984,
+      "sha256": "27719c778b8d8302f34068cec4f04c270d32a57214d0ff757d7e494e15d55aba",
+      "url": "https://letcheck.b-cdn.net/3397/000e720b-2024-4e6319-1724653017108.jpg"
+    },
+    "external/iszn/p22.jpg": {
+      "bytes": 448075,
+      "sha256": "e3bbc6fa0cee4d1d756982036c380150e7d2f2c0124a589ba49666275eb567cb",
+      "url": "https://letcheck.b-cdn.net/3397/1b9895a7-b60f-4d820-1724653033023.jpg"
+    },
+    "external/iszn/p23.jpg": {
+      "bytes": 269496,
+      "sha256": "4bc6fe1baa81d3f15339c4d4e9f5d13aa6f98ed77a1890617e8cc77266b6cc0b",
+      "url": "https://letcheck.b-cdn.net/3397/7632496a-d17a-43921-1724653137962.jpg"
+    },
+    "external/iszn/p24.jpg": {
+      "bytes": 437133,
+      "sha256": "71c7b04c5273c46cb4513fffcad12565f68abc1483dbe00ebcc819ba7ac221fe",
+      "url": "https://letcheck.b-cdn.net/3397/86712558-33c9-422-1724653153859.jpg"
+    },
+    "external/iszn/p25.jpg": {
+      "bytes": 287072,
+      "sha256": "e8fbd46bcebc96b968d87682e8349e2f01d193c05ab7dc9f708cc7b0a806f077",
+      "url": "https://letcheck.b-cdn.net/3397/aca15857-a75c-4d23-1724653168839.jpg"
+    },
+    "external/iszn/p26.jpg": {
+      "bytes": 462503,
+      "sha256": "3e11d7671ccb322695218eb3aae2dddd6485a1f9afbd45ca9c1ef6a75229a736",
+      "url": "https://letcheck.b-cdn.net/3397/29f7c071-4596-4e24-1724653193279.jpg"
+    },
+    "external/lecture-built/items.jsonl": {
+      "bytes": 4865,
+      "sha256": "12b972f7613c12983a7f68e7d7b81651e01158a7d010a8bab60007748008e529"
+    },
+    "external/lecture-built/keys.jsonl": {
+      "bytes": 2652,
+      "sha256": "9ba1945281d08ad0222cb34972a2dd8bf16edd64d426c5b4e61f689c4b4b1e2a"
+    },
+    "external/lts1.mp4": {
+      "bytes": 32453388,
+      "sha256": "a714dd1f64858b53bcbaea5156b94b64c403053c06ee9a67ee16c761b8712f6b",
+      "url": "https://www.ziweicn.com/v/lts1.mp4"
+    },
+    "external/lts2.mp4": {
+      "bytes": 31720375,
+      "sha256": "8df8fea25d7dec05156f646b5b02b275a7524c5a46c9ee31e27fd3b7d283b133",
+      "url": "https://www.ziweicn.com/v/lts2.mp4"
+    },
+    "external/other-contests-research/zhucha-176.raw": {
+      "bytes": 64143,
+      "sha256": "99077211caf51eaada1962d9cfc7e7e881a9c465b73a6f7fb7c95b2daa40b9cf",
+      "url": "https://zhucha.org/content/176.html"
+    },
+    "external/qy1.html": {
+      "bytes": 31553,
+      "sha256": "c9f64d609eeacbdd44324b9582bf60409d609f7dc01daf64dd069e40bdf3b40e",
+      "url": "https://www.qy36588.com/news/id/8102/"
+    },
+    "external/rebuilt-zhucha-2002/items.jsonl": {
+      "bytes": 1505,
+      "sha256": "3ce9381ce7aac213ac6fec56b22259abc7ccc5cedd88fd9cb51ecd7a5e1b73fd"
+    },
+    "external/rebuilt-zhucha-2002/keys.jsonl": {
+      "bytes": 390,
+      "sha256": "c226d94a9845a87f80a227b313854dab09b11c6332dd3cde63c6a3e295bbba00"
+    },
+    "migration/award-events/academie-elections.private.jsonl": {
+      "bytes": 112987,
+      "sha256": "8d83c37edce99cc93ad844d8ab15b1850734511e76d15e7ce142ab84c23bdaea"
+    },
+    "migration/award-events/academie-sex.private.jsonl": {
+      "bytes": 26102,
+      "sha256": "c2d43d1f29c1da4ea105dd84af4fdd257603c0ceeaba00aa819835f72484d1f5"
+    },
+    "migration/award-events/athletics-first-games.private.jsonl": {
+      "bytes": 67695,
+      "sha256": "4001b95d783af94e99648921224d13b935bcd7b7eafc7884321cf3471e67834a"
+    },
+    "migration/award-events/athletics-sex.private.jsonl": {
+      "bytes": 8869,
+      "sha256": "591340c3aaf6d14f871b87c140db01c84dafc98781c69a62f25556e4334626d6"
+    },
+    "migration/award-events/ffa-document-lines.private.jsonl": {
+      "bytes": 103757,
+      "sha256": "5403dcfcc8cea40c83448e1119c9c6bd52b5e9e5e67c38034d58b3dfe7db530f",
+      "url": "https://www.athle.fr/pdf/JO_historique.pdf"
+    },
+    "migration/career-events/elected-sources.private.json": {
+      "bytes": 30368,
+      "sha256": "29fd3c85ab39f15ea3bebffb0d5e61d24a16d344bf9f63aa92329aedf8d6df38"
+    },
+    "migration/career-events/elected.private.jsonl": {
+      "bytes": 364703,
+      "sha256": "d2ecc365c54f06f0efb6936e411e3d71995fd070e9f77f5590a775f010ff3a48"
+    },
+    "migration/global-deceased/sources/insee-aggregation.json": {
+      "bytes": 10560,
+      "sha256": "19e85ca2de7749d2e8606bb94973aadcd3af65b82636c2314fc64721a1adba5a",
+      "url": "https://www.data.gouv.fr/api/1/datasets/agregation-des-fichiers-des-personnes-decedees/"
+    },
+    "migration/global-deceased/sources/insee-decades.json": {
+      "bytes": 172021,
+      "sha256": "d7ef234bffd32c79f95096d6ca70d96b3fcdfe62d262c32a6cf8e1f151a30bc3",
+      "url": "https://www.data.gouv.fr/api/1/datasets/fichier-des-personnes-decedees/"
+    },
+    "migration/global-deceased/sources/insee-deces-202612.parquet": {
+      "bytes": 665577217,
+      "sha256": "60abb03e80dcdd54d09c0ef42bfec4b7e9b0960243b5c6c857f4f4fcef16f491",
+      "url": "https://data-pipeline-open.s3.sbg.io.cloud.ovh.net/deces/deces.parquet"
+    },
+    "migration/global-deceased/sources/insee-oppositions.csv": {
+      "bytes": 42316,
+      "sha256": "1cd56e3e0f7c76e74854a4a47a568323f87d62c262fc778f675e8e0dbd0fd0f8",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/7bcdfa57-dc50-43a8-beb6-6c76537e7057/20261209-082731/fichier-opposition-deces-261209.csv"
+    },
+    "migration/global-deceased/sources/ogdb-pg-dump.zip": {
+      "bytes": 27780946,
+      "sha256": "b9a90c6bfc5856a05305360e8faa7d67ca71f001a9ae5ab4efd79df81dc0d01c",
+      "url": "https://opengauquelin.org/download/ogdb-pg-dump.zip"
+    },
+    "migration/global-deceased/sources/ogdb-time.csv.zip": {
+      "bytes": 1087411,
+      "sha256": "c7cb47823a942a057f953416d2faa24afe6703762d6179221c4a3f2fd78402c3",
+      "url": "https://opengauquelin.org/download/ogdb-time.csv.zip"
+    },
+    "thousand-exam-v1.1/judge/archive-key.jsonl": {
+      "bytes": 31584,
+      "sha256": "aae503e6ee860ba23227f6b0a51646af137b8812a08a5ca792264b8f7656255f"
+    },
+    "thousand-exam-v1.1/judge/contest-key.jsonl": {
+      "bytes": 88536,
+      "sha256": "cc9146594e5f9c773e801a4243f8b24d1c57b02ee6f7f0fbb81aa1eda1c11a3e"
+    },
+    "thousand-exam-v1.1/participant/questions.jsonl": {
+      "bytes": 1063613,
+      "sha256": "86950b1e511adaa1bc22b10d900ad3d80d8831a44efaece7dd9d56522ad81297"
+    },
+    "thousand-exam-v1.1/slot-index.jsonl": {
+      "bytes": 104365,
+      "sha256": "81bad7bd783e024ce739717ee82570f2125e0ae063f3beabce231bc3d8fac8cc"
+    }
+  }
+}

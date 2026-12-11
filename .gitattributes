@@ -1,2 +1,4 @@
 * text=auto eol=lf
 *.png binary
+# Preserve source bytes and checksums on both Windows and Linux.
+data/raw/** -text !eol

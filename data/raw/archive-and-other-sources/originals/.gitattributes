@@ -1,0 +1,4 @@
+*.csv -text
+*.sql -text
+*.jsonl -text
+*.htmlfrag -text

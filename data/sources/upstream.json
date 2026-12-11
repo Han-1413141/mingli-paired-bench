@@ -83,6 +83,6 @@
     "contest_questions_covered_by_upstream_mit": false,
     "separate_blanket_permission_to_redistribute_contest_originals_verified": false,
     "case_subject_redistribution_consent_verified": false,
-    "in_this_release": "Public source coordinates, hashes, aggregate facts and original evaluation tooling. No question text, choice text, chart originals, case birth records, raw predictions or full answer keys."
+    "in_this_release": "See data/raw/baziqa for upstream prediction records, factual answer labels, annual source hashes and the original license. Identifying upstream IDs are mapped to stable question IDs. The complete contest text and individual birth records remain available from the pinned upstream source."
   }
 }

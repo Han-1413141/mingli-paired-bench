@@ -1,0 +1,185 @@
+{
+  "index_version": 1,
+  "sources": [
+    {
+      "source_id": "SHU-p01",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=1",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=1",
+      "size_bytes": 147222,
+      "sha256": "2c2def4280d1c06b13fb05937d48502c204f50a3fe39090df72c7f1cc1cc16f6",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p10",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=10",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=10",
+      "size_bytes": 108030,
+      "sha256": "ad55e086572a6ed056f17dc3f77d2ca19de3a13b3225e19d47dfa394f0cff262",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p11",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=11",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=11",
+      "size_bytes": 159784,
+      "sha256": "0b81865add48c0b36e7ca996381d2b2a7c02630bac8289ac15983316fd24ca8c",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p12",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=12",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=12",
+      "size_bytes": 108489,
+      "sha256": "2aecda809dfce7e8c6e801f83086c97721ed4cda7c82ff85dea6e78a7d032744",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p02",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=2",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=2",
+      "size_bytes": 110728,
+      "sha256": "0385032a3b73548073311053640133d64c2a599eb8843f3eacf341698c145c67",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p03",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=3",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=3",
+      "size_bytes": 121036,
+      "sha256": "a393a80962c83754ac8506b73e6b9aa975b84675aeeb5c1555b433c343e450dd",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p04",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=4",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=4",
+      "size_bytes": 116691,
+      "sha256": "a3a0f955c8327b8e339b81908298724f50e643e03d8d14806a6fcd55d41bfa5c",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p05",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=5",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=5",
+      "size_bytes": 127662,
+      "sha256": "ead5179c587dd5a67e7c9ef8806e2cca135a5851fb69de3fb3d6a6e15509cb4d",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p06",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=6",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=6",
+      "size_bytes": 110398,
+      "sha256": "44b5feb172d092c6e7572e02f5b8d8d124f8f4cbf8c7a6b7b3d538810f2da372",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p07",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=7",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=7",
+      "size_bytes": 150088,
+      "sha256": "244bede66cf1c060dc0764f10e4276da638fb74b351b274d92c75e35dede5315",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p08",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=8",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=8",
+      "size_bytes": 128976,
+      "sha256": "12a7447b17813edfadf291d762c4e0c8cb0311a52a82d2e20d0ac4e285a9067c",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "SHU-p09",
+      "page_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=9",
+      "download_url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=9",
+      "size_bytes": 100152,
+      "sha256": "7e4663e02b6b64c3b519e32ef5109820d3421a2699bc91ba62aea4ece17afede",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "QIAN-p01",
+      "page_url": "https://web.archive.org/web/20160422213416/http://www.qian64.com/thread-21721-1-1.html",
+      "download_url": "https://web.archive.org/web/20160422213416id_/http://www.qian64.com/thread-21721-1-1.html",
+      "size_bytes": 109060,
+      "sha256": "0a0f33244e8615e659f1693ac309bc4d2252a95b8be1590cf681681a082281a3",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "QIAN-p02",
+      "page_url": "https://web.archive.org/web/20160422100129/http://www.qian64.com/thread-21721-2-1.html",
+      "download_url": "https://web.archive.org/web/20160422100129id_/http://www.qian64.com/thread-21721-2-1.html",
+      "size_bytes": 92885,
+      "sha256": "d80aecf0dee87a10253b0c8c22e1c03e7373cedd36134c82f14d24822579c0d4",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "QIAN-p03",
+      "page_url": "https://web.archive.org/web/20160422100347/http://www.qian64.com/thread-21721-3-1.html",
+      "download_url": "https://web.archive.org/web/20160422100347id_/http://www.qian64.com/thread-21721-3-1.html",
+      "size_bytes": 90045,
+      "sha256": "cee486db015944c1345216ad68856f74d21385e7b22c13bf1c89bc5f3b22f7e3",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "QIAN-p04",
+      "page_url": "https://web.archive.org/web/20160422201051/http://www.qian64.com/thread-21721-4-1.html",
+      "download_url": "https://web.archive.org/web/20160422201051id_/http://www.qian64.com/thread-21721-4-1.html",
+      "size_bytes": 103507,
+      "sha256": "ad6263a68eb964611a486023a30c3eddde60de033636578d9a95dd422c4a89bb",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "QIAN-p05",
+      "page_url": "https://web.archive.org/web/20160422200713/http://www.qian64.com/thread-21721-5-1.html",
+      "download_url": "https://web.archive.org/web/20160422200713id_/http://www.qian64.com/thread-21721-5-1.html",
+      "size_bytes": 93087,
+      "sha256": "5678a3def8c5125bdbe480848d89ab2fb088cf08bb845bc1b3d114e52241fe0f",
+      "retrieved_date": "2026-12-11",
+      "response_type": "html"
+    },
+    {
+      "source_id": "HK-first",
+      "page_url": "https://hkjfma.org/wp-content/uploads/2023/09/367708265_10227006713327386_8653851229976436861_n-1.jpg",
+      "download_url": "https://hkjfma.org/wp-content/uploads/2023/09/367708265_10227006713327386_8653851229976436861_n-1.jpg",
+      "size_bytes": 237182,
+      "sha256": "270baef68ff7282af696ad6454346e17f5279899c3a1edc8e6e31983400e45a9",
+      "retrieved_date": "2026-12-11",
+      "response_type": "jpeg"
+    },
+    {
+      "source_id": "HK-third",
+      "page_url": "https://hkjfma.org/wp-content/uploads/2023/09/367694853_10227006713767397_5927952724709152324_n.jpg",
+      "download_url": "https://hkjfma.org/wp-content/uploads/2023/09/367694853_10227006713767397_5927952724709152324_n.jpg",
+      "size_bytes": 274830,
+      "sha256": "18be03cc4f254c80d14dc2610e65faba527a1ca286cafa043488b36dbb9112ac",
+      "retrieved_date": "2026-12-11",
+      "response_type": "jpeg"
+    },
+    {
+      "source_id": "HK-second",
+      "page_url": "https://hkjfma.org/wp-content/uploads/2023/09/367709173_10227006713487390_2402161550757507200_n.jpg",
+      "download_url": "https://hkjfma.org/wp-content/uploads/2023/09/367709173_10227006713487390_2402161550757507200_n.jpg",
+      "size_bytes": 237542,
+      "sha256": "0e2dc943ea73f3dcdc51c9236d990ffc4b283d2d6d6b03b3f98c8b838c87d906",
+      "retrieved_date": "2026-12-11",
+      "response_type": "jpeg"
+    }
+  ]
+}

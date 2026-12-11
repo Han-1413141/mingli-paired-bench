@@ -1,0 +1,140 @@
+{
+  "schema": "domestic-cli-pilot/1",
+  "condition": "自研 CLI 预排盘，起运按原帖",
+  "provider": "StepThesis",
+  "endpoint": "https://co.air-outer.com/v1/chat/completions",
+  "requested_model": "step-5",
+  "requested_effort": "max",
+  "chart_engine": "mingli-agent-cli/0.4.0",
+  "scope_registration_sha256": "2692aca54ecf9979618b526443074db22a7ead49341aab7a7e8f0c35b36a249a",
+  "dispatch_release_sha256": "944a987318aa3530ce4aa0a11f3bf8f51c360b23564cd456bf8c58f87cd3f19c",
+  "score_program_sha256": "b56c04206b79f89c462563b1abab7744741b59dba63c816921f7dab331b2c888",
+  "cases": [
+    {
+      "case_id": "C811",
+      "case_id_sent_to_model": false,
+      "source": "shusquare-2009-r1",
+      "source_posts": [
+        {
+          "source_page_id": "SHU-p01",
+          "post_id": 735585,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=1#pid735585",
+          "retrieved_date": "2026-12-11",
+          "html_sha256": "2c2def4280d1c06b13fb05937d48502c204f50a3fe39090df72c7f1cc1cc16f6"
+        },
+        {
+          "source_page_id": "SHU-p12",
+          "post_id": 738385,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=12#pid738385",
+          "retrieved_date": "2026-12-11",
+          "html_sha256": "2aecda809dfce7e8c6e801f83086c97721ed4cda7c82ff85dea6e78a7d032744"
+        },
+        {
+          "source_page_id": "SHU-p12",
+          "post_id": 738416,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=12#pid738416",
+          "retrieved_date": "2026-12-11",
+          "html_sha256": "2aecda809dfce7e8c6e801f83086c97721ed4cda7c82ff85dea6e78a7d032744"
+        }
+      ],
+      "cli_chart_sha256": "0ed1652ec3b99d162b5f060029857c2b02d6f4ed7e8577e92e3c987625f6a92a",
+      "chart_difference": "原帖为2岁起运。CLI给出4岁，四柱及七步大运干支一致。题面采用原帖起运年龄。",
+      "model_final": "answers/C811.json",
+      "model_final_bytes": 82,
+      "artifacts_sha256": {
+        "request_body": "e5af434f343ab7ac433f73baf15dcbfa3efffd868d9ebed6cf25efaeed916821",
+        "dispatch_record": "84dfd5ae97ae1afe80ba6c9d5d6f887cec9024cf802b5a7a5137dbe77cec8f88",
+        "response_sse": "1d1a703a4136550fdf8aa5c292ad0fbb35a98e2291237bb1d049437672028e6d",
+        "visible_final": "ed4812c17ab98673a3d3bcc7912b8e7481670a197b569d3830cd35a692f49c18",
+        "native_receipt": "38957635d318d7957a0bca8e1f0ba93d7fc977814557473e9630412ad24a082e",
+        "parsed_choices": "1db10695bb852fd426c9fdd154173c8381e047ccaaddda17f34b2a1b807b673f",
+        "private_scoring_result": "ef21999ec442109a0d2ea0f803545d837918de14ac3d4dbf70c1097063ea498e"
+      },
+      "request_started_utc": "2026-12-11T09:30:43.988452+00:00",
+      "response_finished_utc": "2026-12-11T09:35:26.467158+00:00",
+      "http": 200,
+      "returned_model": [
+        "step-5"
+      ],
+      "requested_effort": "max",
+      "finish_reason": "stop",
+      "sse_done": true,
+      "model_tool_call_frames": 0,
+      "usage": {
+        "completion_tokens": 26851,
+        "completion_tokens_details": {
+          "reasoning_tokens": 26808
+        },
+        "prompt_tokens": 526,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 27377
+      },
+      "valid_choices": 10,
+      "model_hits": 5,
+      "human_papers": 48,
+      "human_lower_or_tied_or_higher": {
+        "human_lower": 6,
+        "tied": 16,
+        "higher": 26
+      }
+    },
+    {
+      "case_id": "C802",
+      "case_id_sent_to_model": false,
+      "source": "qian64-2015-r1",
+      "source_posts": [
+        {
+          "source_page_id": "QIAN-p01",
+          "post_id": 184512,
+          "url": "https://web.archive.org/web/20160422213416/http://www.qian64.com/thread-21721-1-1.html#pid184512",
+          "retrieved_date": "2026-12-11",
+          "html_sha256": "0a0f33244e8615e659f1693ac309bc4d2252a95b8be1590cf681681a082281a3"
+        }
+      ],
+      "cli_chart_sha256": "0ec81a25bee61a686da277532a0d4e77a34d9d0fbb6735fc2b6a15326d3e9272",
+      "chart_difference": "CLI与原帖八步大运干支和起年一致。原帖岁数为8、18等，CLI为9、19等，题面保留原帖数值。删去姓名、出生县、网站标识、答案着色和反馈。",
+      "model_final": "answers/C802.json",
+      "model_final_bytes": 73,
+      "artifacts_sha256": {
+        "request_body": "d01c350d4013975251529337d5dbda97d192bdf6b3795e73b486e83fb2efba85",
+        "dispatch_record": "ab75080c0c80c380191ada4fae1ff63b33c473e1e6fefc6a961e5d66036f0837",
+        "response_sse": "0ae3a19558d693ff6ca4d5f2a1ceba5ffb34a8ad5013f34da6b6fe8f529d3ecf",
+        "visible_final": "7d17eea5de07cb7f04332559aed827bf69e31952d76ad8fa7da1ab16f57e61a5",
+        "native_receipt": "cae5d39fdbf61d1772c7c2644ae687b378f9219df8bd853f079b013ec24bedaa",
+        "parsed_choices": "1e8e3876e86237e133330aeff8f0aefe09b3c6a06059db882814eae2c790c490",
+        "private_scoring_result": "600e7168e605fa7a600bdbf3d312338d89844631da7feb248e84f3558a0309af"
+      },
+      "request_started_utc": "2026-12-11T09:32:45.761943+00:00",
+      "response_finished_utc": "2026-12-11T09:38:23.890629+00:00",
+      "http": 200,
+      "returned_model": [
+        "step-5"
+      ],
+      "requested_effort": "max",
+      "finish_reason": "stop",
+      "sse_done": true,
+      "model_tool_call_frames": 0,
+      "usage": {
+        "completion_tokens": 35904,
+        "completion_tokens_details": {
+          "reasoning_tokens": 35865
+        },
+        "prompt_tokens": 1219,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 37123
+      },
+      "valid_choices": 9,
+      "model_hits": 2,
+      "human_papers": 11,
+      "human_lower_or_tied_or_higher": {
+        "human_lower": 1,
+        "tied": 4,
+        "higher": 6
+      }
+    }
+  ]
+}

@@ -16,6 +16,8 @@ private/
 upstream/
 runs/
 predictions/
+!data/raw/baziqa/predictions/
+!data/raw/baziqa/upstream/
 *.request.json
 *.receipt.json
 node_modules/

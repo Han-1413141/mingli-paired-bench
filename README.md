@@ -4,6 +4,8 @@
 
 **[挑一份试卷](docs/papers.md)　·　[看模型成绩](docs/results-100.md)　·　[在电脑上出题](docs/quickstart.md)**
 
+想核对一个分数，可以从[原始数据与出处](data/raw/README.md)开始。这里分别收录赛事记录、原刊影像、上游模型作答和本项目的模型选择，并说明哪些文件来自原件、哪些经过转录或去标识处理。
+
 想知道还有哪些命理，可以查[术数总目录](docs/coverage-index.md)。目录区分已有文献、能够排盘、已制成试卷和已经交回模型答卷。香港六例的同一批 30 道题已有[七政四余](docs/qizheng.md)、[人类图](docs/human-design.md)、西洋占星、印度占星、韩国唐四柱等多种盘面。另有一份[排盘计算卷](docs/ai-chart-comparison.md)，专测模型能否从出生时地算对四柱、星位和宫头。[跨体系同题比较](docs/systems-and-tests.md) · [我们如何查找和补录](docs/coverage-method.md)
 
 [阶跃 Step-5 的同盘答卷](docs/step.md)记录了同一模型通过 Step Code、Codex 和 DSH 三个客户端调用命理 CLI 的结果。
@@ -54,6 +56,6 @@
 
 另有 [11 道直接填年份的题](docs/year-response.md)，不给选项。我们也从百题卷里抽取了四个命盘、20 题，登记了原序复答和轮换选项位置的试验。比较时按选项文字认定模型选了什么。[选项换序试验和已有观察](docs/option-order.md)
 
-只想看题目，可以先读[试卷目录](docs/papers.md)。这里的“答对”都指与比赛认可的答案相符。原题和命主资料从各自的来源在本地生成，仓库公开的是题号、出处、真人成绩和出卷程序。
+只想看题目，可以先读[试卷目录](docs/papers.md)。这里的“答对”都指与比赛认可的答案相符。需要完整香港赛题和命盘时，可从固定版本[在本地重建试卷](docs/quickstart.md)。
 
 [数据卡](DATA_CARD.md)　·　[排盘规则](docs/chart-protocol.md)　·　[评分方法](docs/evaluation.md)　·　[引用与许可](docs/provenance-and-rights.md)

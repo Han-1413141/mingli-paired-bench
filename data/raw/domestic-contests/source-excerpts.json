@@ -1,0 +1,29 @@
+{
+  "semantics": "字节截取，未转码、未添加换行。偏移按 source-files.json 所列整页响应体计。只保存连续的原作答字母或题号和字母。",
+  "excerpts": [
+    {
+      "paper_id": "QIAN-01",
+      "source_id": "QIAN-p02",
+      "path": "source-excerpts/QIAN-01.txt",
+      "offset_bytes_zero_based": 24282,
+      "length_bytes": 9,
+      "sha256": "5e15b86726c084013650f3009871c714944367be72ed3f09c986e9e26039e7a4"
+    },
+    {
+      "paper_id": "QIAN-11",
+      "source_id": "QIAN-p03",
+      "path": "source-excerpts/QIAN-11.txt",
+      "offset_bytes_zero_based": 66088,
+      "length_bytes": 9,
+      "sha256": "c2c47c892b061a0dcee09123cd0b57058a19393d1fbaf08818463fffdad114f3"
+    },
+    {
+      "paper_id": "SHU-01",
+      "source_id": "SHU-p01",
+      "path": "source-excerpts/SHU-01.txt",
+      "offset_bytes_zero_based": 68972,
+      "length_bytes": 93,
+      "sha256": "87932ca86bf08f6f41e6008baae894bdef6845b056b3360af1aa03b7aae59d3b"
+    }
+  ]
+}
