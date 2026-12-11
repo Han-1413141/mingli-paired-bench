@@ -38,3 +38,5 @@ covers this repository's transcription, metadata and code.
 ```
 
 另见[来源与比较范围](docs/provenance-and-rights.md)和[机器可读索引](data/sources/upstream.json)。
+
+台湾 ISZN 國際紫微學會第二届命理师大赛的赛后题解、命盘和排名表出自主办方。仓库登记[原件定位、重建方法及使用范围](docs/iszn.md)。原图与裁出的题面不随本仓库分发。其他独立比赛各有自己的来源和使用条件，详见[赛事目录](docs/source-catalog.md)。

@@ -1,0 +1,1175 @@
+{
+  "schema": "iszn-source-evidence/1",
+  "scope_id": "iszn-2023-edition2",
+  "organizer": "ISZN 國際紫微學會",
+  "edition": 2,
+  "year": 2023,
+  "method": "紫微斗數",
+  "source": "https://iszntw.ezycourse.com/zh/blog/2023-international-purple-micro-society-second-numerologist-competition-exam/",
+  "alternate_page": "https://iszntw.ezycourse.com/zh/blog/2023-國際紫微學會第二屆-命理師大賽-考題與成績公布/",
+  "organizer_post": "https://www.facebook.com/iszntaipei/posts/pfbid0geuBs3aWRVuVDRzFJYXumj2jUN5xPfXzbAdvHMCKV12wfjP51okLzoAxMwk4KUxml",
+  "commentary_links": [
+    "https://www.youtube.com/watch?v=TGhuztdP2f8",
+    "https://www.youtube.com/watch?v=BBzqj6F2c7A"
+  ],
+  "verified_on": "2026-12-11",
+  "published_source_type": "post-contest solution sheets and standings",
+  "pre_contest_layout_verified": false,
+  "per_subject_republication_consent_verified": false,
+  "cases": 13,
+  "items_count": 40,
+  "four_option_items": 40,
+  "answer_strips_verified": 40,
+  "human": {
+    "unit": "published_score_points",
+    "listed_score_rows": 159,
+    "highest": 67.5,
+    "median": 45,
+    "lowest": 22.5,
+    "mean": 45.503145,
+    "official_maximum": null,
+    "official_per_item_weight": null,
+    "individual_responses_available": false,
+    "participant_count_including_unlisted": null,
+    "score_frequency": [
+      {
+        "score": 67.5,
+        "rows": 1
+      },
+      {
+        "score": 65,
+        "rows": 3
+      },
+      {
+        "score": 62.5,
+        "rows": 5
+      },
+      {
+        "score": 60,
+        "rows": 7
+      },
+      {
+        "score": 57.5,
+        "rows": 5
+      },
+      {
+        "score": 55,
+        "rows": 6
+      },
+      {
+        "score": 52.5,
+        "rows": 12
+      },
+      {
+        "score": 50,
+        "rows": 22
+      },
+      {
+        "score": 47.5,
+        "rows": 16
+      },
+      {
+        "score": 45,
+        "rows": 15
+      },
+      {
+        "score": 42.5,
+        "rows": 12
+      },
+      {
+        "score": 40,
+        "rows": 18
+      },
+      {
+        "score": 37.5,
+        "rows": 13
+      },
+      {
+        "score": 35,
+        "rows": 10
+      },
+      {
+        "score": 32.5,
+        "rows": 5
+      },
+      {
+        "score": 30,
+        "rows": 2
+      },
+      {
+        "score": 25,
+        "rows": 4
+      },
+      {
+        "score": 22.5,
+        "rows": 3
+      }
+    ]
+  },
+  "images": [
+    {
+      "page": 1,
+      "url": "https://letcheck.b-cdn.net/3397/75b306ea-3b73-4ffe-94d4-d7245c06d980-1724651689632.jpg",
+      "sha256": "26a2f54d1420b6334071c726e338f03bd7a8b444bbb9d3e0b109e458a5bf3bd1",
+      "dimensions": [
+        1600,
+        2263
+      ],
+      "kind": "standings",
+      "printed_solution_page": null
+    },
+    {
+      "page": 2,
+      "url": "https://letcheck.b-cdn.net/3397/cb0cc189-6bdd-47e4-9aa9-b3f6f0a964231-1724651780491.jpg",
+      "sha256": "3c62c99948b439b39a5e62e4351cd86ee8ffe96c0022e95f294c620bc2ac02c4",
+      "dimensions": [
+        1600,
+        2263
+      ],
+      "kind": "standings",
+      "printed_solution_page": null
+    },
+    {
+      "page": 3,
+      "url": "https://letcheck.b-cdn.net/3397/33e65cd0-105a-4699-9136-134610bf563901-1724651863188.jpg",
+      "sha256": "6956d212533fbbd2055b69bbd11a718cc1e2c2fbd2b6dbc3be0e2f91ce083190",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 1
+    },
+    {
+      "page": 4,
+      "url": "https://letcheck.b-cdn.net/3397/a7fc99d4-0fb2-46d2-a439-895756423a83-1724652025913.jpg",
+      "sha256": "9f9e3436abad21436e55461e065c376f3b2edaf55fd50969dea0e056c2b494de",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 2
+    },
+    {
+      "page": 5,
+      "url": "https://letcheck.b-cdn.net/3397/eeaee583-4736-421f-8f0b-04c73ee87189-1724652101062.jpg",
+      "sha256": "10668fc0e5f7e7dc8e5763eee582bfbe78d6c8858d18dc21e76861b56d41b15b",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 3
+    },
+    {
+      "page": 6,
+      "url": "https://letcheck.b-cdn.net/3397/b75e395f-ed20-4bcb-bde5-f3262e0c924a-1724652119900.jpg",
+      "sha256": "efc678f1db769233d8729613aabcc5925280fe949472622bf2cec4d167764c6d",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 4
+    },
+    {
+      "page": 7,
+      "url": "https://letcheck.b-cdn.net/3397/ed2b3b38-21b5-45b0-bca3-1f0ba92b9673-1724652154275.jpg",
+      "sha256": "74fdd46c7fb5273adb2b4629647048fa2ca92ec8148fcb3d426aea90c7a528c8",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 5
+    },
+    {
+      "page": 8,
+      "url": "https://letcheck.b-cdn.net/3397/b31ca650-42c3-4f8f-a67c-9b965b07c852-1724652247134.jpg",
+      "sha256": "f9c02fb9c5e9058f4ea2f257c872c03bca923d76728a9e2af52f41e8e5f647a3",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 6
+    },
+    {
+      "page": 9,
+      "url": "https://letcheck.b-cdn.net/3397/6143da75-bb7b-4dd1-a071-d4da03d190f4-1724652273723.jpg",
+      "sha256": "72113296c3fdfd9b8223865007763264c479829c2391b058643bb8fbf8e41ed5",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 7
+    },
+    {
+      "page": 10,
+      "url": "https://letcheck.b-cdn.net/3397/9f976d30-53c7-4f2f-ad14-f96c0962321e-1724652293715.jpg",
+      "sha256": "63f5861b07b9035ed5be6aa0e966fc5a76c8cf3d1b7f24ad10ddb1d50edc6812",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 8
+    },
+    {
+      "page": 11,
+      "url": "https://letcheck.b-cdn.net/3397/6c34e208-022a-4cfc-a364-b73e6652d359-1724652369701.jpg",
+      "sha256": "b2ba516ad2bc1975a11debf40af3431a98a281ca4cbd0876210ea19a3815672f",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 9
+    },
+    {
+      "page": 12,
+      "url": "https://letcheck.b-cdn.net/3397/b871a4fc-9c8f-421d-a3ac-b0f44e72cb90-1724652388654.jpg",
+      "sha256": "b6eeaa6a9259f666a94f243c0348056d8cb4305ec2b7a10e243671aebeeb42e8",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 10
+    },
+    {
+      "page": 13,
+      "url": "https://letcheck.b-cdn.net/3397/0827e878-bdfe-449a-8f9b-3f25171eb9d6-1724652405339.jpg",
+      "sha256": "963cae43fd71d740a35e9c6db3c5f56de31e558f833763072d640bc618672456",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 11
+    },
+    {
+      "page": 14,
+      "url": "https://letcheck.b-cdn.net/3397/79c5d4dc-89d0-4e36-9d71-736a1c9d12bc-1724652460530.jpg",
+      "sha256": "24521245a4277ed2050b7649e9002627086ba948167fad6ee3d1edfb6eaa430a",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 12
+    },
+    {
+      "page": 15,
+      "url": "https://letcheck.b-cdn.net/3397/24ab3bb8-9349-4941-9dc9-7e872177538c-1724652626854.jpg",
+      "sha256": "0ae99af109512b389cc4d0ba5a7c1cb116d95b1716fae727d8348699d915f71a",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 13
+    },
+    {
+      "page": 16,
+      "url": "https://letcheck.b-cdn.net/3397/410b0df4-1925-4f61-8055-ba38754b7d2f-1724652836881.jpg",
+      "sha256": "81c5bd293590065b99192540fbb862ca9cccd898398da5d7d6c8e4a3bca813d6",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 14
+    },
+    {
+      "page": 17,
+      "url": "https://letcheck.b-cdn.net/3397/956c7c5f-ac4c-483c-ae13-63e6b65a4d1f-1724652756528.jpg",
+      "sha256": "e0aa795f97c5d115c17b503930b8a15083a82f7a1239944bf20a24ce55cb8067",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 15
+    },
+    {
+      "page": 18,
+      "url": "https://letcheck.b-cdn.net/3397/7f098f25-ee22-439a-9781-d74a87a4a1a7-1724652793526.jpg",
+      "sha256": "b766abb512cf60f83a142d7fe39e0367e9a8fc09794ad8ff2c06e11f0b19a157",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 16
+    },
+    {
+      "page": 19,
+      "url": "https://letcheck.b-cdn.net/3397/cf8f5928-829d-49feee-1724652927158.jpg",
+      "sha256": "70787ca9300951ee35bd368c279229a893668f52719e6c8040cd667d4fcb396d",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 17
+    },
+    {
+      "page": 20,
+      "url": "https://letcheck.b-cdn.net/3397/92866f9e-9d95-48db-a8a018-1724652949541.jpg",
+      "sha256": "4bf9cf4b594cc5c53051b66cfdcdd774de76f3d47ef21f76aed3bc56e9bde56c",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 18
+    },
+    {
+      "page": 21,
+      "url": "https://letcheck.b-cdn.net/3397/000e720b-2024-4e6319-1724653017108.jpg",
+      "sha256": "27719c778b8d8302f34068cec4f04c270d32a57214d0ff757d7e494e15d55aba",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 19
+    },
+    {
+      "page": 22,
+      "url": "https://letcheck.b-cdn.net/3397/1b9895a7-b60f-4d820-1724653033023.jpg",
+      "sha256": "e3bbc6fa0cee4d1d756982036c380150e7d2f2c0124a589ba49666275eb567cb",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 20
+    },
+    {
+      "page": 23,
+      "url": "https://letcheck.b-cdn.net/3397/7632496a-d17a-43921-1724653137962.jpg",
+      "sha256": "4bc6fe1baa81d3f15339c4d4e9f5d13aa6f98ed77a1890617e8cc77266b6cc0b",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 21
+    },
+    {
+      "page": 24,
+      "url": "https://letcheck.b-cdn.net/3397/86712558-33c9-422-1724653153859.jpg",
+      "sha256": "71c7b04c5273c46cb4513fffcad12565f68abc1483dbe00ebcc819ba7ac221fe",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 22
+    },
+    {
+      "page": 25,
+      "url": "https://letcheck.b-cdn.net/3397/aca15857-a75c-4d23-1724653168839.jpg",
+      "sha256": "e8fbd46bcebc96b968d87682e8349e2f01d193c05ab7dc9f708cc7b0a806f077",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 23
+    },
+    {
+      "page": 26,
+      "url": "https://letcheck.b-cdn.net/3397/29f7c071-4596-4e24-1724653193279.jpg",
+      "sha256": "3e11d7671ccb322695218eb3aae2dddd6485a1f9afbd45ca9c1ef6a75229a736",
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "kind": "solution",
+      "printed_solution_page": 24
+    }
+  ],
+  "items": [
+    {
+      "item_id": "ISZN23-Q01",
+      "case_id": "ISZN23-C01",
+      "printed_question_no": 1,
+      "asset": 3,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        172
+      ],
+      "key_line_bbox_px": [
+        578,
+        175,
+        742,
+        201
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q02",
+      "case_id": "ISZN23-C01",
+      "printed_question_no": 2,
+      "asset": 3,
+      "prompt_bbox_px": [
+        578,
+        481,
+        1570,
+        651
+      ],
+      "key_line_bbox_px": [
+        578,
+        654,
+        742,
+        680
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q03",
+      "case_id": "ISZN23-C01",
+      "printed_question_no": 3,
+      "asset": 4,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q04",
+      "case_id": "ISZN23-C01",
+      "printed_question_no": 4,
+      "asset": 4,
+      "prompt_bbox_px": [
+        578,
+        584,
+        1570,
+        754
+      ],
+      "key_line_bbox_px": [
+        578,
+        757,
+        742,
+        783
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q05",
+      "case_id": "ISZN23-C01",
+      "printed_question_no": 5,
+      "asset": 5,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": "ISZN23-Q04"
+    },
+    {
+      "item_id": "ISZN23-Q06",
+      "case_id": "ISZN23-C02",
+      "printed_question_no": 6,
+      "asset": 6,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q07",
+      "case_id": "ISZN23-C02",
+      "printed_question_no": 7,
+      "asset": 6,
+      "prompt_bbox_px": [
+        578,
+        515,
+        1570,
+        686
+      ],
+      "key_line_bbox_px": [
+        578,
+        689,
+        742,
+        715
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q08",
+      "case_id": "ISZN23-C02",
+      "printed_question_no": 8,
+      "asset": 7,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q09",
+      "case_id": "ISZN23-C03",
+      "printed_question_no": 9,
+      "asset": 8,
+      "prompt_bbox_px": [
+        578,
+        70,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q10",
+      "case_id": "ISZN23-C03",
+      "printed_question_no": 10,
+      "asset": 8,
+      "prompt_bbox_px": [
+        578,
+        618,
+        1570,
+        686
+      ],
+      "key_line_bbox_px": [
+        578,
+        689,
+        742,
+        715
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q11",
+      "case_id": "ISZN23-C03",
+      "printed_question_no": 11,
+      "asset": 9,
+      "prompt_bbox_px": [
+        578,
+        70,
+        1570,
+        274
+      ],
+      "key_line_bbox_px": [
+        578,
+        277,
+        742,
+        303
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q12",
+      "case_id": "ISZN23-C03",
+      "printed_question_no": 12,
+      "asset": 9,
+      "prompt_bbox_px": [
+        578,
+        583,
+        1570,
+        754
+      ],
+      "key_line_bbox_px": [
+        578,
+        757,
+        742,
+        783
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q13",
+      "case_id": "ISZN23-C03",
+      "printed_question_no": 13,
+      "asset": 10,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q14",
+      "case_id": "ISZN23-C03",
+      "printed_question_no": 14,
+      "asset": 10,
+      "prompt_bbox_px": [
+        578,
+        686,
+        1570,
+        754
+      ],
+      "key_line_bbox_px": [
+        578,
+        757,
+        742,
+        783
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q15",
+      "case_id": "ISZN23-C04",
+      "printed_question_no": 15,
+      "asset": 11,
+      "prompt_bbox_px": [
+        578,
+        70,
+        1570,
+        172
+      ],
+      "key_line_bbox_px": [
+        578,
+        175,
+        742,
+        201
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q16",
+      "case_id": "ISZN23-C04",
+      "printed_question_no": 16,
+      "asset": 11,
+      "prompt_bbox_px": [
+        578,
+        447,
+        1570,
+        514
+      ],
+      "key_line_bbox_px": [
+        578,
+        517,
+        742,
+        543
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q17",
+      "case_id": "ISZN23-C05",
+      "printed_question_no": 17,
+      "asset": 12,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q18",
+      "case_id": "ISZN23-C05",
+      "printed_question_no": 18,
+      "asset": 12,
+      "prompt_bbox_px": [
+        578,
+        618,
+        1570,
+        686
+      ],
+      "key_line_bbox_px": [
+        578,
+        689,
+        742,
+        715
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q19",
+      "case_id": "ISZN23-C06",
+      "printed_question_no": 19,
+      "asset": 13,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        172
+      ],
+      "key_line_bbox_px": [
+        578,
+        175,
+        742,
+        201
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q20",
+      "case_id": "ISZN23-C06",
+      "printed_question_no": 20,
+      "asset": 13,
+      "prompt_bbox_px": [
+        578,
+        516,
+        1570,
+        583
+      ],
+      "key_line_bbox_px": [
+        578,
+        586,
+        742,
+        612
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q21",
+      "case_id": "ISZN23-C06",
+      "printed_question_no": 21,
+      "asset": 14,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q22",
+      "case_id": "ISZN23-C07",
+      "printed_question_no": 22,
+      "asset": 15,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q23",
+      "case_id": "ISZN23-C07",
+      "printed_question_no": 23,
+      "asset": 15,
+      "prompt_bbox_px": [
+        578,
+        584,
+        1570,
+        754
+      ],
+      "key_line_bbox_px": [
+        578,
+        757,
+        742,
+        783
+      ],
+      "explicitly_follows": "ISZN23-Q22"
+    },
+    {
+      "item_id": "ISZN23-Q24",
+      "case_id": "ISZN23-C07",
+      "printed_question_no": 24,
+      "asset": 16,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q25",
+      "case_id": "ISZN23-C08",
+      "printed_question_no": 25,
+      "asset": 17,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q26",
+      "case_id": "ISZN23-C08",
+      "printed_question_no": 26,
+      "asset": 17,
+      "prompt_bbox_px": [
+        578,
+        481,
+        1570,
+        651
+      ],
+      "key_line_bbox_px": [
+        578,
+        654,
+        742,
+        680
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q27",
+      "case_id": "ISZN23-C08",
+      "printed_question_no": 27,
+      "asset": 18,
+      "prompt_bbox_px": [
+        578,
+        70,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": "ISZN23-Q26"
+    },
+    {
+      "item_id": "ISZN23-Q28",
+      "case_id": "ISZN23-C09",
+      "printed_question_no": 28,
+      "asset": 19,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        172
+      ],
+      "key_line_bbox_px": [
+        578,
+        175,
+        742,
+        201
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q29",
+      "case_id": "ISZN23-C09",
+      "printed_question_no": 29,
+      "asset": 19,
+      "prompt_bbox_px": [
+        578,
+        515,
+        1570,
+        686
+      ],
+      "key_line_bbox_px": [
+        578,
+        689,
+        742,
+        715
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q30",
+      "case_id": "ISZN23-C09",
+      "printed_question_no": 30,
+      "asset": 20,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q31",
+      "case_id": "ISZN23-C10",
+      "printed_question_no": 31,
+      "asset": 21,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q32",
+      "case_id": "ISZN23-C10",
+      "printed_question_no": 32,
+      "asset": 21,
+      "prompt_bbox_px": [
+        578,
+        550,
+        1570,
+        719
+      ],
+      "key_line_bbox_px": [
+        578,
+        722,
+        742,
+        748
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q33",
+      "case_id": "ISZN23-C11",
+      "printed_question_no": 33,
+      "asset": 22,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        172
+      ],
+      "key_line_bbox_px": [
+        578,
+        175,
+        742,
+        201
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q34",
+      "case_id": "ISZN23-C11",
+      "printed_question_no": 34,
+      "asset": 22,
+      "prompt_bbox_px": [
+        578,
+        550,
+        1570,
+        719
+      ],
+      "key_line_bbox_px": [
+        578,
+        722,
+        742,
+        748
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q35",
+      "case_id": "ISZN23-C11",
+      "printed_question_no": 35,
+      "asset": 23,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q36",
+      "case_id": "ISZN23-C12",
+      "printed_question_no": 36,
+      "asset": 24,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        172
+      ],
+      "key_line_bbox_px": [
+        578,
+        175,
+        742,
+        201
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q37",
+      "case_id": "ISZN23-C12",
+      "printed_question_no": 37,
+      "asset": 24,
+      "prompt_bbox_px": [
+        578,
+        516,
+        1570,
+        686
+      ],
+      "key_line_bbox_px": [
+        578,
+        689,
+        742,
+        715
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q38",
+      "case_id": "ISZN23-C12",
+      "printed_question_no": 38,
+      "asset": 25,
+      "prompt_bbox_px": [
+        578,
+        70,
+        1570,
+        241
+      ],
+      "key_line_bbox_px": [
+        578,
+        244,
+        742,
+        270
+      ],
+      "explicitly_follows": null
+    },
+    {
+      "item_id": "ISZN23-Q39",
+      "case_id": "ISZN23-C13",
+      "printed_question_no": 39,
+      "asset": 26,
+      "prompt_bbox_px": [
+        578,
+        71,
+        1570,
+        172
+      ],
+      "key_line_bbox_px": [
+        578,
+        175,
+        742,
+        201
+      ],
+      "explicitly_follows": null,
+      "printed_label_anomaly": "The third option repeats the second label. Keep reading order unchanged and request the option position."
+    },
+    {
+      "item_id": "ISZN23-Q40",
+      "case_id": "ISZN23-C13",
+      "printed_question_no": 40,
+      "asset": 26,
+      "prompt_bbox_px": [
+        578,
+        618,
+        1570,
+        719
+      ],
+      "key_line_bbox_px": [
+        578,
+        722,
+        742,
+        748
+      ],
+      "explicitly_follows": null
+    }
+  ],
+  "model_runs": 0,
+  "chart_bbox_px": [
+    70,
+    78,
+    570,
+    1080
+  ],
+  "box_convention": "Pillow (left, top, right, bottom), origin at upper left of original JPEG.",
+  "judge_metric": "project metric: one point per match against the printed key, denominator 40; no conversion of organizer scores.",
+  "rights": "Originals remain at organizer-provided URLs. This index distributes no questions, chart images, keys, explanations or participant names.",
+  "key_commitment": {
+    "algorithm": "sha256",
+    "canonical": "Sort [item_id, numeric option position] pairs by item_id and serialize as compact JSON, UTF-8, no trailing newline.",
+    "sha256": "17737b99608510bb3a4d3490dd696ce85d9c32db91c8585a63220aa378489814"
+  }
+}

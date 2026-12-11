@@ -1,22 +1,23 @@
 {
   "candidate_birth_date_groups": 0,
+  "candidate_same_image_groups": 0,
   "candidate_wording_groups": 0,
-  "catalog_version": "4",
+  "catalog_version": "5",
   "confirmed_alias_groups": 0,
   "distinct_by_status": {
     "excluded": 2,
-    "keyed_choice": 650,
+    "keyed_choice": 690,
     "keyed_structured": 5,
     "mixed": 0,
     "no_metric": 1,
     "open": 18
   },
-  "distinct_original_questions": 676,
+  "distinct_original_questions": 716,
   "schema": "mingli-source-catalog/2",
-  "source_batches": 9,
-  "source_case_records": 136,
-  "source_families": 6,
-  "source_questions": 676,
+  "source_batches": 10,
+  "source_case_records": 149,
+  "source_families": 7,
+  "source_questions": 716,
   "sources": {
     "hkjfma": {
       "answer_evidence": "official_and_secondary_transcription",
@@ -32,6 +33,7 @@
           "keyed_weight_counts": {
             "1": 9
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 9,
           "no_metric": 0,
           "official_max": 9,
@@ -50,6 +52,7 @@
           "keyed_weight_counts": {
             "1": 15
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 15,
           "no_metric": 0,
           "official_max": 15,
@@ -68,6 +71,7 @@
           "keyed_weight_counts": {
             "1": 15
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 15,
           "no_metric": 0,
           "official_max": 15,
@@ -86,6 +90,7 @@
           "keyed_weight_counts": {
             "1": 16
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 16,
           "no_metric": 0,
           "official_max": null,
@@ -104,6 +109,7 @@
           "keyed_weight_counts": {
             "1": 35
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 35,
           "no_metric": 0,
           "official_max": 30,
@@ -122,6 +128,7 @@
           "keyed_weight_counts": {
             "1": 35
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 35,
           "no_metric": 0,
           "official_max": 25,
@@ -140,6 +147,7 @@
           "keyed_weight_counts": {
             "1": 35
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 35,
           "no_metric": 0,
           "official_max": 25,
@@ -158,6 +166,7 @@
           "keyed_weight_counts": {
             "1": 35
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 35,
           "no_metric": 0,
           "official_max": 25,
@@ -176,6 +185,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -194,6 +204,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -212,6 +223,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -230,6 +242,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -248,6 +261,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -266,6 +280,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -284,6 +299,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -302,6 +318,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -320,6 +337,7 @@
           "keyed_weight_counts": {
             "1": 40
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 40,
           "no_metric": 0,
           "official_max": 30,
@@ -338,6 +356,7 @@
       "keyed_weight_counts": {
         "1": 555
       },
+      "materialized_image_prompts": 0,
       "materialized_stems": 555,
       "no_metric": 0,
       "open": 0,
@@ -345,6 +364,76 @@
       "source_family": "hkjfma",
       "structured_possible_points": null,
       "weight_basis": "raw_hits_before_contest_rules"
+    },
+    "iszn-2023-r2": {
+      "answer_evidence": "organizer_scanned_post_contest_keys",
+      "batch_version": "1",
+      "case_records": 13,
+      "events": {
+        "all": {
+          "case_records": 13,
+          "excluded": 0,
+          "keyed_choice": 40,
+          "keyed_possible_points": null,
+          "keyed_structured": 0,
+          "keyed_weight_counts": {
+            "unknown": 40
+          },
+          "materialized_image_prompts": 40,
+          "materialized_stems": 0,
+          "no_metric": 0,
+          "official_max": null,
+          "official_rule": "per_item_weights_and_maximum_unpublished",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 40,
+          "reported_aggregate": {
+            "counts_by_score": {
+              "22.5": 3,
+              "25": 4,
+              "30": 2,
+              "32.5": 5,
+              "35": 10,
+              "37.5": 13,
+              "40": 18,
+              "42.5": 12,
+              "45": 15,
+              "47.5": 16,
+              "50": 22,
+              "52.5": 12,
+              "55": 6,
+              "57.5": 5,
+              "60": 7,
+              "62.5": 5,
+              "65": 3,
+              "67.5": 1
+            },
+            "highest": 67.5,
+            "listed_score_rows": 159,
+            "lowest": 22.5,
+            "median": 45,
+            "total_entrants": null,
+            "unit": "points"
+          },
+          "structured_possible_points": null
+        }
+      },
+      "evidence": "data/sources/iszn-evidence.json",
+      "excluded": 0,
+      "keyed_choice": 40,
+      "keyed_possible_points": null,
+      "keyed_structured": 0,
+      "keyed_weight_counts": {
+        "unknown": 40
+      },
+      "materialized_image_prompts": 40,
+      "materialized_stems": 0,
+      "no_metric": 0,
+      "open": 0,
+      "original_questions": 40,
+      "source_family": "iszn",
+      "structured_possible_points": null,
+      "weight_basis": "correct_count_only"
     },
     "qian64-2015-r1": {
       "answer_evidence": "organizer_forum_answer_post",
@@ -360,6 +449,7 @@
           "keyed_weight_counts": {
             "8": 9
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 9,
           "no_metric": 0,
           "official_max": 100,
@@ -378,6 +468,7 @@
       "keyed_weight_counts": {
         "8": 9
       },
+      "materialized_image_prompts": 0,
       "materialized_stems": 9,
       "no_metric": 0,
       "open": 2,
@@ -398,6 +489,7 @@
           "keyed_possible_points": null,
           "keyed_structured": 0,
           "keyed_weight_counts": {},
+          "materialized_image_prompts": 0,
           "materialized_stems": 10,
           "no_metric": 0,
           "official_max": null,
@@ -414,6 +506,7 @@
       "keyed_possible_points": null,
       "keyed_structured": 0,
       "keyed_weight_counts": {},
+      "materialized_image_prompts": 0,
       "materialized_stems": 10,
       "no_metric": 0,
       "open": 10,
@@ -436,6 +529,7 @@
           "keyed_weight_counts": {
             "1": 10
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 10,
           "no_metric": 0,
           "official_max": 10,
@@ -454,6 +548,7 @@
       "keyed_weight_counts": {
         "1": 10
       },
+      "materialized_image_prompts": 0,
       "materialized_stems": 10,
       "no_metric": 0,
       "open": 0,
@@ -476,6 +571,7 @@
           "keyed_weight_counts": {
             "1": 19
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 19,
           "no_metric": 0,
           "official_max": 20,
@@ -494,6 +590,7 @@
       "keyed_weight_counts": {
         "1": 19
       },
+      "materialized_image_prompts": 0,
       "materialized_stems": 19,
       "no_metric": 0,
       "open": 1,
@@ -516,6 +613,7 @@
           "keyed_weight_counts": {
             "1": 5
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 5,
           "no_metric": 1,
           "official_max": 12,
@@ -534,6 +632,7 @@
       "keyed_weight_counts": {
         "1": 5
       },
+      "materialized_image_prompts": 0,
       "materialized_stems": 5,
       "no_metric": 1,
       "open": 5,
@@ -554,6 +653,7 @@
           "keyed_possible_points": null,
           "keyed_structured": 5,
           "keyed_weight_counts": {},
+          "materialized_image_prompts": 0,
           "materialized_stems": 5,
           "no_metric": 0,
           "official_max": 100,
@@ -584,6 +684,7 @@
       "keyed_possible_points": null,
       "keyed_structured": 5,
       "keyed_weight_counts": {},
+      "materialized_image_prompts": 0,
       "materialized_stems": 5,
       "no_metric": 0,
       "open": 0,
@@ -611,6 +712,7 @@
             "10": 2,
             "20": 4
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 6,
           "no_metric": 0,
           "official_max": 100,
@@ -630,6 +732,7 @@
             "10": 2,
             "20": 4
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 6,
           "no_metric": 0,
           "official_max": 100,
@@ -649,6 +752,7 @@
             "10": 2,
             "20": 4
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 6,
           "no_metric": 0,
           "official_max": 100,
@@ -668,6 +772,7 @@
             "10": 2,
             "20": 4
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 6,
           "no_metric": 0,
           "official_max": 100,
@@ -687,6 +792,7 @@
             "10": 2,
             "20": 4
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 6,
           "no_metric": 0,
           "official_max": 100,
@@ -705,6 +811,7 @@
           "keyed_weight_counts": {
             "20": 5
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 5,
           "no_metric": 0,
           "official_max": 100,
@@ -724,6 +831,7 @@
             "10": 1,
             "20": 4
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 5,
           "no_metric": 0,
           "official_max": 100,
@@ -743,6 +851,7 @@
         "10": 11,
         "20": 29
       },
+      "materialized_image_prompts": 0,
       "materialized_stems": 40,
       "no_metric": 0,
       "open": 0,
@@ -765,6 +874,7 @@
           "keyed_weight_counts": {
             "unknown": 6
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 6,
           "no_metric": 0,
           "official_max": null,
@@ -783,6 +893,7 @@
           "keyed_weight_counts": {
             "unknown": 6
           },
+          "materialized_image_prompts": 0,
           "materialized_stems": 6,
           "no_metric": 0,
           "official_max": 85,
@@ -810,6 +921,7 @@
       "keyed_weight_counts": {
         "unknown": 12
       },
+      "materialized_image_prompts": 0,
       "materialized_stems": 12,
       "no_metric": 0,
       "open": 0,

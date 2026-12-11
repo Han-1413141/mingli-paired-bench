@@ -1,4 +1,5 @@
 """Offline tests for source identity, denominators and local-only metadata."""
+import base64
 import json
 import os
 from pathlib import Path
@@ -94,6 +95,30 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(event["official_max"], 85)
             self.assertEqual(event["reported_aggregate"]["entrants_at_score"], 2)
             self.assertIsNone(next(q["weight"] for q in index["items"] if q["source"] == "audio"))
+
+    def test_image_only_paper_counts_images_and_checks_positions(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            images = root / "candidate"
+            for d in ("candidate/charts", "candidate/questions", "judge"):
+                (root / d).mkdir(parents=True)
+            png = base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+dWQAAAABJRU5ErkJggg==")
+            (images / "charts/C.png").write_bytes(png)
+            (images / "questions/Q.png").write_bytes(png)
+            (images / "items.json").write_text(json.dumps([dict(item_id="Q", case_id="C", chart="charts/C.png",
+                question="questions/Q.png", prior_item_id=None)]), encoding="utf-8")
+            (root / "judge/key.json").write_text('{"Q":{"correct_position":3}}', encoding="utf-8")
+            src = dict(namespace="images", format="image_four_positions", weight_basis="correct_count_only")
+            summary, _ = build_catalog({"sources": [src]}, root)
+            stats = summary["sources"]["images"]
+            self.assertEqual((stats["keyed_choice"], stats["materialized_image_prompts"], stats["materialized_stems"]), (1, 1, 0))
+            self.assertIsNone(stats["keyed_possible_points"])
+            src["position_key_sha256"] = "0" * 64
+            with self.assertRaisesRegex(ValueError, "fingerprint"):
+                build_catalog({"sources": [src]}, root)
+            (root / "judge/key.json").write_text('{"Q":{"correct_position":5}}', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "invalid position"):
+                build_catalog({"sources": [src]}, root)
 
     def test_structured_fields_have_separate_points_and_question_counts(self):
         with tempfile.TemporaryDirectory() as folder:

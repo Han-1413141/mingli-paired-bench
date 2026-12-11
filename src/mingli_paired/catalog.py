@@ -11,6 +11,8 @@ import re
 import unicodedata
 from urllib.parse import quote
 
+from .catalog_images import image_position_bundle
+
 STATUSES = ("keyed_choice", "keyed_structured", "open", "no_metric", "excluded")
 OPEN_FORMATS = {"open", "open_ended", "written", "free_text", "essay", "short_answer"}
 
@@ -65,6 +67,13 @@ def classify(row, key, field_weights=None):
     options = row.get("options", {})
     if row.get("catalog_status") == "excluded":
         return "excluded", None
+    if response == "image_four_positions":
+        if not re.fullmatch(r"[a-f0-9]{64}", row.get("image_digest", "")) or not key:
+            raise ValueError(f"Missing image or positional key for {row['item_id']}")
+        position = key.get("correct_position")
+        if type(position) is not int or not 1 <= position <= 4:
+            raise ValueError(f"Invalid image item position for {row['item_id']}")
+        return "keyed_choice", [position]
     if "response_fields" in row:
         if row.get("score_eligible") is False or not field_weights or key is None:
             return "no_metric", None
@@ -106,24 +115,27 @@ def source_records(root, cfg):
     if not re.fullmatch(r"[a-z0-9][a-z0-9._-]*", ns):
         raise ValueError(f"Invalid namespace {ns!r}")
     base = root / cfg.get("path", ".")
-    items_path = base / cfg.get("items", "items.jsonl")
-    cases_name = cfg.get("cases", "cases.jsonl")
-    cases = unique_by(rows(base / cases_name), "case_id") if cases_name else {}
-    for case_id in cfg.get("declared_case_ids", []):
-        if ident(case_id) in cases:
-            raise ValueError(f"Duplicate declared case {case_id}")
-        cases[case_id] = {"case_id": case_id}
-    keys_name = cfg.get("keys", "keys.jsonl")
-    keys_path = base / keys_name if keys_name else None
-    if keys_path and (keys_path.exists() or "keys" in cfg):
-        keys = unique_by(rows(keys_path), "item_id")
+    if cfg.get("format") == "image_four_positions":
+        items_path, cases, records, keys = image_position_bundle(base, cfg)
     else:
-        keys = {}
-    records = list(rows(items_path))
-    for sidecar in cfg.get("sidecars", []):
-        records.extend({**sidecar.get("defaults", {}), **r}
-                       for r in rows(base / sidecar["file"]))
-    records.extend(cfg.get("supplement", []))
+        items_path = base / cfg.get("items", "items.jsonl")
+        cases_name = cfg.get("cases", "cases.jsonl")
+        cases = unique_by(rows(base / cases_name), "case_id") if cases_name else {}
+        for case_id in cfg.get("declared_case_ids", []):
+            if ident(case_id) in cases:
+                raise ValueError(f"Duplicate declared case {case_id}")
+            cases[case_id] = {"case_id": case_id}
+        keys_name = cfg.get("keys", "keys.jsonl")
+        keys_path = base / keys_name if keys_name else None
+        if keys_path and (keys_path.exists() or "keys" in cfg):
+            keys = unique_by(rows(keys_path), "item_id")
+        else:
+            keys = {}
+        records = list(rows(items_path))
+        for sidecar in cfg.get("sidecars", []):
+            records.extend({**sidecar.get("defaults", {}), **r}
+                           for r in rows(base / sidecar["file"]))
+        records.extend(cfg.get("supplement", []))
     items = unique_by(records, "item_id")
     if set(keys) - set(items):
         raise ValueError(f"Orphan key in {ns}")
@@ -157,13 +169,14 @@ def source_records(root, cfg):
             weight = None
         item = dict(id=qid, case_id=qualified(ns, "case", cid), event=event,
                     status=status, weight=weight, source=ns, row_ids=[rid],
+                    image_digest=row.get("image_digest"),
                     signature=fingerprint(row.get("question"), options),
                     origin=row.get("origin_ref"), answer_signature=answer_signature)
         if item["origin"] is not None:
             ident(item["origin"])
         if qid in output:
             other = output[qid]
-            for field in ("case_id", "event", "weight", "signature", "origin"):
+            for field in ("case_id", "event", "weight", "signature", "image_digest", "origin"):
                 if item[field] != other[field]:
                     raise ValueError(f"Conflicting forms for {qid}: {field}")
             if status != other["status"]:
@@ -200,6 +213,7 @@ def counts(items):
     structured = [q["weight"] for q in items if q["status"] == "keyed_structured"]
     return dict(structured_possible_points=sum(structured) if structured else None,
                 original_questions=len(items), case_records=len({q["case_id"] for q in items}),
+                materialized_image_prompts=sum(q["image_digest"] is not None for q in items),
                 materialized_stems=sum(q["signature"] is not None for q in items),
                 **{s: by_status[s] for s in STATUSES},
                 keyed_possible_points=None if None in weighted or not weighted else sum(weighted),
@@ -211,6 +225,7 @@ def build_catalog(config, root):
     """Return a count summary and a separate local join with source row IDs."""
     root = Path(root)
     summaries, items, streams = {}, {}, set()
+    image_candidates = defaultdict(list)
     candidates, origins, dates = defaultdict(list), defaultdict(list), defaultdict(list)
     for source in config["sources"]:
         ns = source["namespace"]
@@ -228,6 +243,8 @@ def build_catalog(config, root):
             events[item["event"]].append(item)
             if item["signature"]:
                 candidates[item["signature"]].append(item["id"])
+            if item["image_digest"]:
+                image_candidates[item["image_digest"]].append(item["id"])
             if item["origin"]:
                 origins[item["origin"]].append(item["id"])
         declarations = source.get("events", {})
@@ -277,6 +294,9 @@ def build_catalog(config, root):
                       len({representative(i) for i in ids}) > 1)
     possible_cases = sorted(sorted(ids) for ids in dates.values()
                             if len({cid.split("/", 1)[0] for cid in ids}) > 1)
+    possible_images = sorted(sorted(ids) for ids in image_candidates.values()
+                             if len({items[i]["source"] for i in ids}) > 1 and
+                             len({representative(i) for i in ids}) > 1)
     confirmed = [members for members in families.values() if len(members) > 1]
     summary = dict(schema="mingli-source-catalog/2", sources=summaries,
                    catalog_version=config.get("version"), source_batches=len(summaries),
@@ -286,10 +306,12 @@ def build_catalog(config, root):
                    distinct_original_questions=len(families),
                    distinct_by_status={s: scoped_status[s] for s in (*STATUSES, "mixed")},
                    confirmed_alias_groups=len(confirmed), candidate_wording_groups=len(possible),
-                   candidate_birth_date_groups=len(possible_cases))
+                   candidate_birth_date_groups=len(possible_cases),
+                   candidate_same_image_groups=len(possible_images))
     public_fields = ("id", "case_id", "source", "event", "status", "weight", "row_ids")
     local = dict(schema="mingli-local-source-join/1", confirmed_aliases=confirmed,
-                 candidate_same_wording=possible, candidate_same_birth_date=possible_cases, items=[
+                 candidate_same_wording=possible, candidate_same_image=possible_images,
+                 candidate_same_birth_date=possible_cases, items=[
                      dict(**{k: items[i][k] for k in public_fields}, canonical_id=representative(i))
                      for i in sorted(items)])
     return summary, local

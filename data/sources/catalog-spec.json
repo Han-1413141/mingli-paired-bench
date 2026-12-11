@@ -402,7 +402,54 @@
           }
         }
       }
+    },
+    {
+      "namespace": "iszn-2023-r2",
+      "source_family": "iszn",
+      "batch_version": "1",
+      "path": "external/iszn/bundle",
+      "format": "image_four_positions",
+      "position_key_sha256": "17737b99608510bb3a4d3490dd696ce85d9c32db91c8585a63220aa378489814",
+      "answer_evidence": "organizer_scanned_post_contest_keys",
+      "evidence": "data/sources/iszn-evidence.json",
+      "weight_basis": "correct_count_only",
+      "events": {
+        "all": {
+          "questions": 40,
+          "official_max": null,
+          "official_unit": "points",
+          "official_rule": "per_item_weights_and_maximum_unpublished",
+          "reported_aggregate": {
+            "unit": "points",
+            "counts_by_score": {
+              "67.5": 1,
+              "65": 3,
+              "62.5": 5,
+              "60": 7,
+              "57.5": 5,
+              "55": 6,
+              "52.5": 12,
+              "50": 22,
+              "47.5": 16,
+              "45": 15,
+              "42.5": 12,
+              "40": 18,
+              "37.5": 13,
+              "35": 10,
+              "32.5": 5,
+              "30": 2,
+              "25": 4,
+              "22.5": 3
+            },
+            "listed_score_rows": 159,
+            "highest": 67.5,
+            "median": 45,
+            "lowest": 22.5,
+            "total_entrants": null
+          }
+        }
+      }
     }
   ],
-  "version": "4"
+  "version": "5"
 }
