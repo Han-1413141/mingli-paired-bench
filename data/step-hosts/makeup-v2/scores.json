@@ -1,0 +1,176 @@
+{
+  "first": {
+    "hosts": {
+      "step_code": {
+        "answered": 55,
+        "hits": 22
+      },
+      "codex": {
+        "answered": 65,
+        "hits": 23
+      },
+      "dsh": {
+        "answered": 65,
+        "hits": 25
+      }
+    },
+    "common_questions": 25,
+    "common_cases": [
+      "C006",
+      "C021",
+      "C026",
+      "C029",
+      "C034"
+    ],
+    "common_hits": {
+      "step_code": 8,
+      "codex": 8,
+      "dsh": 8
+    }
+  },
+  "first_plus_v2": {
+    "hosts": {
+      "step_code": {
+        "answered": 60,
+        "hits": 25
+      },
+      "codex": {
+        "answered": 75,
+        "hits": 27
+      },
+      "dsh": {
+        "answered": 75,
+        "hits": 25
+      }
+    },
+    "common_questions": 35,
+    "common_cases": [
+      "C006",
+      "C021",
+      "C023",
+      "C026",
+      "C029",
+      "C032",
+      "C034"
+    ],
+    "common_hits": {
+      "step_code": 12,
+      "codex": 12,
+      "dsh": 11
+    }
+  },
+  "first_plus_all_official_makeups": {
+    "hosts": {
+      "step_code": {
+        "answered": 60,
+        "hits": 25
+      },
+      "codex": {
+        "answered": 75,
+        "hits": 27
+      },
+      "dsh": {
+        "answered": 85,
+        "hits": 26
+      }
+    },
+    "common_questions": 40,
+    "common_cases": [
+      "C005",
+      "C006",
+      "C021",
+      "C023",
+      "C026",
+      "C029",
+      "C032",
+      "C034"
+    ],
+    "common_hits": {
+      "step_code": 13,
+      "codex": 14,
+      "dsh": 12
+    }
+  },
+  "v2_alone": {
+    "hosts": {
+      "step_code": {
+        "answered": 5,
+        "hits": 3
+      },
+      "codex": {
+        "answered": 10,
+        "hits": 4
+      },
+      "dsh": {
+        "answered": 10,
+        "hits": 0
+      }
+    },
+    "per_case": [
+      {
+        "host": "codex",
+        "case_id": "C022",
+        "answered": 5,
+        "hits": 3
+      },
+      {
+        "host": "codex",
+        "case_id": "C031",
+        "answered": 5,
+        "hits": 1
+      },
+      {
+        "host": "dsh",
+        "case_id": "C009",
+        "answered": 5,
+        "hits": 0
+      },
+      {
+        "host": "dsh",
+        "case_id": "C032",
+        "answered": 5,
+        "hits": 0
+      },
+      {
+        "host": "step_code",
+        "case_id": "C023",
+        "answered": 5,
+        "hits": 3
+      }
+    ]
+  },
+  "old_official_makeups_alone": {
+    "hosts": {
+      "step_code": {
+        "answered": 0,
+        "hits": 0
+      },
+      "codex": {
+        "answered": 0,
+        "hits": 0
+      },
+      "dsh": {
+        "answered": 10,
+        "hits": 1
+      }
+    },
+    "positions": 25
+  },
+  "service_only_excluded": {
+    "hosts": {
+      "step_code": {
+        "answered": 10,
+        "hits": 4
+      },
+      "codex": {
+        "answered": 0,
+        "hits": 0
+      },
+      "dsh": {
+        "answered": 10,
+        "hits": 4
+      }
+    },
+    "positions": 20
+  }
+}

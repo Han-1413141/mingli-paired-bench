@@ -4,5 +4,7 @@
 data/raw/** -text !eol
 data/step-champion/*/* -text !eol
 data/step-hosts/*.csv -text !eol
+data/step-hosts/makeup-v2/*.csv -text !eol
+data/step-hosts/makeup-v2/finals/** -text !eol
 data/step-native-products/analysis-registration.json -text !eol
 data/ai-chart-comparison/fatesign-1.0.0/** -text !eol
