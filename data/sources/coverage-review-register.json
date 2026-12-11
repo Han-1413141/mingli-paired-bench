@@ -382,7 +382,8 @@
           "receipt": {
             "path": "migration/runs/bazi/C011/r1-01.receipt.json",
             "sha256": "589f7d4b350393e7b3c48115e772d8005c94d60a94a5c28a0b7060341c519b71"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -394,7 +395,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/bazi/C011/native/receipt.json",
             "sha256": "780571e5dfc225e4db5c240df5ce742a336c5cb934ae7b09b34b9947b82402e4"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -406,7 +408,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/bazi/C012/native/receipt.json",
             "sha256": "892c5299f470793a7dc98ef0fe77e893a12eeb8c923a6bb47fe26023b9ff4f47"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -418,7 +421,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/bazi/C086/native/receipt.json",
             "sha256": "252424962c62d24d4c5a769ba5b9738b11bd2681abfc852017ef713b2e83ce43"
-          }
+          },
+          "abstentions": 0
         }
       ],
       "execution": {
@@ -454,6 +458,17 @@
               "path": "migration/runs/bazi/C012/r1-01.receipt.json",
               "sha256": "727723c0d09be23de2b819c27fa331462f455aa253609634502a87a0c9b43a2c"
             }
+          },
+          {
+            "model": "step-5",
+            "case": "C092",
+            "status": "in_progress",
+            "http": 200,
+            "evidence": {
+              "path": "migration/step-natal-v1/runs/bazi/C092/native/provider.jsonl",
+              "sha256": "f0114cff4baf5f2627c9d4424453395b8ba95d311a0aeb94fe8d56fd25037bcf",
+              "prefix_bytes": 135
+            }
           }
         ]
       }
@@ -487,7 +502,8 @@
           "receipt": {
             "path": "migration/runs/ziwei/C011/r1-01.receipt.json",
             "sha256": "b9f7332ec07ef5d33e4dc95b3ba66c341e223f04928a522255ad0cf3297fee25"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -499,7 +515,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/ziwei/C011/native/receipt.json",
             "sha256": "7e43f94a7afd516c9a7e99eef20d2c273a393e86e0227ed7ab3004ada5927cdf"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -511,7 +528,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/ziwei/C012/native/receipt.json",
             "sha256": "3f18189c58e60bf26e009935eb0e888a77cdfebb8570d9f38273b032993b758c"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -523,7 +541,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/ziwei/C086/native/receipt.json",
             "sha256": "9791cae2ae14610caa8d474a2dd7893c824a2b13f6d8b2a471f6e19a4612e7fd"
-          }
+          },
+          "abstentions": 0
         }
       ],
       "execution": {
@@ -581,7 +600,8 @@
           "receipt": {
             "path": "migration/runs/western/C011/r1-01.receipt.json",
             "sha256": "b5914afa4c30693621b74cce0e19406e356c47f1efe1b6a653e9a3c4a2709a56"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "gpt-6.2-astra",
@@ -593,7 +613,8 @@
           "receipt": {
             "path": "migration/runs/western/C012/r1-01.receipt.json",
             "sha256": "6cb41752f1f1ac05ff629f8b7664f4e0cdb24b85c4b89a1102b18aa310f99d70"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -605,7 +626,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/western/C012/native/receipt.json",
             "sha256": "3800dc8381aaaa5efc658800b6ce0a0652ce63f2d4172b3afd494e1bb1742245"
-          }
+          },
+          "abstentions": 0
         }
       ],
       "execution": {
@@ -651,6 +673,16 @@
               "path": "migration/step-natal-v1/runs/western/C086/pre_submission_evidence.json",
               "sha256": "9eddf5dce82fdc404a0558b3a6d594076ffdbdc7c60d7d55db7911672ee556ed"
             }
+          },
+          {
+            "model": "step-5",
+            "case": "C092",
+            "status": "length",
+            "http": 200,
+            "evidence": {
+              "path": "migration/step-natal-v1/runs/western/C092/native/receipt.json",
+              "sha256": "e7693947771baa92fe91f09126e2a1d7f648d2b7a16ce7a83be19ff103e91242"
+            }
           }
         ]
       }
@@ -684,7 +716,8 @@
           "receipt": {
             "path": "migration/runs/jyotish/C011/r1-01.receipt.json",
             "sha256": "99ae38f12e2634154fe43cb8734cfea2bc1ab95164492b59ddae99fb834f5767"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "gpt-6.2-astra",
@@ -696,7 +729,8 @@
           "receipt": {
             "path": "migration/runs/jyotish/C012/r1-01.receipt.json",
             "sha256": "df68977581e19a1ae6d95587cf3b8818feb3b1bd4f529bbe31035de63a78a5fc"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -708,7 +742,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/jyotish/C012/native/receipt.json",
             "sha256": "8960e9228c584773205f692db4eb4e4916f3e3872ac8d3da5100e501907ded63"
-          }
+          },
+          "abstentions": 0
         }
       ],
       "execution": {
@@ -754,6 +789,16 @@
               "path": "migration/step-natal-v1/runs/jyotish/C086/pre_submission_evidence.json",
               "sha256": "21f6a1a21bcf3c505856a96ac3e4e664a189eaaa26fc5bbdd2ec4fd55473ae55"
             }
+          },
+          {
+            "model": "step-5",
+            "case": "C092",
+            "status": "interrupted",
+            "http": 200,
+            "evidence": {
+              "path": "migration/step-natal-v1/runs/jyotish/C092/native/receipt.json",
+              "sha256": "656d05f5ac11c40a812578e98aecef13df358ec104b312c82ce30690a2a381ac"
+            }
           }
         ]
       }
@@ -787,7 +832,8 @@
           "receipt": {
             "path": "migration/calendar/dangsaju/runs/C011/r1-01.receipt.json",
             "sha256": "b5cbac7472ebbe61b543e95399b2c6d24b04a144026d94a58e7c1e9350ce13a8"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "gpt-6.2-astra",
@@ -799,7 +845,8 @@
           "receipt": {
             "path": "migration/calendar/dangsaju/runs/C012/r1-01.receipt.json",
             "sha256": "613934529f38b264305b3cf8e097db9f92d47707702dc012f7692b2b34adfea6"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "gpt-6.2-astra",
@@ -811,7 +858,8 @@
           "receipt": {
             "path": "migration/calendar/dangsaju/runs/C086/r1-01.receipt.json",
             "sha256": "5f085dbd4ed8a13b900064dbeb3983f23bb5092e5683259eaa5413477286a5a9"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "gpt-6.2-astra",
@@ -823,7 +871,8 @@
           "receipt": {
             "path": "migration/calendar/dangsaju/runs/C092/r1-01.receipt.json",
             "sha256": "7b6a9b87b0a88991264e168ec1c0ffd4afacb69fe9e7b98c4f55e277f06e26d9"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "gpt-6.2-astra",
@@ -835,7 +884,8 @@
           "receipt": {
             "path": "migration/calendar/dangsaju/runs/C110/r1-01.receipt.json",
             "sha256": "35a0f293f36bd4ce568f7af3eb178aba798265f6ecbceede57a416cfb0acc5d5"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -847,7 +897,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/dangsaju/C011/native/receipt.json",
             "sha256": "64dd613a7126844d05d18eb0367dfe2ae3ac3603e8e3731115c79c93c949b37a"
-          }
+          },
+          "abstentions": 0
         },
         {
           "model": "step-5",
@@ -859,7 +910,21 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/dangsaju/C012/native/receipt.json",
             "sha256": "c7df7dc71ee789a36093252d684a938438feffc22d057ec4b238f279213cd628"
-          }
+          },
+          "abstentions": 0
+        },
+        {
+          "model": "step-5",
+          "case": "C086",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C086/answer.json",
+            "sha256": "401150c3e84f67b8cf0c1ecc31be4236c7eb705e7f2edacea305f803645ce380"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/dangsaju/C086/native/receipt.json",
+            "sha256": "1f203741a9957943f160a71ec21e58d0a0e8d033b05d6ee311cde338786f3cf0"
+          },
+          "abstentions": 0
         }
       ],
       "execution": {
@@ -885,18 +950,7 @@
             "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
           }
         ],
-        "other_attempts": [
-          {
-            "model": "step-5",
-            "case": "C086",
-            "status": "in_progress",
-            "http": null,
-            "evidence": {
-              "path": "migration/step-natal-v1/runs/dangsaju/C086/native/dispatch.json",
-              "sha256": "7426f3f291345f106e59bf594d49c32fbedd0f2462a73114535adbe76e67e7e3"
-            }
-          }
-        ]
+        "other_attempts": []
       }
     },
     "maya": {
@@ -917,7 +971,6 @@
           "sha256": "67ba92a1b00eae10fd57e6f22cc9e510477fc27df634fa46fccf9da29a541306"
         }
       },
-      "note": "这份完整收件中的五题均为显式弃答。",
       "completed_cases": [
         {
           "model": "gpt-6.2-astra",
@@ -929,7 +982,8 @@
           "receipt": {
             "path": "migration/maya/official/runs/C011/r1-01.receipt.json",
             "sha256": "1521cae8a3253639c26f4bc56ed7e6cff9e1acc6f8056f8d5e5985458e2e009c"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "gpt-6.2-astra",
@@ -941,7 +995,8 @@
           "receipt": {
             "path": "migration/maya/official/runs/C012/r1-01.receipt.json",
             "sha256": "400258a77b246cc433cc66827bf4e436a484b83e56ebafb070e5d15ec74a1f6d"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "gpt-6.2-astra",
@@ -953,7 +1008,8 @@
           "receipt": {
             "path": "migration/maya/official/runs/C086/r1-01.receipt.json",
             "sha256": "d3532d915194fb2141f78bc9ac43dae64e76abd5db09691227b152e365f22f1d"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "gpt-6.2-astra",
@@ -965,7 +1021,8 @@
           "receipt": {
             "path": "migration/maya/official/runs/C092/r1-01.receipt.json",
             "sha256": "0b22844fca63c1059687e36270305c813fdff0fe7c7502594b7443ba862f195e"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "gpt-6.2-astra",
@@ -977,7 +1034,8 @@
           "receipt": {
             "path": "migration/maya/official/runs/C110/r1-01.receipt.json",
             "sha256": "0f2812cf27cce31a41b23a435e4036795bd2502037979489a12df6a970cbc73b"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "step-5",
@@ -989,7 +1047,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/maya/C011/native/receipt.json",
             "sha256": "0f62d130dd14f76498944f119c4b269266be0b54eed80d7c675dca4555c49217"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "step-5",
@@ -1001,7 +1060,21 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/maya/C012/native/receipt.json",
             "sha256": "fb99cd949adf16f580a19b4480364554b6942f8d602de3bd16f4c2dbee233dd2"
-          }
+          },
+          "abstentions": 5
+        },
+        {
+          "model": "step-5",
+          "case": "C086",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/maya/C086/answer.json",
+            "sha256": "4d6c564fb82c57aeb63c4d3b51dfef5c727874c08323ec65e64fa35bb981adc7"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/maya/C086/native/receipt.json",
+            "sha256": "736066a6604c52f6039fd202adc149f09b00eb7979bd1b34821783ffab122ef9"
+          },
+          "abstentions": 0
         }
       ],
       "execution": {
@@ -1059,7 +1132,8 @@
           "receipt": {
             "path": "migration/south-asia/official-astra/mahabote/runs/C011/r1-01.receipt.json",
             "sha256": "70c1de6e9a618f472b3688f8d20130bf3a73a31932346778ac1986f454465001"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "step-5",
@@ -1071,7 +1145,21 @@
           "receipt": {
             "path": "migration/south-asia/official-step/runs/mahabote/C011/native/receipt.json",
             "sha256": "4b489ccd2aa56988fc54008e0c7e7950d12bf13d6f18a8d11af1c886558ca1fb"
-          }
+          },
+          "abstentions": 0
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C012/answer.json",
+            "sha256": "d409bae4af260fc4c0b8233e9a92012cc79b3c39221b7cd9f3689582ac8772ec"
+          },
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/mahabote/C012/native/receipt.json",
+            "sha256": "b9eda52dc005335609096be060bda546e0fed3712b3cd7b76c44ad6d718f4565"
+          },
+          "abstentions": 0
         }
       ],
       "execution": {
@@ -1118,7 +1206,6 @@
           "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
         }
       },
-      "note": "这份完整收件中的五题均为显式弃答。",
       "completed_cases": [
         {
           "model": "step-5",
@@ -1130,7 +1217,21 @@
           "receipt": {
             "path": "migration/south-asia/official-step/runs/weton/C011/native/receipt.json",
             "sha256": "0f2f84ffb95fdd98bcea385d06dc9e4ebb9066b887dda65b2cdf0c4d8f14033e"
-          }
+          },
+          "abstentions": 5
+        },
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/weton/C012/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          },
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/weton/C012/native/receipt.json",
+            "sha256": "b3f738e37a42dc2a2fe3da9261ac9aad394f6a8457c872160eeec0dcc736eaac"
+          },
+          "abstentions": 5
         }
       ],
       "execution": {
@@ -1156,12 +1257,24 @@
             "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
           }
         ],
-        "other_attempts": []
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C086",
+            "status": "in_progress",
+            "http": 200,
+            "evidence": {
+              "path": "migration/south-asia/official-step/runs/weton/C086/native/provider.jsonl",
+              "sha256": "f66cb04e2b8cb225bbba12f46714852d4d09fe33a0d279045df6477773419403",
+              "prefix_bytes": 135
+            }
+          }
+        ]
       }
     },
     "pawukon": {
       "name": "巴厘 Pawukon 日出换日",
-      "status": "attempted",
+      "status": "received",
       "public_guide": "docs/southeast-calendars.md",
       "proofs": {
         "protocol": {
@@ -1171,9 +1284,31 @@
         "chart_manifest": {
           "path": "migration/south-asia/hkg-v1/handoff.json",
           "sha256": "28e9e8c2cc3ad6ee6781280224df0eaccd980488db64977ec9de148f0c90c2d9"
+        },
+        "answer": {
+          "path": "migration/south-asia/official-step/runs/pawukon/C012/answer.json",
+          "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+        },
+        "receipt": {
+          "path": "migration/south-asia/official-step/runs/pawukon/C012/native/receipt.json",
+          "sha256": "1769475d6b2475878dc2dac0ebf68696b98bf0f9a5e6aea8926d3658fd519b91"
         }
       },
-      "completed_cases": [],
+      "completed_cases": [
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C012/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          },
+          "receipt": {
+            "path": "migration/south-asia/official-step/runs/pawukon/C012/native/receipt.json",
+            "sha256": "1769475d6b2475878dc2dac0ebf68696b98bf0f9a5e6aea8926d3658fd519b91"
+          },
+          "abstentions": 5
+        }
+      ],
       "execution": {
         "planned_models": [
           "gpt-6.2-astra",
@@ -1210,11 +1345,11 @@
           }
         ]
       },
-      "note": "Step-5 的 C011 留有传输尝试记录，未取得服务端回执，保留提交未确认状态。"
+      "note": "Step-5 的 C011 留有传输尝试记录，未取得服务端回执。"
     },
     "qizheng": {
       "name": "七政四余 Moira 回归黄道 360 度制",
-      "status": "technical",
+      "status": "received",
       "public_guide": "data/protocols/qizheng-moira.json",
       "proofs": {
         "protocol": {
@@ -1224,10 +1359,45 @@
         "field_check": {
           "path": "migration/qizheng/verification.json",
           "sha256": "5f77fc3a712434227e4def466d7061dbb3360b32bccb25db9f44cbb76b76f201"
+        },
+        "answer": {
+          "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/answer.json",
+          "sha256": "95b9097a0e2c733b7e7afa0890cf5ca7cb1edffecfc5fe32f8333f1e4c8a3a17"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/native/receipt.json",
+          "sha256": "5dd06e7683ba7244c4a415ab15c84e3e8cd6edd7f8442ef203ef4b2e943bcb68"
         }
       },
-      "note": "香港六例共 30 题。每盘含十一曜，独立复核的 66 个宿名全部一致。Step-5 的 C011 收到 HTTP 200，随后流中断，未收到五题终答。该盘另行登记的技术补测在快照时尚未提交。",
-      "completed_cases": [],
+      "note": "每盘含十一曜，六盘的 66 个宿名经独立复核全部一致。C011 首次提交后流中断，另行登记的补测见表下。",
+      "completed_cases": [
+        {
+          "model": "step-5",
+          "case": "C012",
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/answer.json",
+            "sha256": "95b9097a0e2c733b7e7afa0890cf5ca7cb1edffecfc5fe32f8333f1e4c8a3a17"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C012/native/receipt.json",
+            "sha256": "5dd06e7683ba7244c4a415ab15c84e3e8cd6edd7f8442ef203ef4b2e943bcb68"
+          },
+          "abstentions": 0
+        },
+        {
+          "model": "step-5",
+          "case": "C086",
+          "answer": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C086/answer.json",
+            "sha256": "c16021cef2b3f9c489a5082ab98ae2de7bafabe91d903b961b3b40ab52a53aeb"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C086/native/receipt.json",
+            "sha256": "f4257a0e555565dfbd374bc049a65ddd005e49b0d261b3c53cd5fc77671cf4e9"
+          },
+          "abstentions": 0
+        }
+      ],
       "execution": {
         "planned_models": [
           "gpt-6.2-astra",
@@ -1261,13 +1431,34 @@
               "path": "migration/birth_systems/runs/step/qizheng_moira/C011/native/receipt.json",
               "sha256": "18ca124db6ddf1b647b04b253cb26b8124df2dfa15aebb05bbe595f820a51755"
             }
+          },
+          {
+            "model": "step-5",
+            "case": "C092",
+            "status": "in_progress",
+            "http": 200,
+            "evidence": {
+              "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C092/native/provider.jsonl",
+              "sha256": "05f2cbd764b4c21b91ae10585c172eb510190773bd3daef17aee744c4479cb1a",
+              "prefix_bytes": 135
+            }
+          },
+          {
+            "model": "step-5",
+            "case": "C110",
+            "status": "unconfirmed",
+            "http": null,
+            "evidence": {
+              "path": "migration/birth_systems/step_independent/runs/qizheng_moira/C110/ticket.json",
+              "sha256": "acd6fa2b3209ba3a6d7e128dd14b42e269ffbb314cb21733c487bcf81a5c8650"
+            }
           }
         ]
       }
     },
     "paulus-seven-lots": {
       "name": "保罗七点",
-      "status": "handoff",
+      "status": "running",
       "public_guide": "data/protocols/paulus-seven-lots.json",
       "proofs": {
         "protocol": {
@@ -1275,7 +1466,7 @@
           "sha256": "8b4b55e9c8b3456ae805b9a21d71ee25339c6974bf454f608ae702c1df11e0b8"
         }
       },
-      "note": "香港六例沿用 30 道原题，另制 305 个档案例。首盘已交调度。",
+      "note": "另制 305 个档案例。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1300,12 +1491,24 @@
             "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
           }
         ],
-        "other_attempts": []
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C011",
+            "status": "in_progress",
+            "http": 200,
+            "evidence": {
+              "path": "migration/birth_systems/runs/step/paulus_seven_lots/C011/native/provider.jsonl",
+              "sha256": "763dc871a3f1da138dd2cd1e08c8557b29fda6983fdd4c679c6f1008b3be9061",
+              "prefix_bytes": 135
+            }
+          }
+        ]
       }
     },
     "biruni-firdaria": {
       "name": "比鲁尼法达",
-      "status": "handoff",
+      "status": "running",
       "public_guide": "data/protocols/biruni-firdaria.json",
       "proofs": {
         "protocol": {
@@ -1313,7 +1516,7 @@
           "sha256": "38ecbf2ee1cf0a6c2b9d29b99f741dab5d83e7d3e3e83ca6adc763dc19211d6a"
         }
       },
-      "note": "香港六例沿用 30 道原题，另制 305 个档案例。首盘已交调度。",
+      "note": "另制 305 个档案例。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1338,7 +1541,19 @@
             "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
           }
         ],
-        "other_attempts": []
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C011",
+            "status": "in_progress",
+            "http": 200,
+            "evidence": {
+              "path": "migration/birth_systems/runs/step/biruni_firdaria/C011/native/provider.jsonl",
+              "sha256": "9337838e23f9e81b06b263fa42ef69c2044360d1f1d7cb7d5956b428310bf16f",
+              "prefix_bytes": 135
+            }
+          }
+        ]
       }
     },
     "kyusei_kigaku": {
@@ -1521,7 +1736,8 @@
           "receipt": {
             "path": "migration/birth_systems/runs/step/human_design/C011/native/receipt.json",
             "sha256": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
-          }
+          },
+          "abstentions": 0
         }
       ],
       "execution": {
@@ -1552,7 +1768,7 @@
     },
     "modern_life_path": {
       "name": "现代生命灵数",
-      "status": "handoff",
+      "status": "received",
       "public_guide": "docs/modern-birth-methods.md",
       "proofs": {
         "protocol": {
@@ -1562,10 +1778,32 @@
         "first_handoff": {
           "path": "modern-birth-methods-v1/first-case-handoff.json",
           "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
+        },
+        "answer": {
+          "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/answer.json",
+          "sha256": "c7170cd7bbdc26aae3bb8572dda69c42cf692bde539755980a288c26c5c8aff5"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/native/receipt.json",
+          "sha256": "b3aff6a2fea0754f8e2ea82d0fb2ba8769aae05d2dad59ee26787345887ad24b"
         }
       },
-      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。",
-      "completed_cases": [],
+      "note": "档案卷另有 305 道原题。",
+      "completed_cases": [
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/answer.json",
+            "sha256": "c7170cd7bbdc26aae3bb8572dda69c42cf692bde539755980a288c26c5c8aff5"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/modern_life_path/C011/native/receipt.json",
+            "sha256": "b3aff6a2fea0754f8e2ea82d0fb2ba8769aae05d2dad59ee26787345887ad24b"
+          },
+          "abstentions": 5
+        }
+      ],
       "execution": {
         "planned_models": [
           "step-5"
@@ -1589,7 +1827,7 @@
     },
     "modern_cardology": {
       "name": "Cardology 生日牌",
-      "status": "handoff",
+      "status": "received",
       "public_guide": "docs/modern-birth-methods.md",
       "proofs": {
         "protocol": {
@@ -1599,10 +1837,32 @@
         "first_handoff": {
           "path": "modern-birth-methods-v1/first-case-handoff.json",
           "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
+        },
+        "answer": {
+          "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/answer.json",
+          "sha256": "b550d14eb0ac4fa10a1d21528bcb25763013be1b889bef797994fb71cbfaa3e8"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/native/receipt.json",
+          "sha256": "bce616b0aea4adbc0da2a616b65331fa6d17a8567e73d2a2c3a4f575aca26422"
         }
       },
-      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。",
-      "completed_cases": [],
+      "note": "档案卷另有 305 道原题。",
+      "completed_cases": [
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/answer.json",
+            "sha256": "b550d14eb0ac4fa10a1d21528bcb25763013be1b889bef797994fb71cbfaa3e8"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/step_methods/runs/modern_cardology/C011/native/receipt.json",
+            "sha256": "bce616b0aea4adbc0da2a616b65331fa6d17a8567e73d2a2c3a4f575aca26422"
+          },
+          "abstentions": 0
+        }
+      ],
       "execution": {
         "planned_models": [
           "step-5"
@@ -1626,7 +1886,7 @@
     },
     "modern_ladini": {
       "name": "Ladini 命运矩阵",
-      "status": "handoff",
+      "status": "running",
       "public_guide": "docs/modern-birth-methods.md",
       "proofs": {
         "protocol": {
@@ -1638,7 +1898,7 @@
           "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
         }
       },
-      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。",
+      "note": "档案卷另有 305 道原题。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1658,7 +1918,19 @@
             "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
           }
         ],
-        "other_attempts": []
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C011",
+            "status": "in_progress",
+            "http": 200,
+            "evidence": {
+              "path": "migration/birth_systems/step_methods/runs/modern_ladini/C011/native/provider.jsonl",
+              "sha256": "155b311e62f734f652b552af6a8d309114f61ff689b3f8f9dab065037028b95c",
+              "prefix_bytes": 135
+            }
+          }
+        ]
       }
     }
   },
@@ -1692,7 +1964,8 @@
           "receipt": {
             "path": "migration/runs/no_chart/C011/r1-01.receipt.json",
             "sha256": "b559b66355843c2b64620f1c299b3c4150a4a92ac25ad3239fca520ba1a7ef31"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "step-5",
@@ -1704,7 +1977,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/no_chart/C011/native/receipt.json",
             "sha256": "0e9fb2cf4cc5e06ae790dc4bbfcdb986ddd424e2e1b0802ca923051b8bf74614"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "step-5",
@@ -1716,7 +1990,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/no_chart/C012/native/receipt.json",
             "sha256": "3ae6764b9835eb8c07e065a590d802c2f7e3135888ac71e3901636b720fd7ac4"
-          }
+          },
+          "abstentions": 5
         },
         {
           "model": "step-5",
@@ -1728,7 +2003,8 @@
           "receipt": {
             "path": "migration/step-natal-v1/runs/no_chart/C086/native/receipt.json",
             "sha256": "7d18ff7920262622172ea1278cd4025ae1bd1279e9aead19353ab543ad897f91"
-          }
+          },
+          "abstentions": 5
         }
       ],
       "execution": {
@@ -1758,7 +2034,7 @@
       }
     }
   },
-  "receipt_snapshot": "2026-12-11 15:41:09（北京时间）",
+  "receipt_snapshot": "2026-12-11 17:14:00（北京时间）",
   "account_stop": {
     "model": "gpt-6.2-astra",
     "at": "2026-12-11 15:11:30（北京时间）",
@@ -1771,10 +2047,162 @@
     "track": "qizheng",
     "case": "C011",
     "planned": 1,
-    "submitted": 0,
+    "submitted": 1,
+    "completed_cases": [
+      {
+        "model": "step-5",
+        "case": "C011",
+        "answer": {
+          "path": "migration/birth_systems/step_technical/runs/qizheng_moira/C011/answer.json",
+          "sha256": "8d28b40c40323cd2a8451dd865f77716aa7123a1a2bb7ba31fd45b436fa41243"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/step_technical/runs/qizheng_moira/C011/native/receipt.json",
+          "sha256": "687cd2a0527314781f6a511408161f650eaaf97e20b328823fd8bc412c016699"
+        },
+        "abstentions": 0
+      }
+    ],
+    "other_attempts": [],
     "proof": {
       "path": "migration/birth_systems/step_technical/registration.json",
       "sha256": "903a4ffba9c48b38a6262029986e76b7a98cba0c33a038a3743a7d173daadf70"
     }
-  }
+  },
+  "separate_suites": {
+    "birth85": {
+      "proof": {
+        "path": "migration/birth_systems/champion_suites/birth85/registration.json",
+        "sha256": "b4577aed27d099cdae95e40096cc12373a19413b29ef2a146dbbf91d51c56976"
+      },
+      "tracks": {
+        "human_design": {
+          "completed_cases": [],
+          "other_attempts": [
+            {
+              "model": "step-5",
+              "case": "C004",
+              "status": "content_filter",
+              "http": 200,
+              "evidence": {
+                "path": "migration/birth_systems/champion_suites/birth85/runs/human_design/C004/native/receipt.json",
+                "sha256": "a3f50de743e27a71c7ac3e1c6654f943b7f49edf9cc77e5934b5285099cbefcb"
+              }
+            }
+          ]
+        },
+        "qizheng_moira_range": {
+          "completed_cases": [
+            {
+              "model": "step-5",
+              "case": "C004",
+              "answer": {
+                "path": "migration/birth_systems/champion_suites/birth85/runs/qizheng_moira_range/C004/answer.json",
+                "sha256": "afaf7adab275727e96ec263f8ab42e0ae1c623217cbff88f99054843b4d9957e"
+              },
+              "receipt": {
+                "path": "migration/birth_systems/champion_suites/birth85/runs/qizheng_moira_range/C004/native/receipt.json",
+                "sha256": "08db6608bcbd58ee7e034f620251b83d2d08c01887b8062ffea33af9b745449b"
+              },
+              "abstentions": 0
+            }
+          ],
+          "other_attempts": []
+        }
+      }
+    },
+    "birth85_followup": {
+      "proof": {
+        "path": "migration/birth_systems/champion_suites/birth85_followup/registration.json",
+        "sha256": "6cef5e8dbbf575480a344616ff77988998196e67cc6fab704b9a994a66c95d5b"
+      },
+      "tracks": {
+        "human_design": {
+          "completed_cases": [],
+          "other_attempts": [
+            {
+              "model": "step-5",
+              "case": "C005",
+              "status": "in_progress",
+              "http": 200,
+              "evidence": {
+                "path": "migration/birth_systems/champion_suites/birth85_followup/runs/human_design/C005/native/provider.jsonl",
+                "sha256": "aab3899f80b271a1deb925615310c8e36ceab19973dd07c1184a32642e31de97",
+                "prefix_bytes": 135
+              }
+            }
+          ]
+        },
+        "qizheng_moira_range": {
+          "completed_cases": [],
+          "other_attempts": [
+            {
+              "model": "step-5",
+              "case": "C005",
+              "status": "in_progress",
+              "http": 200,
+              "evidence": {
+                "path": "migration/birth_systems/champion_suites/birth85_followup/runs/qizheng_moira_range/C005/native/provider.jsonl",
+                "sha256": "f868eb6311cd52002ff855d1101bff3728ad88c3b7cd40cf81209ad67da39919",
+                "prefix_bytes": 135
+              }
+            }
+          ]
+        }
+      }
+    },
+    "date100": {
+      "proof": {
+        "path": "migration/birth_systems/champion_suites/date100/registration.json",
+        "sha256": "6c9e1448dffeb685a5528605b14712dcc9254e2801fa1eaaa5a6a7c0505aaea6"
+      },
+      "tracks": {
+        "date_no_chart": {
+          "completed_cases": [
+            {
+              "model": "step-5",
+              "case": "C004",
+              "answer": {
+                "path": "migration/birth_systems/champion_suites/date100/runs/date_no_chart/C004/answer.json",
+                "sha256": "b6b26d905d383646f02b31dbd3f6dfd182c2f2f809652633cde995bb76c24747"
+              },
+              "receipt": {
+                "path": "migration/birth_systems/champion_suites/date100/runs/date_no_chart/C004/native/receipt.json",
+                "sha256": "123b7aca80629a606084a0a0e8e43dd409327b1b2664e31259ddbb3c6b4c5efe"
+              },
+              "abstentions": 5
+            }
+          ],
+          "other_attempts": []
+        },
+        "modern_life_path": {
+          "completed_cases": [
+            {
+              "model": "step-5",
+              "case": "C004",
+              "answer": {
+                "path": "migration/birth_systems/champion_suites/date100/runs/modern_life_path/C004/answer.json",
+                "sha256": "0f94391688b332eee6774f5f4707acf78d60b863627b0685eac021a025b671a9"
+              },
+              "receipt": {
+                "path": "migration/birth_systems/champion_suites/date100/runs/modern_life_path/C004/native/receipt.json",
+                "sha256": "1b73754514fe0d98d9823b503d79b1c0b6334e19c59bddaada484ecc3ca3900e"
+              },
+              "abstentions": 5
+            }
+          ],
+          "other_attempts": []
+        },
+        "modern_cardology": {
+          "completed_cases": [],
+          "other_attempts": []
+        },
+        "modern_ladini": {
+          "completed_cases": [],
+          "other_attempts": []
+        }
+      }
+    }
+  },
+  "receipt_snapshot_iso": "2026-12-11T17:14:00+08:00"
 }

@@ -22,8 +22,8 @@ REGIONS = {
 }
 KINDS = {"family": "体系家族", "method": "具体方法", "branch": "分支或地方版本", "collection": "文献或并列条目"}
 STAGES = {"reference": "资料已登记", "frozen": "已有闭卷题包", "handoff": "首盘已交调度",
-          "attempted": "提交状态待确认", "technical": "已提交，技术中断", "received": "至少一盘已收完整终答"}
-ATTEMPT_STATES = {"interrupted", "provider_failure", "in_progress", "unconfirmed", "pre_submission_failure"}
+          "attempted": "提交状态待确认", "running": "已提交，等待终答", "technical": "已提交，技术中断", "received": "至少一盘已收完整终答"}
+ATTEMPT_STATES = {"length", "content_filter", "interrupted", "provider_failure", "in_progress", "unconfirmed", "pre_submission_failure"}
 RELATIONS = {"branch_of": "所属传统", "regional_variant": "地方版本所本", "shares_concepts": "共享概念",
              "compare": "参照比较", "associated": "相关", "source_overlap": "来源交叉"}
 CALCULATION = {"documented":"资料已录","specified":"规则已说明","implemented":"已有计算实现","verified":"计算结果已核对"}
@@ -34,8 +34,12 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
-def fingerprint(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+def fingerprint(path, prefix_bytes=None):
+    with path.open("rb") as stream:
+        data = stream.read() if prefix_bytes is None else stream.read(prefix_bytes)
+    if prefix_bytes is not None:
+        require(len(data) == prefix_bytes, f"证据长度不足 {path.name}")
+    return hashlib.sha256(data).hexdigest()
 
 
 def public_source_fingerprint(path):
@@ -93,21 +97,26 @@ def execution_counts(condition):
     require(len(slots)==len(set(slots)) and set(slots)<=planned, "收件重复或超出登记范围")
     states = Counter(r["status"] for r in attempts)
     require(states.keys()<=ATTEMPT_STATES, "未知的派发状态")
-    sent = len(complete)+states["interrupted"]+states["provider_failure"]+states["in_progress"]
+    sent = len(complete) + sum(states[key] for key in ("interrupted", "provider_failure", "length", "content_filter", "in_progress"))
     unsubmitted = len(planned)-sent-states["unconfirmed"]
     return {"planned":len(planned), "submitted":sent, "completed":len(complete),
+            "length":states["length"], "content_filter":states["content_filter"],
             "interrupted":states["interrupted"], "provider_failure":states["provider_failure"],
             "in_progress":states["in_progress"], "unconfirmed":states["unconfirmed"],
             "unsubmitted":unsubmitted, "pre_submission_failure":states["pre_submission_failure"]}
 
 
+def run_proofs(completed, attempts):
+    evidence = [p for row in completed for p in (row["receipt"], row["answer"])]
+    evidence.extend(row["evidence"] for row in attempts)
+    return evidence
+
+
 def local_proofs(condition):
     evidence = list(condition["proofs"].values())
-    for row in condition.get("completed_cases",[]):
-        evidence.extend([row["receipt"],row["answer"]])
     execution = condition["execution"]
     evidence.extend(execution["registration_proofs"])
-    evidence.extend(row["evidence"] for row in execution["other_attempts"])
+    evidence.extend(run_proofs(condition["completed_cases"], execution["other_attempts"]))
     return evidence
 
 
@@ -210,8 +219,10 @@ def build():
     return {"schema":"system-coverage-index/1","as_of":max(as_of),"inputs_sha256":files,
             "original_rows":sum(sum(map(len,classes.values())) for classes in register["classes"].values()),
             "total_rows":len(rows),"kinds":KINDS,"stages":STAGES,"condition_evidence":conditions,
-            "controls":controls,"receipt_snapshot":register.get("receipt_snapshot"),
+            "controls":controls,"receipt_snapshot":register["receipt_snapshot"],
+            "receipt_snapshot_iso":register["receipt_snapshot_iso"],
             "account_stop":register["account_stop"],"separate_makeup":register["separate_makeup"],
+            "separate_suites":register["separate_suites"],
             "source_notes":source_notes,"rows":list(rows.values())}
 
 
@@ -232,6 +243,9 @@ def doc(index):
     totals = Counter()
     for item in conditions.values():
         totals.update(item["execution"]["counts"])
+    class_names = {"content_filter": "内容过滤", "length": "达到长度上限", "in_progress": "在途",
+                   "provider_failure": "服务端失败", "unconfirmed": "提交未确认",
+                   "interrupted": "流中断", "pre_submission_failure": "提交前中断"}
     lines=["# 术数普查索引","",
            f"截至 {index['as_of']}，三份地区原表共有 {index['original_rows']} 行，当前索引共 {len(entries)} 行。按每行在原表中的主要用途，分为"+
            "、".join(f"{label} {counts[key]} 行" for key,label in KINDS.items())+"。同一传统可以有多个分支，一行馆藏也可以记录多种实践。条目数不能当作已制成试卷的方法数。",
@@ -245,17 +259,40 @@ def doc(index):
            "想找真实卦例、抽牌记录或起问时刻，可以查[占卜试卷与术数对照](divination-crosswalk.md)。其中列出另一个公开题库收录的原案、可做同案重排的方法，以及能与参赛者直接比较的题目。", "",
            "## 香港闭卷目前测到哪里", "",
            "香港六例沿用同一批 30 道经历题。每个配置分别核对冻结题包、原生完成回执和同盘终答。显式弃答也计为收件。同一人的同一道题在不同卷出现，仍按一道原题统计。", "",
-           f"截至 {index['receipt_snapshot']}，{len(conditions)} 种有盘或生日算法的条件共登记 {totals['planned']} 个模型与命盘组合，已确认提交 {totals['submitted']} 个。其中 {len(received_conditions)} 种条件已收到完整终答，共 {full_answers} 盘，每盘五题。无盘对照另计。","",
-           f"OpenAI 于 {index['account_stop']['at']} 因账户余额耗尽停止派发。已登记的六例包括需等待首盘验收才可派发的后五例。表中“已提交”包含完整终答、流中断、服务端失败及仍在收件的盘。“提交未确认”另列。已证实在提交前中断的 {totals['pre_submission_failure']} 盘计入“未派”。","",
-           "|具体配置|登记盘次|已提交|完整终答|流中断|服务端失败|在途|提交未确认|未派|依据|","|---|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
+           f"截至 {index['receipt_snapshot']}，{len(conditions)} 种有盘或生日算法的条件共登记 {totals['planned']} 个模型与命盘组合，已确认提交 {totals['submitted']} 个。其中 {len(received_conditions)} 种条件收到完整首答，共 {full_answers} 盘，每盘五题。无盘对照和技术补测单列。","",
+           f"OpenAI 账户因余额耗尽于 {index['account_stop']['at']}停止派发 Astra。表中每盘只统计第一次尝试，已提交含完整首答及有服务端收件证据的其他状态。未取得服务端收件证据的尝试列入“提交未确认”。“未派”包括有记录证实在提交前中断的 {totals['pre_submission_failure']} 盘。","",
+           "|具体配置|登记盘次|已提交|完整首答|流中断|服务端失败|内容过滤|长度上限|在途|提交未确认|未派|依据|","|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
     for item in conditions.values():
         counts = item["execution"]["counts"]
-        numbers = "|".join(str(counts[key]) for key in ("planned","submitted","completed","interrupted","provider_failure","in_progress","unconfirmed","unsubmitted"))
+        numbers = "|".join(str(counts[key]) for key in ("planned","submitted","completed","interrupted","provider_failure","content_filter","length","in_progress","unconfirmed","unsubmitted"))
         lines.append(f"|{cell(item['name'])}|{numbers}|{cell(item.get('note',''))} [方法或规约](../{item['public_guide']})|")
+    numbers = "|".join(str(totals[key]) for key in ("planned","submitted","completed","interrupted","provider_failure",
+                                                    "content_filter","length","in_progress","unconfirmed","unsubmitted"))
+    lines.append(f"|**合计**|{numbers}|香港六例，有盘或生日算法|")
+    makeup = index["separate_makeup"]
+    completed = makeup["completed_cases"]
+    if completed:
+        records = "、".join(f"{r['model']} {r['case']}" for r in completed)
+        first_cases = "、".join(r["case"] for r in conditions["qizheng"]["completed_cases"] if r["model"] == "step-5")
+        lines.extend(["", f"**七政四余技术补测**　{records} 补测收齐五题终答。首答仍计流中断。"
+                           f"该补测单列。Step-5 另在 {first_cases} 收齐首答，已计入上表。"])
     for control in index["controls"].values():
         n = len(control.get("completed_cases",[]))
         count=control["execution"]["counts"]
         lines.extend(["",f"**{cell(control['name'])}** 沿用相同六例和 30 道题，另登记 {count['planned']} 盘次，已提交 {count['submitted']} 盘，完整终答 {n} 盘（{5*n} 个作答题位），未派 {count['unsubmitted']} 盘。[对照设计](../{control['public_guide']})"])
+    lines.extend(["","### 冠军同题的独立试卷","",
+                  "85 题卷含 17 例，100 题卷含 20 例。下表列出同一时点已有尝试的盘。85 题续测沿用原卷余下的 16 例，两个阶段共用同一批题。所有盘次均在上述香港六例之外。","",
+                  "|试卷与阶段|配置|收齐五题终答|其他尝试|","|---|---|---|---|"])
+    suite_names = {"birth85": "85 题首阶段", "birth85_followup": "85 题续测", "date100": "100 题"}
+    track_names = {"qizheng_moira_range":"七政四余范围盘", "human_design":"人类图",
+                   "date_no_chart":"无盘", "modern_life_path":"生命灵数", "modern_cardology":"Cardology 生日牌",
+                   "modern_ladini":"Ladini 命运矩阵"}
+    for suite, group in index["separate_suites"].items():
+        for track, progress in group["tracks"].items():
+            answers = "、".join(row["case"] for row in progress["completed_cases"])
+            attempts = "、".join(f"{row['case']} {class_names[row['status']]}" for row in progress["other_attempts"])
+            if answers or attempts:
+                lines.append(f"|{suite_names[suite]}|{track_names[track]}|{answers or '—'}|{attempts or '—'}|")
     lines.extend(["","[七政四余](#sys-east-asia-EA03) 的进度只覆盖上表的 Moira 版本。[人类图](#sys-global-hd) 的双时点盘也已具备独立计算校验。两项的闭卷进度与收件证据分别登记。","",
                   "## 地区条目","","资料已登记表示本次索引只列到文献或方法来源。已有闭卷题包表示已留存成套试题和规则。首盘已交调度与已收完整终答分别登记。",""])
     groups = list(dict.fromkeys(r["register"] for r in entries))
@@ -292,6 +329,7 @@ def doc(index):
             lines.append(f"|{cell(record['subject'])}|{cell(record['note'])}|{links}|")
         lines.append("")
     lines.extend(["## 重建与补充","","从仓库根目录运行 `python scripts/build_system_coverage.py` 生成[统一 JSON 索引](../data/sources/coverage-review-index.json)和本页。使用 `--check` 比较生成内容。持有本地研究原件时，`--verify-local 本地研究目录` 可核对已登记证据的 SHA-256。","",
+                  f"要从本地原件复核此截止时点，可运行 `python scripts/build_system_coverage_snapshot.py --local-root <研究目录> --ledger <账本文件> --as-of {index['receipt_snapshot_iso']} --check`。在途盘保存服务端回执日志对应字节数及 SHA-256，以便在日志继续写入后核对。","",
                   "原表、层级标注和接受的补充均列在 JSON 的输入指纹中。原始补查保留各自格式，经过筛选后才写入公开判读文件。新增行需有原 ID、资料来源和输入，同义名用 aliases，相关但不同的方法用 related。闭卷进度保存在 condition_evidence，真实收件须同时登记原生回执和终答的指纹。"])
     return "\n".join(lines)+"\n"
 
@@ -304,10 +342,16 @@ def main():
     index=build()
     if args.verify_local:
         evidence = [index["account_stop"]["proof"], index["separate_makeup"]["proof"]]
+        makeup = index["separate_makeup"]
+        evidence.extend(run_proofs(makeup["completed_cases"], makeup["other_attempts"]))
+        for suite in index["separate_suites"].values():
+            evidence.append(suite["proof"])
+            for track in suite["tracks"].values():
+                evidence.extend(run_proofs(track["completed_cases"], track["other_attempts"]))
         for condition in [*index["condition_evidence"].values(),*index["controls"].values()]:
             evidence.extend(local_proofs(condition))
         for proof in evidence:
-            require(fingerprint(args.verify_local/proof["path"])==proof["sha256"],f"证据指纹不符 {proof['path']}")
+            require(fingerprint(args.verify_local/proof["path"], proof.get("prefix_bytes"))==proof["sha256"],f"证据指纹不符 {proof['path']}")
     outputs={INDEX:json.dumps(index,ensure_ascii=False,indent=2)+"\n",BROWSER:doc(index)}
     for path,content in outputs.items():
         if args.check:
