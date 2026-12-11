@@ -47,4 +47,10 @@ python scripts/render_paper.py --paper ../mingli-local/bazi80 --out ../mingli-lo
 
 程序默认把当年考生能看到的事实提示保留下来。某些盘有流派、排运或其他术数的专门说明，这些说明按[评测协议](evaluation.md)处理。想测试题面能提供多少线索，可以用同一套题生成无盘对照卷。答案文件的写法见[完整示例](../examples/run_demo.py)。
 
+要整理香港大赛以外的原题，可以另外安装网页解析依赖，再按[各比赛的重建说明](source-catalog.md)下载相应原件。
+
+```shell
+python -m pip install -e ".[sources]"
+```
+
 [返回项目首页](../README.md)

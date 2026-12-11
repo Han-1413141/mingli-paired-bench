@@ -95,6 +95,24 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(event["reported_aggregate"]["entrants_at_score"], 2)
             self.assertIsNone(next(q["weight"] for q in index["items"] if q["source"] == "audio"))
 
+    def test_structured_fields_have_separate_points_and_question_counts(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            fields = ["category", "year"]
+            row = dict(item_id="Q", case_id="C1", question="Synthetic question", response_fields=fields)
+            key = dict(item_id="Q", category="sample", year="sample year")
+            src = bundle(root, "two-fields", [row], [key])
+            src["structured_field_weights"] = {"category": 5, "year": 15}
+            summary, _ = build_catalog({"sources": [src]}, root)
+            group = summary["sources"]["two-fields"]
+            self.assertEqual((group["original_questions"], group["keyed_choice"],
+                              group["keyed_structured"], group["structured_possible_points"]),
+                             (1, 0, 1, 20))
+            self.assertIsNone(group["keyed_possible_points"])
+            write_rows(root / "two-fields/keys.jsonl", [dict(item_id="Q", category="sample")])
+            with self.assertRaisesRegex(ValueError, "Incomplete structured key"):
+                build_catalog({"sources": [src]}, root)
+
     def test_optional_keys_and_explicit_exclusions(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -102,7 +120,7 @@ class CatalogTests(unittest.TestCase):
                                         item("qualitative", response_format="free_text")])
             summary, _ = build_catalog({"sources": [source]}, root)
             self.assertEqual(summary["distinct_by_status"],
-                             dict(keyed_choice=0, open=1, no_metric=1, excluded=1, mixed=0))
+                             dict(keyed_choice=0, keyed_structured=0, open=1, no_metric=1, excluded=1, mixed=0))
             self.assertIsNone(summary["sources"]["a"]["keyed_possible_points"])
             self.assertIsNone(summary["sources"]["a"]["events"]["all"]["official_max"])
 

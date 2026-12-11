@@ -1,0 +1,125 @@
+{
+  "schema": "other-contest-sources/1",
+  "verified_on": "2026-12-11",
+  "zhucha_2002_round1": {
+    "name": "西祠胡同煮茶论命第一期八字擂台",
+    "organizer_account": "丝路易侠",
+    "year": 2002,
+    "source_type": "论坛参赛者和主持人原帖的网页存档",
+    "host": "煮茶论命·记忆版",
+    "archive_url": "https://zhucha.org/content/176.html",
+    "archive_index_url": "https://zhucha.org/",
+    "original_board_id": 11777,
+    "original_doc_id": 14990283,
+    "opening_timestamp": "2002-04-19 23:24:12",
+    "supplement_timestamp": "2002-04-23 22:04:53",
+    "answer_timestamp": "2002-04-27 22:01:52",
+    "cases": 5,
+    "single_choice_questions": 0,
+    "structured_questions": 5,
+    "fields_per_question": 2,
+    "max_points": 100,
+    "field_weights": {
+      "parent": 5,
+      "event_year_ganzhi": 15
+    },
+    "official_scores_in_source_order": [
+      20,
+      15,
+      20,
+      25,
+      30,
+      5,
+      20,
+      40,
+      15,
+      5,
+      25,
+      35,
+      20,
+      45
+    ],
+    "historical_notes": "原表14人，每人保留首次列出的原分，另注的一笔第二次得分不另计人数。主持人有酌加分析分、接受多报年份或保留初答的记录。",
+    "single_answer_papers": [
+      {
+        "paper_code": "P01",
+        "timestamp": "2002-04-20 10:54:33"
+      },
+      {
+        "paper_code": "P02",
+        "timestamp": "2002-04-20 15:20:48"
+      },
+      {
+        "paper_code": "P03",
+        "timestamp": "2002-04-20 18:23:17"
+      },
+      {
+        "paper_code": "P04",
+        "timestamp": "2002-04-23 21:25:13"
+      },
+      {
+        "paper_code": "P05",
+        "timestamp": "2002-04-25 11:34:56"
+      }
+    ],
+    "rights": "页内声明版权属原作者，要求其他媒体或网站转载前与西祠或作者联系并标注出处。仓库仅提供索引、事实和重建程序，未获原文、答卷、配图的再分发许可。",
+    "birth_precision": "赛前五例均有性别、四柱、大运与行运年份。主持人在赛中另补农历年月日，并说明采用北京时间；未提供实测时分或出生地点。",
+    "normalized_sha256": "23363e62da8680ea9a9f6af742d6b645a5754424ef348bc3073e02fef4a17c98",
+    "reference_html_sha256": "99077211caf51eaada1962d9cfc7e7e881a9c465b73a6f7fb7c95b2daa40b9cf",
+    "loader": "scripts/build_additional_zhucha.py",
+    "historical_score_distribution": {
+      "5": 2,
+      "15": 2,
+      "20": 4,
+      "25": 2,
+      "30": 1,
+      "35": 1,
+      "40": 1,
+      "45": 1
+    },
+    "same_paper_scores": [
+      {
+        "paper_code": "P01",
+        "strict_points": 20,
+        "published_points": 20
+      },
+      {
+        "paper_code": "P02",
+        "strict_points": 35,
+        "published_points": 30
+      },
+      {
+        "paper_code": "P03",
+        "strict_points": 20,
+        "published_points": 20
+      },
+      {
+        "paper_code": "P04",
+        "strict_points": 15,
+        "published_points": 15
+      },
+      {
+        "paper_code": "P05",
+        "strict_points": 30,
+        "published_points": 25
+      }
+    ]
+  },
+  "unadmitted": [
+    {
+      "source": "乾网2015年八字命理联赛第二期",
+      "original_thread_id": 22656,
+      "posted": "2015-05-06",
+      "listed_by": "管理员",
+      "listing_url": "https://web.archive.org/web/20160422092618/http://www.qian64.com/forum-69-10.html",
+      "scope": "目录题名标注答案公布，列有69条回复。目录与第一期不是同帖；未取得正文、答卷和成绩，纳入0题。"
+    },
+    {
+      "source": "龙行天下论坛2014春季八字命理擂台",
+      "thread_id": 70521,
+      "opening_url": "https://www.ok2009ok.com/read.php?fid=7&tid=70521&u=",
+      "later_round_url": "https://www.ok2009ok.com/read.php?fpage=135&page=9&tid=70521",
+      "scope": "首页有原卷及一份参赛作答。第9页出现另一命例和另一套题，不能当作首页命例的答案。未核得主持人公布的同卷答案与成绩，纳入0题。"
+    }
+  ]
+}

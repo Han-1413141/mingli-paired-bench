@@ -216,6 +216,23 @@
       }
     },
     {
+      "source_family": "shusquare",
+      "batch_version": "1",
+      "evidence": "data/sources/shusquare-series.json",
+      "weight_basis": "strict_letter_match_count",
+      "namespace": "shusquare-2009-r1",
+      "path": "external/shusquare-2009-round1",
+      "answer_evidence": "organizer_written_solution",
+      "events": {
+        "all": {
+          "questions": 10,
+          "official_max": 10,
+          "official_unit": "credited_answers",
+          "official_rule": "organizer_marked_whole_paper"
+        }
+      }
+    },
+    {
       "namespace": "shusquare-2009-r3",
       "path": "external/shusquare-2009-round3",
       "supplement": [
@@ -239,6 +256,60 @@
       "batch_version": "1",
       "answer_evidence": "organizer_forum_answer_post",
       "weight_basis": "strict_letter_match_count"
+    },
+    {
+      "source_family": "shusquare",
+      "batch_version": "1",
+      "evidence": "data/sources/shusquare-series.json",
+      "weight_basis": "strict_letter_match_count",
+      "namespace": "shusquare-2009-r4",
+      "path": "external/shusquare-2009-round4",
+      "answer_evidence": "organizer_narrative_mapped_to_choices",
+      "events": {
+        "all": {
+          "questions": 12,
+          "official_max": 12,
+          "official_unit": "credited_answers",
+          "official_rule": "organizer_marked_whole_paper"
+        }
+      },
+      "supplement": [
+        {
+          "case_id": "C814",
+          "item_id": "SHU2009R4-04",
+          "response_format": "multi_select"
+        },
+        {
+          "case_id": "C814",
+          "item_id": "SHU2009R4-06",
+          "catalog_status": "excluded"
+        },
+        {
+          "case_id": "C814",
+          "item_id": "SHU2009R4-08",
+          "response_format": "written"
+        },
+        {
+          "case_id": "C814",
+          "item_id": "SHU2009R4-09",
+          "response_format": "written"
+        },
+        {
+          "case_id": "C814",
+          "item_id": "SHU2009R4-10",
+          "response_format": "written"
+        },
+        {
+          "case_id": "C814",
+          "item_id": "SHU2009R4-11",
+          "response_format": "written"
+        },
+        {
+          "case_id": "C814",
+          "item_id": "SHU2009R4-12",
+          "response_format": "written"
+        }
+      ]
     },
     {
       "namespace": "qian64-2015-r1",
@@ -296,7 +367,42 @@
       "batch_version": "1",
       "answer_evidence": "organizer_retrospective_selected_responses",
       "weight_basis": "unknown"
+    },
+    {
+      "namespace": "zhucha-2002-r1",
+      "source_family": "zhucha",
+      "batch_version": "1",
+      "path": "external/rebuilt-zhucha-2002",
+      "answer_evidence": "organizer_forum_outcomes",
+      "evidence": "data/sources/other-contests.json#zhucha_2002_round1",
+      "weight_basis": "strict_per_field_points",
+      "structured_field_weights": {
+        "parent": 5,
+        "event_year_ganzhi": 15
+      },
+      "events": {
+        "all": {
+          "questions": 5,
+          "official_max": 100,
+          "official_unit": "points",
+          "official_rule": "organizer_credited_partial_answers_and_reasoning",
+          "reported_aggregate": {
+            "unit": "points",
+            "counts_by_score": {
+              "5": 2,
+              "15": 2,
+              "20": 4,
+              "25": 2,
+              "30": 1,
+              "35": 1,
+              "40": 1,
+              "45": 1
+            },
+            "total_entrants": 14
+          }
+        }
+      }
     }
   ],
-  "version": "2"
+  "version": "4"
 }

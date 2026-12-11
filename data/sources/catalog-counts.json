@@ -1,21 +1,22 @@
 {
   "candidate_birth_date_groups": 0,
   "candidate_wording_groups": 0,
-  "catalog_version": "2",
+  "catalog_version": "4",
   "confirmed_alias_groups": 0,
   "distinct_by_status": {
-    "excluded": 1,
-    "keyed_choice": 635,
+    "excluded": 2,
+    "keyed_choice": 650,
+    "keyed_structured": 5,
     "mixed": 0,
-    "no_metric": 0,
-    "open": 13
+    "no_metric": 1,
+    "open": 18
   },
-  "distinct_original_questions": 649,
+  "distinct_original_questions": 676,
   "schema": "mingli-source-catalog/2",
-  "source_batches": 6,
-  "source_case_records": 129,
-  "source_families": 5,
-  "source_questions": 649,
+  "source_batches": 9,
+  "source_case_records": 136,
+  "source_families": 6,
+  "source_questions": 676,
   "sources": {
     "hkjfma": {
       "answer_evidence": "official_and_secondary_transcription",
@@ -27,6 +28,7 @@
           "excluded": 0,
           "keyed_choice": 9,
           "keyed_possible_points": 9,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 9
           },
@@ -36,13 +38,15 @@
           "official_rule": "raw",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 9
+          "original_questions": 9,
+          "structured_possible_points": null
         },
         "2011": {
           "case_records": 3,
           "excluded": 0,
           "keyed_choice": 15,
           "keyed_possible_points": 15,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 15
           },
@@ -52,13 +56,15 @@
           "official_rule": "raw",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 15
+          "original_questions": 15,
+          "structured_possible_points": null
         },
         "2012": {
           "case_records": 3,
           "excluded": 0,
           "keyed_choice": 15,
           "keyed_possible_points": 15,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 15
           },
@@ -68,13 +74,15 @@
           "official_rule": "raw",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 15
+          "original_questions": 15,
+          "structured_possible_points": null
         },
         "2013": {
           "case_records": 4,
           "excluded": 0,
           "keyed_choice": 16,
           "keyed_possible_points": 16,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 16
           },
@@ -84,13 +92,15 @@
           "official_rule": "unknown",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 16
+          "original_questions": 16,
+          "structured_possible_points": null
         },
         "2014": {
           "case_records": 7,
           "excluded": 0,
           "keyed_choice": 35,
           "keyed_possible_points": 35,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 35
           },
@@ -100,13 +110,15 @@
           "official_rule": "drop_highest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 35
+          "original_questions": 35,
+          "structured_possible_points": null
         },
         "2015": {
           "case_records": 7,
           "excluded": 0,
           "keyed_choice": 35,
           "keyed_possible_points": 35,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 35
           },
@@ -116,13 +128,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 35
+          "original_questions": 35,
+          "structured_possible_points": null
         },
         "2016": {
           "case_records": 7,
           "excluded": 0,
           "keyed_choice": 35,
           "keyed_possible_points": 35,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 35
           },
@@ -132,13 +146,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 35
+          "original_questions": 35,
+          "structured_possible_points": null
         },
         "2017": {
           "case_records": 8,
           "excluded": 0,
           "keyed_choice": 35,
           "keyed_possible_points": 35,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 35
           },
@@ -148,13 +164,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 35
+          "original_questions": 35,
+          "structured_possible_points": null
         },
         "2018": {
           "case_records": 9,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -164,13 +182,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         },
         "2019": {
           "case_records": 8,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -180,13 +200,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         },
         "2020": {
           "case_records": 9,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -196,13 +218,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         },
         "2021": {
           "case_records": 9,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -212,13 +236,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         },
         "2022": {
           "case_records": 8,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -228,13 +254,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         },
         "2023": {
           "case_records": 8,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -244,13 +272,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         },
         "2024": {
           "case_records": 8,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -260,13 +290,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         },
         "2025": {
           "case_records": 8,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -276,13 +308,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         },
         "2026": {
           "case_records": 8,
           "excluded": 0,
           "keyed_choice": 40,
           "keyed_possible_points": 40,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 40
           },
@@ -292,13 +326,15 @@
           "official_rule": "drop_highest_lowest",
           "official_unit": "counted_answers",
           "open": 0,
-          "original_questions": 40
+          "original_questions": 40,
+          "structured_possible_points": null
         }
       },
       "evidence": "data/human/editions.csv",
       "excluded": 0,
       "keyed_choice": 555,
       "keyed_possible_points": 555,
+      "keyed_structured": 0,
       "keyed_weight_counts": {
         "1": 555
       },
@@ -307,6 +343,7 @@
       "open": 0,
       "original_questions": 555,
       "source_family": "hkjfma",
+      "structured_possible_points": null,
       "weight_basis": "raw_hits_before_contest_rules"
     },
     "qian64-2015-r1": {
@@ -319,6 +356,7 @@
           "excluded": 0,
           "keyed_choice": 9,
           "keyed_possible_points": 72,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "8": 9
           },
@@ -328,13 +366,15 @@
           "official_rule": "choice_8_written_14",
           "official_unit": "points",
           "open": 2,
-          "original_questions": 11
+          "original_questions": 11,
+          "structured_possible_points": null
         }
       },
       "evidence": "data/sources/external-audit.json#qian64_2015_round1",
       "excluded": 0,
       "keyed_choice": 9,
       "keyed_possible_points": 72,
+      "keyed_structured": 0,
       "keyed_weight_counts": {
         "8": 9
       },
@@ -343,6 +383,7 @@
       "open": 2,
       "original_questions": 11,
       "source_family": "qian64",
+      "structured_possible_points": null,
       "weight_basis": "published_per_item_points"
     },
     "qianyi-2005": {
@@ -355,6 +396,7 @@
           "excluded": 0,
           "keyed_choice": 0,
           "keyed_possible_points": null,
+          "keyed_structured": 0,
           "keyed_weight_counts": {},
           "materialized_stems": 10,
           "no_metric": 0,
@@ -362,20 +404,63 @@
           "official_rule": "published_selected_answers_no_numeric_rubric",
           "official_unit": null,
           "open": 10,
-          "original_questions": 10
+          "original_questions": 10,
+          "structured_possible_points": null
         }
       },
       "evidence": "data/sources/external-audit.json#qianyi_2005",
       "excluded": 0,
       "keyed_choice": 0,
       "keyed_possible_points": null,
+      "keyed_structured": 0,
       "keyed_weight_counts": {},
       "materialized_stems": 10,
       "no_metric": 0,
       "open": 10,
       "original_questions": 10,
       "source_family": "qianyi",
+      "structured_possible_points": null,
       "weight_basis": "unknown"
+    },
+    "shusquare-2009-r1": {
+      "answer_evidence": "organizer_written_solution",
+      "batch_version": "1",
+      "case_records": 1,
+      "events": {
+        "all": {
+          "case_records": 1,
+          "excluded": 0,
+          "keyed_choice": 10,
+          "keyed_possible_points": 10,
+          "keyed_structured": 0,
+          "keyed_weight_counts": {
+            "1": 10
+          },
+          "materialized_stems": 10,
+          "no_metric": 0,
+          "official_max": 10,
+          "official_rule": "organizer_marked_whole_paper",
+          "official_unit": "credited_answers",
+          "open": 0,
+          "original_questions": 10,
+          "structured_possible_points": null
+        }
+      },
+      "evidence": "data/sources/shusquare-series.json",
+      "excluded": 0,
+      "keyed_choice": 10,
+      "keyed_possible_points": 10,
+      "keyed_structured": 0,
+      "keyed_weight_counts": {
+        "1": 10
+      },
+      "materialized_stems": 10,
+      "no_metric": 0,
+      "open": 0,
+      "original_questions": 10,
+      "source_family": "shusquare",
+      "structured_possible_points": null,
+      "weight_basis": "strict_letter_match_count"
     },
     "shusquare-2009-r3": {
       "answer_evidence": "organizer_forum_answer_post",
@@ -387,6 +472,7 @@
           "excluded": 0,
           "keyed_choice": 19,
           "keyed_possible_points": 19,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "1": 19
           },
@@ -396,13 +482,15 @@
           "official_rule": "organizer_marked_whole_paper",
           "official_unit": "credited_answers",
           "open": 1,
-          "original_questions": 20
+          "original_questions": 20,
+          "structured_possible_points": null
         }
       },
       "evidence": "data/sources/external-audit.json#shusquare_2009_round3",
       "excluded": 0,
       "keyed_choice": 19,
       "keyed_possible_points": 19,
+      "keyed_structured": 0,
       "keyed_weight_counts": {
         "1": 19
       },
@@ -411,7 +499,102 @@
       "open": 1,
       "original_questions": 20,
       "source_family": "shusquare",
+      "structured_possible_points": null,
       "weight_basis": "strict_letter_match_count"
+    },
+    "shusquare-2009-r4": {
+      "answer_evidence": "organizer_narrative_mapped_to_choices",
+      "batch_version": "1",
+      "case_records": 1,
+      "events": {
+        "all": {
+          "case_records": 1,
+          "excluded": 1,
+          "keyed_choice": 5,
+          "keyed_possible_points": 5,
+          "keyed_structured": 0,
+          "keyed_weight_counts": {
+            "1": 5
+          },
+          "materialized_stems": 5,
+          "no_metric": 1,
+          "official_max": 12,
+          "official_rule": "organizer_marked_whole_paper",
+          "official_unit": "credited_answers",
+          "open": 5,
+          "original_questions": 12,
+          "structured_possible_points": null
+        }
+      },
+      "evidence": "data/sources/shusquare-series.json",
+      "excluded": 1,
+      "keyed_choice": 5,
+      "keyed_possible_points": 5,
+      "keyed_structured": 0,
+      "keyed_weight_counts": {
+        "1": 5
+      },
+      "materialized_stems": 5,
+      "no_metric": 1,
+      "open": 5,
+      "original_questions": 12,
+      "source_family": "shusquare",
+      "structured_possible_points": null,
+      "weight_basis": "strict_letter_match_count"
+    },
+    "zhucha-2002-r1": {
+      "answer_evidence": "organizer_forum_outcomes",
+      "batch_version": "1",
+      "case_records": 5,
+      "events": {
+        "all": {
+          "case_records": 5,
+          "excluded": 0,
+          "keyed_choice": 0,
+          "keyed_possible_points": null,
+          "keyed_structured": 5,
+          "keyed_weight_counts": {},
+          "materialized_stems": 5,
+          "no_metric": 0,
+          "official_max": 100,
+          "official_rule": "organizer_credited_partial_answers_and_reasoning",
+          "official_unit": "points",
+          "open": 0,
+          "original_questions": 5,
+          "reported_aggregate": {
+            "counts_by_score": {
+              "15": 2,
+              "20": 4,
+              "25": 2,
+              "30": 1,
+              "35": 1,
+              "40": 1,
+              "45": 1,
+              "5": 2
+            },
+            "total_entrants": 14,
+            "unit": "points"
+          },
+          "structured_possible_points": 100
+        }
+      },
+      "evidence": "data/sources/other-contests.json#zhucha_2002_round1",
+      "excluded": 0,
+      "keyed_choice": 0,
+      "keyed_possible_points": null,
+      "keyed_structured": 5,
+      "keyed_weight_counts": {},
+      "materialized_stems": 5,
+      "no_metric": 0,
+      "open": 0,
+      "original_questions": 5,
+      "source_family": "zhucha",
+      "structured_field_weights": {
+        "event_year_ganzhi": 15,
+        "parent": 5
+      },
+      "structured_possible_points": 100,
+      "weight_basis": "strict_per_field_points"
     },
     "ziweicn": {
       "answer_evidence": "organizer_written_solution",
@@ -423,6 +606,7 @@
           "excluded": 0,
           "keyed_choice": 6,
           "keyed_possible_points": 100,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "10": 2,
             "20": 4
@@ -433,13 +617,15 @@
           "official_rule": "sum_published_weights",
           "official_unit": "points",
           "open": 0,
-          "original_questions": 6
+          "original_questions": 6,
+          "structured_possible_points": null
         },
         "ZW2022-04": {
           "case_records": 1,
           "excluded": 0,
           "keyed_choice": 6,
           "keyed_possible_points": 100,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "10": 2,
             "20": 4
@@ -450,13 +636,15 @@
           "official_rule": "sum_published_weights",
           "official_unit": "points",
           "open": 0,
-          "original_questions": 6
+          "original_questions": 6,
+          "structured_possible_points": null
         },
         "ZW2022-08": {
           "case_records": 1,
           "excluded": 0,
           "keyed_choice": 6,
           "keyed_possible_points": 100,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "10": 2,
             "20": 4
@@ -467,13 +655,15 @@
           "official_rule": "sum_published_weights",
           "official_unit": "points",
           "open": 0,
-          "original_questions": 6
+          "original_questions": 6,
+          "structured_possible_points": null
         },
         "ZW2022-09": {
           "case_records": 1,
           "excluded": 0,
           "keyed_choice": 6,
           "keyed_possible_points": 100,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "10": 2,
             "20": 4
@@ -484,13 +674,15 @@
           "official_rule": "sum_published_weights",
           "official_unit": "points",
           "open": 0,
-          "original_questions": 6
+          "original_questions": 6,
+          "structured_possible_points": null
         },
         "ZW2022-10": {
           "case_records": 1,
           "excluded": 0,
           "keyed_choice": 6,
           "keyed_possible_points": 100,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "10": 2,
             "20": 4
@@ -501,13 +693,15 @@
           "official_rule": "sum_published_weights",
           "official_unit": "points",
           "open": 0,
-          "original_questions": 6
+          "original_questions": 6,
+          "structured_possible_points": null
         },
         "ZW2022-11": {
           "case_records": 1,
           "excluded": 0,
           "keyed_choice": 5,
           "keyed_possible_points": 100,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "20": 5
           },
@@ -517,13 +711,15 @@
           "official_rule": "sum_published_weights",
           "official_unit": "points",
           "open": 0,
-          "original_questions": 5
+          "original_questions": 5,
+          "structured_possible_points": null
         },
         "ZW2025-01": {
           "case_records": 1,
           "excluded": 1,
           "keyed_choice": 5,
           "keyed_possible_points": 90,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "10": 1,
             "20": 4
@@ -534,13 +730,15 @@
           "official_rule": "sum_published_weights",
           "official_unit": "points",
           "open": 0,
-          "original_questions": 6
+          "original_questions": 6,
+          "structured_possible_points": null
         }
       },
       "evidence": "data/sources/ziweicn-lock.json",
       "excluded": 1,
       "keyed_choice": 40,
       "keyed_possible_points": 690,
+      "keyed_structured": 0,
       "keyed_weight_counts": {
         "10": 11,
         "20": 29
@@ -550,6 +748,7 @@
       "open": 0,
       "original_questions": 41,
       "source_family": "ziweicn",
+      "structured_possible_points": null,
       "weight_basis": "published_per_item_points"
     },
     "ziweicn-lectures": {
@@ -562,6 +761,7 @@
           "excluded": 0,
           "keyed_choice": 6,
           "keyed_possible_points": null,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "unknown": 6
           },
@@ -571,13 +771,15 @@
           "official_rule": "per_item_weights_unknown",
           "official_unit": null,
           "open": 0,
-          "original_questions": 6
+          "original_questions": 6,
+          "structured_possible_points": null
         },
         "ZW2022-02": {
           "case_records": 1,
           "excluded": 0,
           "keyed_choice": 6,
           "keyed_possible_points": null,
+          "keyed_structured": 0,
           "keyed_weight_counts": {
             "unknown": 6
           },
@@ -596,13 +798,15 @@
             },
             "total_entrants": null,
             "unit": "points"
-          }
+          },
+          "structured_possible_points": null
         }
       },
       "evidence": "data/sources/ziweicn-lectures.json",
       "excluded": 0,
       "keyed_choice": 12,
       "keyed_possible_points": null,
+      "keyed_structured": 0,
       "keyed_weight_counts": {
         "unknown": 12
       },
@@ -611,6 +815,7 @@
       "open": 0,
       "original_questions": 12,
       "source_family": "ziweicn",
+      "structured_possible_points": null,
       "weight_basis": "correct_count_only"
     }
   }

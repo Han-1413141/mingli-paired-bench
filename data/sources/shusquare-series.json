@@ -1,0 +1,201 @@
+{
+  "schema": "shusquare-series/1",
+  "checked": "2026-12-11",
+  "series_index": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=84521",
+  "rounds": {
+    "1": {
+      "round": 1,
+      "tid": 81798,
+      "case_id": "C811",
+      "subset": "shusquare_r1_objective",
+      "posts": {
+        "questions": {
+          "page": 1,
+          "pid": 735585,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=1#pid735585",
+          "visible_sha256": "7dd523808c934a589013d51118a982026ab15bde1f8ae40a06b027a5993036ff"
+        },
+        "key": {
+          "page": 12,
+          "pid": 738385,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=12#pid738385",
+          "visible_sha256": "1063da2e1f65e8ba7518312bf3c475ab9e2b5e4f6ebc2eca6293125b0fc19e4a"
+        },
+        "paper_a": {
+          "page": 1,
+          "pid": 735642,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=1#pid735642",
+          "visible_sha256": "5440e3c927aeab6adef3037bfbf43319683d46d0163f89bb822b7b81f0b3a8ce"
+        },
+        "paper_b": {
+          "page": 8,
+          "pid": 737636,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=8#pid737636",
+          "visible_sha256": "559043efacea1e6e0de36f6f72c70ac5344592757aea46b8506fbf315e834d87"
+        },
+        "award": {
+          "page": 12,
+          "pid": 738416,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=81798&extra=&page=12#pid738416",
+          "visible_sha256": "74bdb1244ac7bda6ac823528a15d37aee271299aded828fd02f255d7ecc56952"
+        }
+      },
+      "recomputed_counts": {
+        "first_a": 8,
+        "first_b_letter": 7,
+        "first_b_text": 8
+      },
+      "extracted_data_sha256": "ed4f1dc20cc6170d8335cf8e58dfdcbd979df6170c5287b56965bff2838d3ad6",
+      "publisher_type": "论坛活动",
+      "official_question_count": 10,
+      "single_choice_count": 10,
+      "automatic_question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "winner_reported_correct": 8,
+      "winner_count": 2,
+      "reported_seven_correct": 7,
+      "notes": "名次公告两人同为8/10，九及十题全中者从缺。乙卷第2题字母与附写选项冲突，分开保存。原规则允许其他方法，未公布两位个人的实际用法。"
+    },
+    "4": {
+      "round": 4,
+      "tid": 83438,
+      "case_id": "C814",
+      "subset": "shusquare_r4_objective",
+      "posts": {
+        "questions": {
+          "page": 1,
+          "pid": 753582,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=83438&extra=&page=1#pid753582",
+          "visible_sha256": "82d08de6602e12a06c08f6b3bad850d888311c5c10379c07e16d2129d5feffa3"
+        },
+        "chart": {
+          "page": 1,
+          "pid": 753581,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=83438&extra=&page=1#pid753581",
+          "visible_sha256": "043bd7dfc0324f00d57e3bf98af82804a2e4ec1b2adcded2b9db70578fcc6591"
+        },
+        "key_narrative": {
+          "page": 4,
+          "pid": 755293,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=83438&extra=&page=4#pid755293",
+          "visible_sha256": "cc350fca0ef6ab7277294c60e1e638e9a39c89d8fa96794ab09b8a452bf25a0b"
+        },
+        "award": {
+          "page": 5,
+          "pid": 756256,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=83438&extra=&page=5#pid756256",
+          "visible_sha256": "524c4464b77c94feb8566c32490ecc332097a2eb2b086ecb9f52f176b7f4f777"
+        },
+        "spelling_a": {
+          "page": 3,
+          "pid": 754124,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=83438&extra=&page=3#pid754124",
+          "visible_sha256": "45c332073b960dd683b59ce08b5bf6a5dd4f5a485111ef368adcc25a4a3f6bba"
+        },
+        "spelling_b": {
+          "page": 3,
+          "pid": 754770,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=83438&extra=&page=3#pid754770",
+          "visible_sha256": "6efd7562452af895dc04ff38097dadd85184841b6d5d0f07aa2afa1b0ec6e390"
+        },
+        "spelling_c": {
+          "page": 3,
+          "pid": 754039,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=83438&extra=&page=3#pid754039",
+          "visible_sha256": "336e5ef4ec2074b403509065c4d1912433970d75eea472b1b393a448f9962a1a"
+        },
+        "spelling_d": {
+          "page": 4,
+          "pid": 755265,
+          "url": "https://forum.shusquare.com/forum.php?mod=viewthread&tid=83438&extra=&page=4#pid755265",
+          "visible_sha256": "7e9a718f7b64fbe47e3b17f5662cda9b5303e5143eaa98efa63a6505f266e703"
+        }
+      },
+      "recomputed_counts": {
+        "winner": 3
+      },
+      "extracted_data_sha256": "cab143169d3d3614232c1dc2666cd544a9e383abe948358ff92b9b474fb17666",
+      "publisher_type": "论坛活动",
+      "official_question_count": 12,
+      "original_format": {
+        "single_choice": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "multiple_select": [
+          4
+        ],
+        "written": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "automatic_question_numbers": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "winner_reported_correct": 7,
+      "winner_source": "发帖人复述选手完整作答并逐题批改；账号第47楼原回复已被论坛屏蔽。",
+      "key_source": "发题人的赛后叙事记载。两名家长情况、同胞、出生家庭、学业终点及子女人数五个题位分别由整理者对应到原选项；随后与优胜者逐项批注交叉核对。",
+      "excluded": {
+        "4": "原生多选，主持人按分项批改。",
+        "6": "裁判叙事说到具体工作，但未把工作明确归入原选项中的职业类别。",
+        "8-12": "原生自由作答，不转换为标准选择题。"
+      }
+    }
+  },
+  "related_rounds": [
+    {
+      "round": 2,
+      "tid": 82078,
+      "question_post": 738465,
+      "key_post": 747218,
+      "rank_post": 748249,
+      "type": "12道自由格式提问，另有1项自由补充，主持人发布叙述答案及修正名次。"
+    },
+    {
+      "round": 5,
+      "tid": 83948,
+      "question_post": 759744,
+      "key_post": 761916,
+      "rank_post": 763263,
+      "rubric_post": 763259,
+      "type": "给生活经历反推出生盘。裁判按分项打分，前三名分别为8、7、6分；不同于给生辰推经历。"
+    },
+    {
+      "round": 6,
+      "tid": 84343,
+      "question_post": 764392,
+      "key_post": 766227,
+      "rank_post": 766229,
+      "type": "从多张命盘配偶及亲子配对，公开答案及优胜者，不能拆作独立单盘试题。"
+    },
+    {
+      "round": 7,
+      "tid": 100463,
+      "question_post": 900314,
+      "announcement_post": 901096,
+      "type": "原帖要求未经同意不得转载；答案及结果为论坛设限内容。未读取或重建。"
+    }
+  ]
+}

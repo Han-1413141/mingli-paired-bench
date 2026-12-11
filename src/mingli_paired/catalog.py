@@ -11,7 +11,7 @@ import re
 import unicodedata
 from urllib.parse import quote
 
-STATUSES = ("keyed_choice", "open", "no_metric", "excluded")
+STATUSES = ("keyed_choice", "keyed_structured", "open", "no_metric", "excluded")
 OPEN_FORMATS = {"open", "open_ended", "written", "free_text", "essay", "short_answer"}
 
 
@@ -60,11 +60,21 @@ def fingerprint(question, options):
     return hashlib.sha256(json.dumps(parts, ensure_ascii=False).encode()).hexdigest()
 
 
-def classify(row, key):
+def classify(row, key, field_weights=None):
     response = row.get("response_format")
     options = row.get("options", {})
     if row.get("catalog_status") == "excluded":
         return "excluded", None
+    if "response_fields" in row:
+        if row.get("score_eligible") is False or not field_weights or key is None:
+            return "no_metric", None
+        fields = row["response_fields"]
+        if (not isinstance(fields, list) or len(fields) != len(field_weights) or
+                set(fields) != set(field_weights) or options):
+            raise ValueError(f"Response fields differ from scoring fields for {row['item_id']}")
+        if any(not isinstance(key.get(field), str) or not normalized(key[field]) for field in fields):
+            raise ValueError(f"Incomplete structured key for {row['item_id']}")
+        return "keyed_structured", sorted((f, normalized(key[f])) for f in fields)
     if response in OPEN_FORMATS:
         return "open", None
     if row.get("score_eligible") is False or response not in (None, "single_select", "single_choice"):
@@ -117,6 +127,10 @@ def source_records(root, cfg):
     items = unique_by(records, "item_id")
     if set(keys) - set(items):
         raise ValueError(f"Orphan key in {ns}")
+    field_weights = cfg.get("structured_field_weights")
+    if field_weights is not None and (not field_weights or any(
+            maximum(points) is None for points in field_weights.values())):
+        raise ValueError(f"Invalid structured field weights for {ns}")
     output = {}
     for rid, row in items.items():
         cid = row["case_id"]
@@ -128,9 +142,14 @@ def source_records(root, cfg):
         if not isinstance(options, dict):
             raise ValueError(f"Expected labeled options for {rid}")
         row = {**cfg.get("item_defaults", {}), **row}
-        status, answer_signature = classify(row, keys.get(rid))
+        status, answer_signature = classify(row, keys.get(rid), field_weights)
         event = str(row[cfg["event_field"]]) if cfg.get("event_field") else "all"
         weight = maximum(row.get("weight"))
+        if status == "keyed_structured":
+            points = sum(field_weights.values())
+            if weight is not None and weight != points:
+                raise ValueError(f"Per-item and per-field weights differ for {rid}")
+            weight = points
         if cfg.get("weight_basis") == "correct_count_only":
             # One hit is an evaluation convention, not a published point value.
             if weight not in (1, None):
@@ -156,7 +175,7 @@ def source_records(root, cfg):
                     raise ValueError(f"Conflicting metrics for {qid}")
                 if status == "keyed_choice":
                     other["status"], other["answer_signature"] = status, answer_signature
-            elif status == "keyed_choice" and other["answer_signature"] != answer_signature:
+            elif status in ("keyed_choice", "keyed_structured") and other["answer_signature"] != answer_signature:
                 raise ValueError(f"Conflicting answer contents for {qid}")
             other["row_ids"].append(rid)
         else:
@@ -178,7 +197,9 @@ def counts(items):
     items = list(items)
     by_status = Counter(q["status"] for q in items)
     weighted = [q["weight"] for q in items if q["status"] == "keyed_choice"]
-    return dict(original_questions=len(items), case_records=len({q["case_id"] for q in items}),
+    structured = [q["weight"] for q in items if q["status"] == "keyed_structured"]
+    return dict(structured_possible_points=sum(structured) if structured else None,
+                original_questions=len(items), case_records=len({q["case_id"] for q in items}),
                 materialized_stems=sum(q["signature"] is not None for q in items),
                 **{s: by_status[s] for s in STATUSES},
                 keyed_possible_points=None if None in weighted or not weighted else sum(weighted),
@@ -224,7 +245,8 @@ def build_catalog(config, root):
                                  official_rule=declaration.get("official_rule"))
             if "reported_aggregate" in declaration:
                 groups[event]["reported_aggregate"] = declaration["reported_aggregate"]
-        batch_fields = ("source_family", "batch_version", "answer_evidence", "evidence", "weight_basis")
+        batch_fields = ("source_family", "batch_version", "answer_evidence", "evidence", "weight_basis",
+                        "structured_field_weights")
         summaries[ns] = dict(**counts(joined.values()), events=groups,
                              **{k: source[k] for k in batch_fields if k in source})
     parents = {item_id: item_id for item_id in items}
