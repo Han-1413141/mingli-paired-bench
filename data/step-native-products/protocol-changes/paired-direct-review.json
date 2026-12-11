@@ -1,0 +1,135 @@
+{
+  "review": "共同可排盘题的产品配对及两笔技术补测",
+  "official_receipt": {
+    "submitted_reviews": 1,
+    "native_model": "step-5",
+    "requested_effort": "max",
+    "http_status": 200,
+    "finish_reason": "stop",
+    "stream_complete": true,
+    "received_utc": "2026-12-11T14:23:57.684792+00:00",
+    "transport": "证书验证通过的官方 HTTPS CONNECT",
+    "endpoint_hostname": "co.air-outer.com",
+    "connect_http": 200,
+    "tls": "TLSv1.3",
+    "certificate_sha256": "640f758607098a489697e702a952b083d818df8e1644d03383cb96f204ef0247",
+    "matches_observed_direct_certificate": true,
+    "request_sha256": "7f775b3d1193ae69224de1be2a01d4d17884ba0a2382f512aada3f1b645c78a4",
+    "sse_sha256": "1cec0871974247c65603e70c265ff90f834f82a138dd680106dd16b637999d7a",
+    "answer_sha256": "20b4cc9de1969f981724b9fde4ff0998f8517494e985da8455498b98b8a69a1c",
+    "usage": {
+      "prompt_tokens": 1461,
+      "completion_tokens": 20679,
+      "total_tokens": 22140
+    },
+    "client_input": {
+      "only_user_message": true,
+      "tools": 0,
+      "stream": true
+    }
+  },
+  "public_input_sha256": {
+    "step-native-products/results/choices.csv": "aad96645cf03173609f7b2d8143790c4ef172ace05152ed1898bef04136216c2",
+    "step-native-products/results/paired.csv": "6180405f83d1a584805bd3e631f4842a3e578fab6149c248f378a9c704043192",
+    "step-native-products/results/technical-followup-c004.json": "243a639c19b0f5a055a9a55a447b7026f8a3e92333168381bd32bd819af83c03",
+    "step-champion/20261211-183407/独立技术补测登记与收件.json": "122cef271e513eac7902c4a4667def6ef351e3767dc44e56d8bdb8cb03b13617"
+  },
+  "official_review_findings": {
+    "chart_eligible_items": 85,
+    "pairing": "每个产品与自研 CLI 同规约、同运营版本，且双方首答选项均有效",
+    "paired_results": [
+      {
+        "product": "Cantian Bazi MCP",
+        "paired_valid": 25,
+        "both_correct": 6,
+        "product_only_correct": 4,
+        "self_cli_only_correct": 6,
+        "both_wrong": 9,
+        "product_minus_self_cli_pp": -8.0
+      },
+      {
+        "product": "赛博算命八字排盘",
+        "paired_valid": 30,
+        "both_correct": 6,
+        "product_only_correct": 3,
+        "self_cli_only_correct": 7,
+        "both_wrong": 14,
+        "product_minus_self_cli_pp": -13.3
+      },
+      {
+        "product": "mingli-skills 的奇门模块",
+        "paired_valid": 25,
+        "both_correct": 5,
+        "product_only_correct": 3,
+        "self_cli_only_correct": 5,
+        "both_wrong": 12,
+        "product_minus_self_cli_pp": -8.0
+      },
+      {
+        "product": "太卜",
+        "paired_valid": 35,
+        "both_correct": 7,
+        "product_only_correct": 4,
+        "self_cli_only_correct": 7,
+        "both_wrong": 17,
+        "product_minus_self_cli_pp": -8.6
+      },
+      {
+        "product": "八字紫微合盘",
+        "paired_valid": 30,
+        "both_correct": 6,
+        "product_only_correct": 4,
+        "self_cli_only_correct": 4,
+        "both_wrong": 16,
+        "product_minus_self_cli_pp": 0.0
+      },
+      {
+        "product": "命语 MCP",
+        "paired_valid": 30,
+        "both_correct": 5,
+        "product_only_correct": 4,
+        "self_cli_only_correct": 5,
+        "both_wrong": 16,
+        "product_minus_self_cli_pp": -3.3
+      }
+    ],
+    "seven_arms_common_valid_items": 20,
+    "common_valid_correct": {
+      "Cantian Bazi MCP": 7,
+      "赛博算命八字排盘": 5,
+      "mingli-skills 的奇门模块": 7,
+      "太卜": 6,
+      "八字紫微合盘": 5,
+      "命语 MCP": 6,
+      "自研 CLI": 6
+    },
+    "stable_improvement_supported": false,
+    "technical_followups": [
+      {
+        "case_id": "C004",
+        "study": "七组工具，自研 CLI",
+        "status": "提交后回执未知",
+        "valid": 0,
+        "first_attempt_merge_flag": false,
+        "finding": "模型确认独立留存，摘录无法覆盖全部下游汇总。"
+      },
+      {
+        "case_id": "C025",
+        "study": "人类图，另一项实验",
+        "status": "独立技术补测完成",
+        "correct": 1,
+        "valid": 5,
+        "finding": "模型确认独立批次及 1/5。输入只含补测登记摘录，模型未核实下游合并。"
+      }
+    ]
+  },
+  "local_cross_check": {
+    "study": "人类图 C025，同编号换序实验不在本复核队列",
+    "source_root": "data/step-champion/20261211-183407",
+    "first_attempt_rows": 0,
+    "separate_makeup_rows": 5,
+    "separate_makeup_correct": 1,
+    "finding": "公开说明明确补测未加入首答成绩；逐题首答和独立补测表核对一致。"
+  },
+  "schema": "step-native-products/independent-paired-review/1"
+}

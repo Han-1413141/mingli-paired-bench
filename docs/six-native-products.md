@@ -45,7 +45,9 @@ Step-5/max 也参加这项比较。六个产品各占一组，自研命理 CLI �
 
 20:49，Step-5/max 经官方 API 完成一次独立复核。模型按冻结的 8 盘快照核得 175 个有效选项、39 题正确，与程序复算一致。21:54 发出的全量复核未收到 HTTP 回执或答文，700 个题位以独立的本地程序核验为准。[8 盘复核回执](../data/step-native-products/protocol-changes/api-review-01.json) · [全量直连回执](../data/step-native-products/protocol-changes/complete-firsts-direct-review.json)
 
-22:13，自研 CLI 的 C004 在无次数上限的规约下补测。第一轮请求发出后连接重置，未收到 HTTP 状态、答卷或用量。原首试记录保留。七组还有 22 份补测未发出，其中 21 份的首试在首次 POST 前停止。[C004 补测回执](../data/step-native-products/results/technical-followup-c004.json)
+22:23，阶跃官方 Step-5/max 以流式 API 完成了另一项独立复核。客户端只发一条 user 消息，未登记工具。模型核对了六组配对差值，七组共同 20 题的结果不足以支持稳定的工具增益。输入是已经登记的配对数据与两笔补测摘录。首试逐题选项、完整得分及下游汇总仍由程序直接核验。[官方直连回执与配对复核结果](../data/step-native-products/protocol-changes/paired-direct-review.json)
+
+自研 CLI 的 C004 和 C007 分别于 22:13、22:22 发出一次独立补测。两份均在第一轮提交后连接重置，未收到 HTTP 状态、答卷或用量。原首试记录保留。另有 21 份因首试在首次 POST 前停止进入单独的补测批次。[C004 补测回执](../data/step-native-products/results/technical-followup-c004.json) · [C007 补测回执](../data/step-native-products/results/technical-followup-c007.json)
 
 ## OpenAI 模型的工具实测
 

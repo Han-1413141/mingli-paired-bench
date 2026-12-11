@@ -1,0 +1,52 @@
+{
+  "schema": "step-native-products/supplemental-attempt/1",
+  "case_id": "C007",
+  "arm": "self_cli",
+  "phase": "separate_unlimited_followup",
+  "included_in_primary": false,
+  "status": "unknown_held",
+  "submitted_post_count": 1,
+  "official_http_status": null,
+  "usage": null,
+  "final_answer": false,
+  "capture": {
+    "submitted_at": "2026-12-11T14:22:44.688752+00:00",
+    "request_sha256": "53d6ea2d4adfdb452b210d6d477c88ac58734491c7db622f178a95fe7492c246",
+    "arm": "self_cli",
+    "case_id": "C007",
+    "transport": "official_step_https_via_loopback_connect",
+    "wire_sha256": "4ae5aa3a0e739c10bc9c0e4be2a5b5d2a4638d3827d5025b8e058979a63824b6",
+    "relay_error": "ConnectionResetError",
+    "usage_or_charge_known": false,
+    "confirmed_application_response": false,
+    "connect_succeeded": true,
+    "archived_outcome_sha256": "8bf3ef6c90b2f4df23472da3548cb1b9305313174aa6149bb6e5e7a0898897f3",
+    "connect_metadata_sha256": "5439a20f8ce310551e67b7b9e7cf1353bada58417d2be375a42321407f39bdc3",
+    "follow_on_released": false
+  },
+  "first_request_shape": {
+    "request_bytes": 7371,
+    "request_unicode_characters": 5157,
+    "user_message_characters": 745,
+    "tool_definitions": 12,
+    "tool_invocations": 0,
+    "model": "step-5",
+    "effort": "max",
+    "stream": true,
+    "official_http": null,
+    "submit_to_relay_error_artifact_seconds": 19.366,
+    "timing_basis": "UTC ledger submitted to UTC relay-error file mtime",
+    "route": "official_step_https_via_loopback_connect"
+  },
+  "historical_comparison": {
+    "request_bytes": 8396,
+    "request_unicode_characters": 6392,
+    "user_message_characters": 630,
+    "tool_definitions": 12,
+    "model": "step-5",
+    "effort": "max",
+    "stream": true,
+    "official_http": 200,
+    "comparison": "historical self_cli official Step run; request shape descriptive only"
+  }
+}
