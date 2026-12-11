@@ -130,15 +130,21 @@ def shared_facts(case, policy):
 
 
 def prepare(root, output, track, subset, form="original", seed=20261210, rotation=0,
-            context_policy="neutral-facts"):
+            context_policy="neutral-facts", input_mode="chart", calendar_anchor="none"):
     from .charts import read_view
     root, output = Path(root), Path(output)
-    if track not in ("bazi", "ziwei"):
-        raise ValueError("Unknown chart track")
+    if calendar_anchor not in ("none", "birth-year"):
+        raise ValueError("Unknown calendar anchor")
+    if input_mode not in ("chart", "question-only"):
+        raise ValueError("Unknown input mode")
+    if input_mode == "chart" and track not in ("bazi", "ziwei"):
+        raise ValueError("Chart mode requires --track bazi or --track ziwei")
+    if input_mode == "question-only" and track is not None:
+        raise ValueError("Question-only forms have no chart track; omit --track")
     catalog = root / "track_references.json"
     if catalog.is_file():
         definition = read_json(catalog)["tracks"].get(subset)
-        if definition and track not in definition["input_methods"]:
+        if input_mode == "chart" and definition and track not in definition["input_methods"]:
             raise ValueError(f"{track} is outside the registered methods for {subset}")
     items = select_items(root, subset)
     cases = unique_index(read_rows(root / "cases.jsonl"), "case_id")
@@ -181,19 +187,31 @@ def prepare(root, output, track, subset, form="original", seed=20261210, rotatio
         task = dict(case_id=cid, reference_year=group[0]["year"], questions=questions)
         if facts:
             task["shared_context"] = facts
-        chart = read_view(root / "charts", cid, track)
         source_tasks.append(dict(case_id=cid, year=group[0]["year"], shared_context=facts,
                                  questions=[(q["item_id"], q["question"], q["options"])
                                             for q in group]))
+        if calendar_anchor == "birth-year":
+            birth_year = cases[cid].get("profile", {}).get("birth", {}).get("year")
+            if type(birth_year) is not int or not 1 <= birth_year <= 9999:
+                raise ValueError(f"Cannot supply a source birth year for {cid}")
+            task["birth_calendar_year"] = birth_year
+            source_tasks[-1]["birth_calendar_year"] = birth_year
         tasks.append(task)
-        packets[cid] = dict(**task, track=track, chart=chart)
-    manifest = dict(schema="mingli-paired-form/2", subset=subset, track=track, form=form,
+        if input_mode == "question-only":
+            packets[cid] = task
+        else:
+            packets[cid] = dict(**task, track=track, chart=read_view(root / "charts", cid, track))
+    manifest = dict(schema="mingli-paired-form/2", subset=subset, track=track or "question-only", form=form,
                     context_policy=context_policy, context_policy_version=1,
                     seed=seed, rotation=rotation, items=manifest_items,
                     source_questions_sha256=canonical_hash(source_tasks),
-                    chart_sha256={cid: canonical_hash(p["chart"]) for cid, p in packets.items()},
+                    chart_sha256={cid: canonical_hash(p["chart"]) for cid, p in packets.items() if "chart" in p},
                     ordered_questions_sha256=canonical_hash(tasks),
                     packet_sha256={cid: canonical_hash(packet) for cid, packet in packets.items()})
+    if calendar_anchor != "none":
+        manifest["calendar_anchor"] = calendar_anchor
+    if input_mode == "question-only":
+        manifest["input_mode"] = input_mode
     manifest["form_id"] = canonical_hash(manifest)
     output.mkdir(parents=True, exist_ok=False)
     (output / "packets").mkdir()
@@ -268,7 +286,9 @@ def main(argv=None):
         arg.add_argument("--subset", default="champion100")
         arg.add_argument("--seed", default=20261210, type=int)
         if name == "prepare":
-            arg.add_argument("--track", required=True, choices=("bazi", "ziwei"))
+            arg.add_argument("--track", choices=("bazi", "ziwei"))
+            arg.add_argument("--input-mode", choices=("chart", "question-only"), default="chart")
+            arg.add_argument("--calendar-anchor", choices=("none", "birth-year"), default="none")
             arg.add_argument("--form", choices=("original", "balanced"), default="original")
             arg.add_argument("--rotation", default=0, type=int)
             arg.add_argument("--context-policy", choices=("neutral-facts", "chart-only"),
@@ -279,7 +299,12 @@ def main(argv=None):
     if args.command == "register-source":
         write_json(args.out, register_source(args.items, args.label))
     elif args.command == "prepare":
-        form = prepare(args.root, args.out, args.track, args.subset, args.form, args.seed, args.rotation, args.context_policy)
+        if args.input_mode == "chart" and not args.track:
+            cli.error("Chart mode requires --track")
+        if args.input_mode == "question-only" and args.track is not None:
+            cli.error("Question-only diagnostics have no chart track; omit --track")
+        form = prepare(args.root, args.out, args.track, args.subset, args.form, args.seed,
+                       args.rotation, args.context_policy, args.input_mode, args.calendar_anchor)
         print(f"{len(form['items'])} items, {len(form['packet_sha256'])} cases. Form {form['form_id']}")
     else:
         write_json(args.out, split_cases(args.root, args.subset, args.seed, args.dev_percent))

@@ -331,5 +331,50 @@
     "official_page": null,
     "corroborating_url": null,
     "locator": "协会比赛须知的计分方式一段。"
+  },
+  {
+    "source_id": "poll-2019-1",
+    "kind": "organizer_poll_screenshot",
+    "url": "https://hkjfma.org/wp-content/uploads/2019/10/67710659_10216867008401100_846144897030291456_n.jpg",
+    "sha256": "bfcfb03653c97381a7c0fa62f3d8e1495e71b4ea90ad743d372c0f007d88bf6f",
+    "official_page": "https://hkjfma.org/?p=9961",
+    "corroborating_url": null,
+    "locator": "第一命例第1题，表格列示508个作答。"
+  },
+  {
+    "source_id": "poll-2019-2",
+    "kind": "organizer_poll_screenshot",
+    "url": "https://hkjfma.org/wp-content/uploads/2019/10/67416501_10216867009921138_4647293814162063360_n.jpg",
+    "sha256": "0d47391d45a279336c9505aa20488f03a3939c034d362da8f89e1e755e7c2768",
+    "official_page": "https://hkjfma.org/?p=9961",
+    "corroborating_url": null,
+    "locator": "第一命例第2题，表格列示508个作答。"
+  },
+  {
+    "source_id": "poll-2019-3",
+    "kind": "organizer_poll_screenshot",
+    "url": "https://hkjfma.org/wp-content/uploads/2019/10/67887875_10216867010521153_1370732730844708864_n.jpg",
+    "sha256": "634f95df37185159692532c8609c1471c1046080b9180c2658e5a9901be9c518",
+    "official_page": "https://hkjfma.org/?p=9961",
+    "corroborating_url": null,
+    "locator": "第一命例第3题，表格列示508个作答。"
+  },
+  {
+    "source_id": "poll-2019-4",
+    "kind": "organizer_poll_screenshot",
+    "url": "https://hkjfma.org/wp-content/uploads/2019/10/67402789_10216867011481177_1124817665278345216_n.jpg",
+    "sha256": "88b5aa4e79e2a2eb17a691757ace6e5c3a57f6e2a8489a0a9b001d68a68aa1a1",
+    "official_page": "https://hkjfma.org/?p=9961",
+    "corroborating_url": null,
+    "locator": "第一命例第4题，表格列示508个作答。"
+  },
+  {
+    "source_id": "poll-2019-5",
+    "kind": "organizer_poll_screenshot",
+    "url": "https://hkjfma.org/wp-content/uploads/2019/10/67518145_10216867012441201_5860558767464120320_n.jpg",
+    "sha256": "3839064488dfd7dcf8032c6e1e58be7afa6d353c1bf023adf38502e85a0f6678",
+    "official_page": "https://hkjfma.org/?p=9961",
+    "corroborating_url": null,
+    "locator": "第一命例第5题，表格列示508个作答。"
   }
 ]

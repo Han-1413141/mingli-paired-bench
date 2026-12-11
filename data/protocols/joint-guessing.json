@@ -1,0 +1,2369 @@
+{
+  "schema": "mingli-paired-joint/1",
+  "seed": 20261211,
+  "source_commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+  "comparison": "strictly_less_than_1/10",
+  "items": {
+    "Q010": {
+      "case_id": "C004",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q011": {
+      "case_id": "C004",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q012": {
+      "case_id": "C004",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q013": {
+      "case_id": "C004",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q014": {
+      "case_id": "C004",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q015": {
+      "case_id": "C005",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q016": {
+      "case_id": "C005",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q017": {
+      "case_id": "C005",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q018": {
+      "case_id": "C005",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q019": {
+      "case_id": "C005",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q020": {
+      "case_id": "C006",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q021": {
+      "case_id": "C006",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q022": {
+      "case_id": "C006",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q023": {
+      "case_id": "C006",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q024": {
+      "case_id": "C006",
+      "option_count": 5,
+      "accepted_count": 1
+    },
+    "Q025": {
+      "case_id": "C007",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q026": {
+      "case_id": "C007",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q027": {
+      "case_id": "C007",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q028": {
+      "case_id": "C007",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q029": {
+      "case_id": "C007",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q030": {
+      "case_id": "C008",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q031": {
+      "case_id": "C008",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q032": {
+      "case_id": "C008",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q033": {
+      "case_id": "C008",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q034": {
+      "case_id": "C008",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q035": {
+      "case_id": "C009",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q036": {
+      "case_id": "C009",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q037": {
+      "case_id": "C009",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q038": {
+      "case_id": "C009",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q039": {
+      "case_id": "C009",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q091": {
+      "case_id": "C021",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q092": {
+      "case_id": "C021",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q093": {
+      "case_id": "C021",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q094": {
+      "case_id": "C021",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q095": {
+      "case_id": "C021",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q096": {
+      "case_id": "C022",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q097": {
+      "case_id": "C022",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q098": {
+      "case_id": "C022",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q099": {
+      "case_id": "C022",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q100": {
+      "case_id": "C022",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q101": {
+      "case_id": "C023",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q102": {
+      "case_id": "C023",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q103": {
+      "case_id": "C023",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q104": {
+      "case_id": "C023",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q105": {
+      "case_id": "C023",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q106": {
+      "case_id": "C024",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q107": {
+      "case_id": "C024",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q108": {
+      "case_id": "C024",
+      "option_count": 4,
+      "accepted_count": 2
+    },
+    "Q109": {
+      "case_id": "C024",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q110": {
+      "case_id": "C024",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q111": {
+      "case_id": "C025",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q112": {
+      "case_id": "C025",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q113": {
+      "case_id": "C025",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q114": {
+      "case_id": "C025",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q115": {
+      "case_id": "C025",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q116": {
+      "case_id": "C026",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q117": {
+      "case_id": "C026",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q118": {
+      "case_id": "C026",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q119": {
+      "case_id": "C026",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q120": {
+      "case_id": "C026",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q121": {
+      "case_id": "C027",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q122": {
+      "case_id": "C027",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q123": {
+      "case_id": "C027",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q124": {
+      "case_id": "C027",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q125": {
+      "case_id": "C027",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q126": {
+      "case_id": "C028",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q127": {
+      "case_id": "C028",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q128": {
+      "case_id": "C028",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q129": {
+      "case_id": "C028",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q130": {
+      "case_id": "C028",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q131": {
+      "case_id": "C029",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q132": {
+      "case_id": "C029",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q133": {
+      "case_id": "C029",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q134": {
+      "case_id": "C029",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q135": {
+      "case_id": "C029",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q136": {
+      "case_id": "C030",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q137": {
+      "case_id": "C030",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q138": {
+      "case_id": "C030",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q139": {
+      "case_id": "C030",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q140": {
+      "case_id": "C030",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q141": {
+      "case_id": "C031",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q142": {
+      "case_id": "C031",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q143": {
+      "case_id": "C031",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q144": {
+      "case_id": "C031",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q145": {
+      "case_id": "C031",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q146": {
+      "case_id": "C032",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q147": {
+      "case_id": "C032",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q148": {
+      "case_id": "C032",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q149": {
+      "case_id": "C032",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q150": {
+      "case_id": "C032",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q151": {
+      "case_id": "C033",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q152": {
+      "case_id": "C033",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q153": {
+      "case_id": "C033",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q154": {
+      "case_id": "C033",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q155": {
+      "case_id": "C033",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q156": {
+      "case_id": "C034",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q157": {
+      "case_id": "C034",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q158": {
+      "case_id": "C034",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q159": {
+      "case_id": "C034",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q160": {
+      "case_id": "C034",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q396": {
+      "case_id": "C086",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q397": {
+      "case_id": "C086",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q398": {
+      "case_id": "C086",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q399": {
+      "case_id": "C086",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q400": {
+      "case_id": "C086",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q401": {
+      "case_id": "C087",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q402": {
+      "case_id": "C087",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q403": {
+      "case_id": "C087",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q404": {
+      "case_id": "C087",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q405": {
+      "case_id": "C087",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q406": {
+      "case_id": "C088",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q407": {
+      "case_id": "C088",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q408": {
+      "case_id": "C088",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q409": {
+      "case_id": "C088",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q410": {
+      "case_id": "C088",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q411": {
+      "case_id": "C089",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q412": {
+      "case_id": "C089",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q413": {
+      "case_id": "C089",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q414": {
+      "case_id": "C089",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q415": {
+      "case_id": "C089",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q416": {
+      "case_id": "C090",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q417": {
+      "case_id": "C090",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q418": {
+      "case_id": "C090",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q419": {
+      "case_id": "C090",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q420": {
+      "case_id": "C090",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q421": {
+      "case_id": "C091",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q422": {
+      "case_id": "C091",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q423": {
+      "case_id": "C091",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q424": {
+      "case_id": "C091",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q425": {
+      "case_id": "C091",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q426": {
+      "case_id": "C092",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q427": {
+      "case_id": "C092",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q428": {
+      "case_id": "C092",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q429": {
+      "case_id": "C092",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q430": {
+      "case_id": "C092",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q431": {
+      "case_id": "C093",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q432": {
+      "case_id": "C093",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q433": {
+      "case_id": "C093",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q434": {
+      "case_id": "C093",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q435": {
+      "case_id": "C093",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q441": {
+      "case_id": "C095",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q442": {
+      "case_id": "C095",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q443": {
+      "case_id": "C095",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q444": {
+      "case_id": "C095",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q445": {
+      "case_id": "C095",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q451": {
+      "case_id": "C097",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q452": {
+      "case_id": "C097",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q453": {
+      "case_id": "C097",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q454": {
+      "case_id": "C097",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q455": {
+      "case_id": "C097",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q456": {
+      "case_id": "C098",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q457": {
+      "case_id": "C098",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q458": {
+      "case_id": "C098",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q459": {
+      "case_id": "C098",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q460": {
+      "case_id": "C098",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q461": {
+      "case_id": "C099",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q462": {
+      "case_id": "C099",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q463": {
+      "case_id": "C099",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q464": {
+      "case_id": "C099",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q465": {
+      "case_id": "C099",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q471": {
+      "case_id": "C101",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q472": {
+      "case_id": "C101",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q473": {
+      "case_id": "C101",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q474": {
+      "case_id": "C101",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q475": {
+      "case_id": "C101",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q516": {
+      "case_id": "C110",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q517": {
+      "case_id": "C110",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q518": {
+      "case_id": "C110",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q519": {
+      "case_id": "C110",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q520": {
+      "case_id": "C110",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q521": {
+      "case_id": "C111",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q522": {
+      "case_id": "C111",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q523": {
+      "case_id": "C111",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q524": {
+      "case_id": "C111",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q525": {
+      "case_id": "C111",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q526": {
+      "case_id": "C112",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q527": {
+      "case_id": "C112",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q528": {
+      "case_id": "C112",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q529": {
+      "case_id": "C112",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q530": {
+      "case_id": "C112",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q531": {
+      "case_id": "C113",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q532": {
+      "case_id": "C113",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q533": {
+      "case_id": "C113",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q534": {
+      "case_id": "C113",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q535": {
+      "case_id": "C113",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q541": {
+      "case_id": "C115",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q542": {
+      "case_id": "C115",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q543": {
+      "case_id": "C115",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q544": {
+      "case_id": "C115",
+      "option_count": 4,
+      "accepted_count": 1
+    },
+    "Q545": {
+      "case_id": "C115",
+      "option_count": 4,
+      "accepted_count": 1
+    }
+  },
+  "subsets": {
+    "human_native_bazi": {
+      "groups": [
+        {
+          "group_id": "human_native_bazi-G001",
+          "item_ids": [
+            "Q108",
+            "Q535",
+            "Q530"
+          ],
+          "chance": "1/32"
+        },
+        {
+          "group_id": "human_native_bazi-G002",
+          "item_ids": [
+            "Q110",
+            "Q119"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G003",
+          "item_ids": [
+            "Q523",
+            "Q121"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G004",
+          "item_ids": [
+            "Q472",
+            "Q532"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G005",
+          "item_ids": [
+            "Q454",
+            "Q460"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G006",
+          "item_ids": [
+            "Q455",
+            "Q432"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G007",
+          "item_ids": [
+            "Q117",
+            "Q519"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G008",
+          "item_ids": [
+            "Q526",
+            "Q534"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G009",
+          "item_ids": [
+            "Q518",
+            "Q471"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G010",
+          "item_ids": [
+            "Q408",
+            "Q396"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G011",
+          "item_ids": [
+            "Q457",
+            "Q473"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G012",
+          "item_ids": [
+            "Q118",
+            "Q092"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G013",
+          "item_ids": [
+            "Q431",
+            "Q525"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G014",
+          "item_ids": [
+            "Q428",
+            "Q125"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G015",
+          "item_ids": [
+            "Q429",
+            "Q451"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G016",
+          "item_ids": [
+            "Q409",
+            "Q091"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G017",
+          "item_ids": [
+            "Q459",
+            "Q106"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G018",
+          "item_ids": [
+            "Q430",
+            "Q116"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G019",
+          "item_ids": [
+            "Q107",
+            "Q522"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G020",
+          "item_ids": [
+            "Q112",
+            "Q521"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G021",
+          "item_ids": [
+            "Q120",
+            "Q533"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G022",
+          "item_ids": [
+            "Q410",
+            "Q433"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G023",
+          "item_ids": [
+            "Q406",
+            "Q094"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G024",
+          "item_ids": [
+            "Q516",
+            "Q475"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G025",
+          "item_ids": [
+            "Q124",
+            "Q114"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G026",
+          "item_ids": [
+            "Q407",
+            "Q528"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G027",
+          "item_ids": [
+            "Q474",
+            "Q113"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G028",
+          "item_ids": [
+            "Q400",
+            "Q458"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G029",
+          "item_ids": [
+            "Q397",
+            "Q520"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G030",
+          "item_ids": [
+            "Q399",
+            "Q453"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G031",
+          "item_ids": [
+            "Q434",
+            "Q531"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G032",
+          "item_ids": [
+            "Q427",
+            "Q095"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G033",
+          "item_ids": [
+            "Q529",
+            "Q398"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G034",
+          "item_ids": [
+            "Q109",
+            "Q111"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G035",
+          "item_ids": [
+            "Q517",
+            "Q456"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G036",
+          "item_ids": [
+            "Q527",
+            "Q426"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G037",
+          "item_ids": [
+            "Q093",
+            "Q122"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G038",
+          "item_ids": [
+            "Q435",
+            "Q452"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_bazi-G039",
+          "item_ids": [
+            "Q115",
+            "Q123",
+            "Q524"
+          ],
+          "chance": "1/64"
+        }
+      ],
+      "item_count": 80,
+      "mean_chance": "151/2496",
+      "maximum_chance": "1/16",
+      "expected_groups": "151/64",
+      "question_sha256": "2f16d5dc69ccf8bb07f70f207c2fa133739603fcbf5eb3ed61dd216bc06bb6ec",
+      "keys_sha256": "710fb79384af424dc170d9ad02dbdf87ee3de998fef1b31a451ed0df79dd90b4"
+    },
+    "human_native_ziwei": {
+      "groups": [
+        {
+          "group_id": "human_native_ziwei-G001",
+          "item_ids": [
+            "Q541",
+            "Q404"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G002",
+          "item_ids": [
+            "Q424",
+            "Q545"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G003",
+          "item_ids": [
+            "Q425",
+            "Q461"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G004",
+          "item_ids": [
+            "Q462",
+            "Q414"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G005",
+          "item_ids": [
+            "Q103",
+            "Q403"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G006",
+          "item_ids": [
+            "Q418",
+            "Q102"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G007",
+          "item_ids": [
+            "Q419",
+            "Q442"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G008",
+          "item_ids": [
+            "Q417",
+            "Q100"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G009",
+          "item_ids": [
+            "Q542",
+            "Q421"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G010",
+          "item_ids": [
+            "Q101",
+            "Q543"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G011",
+          "item_ids": [
+            "Q544",
+            "Q415"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G012",
+          "item_ids": [
+            "Q423",
+            "Q441"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G013",
+          "item_ids": [
+            "Q401",
+            "Q096"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G014",
+          "item_ids": [
+            "Q402",
+            "Q420"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G015",
+          "item_ids": [
+            "Q097",
+            "Q413"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G016",
+          "item_ids": [
+            "Q422",
+            "Q099"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G017",
+          "item_ids": [
+            "Q412",
+            "Q105"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G018",
+          "item_ids": [
+            "Q104",
+            "Q443"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G019",
+          "item_ids": [
+            "Q444",
+            "Q465"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G020",
+          "item_ids": [
+            "Q405",
+            "Q411"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G021",
+          "item_ids": [
+            "Q463",
+            "Q445"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_native_ziwei-G022",
+          "item_ids": [
+            "Q416",
+            "Q464",
+            "Q098"
+          ],
+          "chance": "1/64"
+        }
+      ],
+      "item_count": 45,
+      "mean_chance": "85/1408",
+      "maximum_chance": "1/16",
+      "expected_groups": "85/64",
+      "question_sha256": "cd11f03f14d56953de13a890da9740330ffe8471770187d2744ecde704089cc6",
+      "keys_sha256": "3a0c3fc491b925fe298a176be2957970672e64d03b5032fbc076595b3145f2b4"
+    },
+    "human_paired100": {
+      "groups": [
+        {
+          "group_id": "human_paired100-G001",
+          "item_ids": [
+            "Q108",
+            "Q037",
+            "Q092"
+          ],
+          "chance": "1/32"
+        },
+        {
+          "group_id": "human_paired100-G002",
+          "item_ids": [
+            "Q109",
+            "Q128"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G003",
+          "item_ids": [
+            "Q101",
+            "Q148"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G004",
+          "item_ids": [
+            "Q140",
+            "Q093"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G005",
+          "item_ids": [
+            "Q038",
+            "Q025"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G006",
+          "item_ids": [
+            "Q120",
+            "Q031"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G007",
+          "item_ids": [
+            "Q111",
+            "Q134"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G008",
+          "item_ids": [
+            "Q150",
+            "Q100"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G009",
+          "item_ids": [
+            "Q154",
+            "Q035"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G010",
+          "item_ids": [
+            "Q113",
+            "Q129"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G011",
+          "item_ids": [
+            "Q118",
+            "Q098"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G012",
+          "item_ids": [
+            "Q099",
+            "Q033"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G013",
+          "item_ids": [
+            "Q135",
+            "Q155"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G014",
+          "item_ids": [
+            "Q143",
+            "Q136"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G015",
+          "item_ids": [
+            "Q103",
+            "Q126"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G016",
+          "item_ids": [
+            "Q106",
+            "Q097"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G017",
+          "item_ids": [
+            "Q034",
+            "Q096"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G018",
+          "item_ids": [
+            "Q156",
+            "Q117"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G019",
+          "item_ids": [
+            "Q160",
+            "Q030"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G020",
+          "item_ids": [
+            "Q121",
+            "Q151"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G021",
+          "item_ids": [
+            "Q130",
+            "Q145"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G022",
+          "item_ids": [
+            "Q123",
+            "Q159"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G023",
+          "item_ids": [
+            "Q032",
+            "Q147"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G024",
+          "item_ids": [
+            "Q028",
+            "Q116"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G025",
+          "item_ids": [
+            "Q027",
+            "Q137"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G026",
+          "item_ids": [
+            "Q142",
+            "Q026"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G027",
+          "item_ids": [
+            "Q131",
+            "Q125"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G028",
+          "item_ids": [
+            "Q094",
+            "Q152"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G029",
+          "item_ids": [
+            "Q029",
+            "Q114"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G030",
+          "item_ids": [
+            "Q149",
+            "Q158"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G031",
+          "item_ids": [
+            "Q115",
+            "Q102"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G032",
+          "item_ids": [
+            "Q132",
+            "Q105"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G033",
+          "item_ids": [
+            "Q039",
+            "Q119"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G034",
+          "item_ids": [
+            "Q124",
+            "Q133"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G035",
+          "item_ids": [
+            "Q138",
+            "Q146"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G036",
+          "item_ids": [
+            "Q107",
+            "Q144"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G037",
+          "item_ids": [
+            "Q122",
+            "Q091"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G038",
+          "item_ids": [
+            "Q139",
+            "Q110"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G039",
+          "item_ids": [
+            "Q141",
+            "Q104"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G040",
+          "item_ids": [
+            "Q036",
+            "Q153"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G041",
+          "item_ids": [
+            "Q157",
+            "Q127"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G042",
+          "item_ids": [
+            "Q095",
+            "Q112"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired100-G043",
+          "item_ids": [
+            "Q020",
+            "Q012"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired100-G044",
+          "item_ids": [
+            "Q011",
+            "Q018"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired100-G045",
+          "item_ids": [
+            "Q014",
+            "Q023"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired100-G046",
+          "item_ids": [
+            "Q010",
+            "Q019"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired100-G047",
+          "item_ids": [
+            "Q013",
+            "Q016",
+            "Q022"
+          ],
+          "chance": "1/125"
+        },
+        {
+          "group_id": "human_paired100-G048",
+          "item_ids": [
+            "Q017",
+            "Q024"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired100-G049",
+          "item_ids": [
+            "Q015",
+            "Q021"
+          ],
+          "chance": "1/25"
+        }
+      ],
+      "item_count": 100,
+      "mean_chance": "11367/196000",
+      "maximum_chance": "1/16",
+      "expected_groups": "11367/4000",
+      "question_sha256": "5575d3874f7daa6e118fca3e748cc8b2e286b6f0e30ad156edf1173b41eec809",
+      "keys_sha256": "259f908fbaee2f981cdd48b6c29fba279acaef46253f620bf38e1180d43001a0"
+    },
+    "human_paired_strict85": {
+      "groups": [
+        {
+          "group_id": "human_paired_strict85-G001",
+          "item_ids": [
+            "Q108",
+            "Q130",
+            "Q092"
+          ],
+          "chance": "1/32"
+        },
+        {
+          "group_id": "human_paired_strict85-G002",
+          "item_ids": [
+            "Q138",
+            "Q102"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G003",
+          "item_ids": [
+            "Q132",
+            "Q144"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G004",
+          "item_ids": [
+            "Q111",
+            "Q129"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G005",
+          "item_ids": [
+            "Q126",
+            "Q109"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G006",
+          "item_ids": [
+            "Q157",
+            "Q096"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G007",
+          "item_ids": [
+            "Q112",
+            "Q148"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G008",
+          "item_ids": [
+            "Q094",
+            "Q141"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G009",
+          "item_ids": [
+            "Q091",
+            "Q105"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G010",
+          "item_ids": [
+            "Q099",
+            "Q143"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G011",
+          "item_ids": [
+            "Q158",
+            "Q118"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G012",
+          "item_ids": [
+            "Q156",
+            "Q145"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G013",
+          "item_ids": [
+            "Q150",
+            "Q122"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G014",
+          "item_ids": [
+            "Q119",
+            "Q110"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G015",
+          "item_ids": [
+            "Q107",
+            "Q139"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G016",
+          "item_ids": [
+            "Q142",
+            "Q137"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G017",
+          "item_ids": [
+            "Q152",
+            "Q133"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G018",
+          "item_ids": [
+            "Q151",
+            "Q136"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G019",
+          "item_ids": [
+            "Q128",
+            "Q097"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G020",
+          "item_ids": [
+            "Q114",
+            "Q116"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G021",
+          "item_ids": [
+            "Q123",
+            "Q149"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G022",
+          "item_ids": [
+            "Q125",
+            "Q100"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G023",
+          "item_ids": [
+            "Q153",
+            "Q093"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G024",
+          "item_ids": [
+            "Q095",
+            "Q140"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G025",
+          "item_ids": [
+            "Q155",
+            "Q103"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G026",
+          "item_ids": [
+            "Q121",
+            "Q127"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G027",
+          "item_ids": [
+            "Q117",
+            "Q134"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G028",
+          "item_ids": [
+            "Q159",
+            "Q104"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G029",
+          "item_ids": [
+            "Q124",
+            "Q115"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G030",
+          "item_ids": [
+            "Q135",
+            "Q106"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G031",
+          "item_ids": [
+            "Q120",
+            "Q146"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G032",
+          "item_ids": [
+            "Q147",
+            "Q113"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G033",
+          "item_ids": [
+            "Q101",
+            "Q131"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G034",
+          "item_ids": [
+            "Q160",
+            "Q154"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "human_paired_strict85-G035",
+          "item_ids": [
+            "Q098",
+            "Q023"
+          ],
+          "chance": "1/20"
+        },
+        {
+          "group_id": "human_paired_strict85-G036",
+          "item_ids": [
+            "Q020",
+            "Q012"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired_strict85-G037",
+          "item_ids": [
+            "Q021",
+            "Q010"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired_strict85-G038",
+          "item_ids": [
+            "Q015",
+            "Q011"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired_strict85-G039",
+          "item_ids": [
+            "Q018",
+            "Q014"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired_strict85-G040",
+          "item_ids": [
+            "Q017",
+            "Q024"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired_strict85-G041",
+          "item_ids": [
+            "Q016",
+            "Q013"
+          ],
+          "chance": "1/25"
+        },
+        {
+          "group_id": "human_paired_strict85-G042",
+          "item_ids": [
+            "Q022",
+            "Q019"
+          ],
+          "chance": "1/25"
+        }
+      ],
+      "item_count": 85,
+      "mean_chance": "277/4800",
+      "maximum_chance": "1/16",
+      "expected_groups": "1939/800",
+      "question_sha256": "71a22a135ae1b26d6e734d9be48ff0ef030bed66443433fed421b6f15b87eac3",
+      "keys_sha256": "ac26b02a179b2d3a79672883be89556f673edc3388c40485bd7fbc990cc58d1a"
+    },
+    "contest2015": {
+      "groups": [
+        {
+          "group_id": "contest2015-G001",
+          "item_ids": [
+            "Q108",
+            "Q095",
+            "Q117"
+          ],
+          "chance": "1/32"
+        },
+        {
+          "group_id": "contest2015-G002",
+          "item_ids": [
+            "Q109",
+            "Q102"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G003",
+          "item_ids": [
+            "Q094",
+            "Q106"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G004",
+          "item_ids": [
+            "Q111",
+            "Q096"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G005",
+          "item_ids": [
+            "Q105",
+            "Q114"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G006",
+          "item_ids": [
+            "Q125",
+            "Q097"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G007",
+          "item_ids": [
+            "Q122",
+            "Q119"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G008",
+          "item_ids": [
+            "Q124",
+            "Q092"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G009",
+          "item_ids": [
+            "Q115",
+            "Q118"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G010",
+          "item_ids": [
+            "Q098",
+            "Q116"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G011",
+          "item_ids": [
+            "Q104",
+            "Q091"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G012",
+          "item_ids": [
+            "Q121",
+            "Q107"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G013",
+          "item_ids": [
+            "Q112",
+            "Q123"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G014",
+          "item_ids": [
+            "Q101",
+            "Q099"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G015",
+          "item_ids": [
+            "Q093",
+            "Q103"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G016",
+          "item_ids": [
+            "Q110",
+            "Q100"
+          ],
+          "chance": "1/16"
+        },
+        {
+          "group_id": "contest2015-G017",
+          "item_ids": [
+            "Q120",
+            "Q113"
+          ],
+          "chance": "1/16"
+        }
+      ],
+      "item_count": 35,
+      "mean_chance": "33/544",
+      "maximum_chance": "1/16",
+      "expected_groups": "33/32",
+      "question_sha256": "a3b019efe32ed108417481aa8b625e65b45e430f13df4a7e01ead6a8d9351400",
+      "keys_sha256": "c5b02dfc3c1f7826ff3972d66cf97bea2eaaff48435db2fc0753353226e8d9dc"
+    }
+  }
+}

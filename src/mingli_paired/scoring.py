@@ -128,6 +128,8 @@ def champion_contest_points(form, rows):
 def score_report(form, rows):
     report = dict(form_id=form["form_id"], track=form["track"], subset=form["subset"],
                   form=form["form"], first_attempt=summary(rows))
+    if "calendar_anchor" in form:
+        report["calendar_anchor"] = form["calendar_anchor"]
     contest = champion_contest_points(form, rows)
     if contest is not None:
         report["champion100_contest"] = contest

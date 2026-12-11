@@ -1,0 +1,139 @@
+{
+  "schema": "mingli-open-year/1",
+  "revision": "1.0",
+  "selection": "manual_frozen_before_responses",
+  "source_commit": "f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174",
+  "organizer_inputs_sha256": "cf0ff69fdb83fbb07258ab044ef91f3cf4a378a83263bbe43cca8f46383e8a6b",
+  "question_rule": "verbatim_stem_no_options",
+  "target": "officially_accepted_gregorian_year",
+  "response_rule": "four ASCII or full-width digits, or 拒答; trim surrounding ASCII space, tab, CR and LF",
+  "tracks": [
+    "bazi",
+    "ziwei"
+  ],
+  "packet_unit": "one question per isolated session",
+  "blind_guess_distribution": null,
+  "verified_uniform_windows": [],
+  "source_evidence": {
+    "2010": {
+      "question_url": "https://hkjfma.org/?p=109",
+      "answer_url": "https://hkjfma.org/?p=109",
+      "archive_files": {
+        "sources/pages/2010_hkjfma_official.txt": "49a2abbb5e9c57c0e2cf32b271422a0a1fc9fbee458a265272ab7f8f9649fe03"
+      }
+    },
+    "2011": {
+      "question_url": "https://hkjfma.org/?p=124",
+      "answer_url": "https://hkjfma.org/?p=124",
+      "archive_files": {
+        "sources/pages/2011_hkjfma_official.txt": "ce7d027af51fd131be54851bbcfe8ce5c86c73fae9c9e871a8614e18229ade23"
+      }
+    },
+    "2012": {
+      "question_url": "https://hkjfma.org/?p=131",
+      "answer_url": "https://hkjfma.org/?p=131",
+      "archive_files": {
+        "sources/pages/2012_hkjfma_official.txt": "4324bcfefb91c218d6b255ed3d0c05d7f12d067174cd6c8d690857f8b3079450"
+      }
+    },
+    "2016": {
+      "question_url": "https://web.archive.org/web/20190923160006/http://www.forum.hkjfma.org/discuz/forum.php?mod=viewthread&tid=33126&extra=page%3D1",
+      "answer_url": "https://web.archive.org/web/20191022213457/http://www.forum.hkjfma.org/discuz/forum.php?mod=viewthread&tid=33155",
+      "archive_files": {
+        "sources/pages/2016_questions_forum_tid33126.txt": "09c17e459c5ec87079365ca0e2e5152ad640a13b3608a3c17b77bc5fcf0c0f48",
+        "sources/pages/2016_answers_forum_tid33155.txt": "aa9772cf35df6cd1ca45776eaf9009b839e72a2679e4b525ed33efd173a8fd23"
+      }
+    },
+    "2023": {
+      "question_url": "https://hkjfma.org/?p=10091",
+      "answer_url": "https://hkjfma.org/?p=10105",
+      "archive_files": {
+        "sources/pages/2023_hkjfma_official.txt": "06b4de445e74f72daee3c930646903a0b54193bc15cdebbe4728c3794ee29c71",
+        "sources/images/2023_answer_key.jpg": "a60ddf17be444b8ca101c9244bfa5d0f52f56d18a254af6ecaa4207e961878c2"
+      }
+    }
+  },
+  "items": [
+    {
+      "item_id": "Q001",
+      "case_id": "C001",
+      "source_coordinate": "2010-Q01",
+      "champion100": false
+    },
+    {
+      "item_id": "Q011",
+      "case_id": "C004",
+      "source_coordinate": "2011-Q02",
+      "champion100": true
+    },
+    {
+      "item_id": "Q013",
+      "case_id": "C004",
+      "source_coordinate": "2011-Q04",
+      "champion100": true
+    },
+    {
+      "item_id": "Q022",
+      "case_id": "C006",
+      "source_coordinate": "2011-Q13",
+      "champion100": true
+    },
+    {
+      "item_id": "Q026",
+      "case_id": "C007",
+      "source_coordinate": "2012-Q02",
+      "champion100": true
+    },
+    {
+      "item_id": "Q143",
+      "case_id": "C031",
+      "source_coordinate": "2016-Q18",
+      "champion100": true
+    },
+    {
+      "item_id": "Q144",
+      "case_id": "C031",
+      "source_coordinate": "2016-Q19",
+      "champion100": true
+    },
+    {
+      "item_id": "Q155",
+      "case_id": "C033",
+      "source_coordinate": "2016-Q30",
+      "champion100": true
+    },
+    {
+      "item_id": "Q398",
+      "case_id": "C086",
+      "source_coordinate": "2023-Q03",
+      "champion100": false
+    },
+    {
+      "item_id": "Q431",
+      "case_id": "C093",
+      "source_coordinate": "2023-Q36",
+      "champion100": false
+    },
+    {
+      "item_id": "Q432",
+      "case_id": "C093",
+      "source_coordinate": "2023-Q37",
+      "champion100": false
+    }
+  ],
+  "candidate_ids_pending_primary_evidence": [
+    "Q061",
+    "Q068",
+    "Q091",
+    "Q095",
+    "Q121",
+    "Q174",
+    "Q297",
+    "Q317",
+    "Q322",
+    "Q342"
+  ],
+  "excluded_dependency_with_eleven_year_window": [
+    "Q031"
+  ]
+}

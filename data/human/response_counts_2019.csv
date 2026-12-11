@@ -1,0 +1,6 @@
+item_id,question_no,case_id,official_group,origin_method,answered,skipped,shown_total,correct_responses,counts_source_id,key_source_id
+Q236,1,C052,2019-G1,unspecified,508,442,950,178,poll-2019-1,paper-2019
+Q237,2,C052,2019-G1,unspecified,508,442,950,100,poll-2019-2,paper-2019
+Q238,3,C052,2019-G1,unspecified,508,442,950,109,poll-2019-3,paper-2019
+Q239,4,C052,2019-G1,unspecified,508,442,950,86,poll-2019-4,paper-2019
+Q240,5,C052,2019-G1,unspecified,508,442,950,147,poll-2019-5,paper-2019

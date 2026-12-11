@@ -1,2 +1,2 @@
-{"case_id":"C901","split_cluster":"demo-family-1"}
-{"case_id":"C902","split_cluster":"demo-family-2"}
+{"case_id": "C901", "split_cluster": "demo-family-1", "profile": {"birth": {"year": 2051}}}
+{"case_id": "C902", "split_cluster": "demo-family-2", "profile": {"birth": {"year": 2052}}}

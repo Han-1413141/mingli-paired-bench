@@ -5,6 +5,7 @@ import json
 import os
 import tempfile
 import unittest
+from unittest.mock import patch
 from collections import Counter
 from pathlib import Path
 
@@ -39,6 +40,41 @@ class EvaluationTest(unittest.TestCase):
                 self.assertEqual(set(q), {"item_id", "question", "options"})
         with self.assertRaises(FileExistsError):
             prepare(ROOT, self.path / "ba", "bazi", "demo")
+
+    def test_no_chart_preserves_questions_and_never_opens_a_chart(self):
+        with patch("mingli_paired.charts.read_view", side_effect=AssertionError("opened a chart")):
+            diagnostic = prepare(ROOT, self.path / "no-chart", None, "demo", input_mode="question-only")
+        self.assertEqual(diagnostic["track"], "question-only")
+        self.assertEqual(diagnostic["chart_sha256"], {})
+        self.assertNotEqual(diagnostic["form_id"], self.form["form_id"])
+        self.assertEqual(diagnostic["items"], self.form["items"])
+        for cid in diagnostic["packet_sha256"]:
+            control = read_json(self.path / "no-chart/packets" / f"{cid}.json")
+            chart = read_json(self.path / "ba/packets" / f"{cid}.json")
+            self.assertEqual(control, {k: v for k, v in chart.items() if k not in ("chart", "track")})
+        with self.assertRaises(ValueError):
+            prepare(ROOT, self.path / "mix", "bazi", "demo", input_mode="question-only")
+        empty = score_rows(diagnostic, self.keys, [])
+        report = comparison(diagnostic, empty, self.form, score_rows(self.form, self.keys, []))
+        self.assertEqual(report["left"]["track"], "question-only")
+        self.assertEqual(report["all_planned"]["included"], 6)
+
+    def test_birth_year_anchor_only_when_requested(self):
+        forms = {}
+        for track in ("bazi", "ziwei", None):
+            mode = "chart" if track else "question-only"
+            label = track or "no-chart"
+            forms[label] = prepare(ROOT, self.path / label, track, "demo", input_mode=mode,
+                                   calendar_anchor="birth-year")
+            packet = read_json(self.path / label / "packets/C901.json")
+            self.assertEqual(packet["birth_calendar_year"], 2051)
+            self.assertEqual(set(packet) - {"track", "chart"},
+                             {"case_id", "reference_year", "questions", "birth_calendar_year"})
+        self.assertEqual(len({f["ordered_questions_sha256"] for f in forms.values()}), 1)
+        self.assertNotEqual(forms["bazi"]["source_questions_sha256"], self.form["source_questions_sha256"])
+        self.assertNotIn("birth_calendar_year", read_json(self.path / "ba/packets/C901.json"))
+        with self.assertRaises(ValueError):
+            comparison(self.form, [], forms["bazi"], [])
 
     def test_unknown_context_never_reaches_a_case_packet(self):
         for cid in ("C901", "C022", "C031"):
