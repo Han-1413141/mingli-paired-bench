@@ -1,0 +1,56 @@
+{
+  "schema": "archive-chinese-protocol/1",
+  "parent": "mingli-archive-integers/1",
+  "parent_summary_sha256": "f18f2bc472ff21e8c8ac4090cbb8acbf484a8adad6cfc169d5fb348d08af4a88",
+  "parent_no_chart_sha256": "16c4328ec6d359427d60b2af4d04a35ba5f0602037050d573be301c988ba495c",
+  "shared_item_count": 305,
+  "item_strata": {
+    "first_elected_lower_house_term_start": 44,
+    "completed_age_at_death": 261
+  },
+  "primary_clock": "verified historical UT + 240 seconds per degree east",
+  "apparent_clock": "Astronomy Engine topocentric Sun hour angle + 12 hours, modulo 24; sensitivity only",
+  "bazi": {
+    "engine": "lunar-python==1.4.8",
+    "year_and_month": "actual instant on ephemeris fixed UTC+8 scale; Li Chun year and twelve Jie month boundaries",
+    "day_and_hour": "local mean solar clock; next traditional day at 23:00 local mean time",
+    "yun": "getYun(gender,2); apply time interval to local mean solar calendar, first eight ten-year periods",
+    "count": 305,
+    "questions_sha256": "0c2cbc412a315e5f6618b6654212552cccadc66406487ae835bbd72e83131753"
+  },
+  "ziwei": {
+    "engine": "iztro==2.6.5",
+    "calendar_check": "sxtwl==2.0.7; exact agreement per item on lunar year, month, day and leap flag",
+    "day": "local mean solar date; zi hour advances to next day at 23:00",
+    "year_divide": "normal (Chinese lunar New Year)",
+    "fix_leap": true,
+    "count": 305,
+    "questions_sha256": "71bee68459592d7e8532e174876c43490955aca577f7c3510a42cc1de53b796a"
+  },
+  "time_sensitivity": {
+    "apparent_changes_hour_branch": 27,
+    "apparent_changes_traditional_date": 1,
+    "plus_minus_15min_changes_hour_branch": 97,
+    "plus_minus_15min_changes_traditional_date": 4
+  },
+  "base_birth_source_grades": {
+    "2": 1,
+    "5": 304
+  },
+  "registered_source_clock": {
+    "whole_hour": 222,
+    "half_hour": 55,
+    "other_minute": 28
+  },
+  "same_form_human_results": null,
+  "model_runs": 0,
+  "method_and_reproduction": "docs/archive-chinese.md",
+  "source_links": [
+    "https://aa.usno.navy.mil/faq/eqtime",
+    "https://pypi.org/project/astronomy-engine/2.1.19/",
+    "https://www.hko.gov.hk/tc/gts/astron2024/files/HKO_almanac_2024.pdf#page=7",
+    "https://github.com/6tail/lunar-python",
+    "https://docs.iztro.com/",
+    "https://pypi.org/project/sxtwl/2.0.7/"
+  ]
+}

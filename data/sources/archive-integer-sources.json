@@ -1,0 +1,61 @@
+{
+  "schema": "mingli-archive-integer-sources/1",
+  "snapshot_date": "2026-12-11",
+  "timed_birth": {
+    "publisher": "Thierry Graff, Open Gauquelin Database; historical records by Michel and Françoise Gauquelin and Arno Müller",
+    "fields": "https://opengauquelin.org/downloads",
+    "grade_definitions": "https://opengauquelin.org/",
+    "data_license": "CC BY-SA 4.0",
+    "license_url": "https://opengauquelin.org/about",
+    "timed_csv": {
+      "url": "https://opengauquelin.org/download/ogdb-time.csv.zip",
+      "sha256": "c7cb47823a942a057f953416d2faa24afe6703762d6179221c4a3f2fd78402c3",
+      "rows": 24539
+    },
+    "person_table": {
+      "url": "https://opengauquelin.org/download/ogdb-pg-dump.zip",
+      "sha256": "b9a90c6bfc5856a05305360e8faa7d67ca71f001a9ae5ab4efd79df81dc0d01c"
+    }
+  },
+  "event_death": {
+    "producer_original": "Insee, based on notifications from the civil registries",
+    "producer_aggregate": "data.gouv.fr",
+    "documentation": "https://www.insee.fr/fr/information/4190491",
+    "aggregate_landing": "https://www.data.gouv.fr/datasets/agregation-des-fichiers-des-personnes-decedees",
+    "license": "Licence Ouverte / Open Licence 2.0",
+    "parquet": {
+      "version": "2026-12-09, registrations through November 2026",
+      "local_name": "insee-deces-202612.parquet",
+      "resource_id": "d7aed239-8dc1-46dd-bc66-3d18097cb7ea",
+      "url_may_change_content": "https://data-pipeline-open.s3.sbg.io.cloud.ovh.net/deces/deces.parquet",
+      "bytes": 665577217,
+      "rows": 29519963,
+      "sha256": "60abb03e80dcdd54d09c0ef42bfec4b7e9b0960243b5c6c857f4f4fcef16f491"
+    },
+    "opposition": {
+      "local_name": "insee-oppositions.csv",
+      "version": "2026-12-09",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/7bcdfa57-dc50-43a8-beb6-6c76537e7057/20261209-082731/fichier-opposition-deces-261209.csv",
+      "distinct_act_keys": 2216,
+      "sha256": "1cd56e3e0f7c76e74854a4a47a568323f87d62c262fc778f675e8e0dbd0fd0f8"
+    },
+    "matched_private_pool_sha256": "838a95df48f2f145f6ee18cb1329858f1bdaac970f35b7d4b42df95ebb3a4e3c"
+  },
+  "event_deputy": {
+    "publisher": "Assemblée nationale, base historique Sycomore",
+    "url": "https://www2.assemblee-nationale.fr/sycomore/recherche",
+    "reuse_terms": "https://www.assemblee-nationale.fr/dyn/info-site",
+    "method": "../../docs/french-deputies.md",
+    "pool_sha256": "d2ecc365c54f06f0efb6936e411e3d71995fd070e9f77f5590a775f010ff3a48",
+    "source_lock_sha256": "29fd3c85ab39f15ea3bebffb0d5e61d24a16d344bf9f63aa92329aedf8d6df38"
+  },
+  "historical_clock": {
+    "independent_administrative_geography_sha256": "91d3d8d697375465d025e71db5d34f242645425bc75f03da094d81c09e434b42",
+    "career_profiles_sha256": "d4bb82e51258bb5ad3ec606faa42eb8a62308f39f0a4465e796984aa6b88b87a",
+    "death_profiles_sha256": "fd5e41fecf3128dd53c810f92c2d3bcd36bbbf8a4f5c5d4509e75f20d7375655"
+  },
+  "previous_cases": {
+    "method": "Four previously published single-certificate study cases and two named examples are excluded by a digest of the OGID. Comparable full dates in the old contest catalog are excluded by date even if the individual's name is unknown.",
+    "exclusions": "archive-prior-exclusions.json"
+  }
+}

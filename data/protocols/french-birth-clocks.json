@@ -1,0 +1,47 @@
+{
+  "schema": "france-historical-birth-clocks/v2",
+  "frozen_at_utc": "2026-12-11T06:01:51Z",
+  "commune_file": "data/sources/france-communes-2026-12-11.json.gz",
+  "commune_gzip_sha256": "aacc785d6fe449573f57e18146c9234a334f1b79de5faee521382787e4bf2854",
+  "commune_raw_sha256": "91d3d8d697375465d025e71db5d34f242645425bc75f03da094d81c09e434b42",
+  "commune_count": 34969,
+  "commune_query": "https://geo.api.gouv.fr/communes?fields=nom,code,codeDepartement,centre&format=json&geometry=centre",
+  "geodata_attribution": "data.gouv.fr / Etalab, INSEE, IGN; OpenStreetMap contributors for the overseas geometries identified by the provider",
+  "geographic_database_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "administrative_fields_license": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+  "paris_tzif_package": "tzdata==2025.3",
+  "paris_tzif_sha256": "cd588e779c5737d70e4e47158dafab7945b026b2bb34454cc47741815459b068",
+  "cohorts": {
+    "career": {
+      "count": 258,
+      "input_sha256": "d2ecc365c54f06f0efb6936e411e3d71995fd070e9f77f5590a775f010ff3a48",
+      "material_sha256": "4f256fa65f4c4ed5a9e9ef817f052d879def4ae81138e4f46ff0ada2064a29f0",
+      "rows_sha256": "d4bb82e51258bb5ad3ec606faa42eb8a62308f39f0a4465e796984aa6b88b87a",
+      "qualified": 66
+    },
+    "deaths": {
+      "count": 431,
+      "input_sha256": "838a95df48f2f145f6ee18cb1329858f1bdaac970f35b7d4b42df95ebb3a4e3c",
+      "material_sha256": "a3dbe28015f420f234fd9000eb9a2a00eea593797358b8c01ca3458d7cb1a53f",
+      "rows_sha256": "fd5e41fecf3128dd53c810f92c2d3bcd36bbbf8a4f5c5d4509e75f20d7375655",
+      "qualified": 420
+    }
+  },
+  "sources": {
+    "1891-law": "https://gallica.bnf.fr/ark:/12148/bpt6k64415343/f1",
+    "1911-law": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000868660",
+    "1911-orders": "https://gallica.bnf.fr/ark:/12148/bpt6k2022333z/f2",
+    "senate-1891": "https://gallica.bnf.fr/ark:/12148/bpt6k6217603f/f2",
+    "iana-europe": "https://data.iana.org/time-zones/tzdb/europe",
+    "iana-scope": "https://data.iana.org/time-zones/tzdb/theory.html#scope",
+    "paris-observatory": "https://syrte.obspm.fr/jsr/journees2005/pdf/s1_17_Debarbat.pdf",
+    "lyon-archives": "https://www.archives-lyon.fr/arrive-a-lyon?page=298",
+    "lyon-observatory": "https://cral-perso.univ-lyon1.fr/labo/fc/cdroms/cdrom2008/cd_temps2008/documents/temps_lyon.pdf",
+    "baillaud": "https://journals.openedition.org/rhcf/pdf/416",
+    "brittany-rail": "https://www.ahicf.com/post/la-bretagne-a-l-heure-du-train-1857-1891",
+    "besancon": "https://inventaire-patrimoine.bourgognefranchecomte.fr/dossier/IM25001977",
+    "alsace-moselle": "https://catalogue.bnf.fr/ark:/12148/cb121148093",
+    "department-geodata": "https://www.data.gouv.fr/datasets/decoupage-administratif-1",
+    "spatial-geodata": "https://www.data.gouv.fr/datasets/contours-administratifs"
+  }
+}

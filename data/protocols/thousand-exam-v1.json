@@ -1,0 +1,187 @@
+{
+  "schema": "mingli-thousand-offline/1",
+  "archive": {
+    "schema": "mingli-archive-integers/1",
+    "excluded_prior_slugs": 6,
+    "original_contest_comparable_birth_dates": 120,
+    "screening": {
+      "first_elected_lower_house_term_start": {
+        "raw": 258,
+        "birth_fields_grade_or_time_check": 192,
+        "eligible": 66
+      },
+      "completed_age_at_death": {
+        "raw": 431,
+        "previous_case_or_birth_date": 1,
+        "birth_fields_grade_or_time_check": 11,
+        "eligible": 419,
+        "also_in_eligible_career_pool": 1
+      }
+    },
+    "held_out": {
+      "completed_age_at_death": 261,
+      "first_elected_lower_house_term_start": 44
+    },
+    "calibration": {
+      "first_elected_lower_house_term_start": 22,
+      "completed_age_at_death": 96
+    },
+    "unused_eligible": 61,
+    "source_grades": {
+      "5": 304,
+      "2": 1
+    },
+    "clock_display_precision": {
+      "whole_hour": 222,
+      "half_hour": 55,
+      "other_minute": 28
+    },
+    "clock_basis": {
+      "PMT": 91,
+      "municipal_PMT": 10,
+      "WET": 106,
+      "WEST": 93,
+      "documented_commune_mean_time": 5
+    },
+    "official_centroid_count": 21,
+    "sex_by_stratum": {
+      "first_elected_lower_house_term_start": {
+        "M": 44
+      },
+      "completed_age_at_death": {
+        "M": 253,
+        "F": 8
+      }
+    },
+    "source_files": {
+      "careers": "d2ecc365c54f06f0efb6936e411e3d71995fd070e9f77f5590a775f010ff3a48",
+      "deaths": "838a95df48f2f145f6ee18cb1329858f1bdaac970f35b7d4b42df95ebb3a4e3c",
+      "exclusions": "279e99a1ea82ad555ae8c346fa2783ca95942add68788e7b23c98c4eedf7b9dc",
+      "catalog_spec": "7fd22927fa3b1d43a3c6fb27fcdd8d7ab9074b8e7c42494304c386138f7b337a",
+      "career_sex": "e9c7b6ec88368dc919e91d8977b63aae21a31a26cb6304baf1bd1efa242e1c2b",
+      "career_clock_profiles": "d4bb82e51258bb5ad3ec606faa42eb8a62308f39f0a4465e796984aa6b88b87a",
+      "deaths_clock_profiles": "fd5e41fecf3128dd53c810f92c2d3bcd36bbbf8a4f5c5d4509e75f20d7375655"
+    },
+    "files_sha256": {
+      "baseline/no-clock-answers.jsonl": "a8ed31f665e2bf06a5db66edc494de4898807ef4db1e466757311f5fa117a514",
+      "judge/baseline-group.jsonl": "37d08741bbc8735676589014d7247e536c6e9b380d1e59a9fa988658f28462a5",
+      "judge/calibration.jsonl": "655814b80edbbceb6f2f8f547e298b20f810ad08a2c150c898ab515b150a5209",
+      "judge/evidence.jsonl": "7da32388a03f06e8421254595c8bc265eeefc16b93373467c86e2c486cca4b18",
+      "judge/key.jsonl": "1f6f94bfd1b91e7ec60affb350ca46765051d96a68677fad0371de6ddcdc5888",
+      "participant/answer-template.jsonl": "950e93b35cf770c477c7265d19ba22f62228e577ae285cd1cd56740406adabb6",
+      "participant/jyotish/questions.jsonl": "9eb84ea5f42469010e209fff4d378fced7be03f1c6b9dee30b7cd9df91082ce7",
+      "participant/no_chart/questions.jsonl": "16c4328ec6d359427d60b2af4d04a35ba5f0602037050d573be301c988ba495c",
+      "participant/western/questions.jsonl": "bc7433571bd30e0c87c273cef2860c2ab38d594ae872bfba7b941056818d4a1b",
+      "slot-index.jsonl": "acf04ccac1945e85ee17897f442255658d4976134221db3b1086d1a1e1f19398"
+    }
+  },
+  "bundle": {
+    "offer": 1000,
+    "contest": 695,
+    "archival": 305,
+    "archive_track": "western",
+    "source_counts": {
+      "hkjfma": 555,
+      "ziweicn": 40,
+      "ziweicn-lectures": 12,
+      "shusquare-2009-r1": 10,
+      "shusquare-2009-r3": 19,
+      "shusquare-2009-r4": 5,
+      "qian64-2015-r1": 9,
+      "zhucha-2002-r1": 5,
+      "iszn-2023-r2": 40
+    },
+    "archive_strata": {
+      "completed_age_at_death": 261,
+      "first_elected_lower_house_term_start": 44
+    },
+    "input_sha256": {
+      "catalog": "eb7d397eb48758b35dbf9604a02c174423512933bbac3d1c57a5dbf61acb884e",
+      "spec": "7fd22927fa3b1d43a3c6fb27fcdd8d7ab9074b8e7c42494304c386138f7b337a",
+      "archive": "f18f2bc472ff21e8c8ac4090cbb8acbf484a8adad6cfc169d5fb348d08af4a88"
+    },
+    "form_sha256": "95c71ce086d89d5234c906e2e4db66fb2928032b1ce68cd6ddab5f2c2e24cbe1"
+  },
+  "no_clock_reference": {
+    "by_event": {
+      "completed_age_at_death": {
+        "offered": 261,
+        "valid": 261,
+        "missing": 0,
+        "abstained": 0,
+        "invalid": 0,
+        "coverage": 1.0,
+        "exact_count": 12,
+        "exact_rate": 0.04597701149425287,
+        "within_one_rate": 0.10344827586206896,
+        "within_five_rate": 0.40229885057471265,
+        "mae_valid_years": 8.74712643678161,
+        "median_absolute_error_valid_years": 8
+      },
+      "first_elected_lower_house_term_start": {
+        "offered": 44,
+        "valid": 44,
+        "missing": 0,
+        "abstained": 0,
+        "invalid": 0,
+        "coverage": 1.0,
+        "exact_count": 4,
+        "exact_rate": 0.09090909090909091,
+        "within_one_rate": 0.20454545454545456,
+        "within_five_rate": 0.6363636363636364,
+        "mae_valid_years": 7.431818181818182,
+        "median_absolute_error_valid_years": 4.0
+      }
+    },
+    "by_event_and_birth_grade": {
+      "completed_age_at_death/OGD-5": {
+        "offered": 261,
+        "valid": 261,
+        "missing": 0,
+        "abstained": 0,
+        "invalid": 0,
+        "coverage": 1.0,
+        "exact_count": 12,
+        "exact_rate": 0.04597701149425287,
+        "within_one_rate": 0.10344827586206896,
+        "within_five_rate": 0.40229885057471265,
+        "mae_valid_years": 8.74712643678161,
+        "median_absolute_error_valid_years": 8
+      },
+      "first_elected_lower_house_term_start/OGD-5": {
+        "offered": 43,
+        "valid": 43,
+        "missing": 0,
+        "abstained": 0,
+        "invalid": 0,
+        "coverage": 1.0,
+        "exact_count": 4,
+        "exact_rate": 0.09302325581395349,
+        "within_one_rate": 0.20930232558139536,
+        "within_five_rate": 0.6511627906976745,
+        "mae_valid_years": 7.232558139534884,
+        "median_absolute_error_valid_years": 4
+      },
+      "first_elected_lower_house_term_start/OGD-2": {
+        "offered": 1,
+        "valid": 1,
+        "missing": 0,
+        "abstained": 0,
+        "invalid": 0,
+        "coverage": 1.0,
+        "exact_count": 0,
+        "exact_rate": 0.0,
+        "within_one_rate": 0.0,
+        "within_five_rate": 0.0,
+        "mae_valid_years": 16,
+        "median_absolute_error_valid_years": 16
+      }
+    }
+  },
+  "model_attempts": 0,
+  "birth_source_grade_labels": {
+    "2": "Birth Certificate",
+    "5": "To check"
+  },
+  "historical_human_scores_for_archive": null
+}

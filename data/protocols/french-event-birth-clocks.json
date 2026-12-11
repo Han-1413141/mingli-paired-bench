@@ -1,0 +1,31 @@
+{
+  "schema": "event-cohorts-historical-clocks/1",
+  "parent_protocol": "french-birth-clocks.json",
+  "cohorts": {
+    "academie": {
+      "count": 88,
+      "qualified": 39,
+      "input_sha256": "8d83c37edce99cc93ad844d8ab15b1850734511e76d15e7ce142ab84c23bdaea",
+      "material_sha256": "1af46175114f93fe92f1190a62ddf1aafa78d03b77fb1f10f96737806e0255d6",
+      "rows_sha256": "cbd9d73ba7ad6173aedbabaa5fa158d7f53b4e72e790f5f09808f152fff9cf83"
+    },
+    "athletics": {
+      "count": 34,
+      "qualified": 34,
+      "input_sha256": "4001b95d783af94e99648921224d13b935bcd7b7eafc7884321cf3471e67834a",
+      "material_sha256": "f11c1191bb558a27f0a03acd5838a2f327b15fe4a330275fb9605366d9556045",
+      "rows_sha256": "5dbcea74f92525b06b970325d78cfb9e3b56d09227568b1ebba9c8f138a1b33e"
+    }
+  },
+  "sources": {
+    "belgian-observatory": "https://robinfo.oma.be/fr/astro-info/heure/",
+    "liege-1892": "https://orbi.uliege.be/bitstream/2268/167172/1/La%20nouvelle%20heure%20officielle-instructions%20pour%20les%20observateurs.pdf",
+    "iana-brussels": "https://data.iana.org/time-zones/tzdb/europe",
+    "brussels-reference-point": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+    "commune-merger": "https://www.insee.fr/fr/metadonnees/historique-commune?debut=0&departement=25&modification=MF&p-debut=1980&p-fin=2010",
+    "reich-law-1893": "https://www.ptb.de/cms/fileadmin/internet/publikationen/masstaebe/Hefte_Komplett_PDF/mst12.pdf#page=40",
+    "seclin-municipal-history": "https://ville-seclin.fr/actualites/1625-memoire-le-temoignage-d-octavie-duprez-2",
+    "nord-time-order": "https://www.ccra.fr/image/decouvrir/39-45/39-45_expositionccra.pdf#page=19",
+    "poulle": "https://www.persee.fr/doc/bec_0373-6237_1999_num_157_2_450989?pageId=T1_495"
+  }
+}

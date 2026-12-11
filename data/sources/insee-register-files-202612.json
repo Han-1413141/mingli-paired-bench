@@ -1,0 +1,593 @@
+{
+  "publisher": "Insee",
+  "source": "https://www.data.gouv.fr/datasets/fichier-des-personnes-decedees",
+  "captured_dataset_metadata_sha256": "d7ef234bffd32c79f95096d6ca70d96b3fcdfe62d262c32a6cf8e1f151a30bc3",
+  "coverage": "1970–2025 annual files; January–November 2026 monthly files",
+  "resources": [
+    {
+      "title": "deces-1970.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-182920/deces-1970.txt",
+      "filesize": 5401200,
+      "checksum": {
+        "type": "sha1",
+        "value": "4e19e2c76bd698b20d473adc662658516902371a"
+      }
+    },
+    {
+      "title": "deces-1971.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-182944/deces-1971.txt",
+      "filesize": 32203800,
+      "checksum": {
+        "type": "sha1",
+        "value": "f62ad8fcb6e4cadab55d3ed57a71a927c5482b68"
+      }
+    },
+    {
+      "title": "deces-1972.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183014/deces-1972.txt",
+      "filesize": 67201600,
+      "checksum": {
+        "type": "sha1",
+        "value": "0502695ec321f16941b28474d0f0f12700d2e154"
+      }
+    },
+    {
+      "title": "deces-1973.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt",
+      "filesize": 73208000,
+      "checksum": {
+        "type": "sha1",
+        "value": "beb29229d45691048c1fc7c79ea08a0352739b59"
+      }
+    },
+    {
+      "title": "deces-1974.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183125/deces-1974.txt",
+      "filesize": 76120400,
+      "checksum": {
+        "type": "sha1",
+        "value": "59226d173be8dd85088632fbb701ef0c29126434"
+      }
+    },
+    {
+      "title": "deces-1975.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt",
+      "filesize": 79861800,
+      "checksum": {
+        "type": "sha1",
+        "value": "5570d18aa5dbccd91de9f6b700c09add04378254"
+      }
+    },
+    {
+      "title": "deces-1976.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt",
+      "filesize": 81776600,
+      "checksum": {
+        "type": "sha1",
+        "value": "289c2a70f0fbcbc877fe57da6216727eea7eea87"
+      }
+    },
+    {
+      "title": "deces-1977.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183343/deces-1977.txt",
+      "filesize": 80954800,
+      "checksum": {
+        "type": "sha1",
+        "value": "21e63c8473102cba8ffd572af4d8b3869ed13e42"
+      }
+    },
+    {
+      "title": "deces-1978.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183422/deces-1978.txt",
+      "filesize": 84206400,
+      "checksum": {
+        "type": "sha1",
+        "value": "474d087180285a35ed720c6ce316d1a6dca8756b"
+      }
+    },
+    {
+      "title": "deces-1979.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183455/deces-1979.txt",
+      "filesize": 84997200,
+      "checksum": {
+        "type": "sha1",
+        "value": "5d4c9c0030681fc7102a4cd562b11c7f3098055e"
+      }
+    },
+    {
+      "title": "deces-1980.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184308/deces-1980.txt",
+      "filesize": 87571200,
+      "checksum": {
+        "type": "sha1",
+        "value": "f6a1ee131165123bf53e2dddc739e2ac1d42fbed"
+      }
+    },
+    {
+      "title": "deces-1981.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184352/deces-1981.txt",
+      "filesize": 90908800,
+      "checksum": {
+        "type": "sha1",
+        "value": "0b54d628daeb58dd216edb60faafdea188700449"
+      }
+    },
+    {
+      "title": "deces-1982.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184439/deces-1982.txt",
+      "filesize": 90652400,
+      "checksum": {
+        "type": "sha1",
+        "value": "9494507e6bb4ee5d3d2e310578c16fbd7a9d09ac"
+      }
+    },
+    {
+      "title": "deces-1983.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184521/deces-1983.txt",
+      "filesize": 94704400,
+      "checksum": {
+        "type": "sha1",
+        "value": "c4a72fed648dd5967d528cc721d94867fa5aa6b6"
+      }
+    },
+    {
+      "title": "deces-1984.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184602/deces-1984.txt",
+      "filesize": 92820600,
+      "checksum": {
+        "type": "sha1",
+        "value": "ff826eea5e0b600958eadfcc0d22635eae407fe7"
+      }
+    },
+    {
+      "title": "deces-1985.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184643/deces-1985.txt",
+      "filesize": 94926200,
+      "checksum": {
+        "type": "sha1",
+        "value": "6f31f756150d9d2c47ee035bfd089aeeac47e8c2"
+      }
+    },
+    {
+      "title": "deces-1986.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184725/deces-1986.txt",
+      "filesize": 95372600,
+      "checksum": {
+        "type": "sha1",
+        "value": "6cd905db303bfcf8aa3cc1e7a6d0b5560e1b8e20"
+      }
+    },
+    {
+      "title": "deces-1987.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184806/deces-1987.txt",
+      "filesize": 92360200,
+      "checksum": {
+        "type": "sha1",
+        "value": "9969bb71f9b8e27efd2193b7ef12e9912980a46f"
+      }
+    },
+    {
+      "title": "deces-1988.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt",
+      "filesize": 91580800,
+      "checksum": {
+        "type": "sha1",
+        "value": "47c0f3903418b169324edab1a692925d847ba11f"
+      }
+    },
+    {
+      "title": "deces-1989.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184929/deces-1989.txt",
+      "filesize": 92616200,
+      "checksum": {
+        "type": "sha1",
+        "value": "9ea4d818aa8dcd1014aa100a9c08fd6ca60bd9a8"
+      }
+    },
+    {
+      "title": "deces-1990.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185413/deces-1990.txt",
+      "filesize": 109377400,
+      "checksum": {
+        "type": "sha1",
+        "value": "69b385238aff98608498729780c197f6fd15097e"
+      }
+    },
+    {
+      "title": "deces-1991.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185459/deces-1991.txt",
+      "filesize": 106335000,
+      "checksum": {
+        "type": "sha1",
+        "value": "c81e9917061bcc6ade0cfb6d9bc5baf5b54f5648"
+      }
+    },
+    {
+      "title": "deces-1992.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185542/deces-1992.txt",
+      "filesize": 108166400,
+      "checksum": {
+        "type": "sha1",
+        "value": "f0a5c624632966470d73bfe830c36e4dfc6c0613"
+      }
+    },
+    {
+      "title": "deces-1993.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185630/deces-1993.txt",
+      "filesize": 104086800,
+      "checksum": {
+        "type": "sha1",
+        "value": "d8497a963998413d1f47df457dbad486e026064f"
+      }
+    },
+    {
+      "title": "deces-1994.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185711/deces-1994.txt",
+      "filesize": 112265200,
+      "checksum": {
+        "type": "sha1",
+        "value": "fce1067ff39c7fdd94ff52ab45afad874d9f389d"
+      }
+    },
+    {
+      "title": "deces-1995.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185755/deces-1995.txt",
+      "filesize": 104410200,
+      "checksum": {
+        "type": "sha1",
+        "value": "4c673ea9a6b7970ecc1d2a183a2caee95631ce0e"
+      }
+    },
+    {
+      "title": "deces-1996.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185847/deces-1996.txt",
+      "filesize": 115801400,
+      "checksum": {
+        "type": "sha1",
+        "value": "61eb5974baa29498ca7bbed473200ef2c6d6d15f"
+      }
+    },
+    {
+      "title": "deces-1997.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt",
+      "filesize": 113533600,
+      "checksum": {
+        "type": "sha1",
+        "value": "9943392136ab070bebfd336af4c81da16b2b8fb8"
+      }
+    },
+    {
+      "title": "deces-1998.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190302/deces-1998.txt",
+      "filesize": 92292000,
+      "checksum": {
+        "type": "sha1",
+        "value": "903f5bdb1ad149af87e85c252fce6ce6595d9630"
+      }
+    },
+    {
+      "title": "deces-1999.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt",
+      "filesize": 139438400,
+      "checksum": {
+        "type": "sha1",
+        "value": "bc8fbfd1650db158c09ad46d4aac357c1717e031"
+      }
+    },
+    {
+      "title": "deces-2000.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190504/deces-2000.txt",
+      "filesize": 114098800,
+      "checksum": {
+        "type": "sha1",
+        "value": "158280398841d0a59d432878060416dad7924b47"
+      }
+    },
+    {
+      "title": "deces-2001.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190558/deces-2001.txt",
+      "filesize": 113422200,
+      "checksum": {
+        "type": "sha1",
+        "value": "7fb4336cb3a79f06d3f9bc7a39a932112582f72d"
+      }
+    },
+    {
+      "title": "deces-2002.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190702/deces-2002.txt",
+      "filesize": 109898600,
+      "checksum": {
+        "type": "sha1",
+        "value": "e6a255dd74cd13618bbe9a18d3f5422143ca16cc"
+      }
+    },
+    {
+      "title": "deces-2003.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt",
+      "filesize": 114724400,
+      "checksum": {
+        "type": "sha1",
+        "value": "99fdf905d7900d7b989228136538a6c99b2f1cb6"
+      }
+    },
+    {
+      "title": "deces-2004.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190852/deces-2004.txt",
+      "filesize": 107563200,
+      "checksum": {
+        "type": "sha1",
+        "value": "9a0c3d847a6ebe42618af342dfa421faf6d9031a"
+      }
+    },
+    {
+      "title": "deces-2005.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190939/deces-2005.txt",
+      "filesize": 111407000,
+      "checksum": {
+        "type": "sha1",
+        "value": "71ee03868b019f0366cbe7c6fea63b02d32892b6"
+      }
+    },
+    {
+      "title": "deces-2006.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191027/deces-2006.txt",
+      "filesize": 107022600,
+      "checksum": {
+        "type": "sha1",
+        "value": "3088a2ed4f878d46d7b2cb447a936f834ac9f0df"
+      }
+    },
+    {
+      "title": "deces-2007.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191117/deces-2007.txt",
+      "filesize": 107266400,
+      "checksum": {
+        "type": "sha1",
+        "value": "90dbebc6094971d8904ecb1676cbcad5843bac30"
+      }
+    },
+    {
+      "title": "deces-2008.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt",
+      "filesize": 110622400,
+      "checksum": {
+        "type": "sha1",
+        "value": "f3e706d5eef18b4ad0d1004b62d1348375556603"
+      }
+    },
+    {
+      "title": "deces-2009.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191359/deces-2009.txt",
+      "filesize": 111448200,
+      "checksum": {
+        "type": "sha1",
+        "value": "1b7154a7fb789e4fb74ca11d6bc93dea5bf387f1"
+      }
+    },
+    {
+      "title": "deces-2010.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191659/deces-2010.txt",
+      "filesize": 110203000,
+      "checksum": {
+        "type": "sha1",
+        "value": "fcdfbee8fc20a339a36366e21920fee208d6c533"
+      }
+    },
+    {
+      "title": "deces-2011.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191745/deces-2011.txt",
+      "filesize": 109823000,
+      "checksum": {
+        "type": "sha1",
+        "value": "65f0ff0dc6cc114a5e883fdd27a02a54c73ec802"
+      }
+    },
+    {
+      "title": "deces-2012.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191851/deces-2012.txt",
+      "filesize": 115996400,
+      "checksum": {
+        "type": "sha1",
+        "value": "941b45f8305dbf94ae71f17c0080106754661d32"
+      }
+    },
+    {
+      "title": "deces-2013.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191938/deces-2013.txt",
+      "filesize": 116523600,
+      "checksum": {
+        "type": "sha1",
+        "value": "00212a6dfab738b1fbba6a01092cf594bb438ca0"
+      }
+    },
+    {
+      "title": "deces-2014.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192022/deces-2014.txt",
+      "filesize": 113889000,
+      "checksum": {
+        "type": "sha1",
+        "value": "f7410d78d888c010d7dab37c407a3c8a5a2fa982"
+      }
+    },
+    {
+      "title": "deces-2015.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192119/deces-2015.txt",
+      "filesize": 121925400,
+      "checksum": {
+        "type": "sha1",
+        "value": "b8b59956cda03cd4ffece6049583e2863d574423"
+      }
+    },
+    {
+      "title": "deces-2016.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192203/deces-2016.txt",
+      "filesize": 120663800,
+      "checksum": {
+        "type": "sha1",
+        "value": "93ccd950aa1c1343dd11bb5c72a46e8df9012740"
+      }
+    },
+    {
+      "title": "deces-2017.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192304/deces-2017.txt",
+      "filesize": 122585207,
+      "checksum": {
+        "type": "sha1",
+        "value": "696177e3029ae58675cdd081b97653d3bd75161e"
+      }
+    },
+    {
+      "title": "deces-2018.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191205-191652/deces-2018.txt",
+      "filesize": 124024607,
+      "checksum": {
+        "type": "sha1",
+        "value": "2f58a76c7776832c85c20d252ba5bf1aacd29bd5"
+      }
+    },
+    {
+      "title": "deces-2019.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20200113-173945/deces-2019.txt",
+      "filesize": 125074406,
+      "checksum": {
+        "type": "sha1",
+        "value": "bef537a53565c74b70ba248fda69050d90c4ba6e"
+      }
+    },
+    {
+      "title": "deces-2020.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20210112-143457/deces-2020.txt",
+      "filesize": 135984818,
+      "checksum": {
+        "type": "sha1",
+        "value": "389b92fc4191369c88bcd7cc0b3c72df8236a5a5"
+      }
+    },
+    {
+      "title": "deces-2021.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20220112-114131/deces-2021.txt",
+      "filesize": 133622332,
+      "checksum": {
+        "type": "sha1",
+        "value": "cece55c8a977b00d6d671e065c61a514b9d0ae2d"
+      }
+    },
+    {
+      "title": "deces-2022.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20230209-094802/deces-2022.txt",
+      "filesize": 136090141,
+      "checksum": {
+        "type": "sha1",
+        "value": "02ac2efe5774c6935b88d41b6f21ce0d869f4194"
+      }
+    },
+    {
+      "title": "deces-2023.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20240219-094712/deces-2023.txt",
+      "filesize": 129253104,
+      "checksum": {
+        "type": "sha1",
+        "value": "b8e56dcc6353472c8c80b72fee2aedf470df8e76"
+      }
+    },
+    {
+      "title": "deces-2024.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20250210-094840/deces-2024.txt",
+      "filesize": 130600930,
+      "checksum": {
+        "type": "sha1",
+        "value": "e679919ec69a124ac288a1f77e83b9c9a0250f2a"
+      }
+    },
+    {
+      "title": "deces-2025.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260106-124733/deces-2025.txt",
+      "filesize": 131296230,
+      "checksum": null
+    },
+    {
+      "title": "deces-2026-m01.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260209-130235/deces-2026-m01.txt",
+      "filesize": 13797864,
+      "checksum": null
+    },
+    {
+      "title": "deces-2026-m02.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260309-141636/deces-2026-m02.txt",
+      "filesize": 10790576,
+      "checksum": null
+    },
+    {
+      "title": "deces-2026-m03.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260407-152846/deces-2026-m03.txt",
+      "filesize": 11041317,
+      "checksum": null
+    },
+    {
+      "title": "deces-2026-m04.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260504-150512/deces-2026-m04.txt",
+      "filesize": 10543418,
+      "checksum": null
+    },
+    {
+      "title": "deces-2026-m05.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260608-122742/deces-2026-m05.txt",
+      "filesize": 9553194,
+      "checksum": null
+    },
+    {
+      "title": "deces-2026-m06.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260707-144200/deces-2026-m06.txt",
+      "filesize": 11035746,
+      "checksum": {
+        "type": "sha1",
+        "value": "fd26c3b284d61d8279b86266dca3ee7d4b0ba3be"
+      }
+    },
+    {
+      "title": "deces-2026-m07.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260803-151852/deces-2026-m07.txt",
+      "filesize": 11242107,
+      "checksum": {
+        "type": "sha1",
+        "value": "3b804c1c35fa426a16e1bf5e7f62760172cb104f"
+      }
+    },
+    {
+      "title": "deces-2026-m08.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260908-081047/deces-2026-m08.txt",
+      "filesize": 10039551,
+      "checksum": {
+        "type": "sha1",
+        "value": "0d2a9fb7e44c580d4e24648dc383f83c2babac45"
+      }
+    },
+    {
+      "title": "deces-2026-m09.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20261016-061337/deces-2026-m09.txt",
+      "filesize": 10235963,
+      "checksum": {
+        "type": "sha1",
+        "value": "e9fc797b793322d8c45cec91697196df39f91e68"
+      }
+    },
+    {
+      "title": "deces-2026-m10.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20261110-082946/deces-2026-m10.txt",
+      "filesize": 10611874,
+      "checksum": {
+        "type": "sha1",
+        "value": "7f037a3938cfa7c22a37aa6cad2d2149c31db8c2"
+      }
+    },
+    {
+      "title": "deces-2026-m11.txt",
+      "url": "https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/7a4431a8-f840-4055-8ef8-e3b77105b3f2/20261209-080140/deces-2026-m11.txt",
+      "filesize": 10994551,
+      "checksum": {
+        "type": "sha1",
+        "value": "66d332545db8e4c5d035e3af2ac43a60f3fbe9f9"
+      }
+    }
+  ]
+}
