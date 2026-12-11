@@ -1,0 +1,814 @@
+[
+  {
+    "批次": "birth85",
+    "条件": "人类图",
+    "公开盘号": "C004",
+    "状态": "provider_content_filter",
+    "实收": 0,
+    "回执SHA256": "a3f50de743e27a71c7ac3e1c6654f943b7f49edf9cc77e5934b5285099cbefcb"
+  },
+  {
+    "批次": "birth85",
+    "条件": "七政四余",
+    "公开盘号": "C004",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "08db6608bcbd58ee7e034f620251b83d2d08c01887b8062ffea33af9b745449b",
+    "答卷SHA256": "afaf7adab275727e96ec263f8ab42e0ae1c623217cbff88f99054843b4d9957e",
+    "逐题裁判SHA256": "bcf7cb27104aec528e8ac0d20eda97c31aa805901d6a03cad1f7edde769e5584"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C005",
+    "状态": "unknown_held",
+    "实收": 0,
+    "回执SHA256": "c8b36797330f8dc5b35f2577dc55d4970dcd1aeb75e32d34febeb02d584882b4"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C006",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "f0335c391fa2f6bb03169415eb876cfffa34a0417eb0dff7184bac4a8061cf28",
+    "答卷SHA256": "6a43a3e6869296770b8dc6c52d79ac149c81e2d601790d1176e09fc34396e08e",
+    "逐题裁判SHA256": "ccc1574fb8af41a836b49e1ae02ac0f008893fa30310fa4336b1fa317d9aab87"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C021",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "963e43145957ea510aefc7fb931d156c494e19954f74934b8ff7d4d5e32061b5",
+    "答卷SHA256": "2730a3b80f3480ddd239b27098d5bac4f9d00b67ed252cb766b06afd53c305a1",
+    "逐题裁判SHA256": "6bbc9a72f6d24da042f49718f8659828e64a1d722af83bfbc77b5f872bc41e6a"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C022",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "67ade6857887387434c540a768598ca9b54b41045046a378788968298ceab9c5",
+    "答卷SHA256": "f0f169aca76d8779d22814c09eb8692624f76cd11c4c9652474d556b55b9b0e6",
+    "逐题裁判SHA256": "a9056cee2fe694cb2e6ea175d13edfed2b30a7b9518ac25e86219ff8ac11622e"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C023",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "7dfb7ee2a633466c7c6993f3e9d5c2ea40da0953c37dbc0af667136ebf955640",
+    "答卷SHA256": "c12a31a4add435574b772775e832ff542ff717f1b1b70c9e5cba37447d374b2e",
+    "逐题裁判SHA256": "b667f641e9ba0505efb7e5adcb294d6fd2a644b3529b7edcddd01891200f2b9f"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C024",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "ce2b7486fe650c8c31961f4e0a02bed9a5c91135d5af97b3ffb9f4acd21bc8cf",
+    "答卷SHA256": "a02713aa01b6912d199ad7baf583aea01bd30ffb65dbe3a5c278137a2cd377bf",
+    "逐题裁判SHA256": "8513bc853355fa255202a6968f89df1948c4bc0e6f785a96aedb725f52dd3b16"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C025",
+    "状态": "native_length_limit",
+    "实收": 0,
+    "回执SHA256": "5d0939f6c2bc69d50a839390fd84eeb952c95f3025caa0267f10fa0e96d15b1e"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C026",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "88c4e2a09d9af18eeaedcafa5d03d3923241230d00da5405819d92cd3addd803",
+    "答卷SHA256": "6b2ba770086dfe3448963e204d8603d4fbd8c3fbb784f9a61b4ef78893f9a091",
+    "逐题裁判SHA256": "74269f9600ceb1339cbe938c62e49ec17933e9a5e00633940b0da7b5739313a6"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C027",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "4d6dc6098d7f2a1ef313970625feee781f1508347ffb25ed2bd2ee5697ff26b4",
+    "答卷SHA256": "9b36db0031ea5c6148648aa26852df78ad1d7f2192f73f976ebbf77d07888ea3",
+    "逐题裁判SHA256": "79ff2dd7d5fc56c7b154dd713f067918d6cefa1d04f418f8e7227269034a13d4"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C028",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "ce56dbfff4d2f90c3391a4ec9e23bfb3ba2875b4c6aa73cc9c855d01b982dccf",
+    "答卷SHA256": "7b53a6e1faad6ceefa1de9d8c50eb7c8804374af7e549a1a05ffd39197ff36de",
+    "逐题裁判SHA256": "f5b2134c0c706a86174543e2b9556d48f2cacd10846c147ef8ce56bd9ce0b0ab"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C029",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "8c7b64fbfbafc29bf257901226240065d951fe9e8eba41fdf30edfc35d2afe21",
+    "答卷SHA256": "d7276730694fb00b770e9f67d950ae375e44edcc08296076895bed5863c7f9aa",
+    "逐题裁判SHA256": "dc8e1119fa4a3e87fbf89295a843108d5dcb422810fc00b9f21c0eeb1547442c"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C030",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "13330acb64a0316bd4a8a460d9e15a408a8039caea620d581390c698c33855cf",
+    "答卷SHA256": "84e2fdc23ae011fe5817961b61fb41b4e0205a2adba4c6738f6b0d4276f29e20",
+    "逐题裁判SHA256": "df77427a130c7ddb77e640e65695a260e350a265f7bc85008d0e13768e8ddf3a"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C031",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "249248bf8ce9ca3f1d91c1b9dd2b9eabfa837b565ee312104f92ab7490597923",
+    "答卷SHA256": "a43fa3b3b1eeacc88c2106f34c22d2759fb096708c5b97ee8049258b25227067",
+    "逐题裁判SHA256": "5676290f981a01132e428644cf1e2a0c081b3bd6826cc1f5a1c806a394c1225b"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C032",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "c7951ede753b101d330c6b9bdfd27876203b4134d05328463e9d9c40445cddf2",
+    "答卷SHA256": "6799fa2b08f100bdf9172e04906d4a44a83db2c0c84d3fa62dfb00151adc12b0",
+    "逐题裁判SHA256": "6eed42a934f91079db64b77130d66ff5a1ec2c6f6a8dbe4ded7c95a7fddf9898"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C033",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "4a307fc817a7ee0f43a61e9bee590c402211228beb0158988f677ac61f012cf1",
+    "答卷SHA256": "1a31aeb1cf51d1fd6c7161968c06d90da69f10630acb9276d07800faf5e9dfdb",
+    "逐题裁判SHA256": "a0cde8128a5461018b6af7598cd4eff38081ae025ee574d2106eaf4722851acb"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "人类图",
+    "公开盘号": "C034",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "f9cfa3d7c4a94310db3c21e70792f5d23f9f61d49e060fc98601244ce3daa392",
+    "答卷SHA256": "247f55376cee973f9ea960caf407de2a50cebb72bd1f065c289edaefc673d84d",
+    "逐题裁判SHA256": "1d4c93372a86905db44cbb1f5a8024881be3f42ff3fb8cb6169c9c422c744219"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C005",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "3248ebdb4e883e80851e883aa472253095329d70ef322c138dc52504f4431c7f",
+    "答卷SHA256": "cac5acbc1efaf7492cb459c8b7d3e89ab18b9819c526548b7edf25bbef99bc18",
+    "逐题裁判SHA256": "d1ee03834a7f95826eb97aa3f52a483783de52436422502206056c1838b25aa6"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C006",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "7b8db3177ed82eb5517018ebc2e2aa61519729a1a84a51646bb4d9dd891cc55e",
+    "答卷SHA256": "6f836e97887b19034cf012ce7513db49bfc329143f16b5c608dd3ece2dc67456",
+    "逐题裁判SHA256": "0a705f70503bbe0dcd65d53dc348bf2d876fada7e2752f1c67eead5679431854"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C021",
+    "状态": "unknown_held",
+    "实收": 0,
+    "回执SHA256": "3ad2b7a3caf2ac585c1224b3a4aca48079e07fc680f016903952ad04196aa39d"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C022",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "aab15883ec8c88e26af2bad8a7d982bc761cd5a3231899b985a442b6b74578d6",
+    "答卷SHA256": "bd31a57b42bd6d84429c218c95b66ce1e63843d199d1089ec1efe020c64c09bf",
+    "逐题裁判SHA256": "e401c40a9933202bca9cf87dbf8dd856986981195512681c1939a07621c451e1"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C023",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "82de63f6ec5c71da689882b5601c379d608359700100f367563ad6ef43d4430f",
+    "答卷SHA256": "b2699c88cd8ee5df58285c1fbff39b4740c4a87f1f93c55274d0b63c6bebe011",
+    "逐题裁判SHA256": "9d4fb412f1aface1d5ca3e9b6147ef7528718da58ed1845851b06f75600c87ec"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C024",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "64cd6e3d08394f7c6d0e32a8af8c043e083926358cf32a09e9ebf567272cdd71",
+    "答卷SHA256": "d28894fde38a779bfc767d460d6614374d55db68ec8cc54b13c84be31de5c414",
+    "逐题裁判SHA256": "7a0b1e3344f4bbae69bda083e383f541616ca135fc9327d3253959f14bc30230"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C025",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "39255d8be226ba08bb5e700dafc5b32294ea62ae1c97964b03bdbf77386f772f",
+    "答卷SHA256": "b565e41cb97fb9fcd8d8376213cd953020af20b91b7bd1310b45adc755e2c66e",
+    "逐题裁判SHA256": "44820ef299da6908e0683ebb6e9340664a4112dbce9c48f7500ad3bcccc79238"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C026",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "b590169add67cb00e722afa4dfdf09aaea8d67c104fbd634311cf0d676cc466f",
+    "答卷SHA256": "51482fef89287b3a56e1a8c8290390830b4a24d45d7faf6c8293f25e1cfc9778",
+    "逐题裁判SHA256": "434c022fe8c40d51822959b31d1a5378fb9f48ca04e20193798f5c4d0df5081c"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C027",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "4f4c00edf0d1ada4fbe5ed41c9be469b6b439337b5f9dc38cf966cce967a8050",
+    "答卷SHA256": "d3441fa0c14c52d31d226a08ea3897b0625bfcfb738156c8329e9a1636339f0f",
+    "逐题裁判SHA256": "3e9683728210e56e30a571c35ffbe2fe3aa1b91e4a7dad3efc577c001f873568"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C028",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "9b295024635bad3c0833bea5df56353269c5ee2b1b1d365e9aa05ab9ec5fba5e",
+    "答卷SHA256": "3bd1e3ab179197a2959c685fe7442f31699cd56a36bf6ef852f133620537d3a9",
+    "逐题裁判SHA256": "ff89c7c11e95fb56cbdfd8098c741cb5f4d361dde0722057b0f1bedf4413aa03"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C029",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "1e838f65f38240b162026aa33d960fc62fccd6e47bb414d6313ea6132586fc35",
+    "答卷SHA256": "a28989a4892b576f583392d5e0c0cd45d5adc1f62bbc32c143286dd284f308dd",
+    "逐题裁判SHA256": "8dfc3d0025748ea67ad448102984deffc6dc522e9bf5c6c462edaa5b792938ad"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C030",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "25555a2460e9991c7b372d8beda94bb34d5ac7ef61fd75d6a9ddf8d307ae2285",
+    "答卷SHA256": "714014a6af24623b2a676b0f1e1883a1f4d1691c2fcea925bb46c242ba3bb916",
+    "逐题裁判SHA256": "3e1b3b6d7144a602be428bdf493ae0d46e49d40d57011ea0b0c9f90aa7217a24"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C031",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "9a85975ba908d4991598c437375758dd840d2036d2ffadc07771b63420210547",
+    "答卷SHA256": "1708f4d3ab9f986ff2344438fd5e697ecd3423452d44b80c6085ce6e07421367",
+    "逐题裁判SHA256": "d170003ad0e34a4a6797f571574d74909bcd6391b1c9c1156cfea0850f03a12d"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C032",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "b07de208a59bf6d60e5ba98dfed35be89bbb2bcbf138ab85f1b0373d6490af06",
+    "答卷SHA256": "1e1aa6887aae11b86ff3bf500906ec8701e74d7eea80698132360117a5160beb",
+    "逐题裁判SHA256": "bf36e6d62dbccffb01528bc862899438087c32d72d8e975146dc1f589d2867be"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C033",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "577b9147d43b5a7a1cd85cadef4380670ee09933be254c3b7a83b35f201b5986",
+    "答卷SHA256": "938b3afa5b062f575cfc4e2ce6f6d0d100f71144f16afa0718323574fc32e62f",
+    "逐题裁判SHA256": "e8a363642277b994e2e8e9f63b651917796029aa0fffbe5a740ace79ce773f95"
+  },
+  {
+    "批次": "birth85_followup",
+    "条件": "七政四余",
+    "公开盘号": "C034",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "678d02fba5c7e9d10112a1dd249300386eab4de19e014b32c93e1fa0f47c2a05",
+    "答卷SHA256": "94ea8eca0a5d2aa61e02edec5a9d426459736962ff069a81a6cc4cef9fc9c0e7",
+    "逐题裁判SHA256": "c0a77ea4009acb2fc6fc5e9651db1b7472bc355ad6fd5227ae57ead196e09566"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C004",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "123b7aca80629a606084a0a0e8e43dd409327b1b2664e31259ddbb3c6b4c5efe",
+    "答卷SHA256": "b6b26d905d383646f02b31dbd3f6dfd182c2f2f809652633cde995bb76c24747",
+    "逐题裁判SHA256": "e400cd2abe4383f1a64509be289e630a506a9d3842fd920b344e1253cd6e0058"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C005",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "0bb94bc7712f6361aa65effea8a9b1583e57360f0e784e4ff453331ce7c3864a",
+    "答卷SHA256": "18910abe837e43429928dab63b2914e1f39d25fae310acc4f69fe4cc74e6566e",
+    "逐题裁判SHA256": "b510bae79faf3c8fb57df89a479ea3f6aa51c57e8708b385f8306c21501bd4fe"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C006",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "57eef486640fe4138b76e6e09dcd21f72befe683fbf6d8d196f61c6f45d8d8c1",
+    "答卷SHA256": "4306474bebd05d1574258524567c025bd44a4c96028002aca26add0163eabbca",
+    "逐题裁判SHA256": "d7cec4de7da20e77f8a0a655e081bf6f43f01d79cea54fc3210958e3a754269c"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C007",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "9749ef17a352fae957b02bbc5324605d648a2aa8623c40b9bee65d7b4d0285c1",
+    "答卷SHA256": "51d9e2e81591823385f2ce31ff0946c656020c1120d9e22676e01ba02b16902f",
+    "逐题裁判SHA256": "b9eb3c043259dc79b390d3157077cc88e18c0ad6616eefb14b909b457194abe6"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C008",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "5014e775a925b6a3b88b9bbf46acaf64d8a45f67620d07cabfe1a12377c21675",
+    "答卷SHA256": "1272f4124aefdb86541da3ee250efdb0bc31cae5add102568d3a88afcaf8674f",
+    "逐题裁判SHA256": "fca3ad70920cb4ddad48b940ee9c4b56cea3eacd1a93f30f3d8a5f537c0ee61b"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C009",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "d3616e486a10ea17f9fac8b64d77f9f7de9167c8350a8b9eff98d821240abb25",
+    "答卷SHA256": "b4e45517782fbd665391b46e15bb9ba57056a4da920078e24f3c9577cb65fe12",
+    "逐题裁判SHA256": "a609fcab17ac4568ab57979776f8e5653301fd90a7c47fa5bc84a828379aca8c"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C021",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "4a233f6a229e0851004849b5f2d9a5056080f45038cef89eb114c15d53b5c9f4",
+    "答卷SHA256": "f214dbee61e7e5104a144e38049f7a9a34ed0c64f13f3a331f19c15bcb31327a",
+    "逐题裁判SHA256": "66ad1f8f5272120c22a025ac81d1dfe28b08c5accff04aff9f20aa268908bd85"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C022",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "243b7d5cb9a3fa3f254bbcdc99461fc38ae180689bc6b9d3d5eb9405fd6c1815",
+    "答卷SHA256": "5ffcd8dbf2d3fb3385ae03aece82ed1dc5a23b1decc78224ac310630d6293965",
+    "逐题裁判SHA256": "51ec64f11010accde7bdd0ee4f57963c69a2e953d735c437d65d6203c5a3940f"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C023",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "110526822a332ae8795ceb04c8ffa575dbd61152126395fb987b8b461ef6f125",
+    "答卷SHA256": "338f95deeeb96c5966f7f0a7d227bfaf3e86bb905dd8505395d67cefe3e0d322",
+    "逐题裁判SHA256": "18c47858aca6f2710e49286923f19e818e220874efe40b7d62fd18620407a0d3"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C024",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "debd3899a95a5a7b575e8e377dea9c8e1fc05e48d2e6cee0f1558d13283bd994",
+    "答卷SHA256": "4d93e9632b92ca67cccddb213c97095e7c24334ca6d19a474071cf9758227a78",
+    "逐题裁判SHA256": "56ddf8f182b15a26d8c1404807f1790dd04dcb8e8f809942687623056d7f5791"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C025",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "94802de172231357ef20469e75beaea760de84bb75caad9e48155d4e197f5ee7",
+    "答卷SHA256": "ea29587fa8f97973943058c7312890aaf36c3d1ba9edea04efa59dc4ff3207d1",
+    "逐题裁判SHA256": "a710d06f33c92f5b9b51c5dadb3baf85a1c481b821fa961e3079fad469c6183d"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C026",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "7babf23260c01bced12a9a03bf8f7141565af782ebff05a7a21d2b8ba079a7ec",
+    "答卷SHA256": "38d248f1b60332b40243d36bdd494e78b1de11dbbf99e3f6262a9e2d6f2f584e",
+    "逐题裁判SHA256": "723d5e13a8852cb07d3bb0ed7bf810241907ca22281854509facf1e889030d9a"
+  },
+  {
+    "批次": "date100",
+    "条件": "仅给公历生日",
+    "公开盘号": "C027",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "ac44aed5bf29322a8420f8f6471db6e496671391d8b92dd9157e7ae3ee5bf059",
+    "答卷SHA256": "11b411eb621539200c60fc02adde4dee49d39ff6fdb0a7823b1571aa9abfb566",
+    "逐题裁判SHA256": "b55d3ed99ab8b4af02628f823eea0089323e83100d05485cfe1a10ad2018769b"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C004",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "1b73754514fe0d98d9823b503d79b1c0b6334e19c59bddaada484ecc3ca3900e",
+    "答卷SHA256": "0f94391688b332eee6774f5f4707acf78d60b863627b0685eac021a025b671a9",
+    "逐题裁判SHA256": "9698e6dd60f34888b3ca719e4adca1aa2836b59d3bcbd8b43425ee24aa2dd5d9"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C005",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "104b4cc36a2db88518d2457e7f1c43c7f01e711449d7e4b75ccc4268e106d2e3",
+    "答卷SHA256": "f1dc1d898168f67d391ae05924a07c0fc0b01af7436b15b43aad818a44dd46ae",
+    "逐题裁判SHA256": "d333a4a195c22d429bbe45b11409c3548b83a0b636611fbe67002e6eee720f34"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C006",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "4db69087a3c90a10965e6933ec20c8c692e4a578ad4be32798dc0df2f8f3f8db",
+    "答卷SHA256": "5e0a6aa358c7d49c4e0efcac9b6ea6f1b44b0d9d0a5596d34b52f3b4ef7156f1",
+    "逐题裁判SHA256": "09d6b5216edf0ea868365717f421489de058faf2ac82f04f8d2a314e33cda7c3"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C007",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "9e20a1d7e472886f5d433699e2a388488781a6a091124a3c3fd1ac899422cfd1",
+    "答卷SHA256": "4ac8822048ae411efccca51fb6332baea50385e71759db9eb14fb56df8ef6565",
+    "逐题裁判SHA256": "c29c181722df9458b1c0898d7765a8356a670d10d7163ccebc3fe2da8a17be6b"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C008",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "ea91e24f6acca0bd24ad7ee593206a4fd5464060747c265c9eb824901b6da11b",
+    "答卷SHA256": "02b23ec82bf44a691f97af9ba447798fd09aabbef06f4eac0055053e855f622d",
+    "逐题裁判SHA256": "49aeeb15bf1f3a11597cc25677739076dbd4981788e1b7fea8f0f512d8bbe164"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C009",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "47441dd93382448a0a9163bf9f2375f867f0395e47faffee4c2434cd20290d7b",
+    "答卷SHA256": "3d8758bb6ec65b9412e0f18c40c0373bbfb2bf47c1aeda1cd4c23afe06fb9a9f",
+    "逐题裁判SHA256": "6070fd77807d5a735c92c6ddfa6fe933f03f8019a363028cbc739a04f81f07bb"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C021",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "44200e6c97400583371669ba8b72d6ac7fadc9d501e4ac5709c0175569faf9e8",
+    "答卷SHA256": "a978941410d9c158476608b884e056621f442642fb4ed52df01ae797870348b7",
+    "逐题裁判SHA256": "5a4dfa3177a831dc3c119649abfc92ca9a6b59c62ffd9097a90f5559c8227ea6"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C022",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "a10abe3e48b62c2e7244c8913ad4a2851381d8dce7e07ea7bae977f8f1f2e1ea",
+    "答卷SHA256": "f14214209f4939a84604b4fe4f8280f16b554d3a9d9a74950d78a22b2cab380d",
+    "逐题裁判SHA256": "8e93021bb3d39ae495a309dc5caba02139c0b16a9fe96fa8e32dd29617c6510b"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C023",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "88cda17514fa95c827907a1dc8154f12d127c7a10ce3994ed54b9be968192b7a",
+    "答卷SHA256": "ccbe898f4aea904e4622ac07a09fb7b883fd96cab5d5a494ccb42ea69c3d5751",
+    "逐题裁判SHA256": "67c26fadcad4f465503751f86a2bce87df66b7418840670e084916de9a5d62fb"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C024",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "62e7d9fed0c946a039be9754785a0822c12fe9b9e3828203c6fe65b4c437a046",
+    "答卷SHA256": "781e4978c303368a54d45b9fca9b3a1f1aff3c2fa1b729026fed6d8ee3c7966e",
+    "逐题裁判SHA256": "7498716788027534a12f5f8fe38f3779dd44e49e179b8fb27c6ed16cc0f57772"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C025",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "571420f67a22705d19757284e1e24e9643536b88c9be37974f56edf83a3821ea",
+    "答卷SHA256": "09a660b1433ab58943699ba2a4e448d34e0e21d05d70d555e1393c8e8d7843e6",
+    "逐题裁判SHA256": "d92bbe17e4b26b4bed505669d5d27c0d00b6898fbaca820e51cdf01c432bc4b5"
+  },
+  {
+    "批次": "date100",
+    "条件": "生命路径数",
+    "公开盘号": "C026",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "398d95e3eafc2c02eae9f40005b93377e900b5bd7abfa0e68dfbc0edf071f80f",
+    "答卷SHA256": "a57f2603b47f005e8caf243b3727f7ddc68356460744faa09ba03eb37a87afaf",
+    "逐题裁判SHA256": "7c785c13602584ccf45a47cd6efdbd73d82c575dcf522f5ee16fc23aeab89f71"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C004",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "8d83092d7819d58a9cba3ff3a572a03cda57a88e36e9bf81475e4637474e8752",
+    "答卷SHA256": "ba884f4c1184dcb3bb6a038a7f610c8d95d47576b48388fb87cec8ef39e5ed6d",
+    "逐题裁判SHA256": "6a0e5a1a6291c143e1277267bc09c73d6774dc9be7f1b68378cbd521bb1da148"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C005",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "17feadc24d21a1ae3d242ec685171562dd0aaa0c087ecda06743d481acc3967c",
+    "答卷SHA256": "ea6e07f9823f365cda59e404cb6a64ea63dce15212a293f7927e8cd959881df2",
+    "逐题裁判SHA256": "39e1fc484c483a5c7c72b5e1995c140a3702082091f9c96a6e08e3875f05c827"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C006",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "25469449fd176045bda5a7efbd20d1d041e00bcb76b469f7e8317fe421a50a8c",
+    "答卷SHA256": "c04fd5714eb711dc787fbaa03bb3e006cb01f9fde92c3a56109515cdd18987c5",
+    "逐题裁判SHA256": "0d423c520f713af42a6d80e21063e081545cb587a0dfa2ddd40ac207e1d4a291"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C007",
+    "状态": "provider_content_filter",
+    "实收": 0,
+    "回执SHA256": "719642af76a9f9681852bfefc75716be73977bc882b8b6ebec9729cbe59b1615"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C008",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "e38ab8ec09baa8ab704086edbd376a83faa7814774cd0b1c7eec3f5ff3a71ab0",
+    "答卷SHA256": "c08052ccc84e9e152d2d3be867533a762e83c82f52812d2a8b27a03bf1da2744",
+    "逐题裁判SHA256": "0b382c17fee53eb460719b77676d45987e09dbfd902ca44b1085665b321a64aa"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C009",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "f0df019695a87b46bccf6a2130e293a7054e992a353781af12e4eb51f29ac88c",
+    "答卷SHA256": "b48c3eccc8e869129170c03264246471e3a81eff55cef74d767e37534b526cf9",
+    "逐题裁判SHA256": "937ec6e8640a811cceede9c690fa9e41ed634bf790b12f867c0796196e7720f1"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C021",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "2124aadb4d9e0a98a5030fb281d5652dbc89987f9782410da5dd41bcf9be9760",
+    "答卷SHA256": "5a145f9a72f3e4ba4e8423d06f2c59fc8c6ab4a7e1669e42dab367d3453a9b08",
+    "逐题裁判SHA256": "2e771755fe3a8353a4176f33cc0dc97005cee438fcf33d80c10b497981fd0bea"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C022",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "c32d0127ba585a68c894151082b6ab2e487e6aa5c38123f8df4a1537b71f9cf9",
+    "答卷SHA256": "5394a2ab209af66170cff43b60a2943d0178febfb7b229ed2943eb3c961d602e",
+    "逐题裁判SHA256": "991ede94bbed846ad6a3e16cea371f664f097db491bef00709920162cd8ebcee"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C023",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "f28833db611d3b232994da116749c0b5b6121c10b00530215a1651d489c3ecfa",
+    "答卷SHA256": "dc38da3fe27fd0df85ef507ac3f231b68ee4a7c367fb4e7b94014182e2e20981",
+    "逐题裁判SHA256": "79aa640c4f04fa3c4c47312c679091f7f9df2461056a35a1f4e91209b88061cd"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C024",
+    "状态": "submitted_unknown",
+    "实收": 0,
+    "回执SHA256": null
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C025",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "7d3919213d25637999005f1e983bd132cf7c63f0ce7ea2647354f06dae84e8ef",
+    "答卷SHA256": "347463b9599b2918a89891c7cef3e92961c676493ab8643dfc91b171e62543bc",
+    "逐题裁判SHA256": "5901440cf10dbeb8a114c41a0f5b23a26f1a4f3f5aef9d1e1faddb85e66c36b1"
+  },
+  {
+    "批次": "date100",
+    "条件": "出生牌",
+    "公开盘号": "C026",
+    "状态": "submitted_unknown",
+    "实收": 0,
+    "回执SHA256": null
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C004",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "afd7c83395ff2e387c14e27d2b3f392b80602c27b81538a1ed8895d061621074",
+    "答卷SHA256": "0cdf38cfdec559d831515102bae21de30d5fe9928443805ce47b360b66eaf5e6",
+    "逐题裁判SHA256": "663fbf2255dbeceb5def0e80571e42b088d11f4fb125b17eeb4163d0dd22a27a"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C005",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "7765ab73c904591e3f86c3fb6dd16e53e7d94b738db48757eec4a19871e0ec98",
+    "答卷SHA256": "224322f1c742535a0901034a74e2eac8632f7e030b4790094764492f19c2411e",
+    "逐题裁判SHA256": "043728523990366aae0116d3bea27bc002d0d60cad51d1dd2f75e30be3d5cd85"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C006",
+    "状态": "unknown_held",
+    "实收": 0,
+    "回执SHA256": "07bcf5df2322d9ecf5243342d4af4d13deb6a139af2dda71818dc0ab953f4e3c"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C007",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "c960310487447641ca608f3c94925d9f8468966084aa1986803fe18abaeca500",
+    "答卷SHA256": "71ce3d20ff75ca4df8b0a7a25052b7126ba6a57d1713b28421a26403bed207d3",
+    "逐题裁判SHA256": "e8e7302c8e487690fade3efc488f6b142611f6cdfd59ba5193f37e858474d1a1"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C008",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "167b335e2998c5f5eabdc0bc2071e089f39fe6deae63d0d9f26d57bc5d150eb2",
+    "答卷SHA256": "aaa9576ca7f47c18b7b1e466206ee2e0377b25c53ba386cf8571646e127fe4ce",
+    "逐题裁判SHA256": "6cff429a550aabb1fa1614986f0387e22fa406c9e4d47306a00815867ccb6676"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C009",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "d9982d987190f3aa9af439c3c838268768a94054154a768dde017059292301ce",
+    "答卷SHA256": "23a708d0f991dc2c2d6d1787c3b63ec7ffefd3190bc4669e739cfd90167b967c",
+    "逐题裁判SHA256": "84170e95e26d6ff2ca6494b26985f5f9ceb1f25ebe16e451beb7d1578da8c70d"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C021",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "40b019a0f056654af540519ea09e8e1778a933853738f25b4500225aa14a5b62",
+    "答卷SHA256": "42afec49ed63bce534dd51fdf8ef8e50cfee7da84f3442726b5bd9f5d1741ca3",
+    "逐题裁判SHA256": "292c9c660acb68ec96d8758adb9d92467442cedd8f73923d60be6c07907074f3"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C022",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "1751f1d5b364baf43bd3a727fd3d0d0f7029c316ad1c6d728d0337c84186a1cd",
+    "答卷SHA256": "c9ff60a2172e1e7483e51df2b441a56499f62db1803c58319c7a863e23bf88d5",
+    "逐题裁判SHA256": "992f60b3c24b43ae3155c2f01a172770bb0677c3900d640cb26e0f6a481dbb40"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C023",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "f2ca06f1df57335c574d4fdbcc4be48d5df6f80a3e58723740965815fbba3ba3",
+    "答卷SHA256": "bb071bb74750be436ffdb0e0be828f18471a82598d5792c9e3b9669584552737",
+    "逐题裁判SHA256": "0ebe837f536bef2c28bef5f21c1acd02a9303dd1fbb9b64fa82e49880c4659db"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C024",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "e18f7b1091d7835f22a6d3c678b19cc9344dd715ac8fe25a13572b477d872722",
+    "答卷SHA256": "f632f4b47976d5467d36445e37b05cf5137a15ba2f34ce2d20ef7f3ec3c2e5ca",
+    "逐题裁判SHA256": "3f4854e5b7504294adb9c25fee21f133936f1ec02e5bc912538cc192cb44afb5"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C025",
+    "状态": "completed",
+    "实收": 5,
+    "回执SHA256": "036d5de771e959a0fbb12f62facb4d62741472ad84c59764d3bb8275dc6a208d",
+    "答卷SHA256": "d1fad4d56e85b184b1198862b770c1449622b916b521fd3023fde318e83bebbf",
+    "逐题裁判SHA256": "6a5e449bce8c3c167115dcd8292b8bd5fab4566ae7f04290d4ad27b6d073b19d"
+  },
+  {
+    "批次": "date100",
+    "条件": "Ladini 命运矩阵",
+    "公开盘号": "C026",
+    "状态": "submitted_unknown",
+    "实收": 0,
+    "回执SHA256": null
+  }
+]

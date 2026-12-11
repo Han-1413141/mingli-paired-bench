@@ -2,3 +2,5 @@
 *.png binary
 # Preserve source bytes and checksums on both Windows and Linux.
 data/raw/** -text !eol
+data/step-champion/*/* -text !eol
+data/ai-chart-comparison/fatesign-1.0.0/** -text !eol
