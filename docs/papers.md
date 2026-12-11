@@ -11,6 +11,12 @@
 
 可以先看[2015 年原题转写](https://github.com/ChenJiangxi/BaziQA/blob/f101c9cc38bbf3d3a453be5a5da0f0a6fab0b174/data/hkjfma_2015.json)，再看[当年的得奖记录](https://github.com/ChenJiangxi/BaziQA/blob/c62ca451ef53e1e2599f515864625e6df532c698/sources/pages/2015_winners_forum_tid32958.txt)。四份试卷的[完整题号清单](../data/protocols/tracks.json)可下载，八字、紫微两卷另附[各届选手在该卷的分数](../data/human/direct_sets.json)。题目或选项中原本就带有术数术语的条目也有[单独标记](../data/indices/README.md)。
 
+## 想把出生时间和答案来源控制得更严
+
+可以先做 **105 题、22 个命盘**的那份卷。每题采用主办方公布的答案，来源记载了明确的出生钟时。我们还排除了题目已经点出命盘结构、年份区间写反、或少了上一题就读不懂的情况。若接受原题给出的近似时刻，同样的筛法可选到 **308 题、68 个命盘**。两种做法各自都能生成八字卷和紫微卷。
+
+这两份卷是我们重新选的题，不能沿用原赛冠军的整卷分数。命令中的 `--subset` 分别使用 `paired_quality_exact_clock` 和 `paired_quality`。[筛选规则和完整题号](../data/indices/README.md)
+
 ## 香港大赛以外的题
 
 - [术数纵横 2009 年八字擂台原题](https://forum.shusquare.com/forum.php?mod=viewthread&tid=82921&page=1#pid747500)保留了一整盘的 19 道选择题、1 道简答题，以及选手答卷。原赛有送分和酌情判对，程序会把按标准选项算的得分另列出来。

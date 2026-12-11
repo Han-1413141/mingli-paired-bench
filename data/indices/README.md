@@ -54,3 +54,23 @@ python -m mingli_paired.build --source UPSTREAM --output LOCAL
 | 四届百题 | 100 | 83 |
 
 这些筛选集在 `subsets.json` 中以 `_without_explicit_method_cues` 结尾，原题、可选答案和原有计分分母保持不变。已有同题冠军小计的八字 80 题和紫微 45 题分别有 75 题、44 题通过此项筛选。缺少这两个筛后范围的冠军逐题对错记录，因此不能把 46/80、25/45 或整卷 54/100 改写为筛后成绩。
+
+## 两档质量验证卷
+
+两档验证卷均从严格双排题中选择，只收比赛主办方公布答案、题干及选项未命中本版明确术数提示、没有已知题文错误的题目。“官方”指比赛答案的来源。第二档还要求上游生辰资料明确记载钟点（`approximate=false`）。这表示来源标注的时间精度，未另外查验出生证明。
+
+| 传给 `views prepare --subset` 的名称 | 条件初筛 | 可出卷题数 | 命例数 |
+| --- | ---: | ---: | ---: |
+| `paired_quality` | 309 | 308 | 68 |
+| `paired_quality_exact_clock` | 105 | 105 | 22 |
+
+第一档初筛包含 Q110，但其前题 Q109 给出了干支运段，未通过筛选。为让该验证卷在保留题目原义的同时不带入这条提示，第一档去掉 Q110。Q023 与 Q022、Q522 与 Q521 均保留同盘原序。第二档只有 Q522 依赖前题，Q521 已在卷内。原卷保留全部题目。两档筛后的题集合均没有完整的冠军分，不沿用原卷冠军成绩。
+
+下面的命令分别把两轨试卷写入独立目录。
+
+~~~sh
+python -m mingli_paired.views prepare --root LOCAL --subset paired_quality --track bazi --form original --out LOCAL/forms/quality-bazi
+python -m mingli_paired.views prepare --root LOCAL --subset paired_quality --track ziwei --form original --out LOCAL/forms/quality-ziwei
+~~~
+
+把 `--subset` 改为 `paired_quality_exact_clock` 并选用新目录，即可生成第二档。两轨沿用同一批题干、选项与顺序。

@@ -60,6 +60,29 @@ class CompilerTests(unittest.TestCase):
         self.assertEqual((["ganzhi_luck_period"], True),
                          compiler.source_cues("Q160", "大运的运气", {"A":"甲申 1901–1910"}))
 
+    def test_quality_filter_preserves_only_eligible_same_case_prefixes(self):
+        rows = []
+        def sample(qid, cid="u", **extra):
+            row = dict(item_id=qid, case_id=cid, paired_issues=[], source_issues=[],
+                       explicit_method_cues=[], answer_source="official", depends_on_item_ids=[])
+            row.update(extra)
+            rows.append(row)
+        sample("A", explicit_method_cues=["period"])
+        sample("B", depends_on_item_ids=["A"])
+        sample("C", depends_on_item_ids=["B"])
+        sample("D", paired_issues=["place"])
+        sample("E", answer_source="secondary")
+        sample("F", source_issues=["erratum"])
+        sample("G")
+        sample("H", depends_on_item_ids=["G"])
+        sample("I", cid="v")
+        cases = {cid: {"profile": {"birth": {"approximate": approximate}}}
+                 for cid, approximate in (("u", False), ("v", True))}
+        for exact, expected in ((False, ["G","H","I"]), (True, ["G","H"])):
+            ids, info = compiler.quality_subset(rows, cases, exact_clock=exact)
+            self.assertEqual(ids, expected)
+            self.assertEqual(info["excluded_missing_prerequisite"], {"B":["A"], "C":["B"]})
+
     def test_byte_lock(self):
         with tempfile.TemporaryDirectory() as name:
             root = Path(name)
@@ -87,7 +110,8 @@ class CompilerTests(unittest.TestCase):
         self.assertEqual({"Q023": ["Q022"], "Q110": ["Q109"], "Q522": ["Q521"]}, depends)
         sets = json.loads((public / "subsets.json").read_bytes())
         for key, size in [("native_bazi", 290), ("native_ziwei", 130), ("paired_strict", 511),
-                          ("champion100", 100), ("raw_champion389", 389), ("raw_champion429", 429)]:
+                          ("champion100", 100), ("raw_champion389", 389), ("raw_champion429", 429),
+                          ("paired_quality", 308), ("paired_quality_exact_clock", 105)]:
             self.assertEqual(len(set(sets[key])), size)
         self.assertFalse(set(sets["native_bazi"]) & set(sets["native_ziwei"]))
 

@@ -27,7 +27,27 @@
     "native_ziwei_without_explicit_method_cues": 114,
     "paired_strict_without_explicit_method_cues": 473,
     "native_bazi_paired_strict_without_explicit_method_cues": 265,
-    "native_ziwei_paired_strict_without_explicit_method_cues": 109
+    "native_ziwei_paired_strict_without_explicit_method_cues": 109,
+    "paired_quality": 308,
+    "paired_quality_exact_clock": 105
+  },
+  "quality_subsets": {
+    "paired_quality": {
+      "candidates": 309,
+      "questions": 308,
+      "cases": 68,
+      "excluded_missing_prerequisite": {
+        "Q110": [
+          "Q109"
+        ]
+      }
+    },
+    "paired_quality_exact_clock": {
+      "candidates": 105,
+      "questions": 105,
+      "cases": 22,
+      "excluded_missing_prerequisite": {}
+    }
   },
   "options": {
     "4": 526,

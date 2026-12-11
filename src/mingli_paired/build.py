@@ -303,6 +303,33 @@ def compile_bank(source):
     return cases, items, keys, same_text
 
 
+def quality_subset(items, cases_by_id, *, exact_clock):
+    """Retain only publishable question IDs whose same-case prerequisites survive."""
+    selected = []
+    available = defaultdict(set)
+    missing_context = {}
+    candidates = 0
+    for row in items:  # The source order was checked in compile_bank.
+        case_id = row["case_id"]
+        if (row["paired_issues"] or row["source_issues"] or row["explicit_method_cues"]
+                or row["answer_source"] != "official"):
+            continue
+        birth = cases_by_id[case_id]["profile"]["birth"]
+        if exact_clock and birth["approximate"] is not False:
+            continue
+        candidates += 1
+        missing = [qid for qid in row["depends_on_item_ids"] if qid not in available[case_id]]
+        if missing:
+            missing_context[row["item_id"]] = missing
+            continue
+        selected.append(row["item_id"])
+        available[case_id].add(row["item_id"])
+    counts = dict(candidates=candidates, questions=len(selected),
+                  cases=sum(bool(ids) for ids in available.values()),
+                  excluded_missing_prerequisite=missing_context)
+    return selected, counts
+
+
 def build(source, output, public_index=None):
     source, output = Path(source).resolve(), Path(output).resolve()
     project = Path(__file__).resolve().parents[2]
@@ -340,6 +367,9 @@ def build(source, output, public_index=None):
         membership = set(subsets[group])
         subsets[f"{group}_without_explicit_method_cues"] = ids(
             lambda r: r["item_id"] in membership and not r["explicit_method_cues"])
+    quality = {}
+    for name, exact_clock in (("paired_quality", False), ("paired_quality_exact_clock", True)):
+        subsets[name], quality[name] = quality_subset(items, lookup, exact_clock=exact_clock)
     cue_index = dict(version=CUE_VERSION, categories=CUE_LABELS,
                      items_by_category={label: ids(lambda r: label in r["explicit_method_cues"])
                                         for label in CUE_LABELS},
@@ -351,6 +381,7 @@ def build(source, output, public_index=None):
                    records=len(items), cases=len(cases), official_groups=len({c["official_group"] for c in cases}),
                    split_clusters=len({c["split_cluster"] for c in cases}),
                    subset_counts={k: len(v) for k,v in subsets.items()},
+                   quality_subsets=quality,
                    options=dict(sorted(Counter(r["option_count"] for r in items).items())),
                    answer_sources=dict(sorted(Counter(r["answer_source"] for r in keys).items())),
                    accepted_answer_count=dict(sorted(Counter(len(r["accepted_answers"]) for r in keys).items())),
