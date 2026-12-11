@@ -1,0 +1,74 @@
+{
+  "case": "C011",
+  "items": [
+    "Q045",
+    "Q046",
+    "Q047",
+    "Q048",
+    "Q049"
+  ],
+  "unique_items": 5,
+  "model": "step-5",
+  "effort": "max",
+  "groups_with_complete_answers": {
+    "human_design": {
+      "answered": 5,
+      "abstain": 0,
+      "correct": 1,
+      "receipt_sha256": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
+    },
+    "weton": {
+      "answered": 0,
+      "abstain": 5,
+      "correct": 0
+    },
+    "mahabote": {
+      "answered": 5,
+      "abstain": 0,
+      "correct": 3
+    },
+    "bazi": {
+      "answered": 5,
+      "abstain": 0,
+      "correct": 0,
+      "receipt_sha256": "780571e5dfc225e4db5c240df5ce742a336c5cb934ae7b09b34b9947b82402e4"
+    },
+    "ziwei": {
+      "answered": 5,
+      "abstain": 0,
+      "correct": 3,
+      "receipt_sha256": "7e43f94a7afd516c9a7e99eef20d2c273a393e86e0227ed7ab3004ada5927cdf"
+    },
+    "dangsaju": {
+      "answered": 5,
+      "abstain": 0,
+      "correct": 0,
+      "receipt_sha256": "64dd613a7126844d05d18eb0367dfe2ae3ac3603e8e3731115c79c93c949b37a"
+    },
+    "maya": {
+      "answered": 0,
+      "abstain": 5,
+      "correct": 0,
+      "receipt_sha256": "0f62d130dd14f76498944f119c4b269266be0b54eed80d7c675dca4555c49217"
+    },
+    "no_chart": {
+      "answered": 0,
+      "abstain": 5,
+      "correct": 0,
+      "receipt_sha256": "0e9fb2cf4cc5e06ae790dc4bbfcdb986ddd424e2e1b0802ca923051b8bf74614"
+    }
+  },
+  "human_design_terminal": {
+    "http_status": 200,
+    "finish_reason": "stop",
+    "done": true,
+    "frames": 17349,
+    "response_bytes": 8032786,
+    "end_utc": "2026-12-11T07:37:53.951525+00:00"
+  },
+  "frozen_inputs_sha256": {
+    "common_score": "61651b7025118db9631c1a0b75a9fe118979a934ff8a8ac43386306980d38dc1",
+    "southeast_score": "500ddae77af0de445bcff632502368004bcaea67d6c13b09d0f7bc8a78d94e6d",
+    "human_design_receipt": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
+  }
+}

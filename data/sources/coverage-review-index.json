@@ -5,7 +5,7 @@
     "systems-east-asia.json": "76ec7f0653724a385ec9d4d17b3121c060e92496f250dd44c2a506f78db44806",
     "systems-south-asia.json": "e2011c6339c8786f1d50909bfa70bc783045c69c1b77245767372cdb6665f749",
     "systems-global.json": "424cd95cd43227871d00511b0834e972d08c086fad0130743cc60a741d177c61",
-    "coverage-review-register.json": "3e6f45c6b9bc2aee06a80b68eb96883673c395022cc8e1ed95581dac7c9644ad",
+    "coverage-review-register.json": "5d587483191ad39c04c126afec96f086e5a052d5b477d33d94fe0f75c54ced4b",
     "coverage-review-decisions-asia.json": "d62c67731c2521b8d044fb4a61cf1230c49655587cd2b7438349973b623c1b67",
     "coverage-review-decisions-china.json": "6ef6e7a8a01070fbe97cba0b295ec5de4b0cd30f31e3824cf6a3ee4877b136ef",
     "coverage-review-decisions-liuren.json": "5f5e6a707d1524f8845ee07e3b4bf55d2bdbcd22c6ebd9e6d8443344c3086f75",
@@ -26,6 +26,8 @@
     "reference": "资料已登记",
     "frozen": "已有闭卷题包",
     "handoff": "首盘已交调度",
+    "attempted": "提交状态待确认",
+    "technical": "已提交，技术中断",
     "received": "至少一盘已收完整终答"
   },
   "condition_evidence": {
@@ -83,8 +85,67 @@
             "path": "migration/step-natal-v1/runs/bazi/C012/native/receipt.json",
             "sha256": "892c5299f470793a7dc98ef0fe77e893a12eeb8c923a6bb47fe26023b9ff4f47"
           }
+        },
+        {
+          "model": "step-5",
+          "case": "C086",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/bazi/C086/answer.json",
+            "sha256": "ad5dbaf552845d184de1724cc0fbb9f59e8a723290be14b9f1727607d9efa263"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/bazi/C086/native/receipt.json",
+            "sha256": "252424962c62d24d4c5a769ba5b9738b11bd2681abfc852017ef713b2e83ce43"
+          }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/registration.json",
+            "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+          },
+          {
+            "path": "migration/step-natal-v1/registration.json",
+            "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+          }
+        ],
+        "other_attempts": [
+          {
+            "model": "gpt-6.2-astra",
+            "case": "C012",
+            "status": "provider_failure",
+            "http": 200,
+            "evidence": {
+              "path": "migration/runs/bazi/C012/r1-01.receipt.json",
+              "sha256": "727723c0d09be23de2b819c27fa331462f455aa253609634502a87a0c9b43a2c"
+            }
+          }
+        ],
+        "counts": {
+          "planned": 12,
+          "submitted": 5,
+          "completed": 4,
+          "interrupted": 0,
+          "provider_failure": 1,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 7,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "ziwei": {
       "name": "香港六例的紫微斗数盘",
@@ -140,8 +201,56 @@
             "path": "migration/step-natal-v1/runs/ziwei/C012/native/receipt.json",
             "sha256": "3f18189c58e60bf26e009935eb0e888a77cdfebb8570d9f38273b032993b758c"
           }
+        },
+        {
+          "model": "step-5",
+          "case": "C086",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/ziwei/C086/answer.json",
+            "sha256": "f155518de090dd83a59be9c87f33ec136b64e16c1b06c3d757a6739454e24715"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/ziwei/C086/native/receipt.json",
+            "sha256": "9791cae2ae14610caa8d474a2dd7893c824a2b13f6d8b2a471f6e19a4612e7fd"
+          }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/registration.json",
+            "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+          },
+          {
+            "path": "migration/step-natal-v1/registration.json",
+            "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 4,
+          "completed": 4,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 8,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "western": {
       "name": "香港六例的西洋回归黄道整宫盘",
@@ -198,7 +307,64 @@
             "sha256": "3800dc8381aaaa5efc658800b6ce0a0652ce63f2d4172b3afd494e1bb1742245"
           }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/registration.json",
+            "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+          },
+          {
+            "path": "migration/step-natal-v1/registration.json",
+            "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+          }
+        ],
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C011",
+            "status": "interrupted",
+            "http": 200,
+            "evidence": {
+              "path": "migration/step-natal-v1/runs/western/C011/native/receipt.json",
+              "sha256": "f3d5184074ddfd666657ad92963df860db0eea3e36139ae333ebd84bd5955b55"
+            }
+          },
+          {
+            "model": "step-5",
+            "case": "C086",
+            "status": "pre_submission_failure",
+            "http": null,
+            "evidence": {
+              "path": "migration/step-natal-v1/runs/western/C086/pre_submission_evidence.json",
+              "sha256": "9eddf5dce82fdc404a0558b3a6d594076ffdbdc7c60d7d55db7911672ee556ed"
+            }
+          }
+        ],
+        "counts": {
+          "planned": 12,
+          "submitted": 4,
+          "completed": 3,
+          "interrupted": 1,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 8,
+          "pre_submission_failure": 1
+        }
+      }
     },
     "jyotish": {
       "name": "香港六例的印度 Lahiri 本命盘",
@@ -232,6 +398,18 @@
           }
         },
         {
+          "model": "gpt-6.2-astra",
+          "case": "C012",
+          "answer": {
+            "path": "migration/runs/jyotish/C012/answer.json",
+            "sha256": "85de14e76c43e5aa4852bc9a0ff9acda34cb71baaccd1b37747cee8a0f07fded"
+          },
+          "receipt": {
+            "path": "migration/runs/jyotish/C012/r1-01.receipt.json",
+            "sha256": "df68977581e19a1ae6d95587cf3b8818feb3b1bd4f529bbe31035de63a78a5fc"
+          }
+        },
+        {
           "model": "step-5",
           "case": "C012",
           "answer": {
@@ -243,7 +421,64 @@
             "sha256": "8960e9228c584773205f692db4eb4e4916f3e3872ac8d3da5100e501907ded63"
           }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/registration.json",
+            "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+          },
+          {
+            "path": "migration/step-natal-v1/registration.json",
+            "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+          }
+        ],
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C011",
+            "status": "interrupted",
+            "http": 200,
+            "evidence": {
+              "path": "migration/step-natal-v1/runs/jyotish/C011/native/receipt.json",
+              "sha256": "37b92855a6569131ba4f22f32fa329ccac69bcb3efc2207ac682b53bdd99eef8"
+            }
+          },
+          {
+            "model": "step-5",
+            "case": "C086",
+            "status": "pre_submission_failure",
+            "http": null,
+            "evidence": {
+              "path": "migration/step-natal-v1/runs/jyotish/C086/pre_submission_evidence.json",
+              "sha256": "21f6a1a21bcf3c505856a96ac3e4e664a189eaaa26fc5bbdd2ec4fd55473ae55"
+            }
+          }
+        ],
+        "counts": {
+          "planned": 12,
+          "submitted": 4,
+          "completed": 3,
+          "interrupted": 1,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 8,
+          "pre_submission_failure": 1
+        }
+      }
     },
     "dangsaju": {
       "name": "韩国唐四柱四星",
@@ -348,7 +583,54 @@
             "sha256": "c7df7dc71ee789a36093252d684a938438feffc22d057ec4b238f279213cd628"
           }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/calendar/dangsaju/registration.json",
+            "sha256": "7bbbc82f0125dd23f23538bbdd13d4a6d92baa6b3cc8a7f06480af9aa86cc80e"
+          },
+          {
+            "path": "migration/step-natal-v1/registration.json",
+            "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+          }
+        ],
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C086",
+            "status": "in_progress",
+            "http": null,
+            "evidence": {
+              "path": "migration/step-natal-v1/runs/dangsaju/C086/native/dispatch.json",
+              "sha256": "7426f3f291345f106e59bf594d49c32fbedd0f2462a73114535adbe76e67e7e3"
+            }
+          }
+        ],
+        "counts": {
+          "planned": 12,
+          "submitted": 8,
+          "completed": 7,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 1,
+          "unconfirmed": 0,
+          "unsubmitted": 4,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "maya": {
       "name": "玛雅历日",
@@ -454,7 +736,43 @@
             "sha256": "fb99cd949adf16f580a19b4480364554b6942f8d602de3bd16f4c2dbee233dd2"
           }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/maya/official/registration.json",
+            "sha256": "af1ce188890b01cfe6592178f3a63154ecf782dc57b3be0521fffdca6dfb96b2"
+          },
+          {
+            "path": "migration/step-natal-v1/registration.json",
+            "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 7,
+          "completed": 7,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 5,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "mahabote": {
       "name": "缅甸 Mahabote 七类生日",
@@ -499,7 +817,43 @@
             "sha256": "4b489ccd2aa56988fc54008e0c7e7950d12bf13d6f18a8d11af1c886558ca1fb"
           }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/south-asia/official-astra/mahabote/registration.json",
+            "sha256": "848a2a4ae4e03a862204d97a798d9d629a249c7557f9cda658cb64ad586c5623"
+          },
+          {
+            "path": "migration/south-asia/official-step/registration.json",
+            "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 2,
+          "completed": 2,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 10,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "weton": {
       "name": "爪哇 Weton 日落换日",
@@ -533,11 +887,47 @@
             "sha256": "0f2f84ffb95fdd98bcea385d06dc9e4ebb9066b887dda65b2cdf0c4d8f14033e"
           }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/south-asia/official-astra/weton/registration.json",
+            "sha256": "bcfab4654f7fd357685fbfeacb8a42d8fa25b9fccf447f0bb3fe82d84e86fee3"
+          },
+          {
+            "path": "migration/south-asia/official-step/registration.json",
+            "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 1,
+          "completed": 1,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 11,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "pawukon": {
       "name": "巴厘 Pawukon 日出换日",
-      "status": "frozen",
+      "status": "attempted",
       "public_guide": "docs/southeast-calendars.md",
       "proofs": {
         "protocol": {
@@ -549,11 +939,59 @@
           "sha256": "28e9e8c2cc3ad6ee6781280224df0eaccd980488db64977ec9de148f0c90c2d9"
         }
       },
-      "completed_cases": []
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/south-asia/official-astra/pawukon/registration.json",
+            "sha256": "b97e6100efae2870ea3c719640ec20b9b89c858f04ccb36a9eb8a0bfb6389cc2"
+          },
+          {
+            "path": "migration/south-asia/official-step/registration.json",
+            "sha256": "57d81ea0ab14f899cf08d1643bb69881d742a824724d221282d6802759bf7b04"
+          }
+        ],
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C011",
+            "status": "unconfirmed",
+            "http": null,
+            "evidence": {
+              "path": "migration/south-asia/official-step/runs/pawukon/C011/native/receipt.json",
+              "sha256": "20837da47b5e2b21cfab842e37ab5bbc88d60852afd6557226e8076cddea6042"
+            }
+          }
+        ],
+        "counts": {
+          "planned": 12,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 1,
+          "unsubmitted": 11,
+          "pre_submission_failure": 0
+        }
+      },
+      "note": "Step-5 的 C011 留有传输尝试记录，未取得服务端回执，保留提交未确认状态。"
     },
     "qizheng": {
       "name": "七政四余 Moira 回归黄道 360 度制",
-      "status": "handoff",
+      "status": "technical",
       "public_guide": "data/protocols/qizheng-moira.json",
       "proofs": {
         "protocol": {
@@ -565,7 +1003,55 @@
           "sha256": "5f77fc3a712434227e4def466d7061dbb3360b32bccb25db9f44cbb76b76f201"
         }
       },
-      "note": "香港六例共 30 题。每盘含十一曜，独立复核的 66 个宿名全部一致。首盘已交调度。"
+      "note": "香港六例共 30 题。每盘含十一曜，独立复核的 66 个宿名全部一致。Step-5 的 C011 收到 HTTP 200，随后流中断，未收到五题终答。该盘另行登记的技术补测在快照时尚未提交。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/registration.json",
+            "sha256": "894a79579bef75e912610b807c35d3510cdaf0e6c1faf629284445344f28ecac"
+          },
+          {
+            "path": "migration/birth_systems/step_independent/registration.json",
+            "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+          }
+        ],
+        "other_attempts": [
+          {
+            "model": "step-5",
+            "case": "C011",
+            "status": "interrupted",
+            "http": 200,
+            "evidence": {
+              "path": "migration/birth_systems/runs/step/qizheng_moira/C011/native/receipt.json",
+              "sha256": "18ca124db6ddf1b647b04b253cb26b8124df2dfa15aebb05bbe595f820a51755"
+            }
+          }
+        ],
+        "counts": {
+          "planned": 12,
+          "submitted": 1,
+          "completed": 0,
+          "interrupted": 1,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 11,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "paulus-seven-lots": {
       "name": "保罗七点",
@@ -577,7 +1063,44 @@
           "sha256": "8b4b55e9c8b3456ae805b9a21d71ee25339c6974bf454f608ae702c1df11e0b8"
         }
       },
-      "note": "香港六例沿用 30 道原题，另制 305 个档案例。首盘已交调度。"
+      "note": "香港六例沿用 30 道原题，另制 305 个档案例。首盘已交调度。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/registration.json",
+            "sha256": "894a79579bef75e912610b807c35d3510cdaf0e6c1faf629284445344f28ecac"
+          },
+          {
+            "path": "migration/birth_systems/step_independent/registration.json",
+            "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 12,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "biruni-firdaria": {
       "name": "比鲁尼法达",
@@ -589,7 +1112,44 @@
           "sha256": "38ecbf2ee1cf0a6c2b9d29b99f741dab5d83e7d3e3e83ca6adc763dc19211d6a"
         }
       },
-      "note": "香港六例沿用 30 道原题，另制 305 个档案例。首盘已交调度。"
+      "note": "香港六例沿用 30 道原题，另制 305 个档案例。首盘已交调度。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/registration.json",
+            "sha256": "894a79579bef75e912610b807c35d3510cdaf0e6c1faf629284445344f28ecac"
+          },
+          {
+            "path": "migration/birth_systems/step_independent/registration.json",
+            "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 12,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "kyusei_kigaku": {
       "name": "日本九星气学本命星和月命星",
@@ -605,7 +1165,44 @@
           "sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45"
         }
       },
-      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。"
+      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/registration.json",
+            "sha256": "894a79579bef75e912610b807c35d3510cdaf0e6c1faf629284445344f28ecac"
+          },
+          {
+            "path": "migration/birth_systems/step_independent/registration.json",
+            "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 12,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "sukuyo_honmei": {
       "name": "日本宿曜二十七宿本命宿",
@@ -621,7 +1218,44 @@
           "sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45"
         }
       },
-      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。"
+      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/registration.json",
+            "sha256": "894a79579bef75e912610b807c35d3510cdaf0e6c1faf629284445344f28ecac"
+          },
+          {
+            "path": "migration/birth_systems/step_independent/registration.json",
+            "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 12,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "tibetan_mewa": {
       "name": "藏式年属与年九宫数",
@@ -633,7 +1267,39 @@
           "sha256": "aa19a29b732655771962fe0deef4b2f33ae18d5153b922332603b9717963000f"
         }
       },
-      "note": "香港六例共 30 题。"
+      "note": "香港六例共 30 题。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/step_methods/registration.json",
+            "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 6,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 6,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "vimshottari": {
       "name": "印度 Vimśottarī 大运与分运",
@@ -645,19 +1311,109 @@
           "sha256": "aa19a29b732655771962fe0deef4b2f33ae18d5153b922332603b9717963000f"
         }
       },
-      "note": "香港六例共 30 题。"
+      "note": "香港六例共 30 题。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/step_methods/registration.json",
+            "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 6,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 6,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "human_design": {
       "name": "人类图双时点闸门及爻位",
-      "status": "handoff",
+      "status": "received",
       "public_guide": "docs/human-design.md",
       "proofs": {
         "protocol": {
           "path": "human-design-v1/hong-kong/manifest.json",
           "sha256": "f8a3c56c239eb337127acc53fcf689d7c86e74b6046256b3a27faebc761f4418"
+        },
+        "receipt": {
+          "path": "migration/birth_systems/runs/step/human_design/C011/native/receipt.json",
+          "sha256": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
+        },
+        "answer": {
+          "path": "migration/birth_systems/runs/step/human_design/C011/answer.json",
+          "sha256": "7fc72c13515d4d103d25689ca1d5be992288810a1169dbad1ec2f71720911987"
         }
       },
-      "note": "香港六例的 156 个激活位置经两套计算核对一致。法国 305 盘中的 12 项边界结果降低精度或留空。首盘 C011 已交调度。"
+      "note": "香港六例的 156 个激活位置经两套计算核对一致。法国 305 盘中的 12 项边界结果降低精度或留空。Step-5 的 C011 于北京时间 15:37:53 完整回收，五题均有合法选项。",
+      "completed_cases": [
+        {
+          "model": "step-5",
+          "case": "C011",
+          "answer": {
+            "path": "migration/birth_systems/runs/step/human_design/C011/answer.json",
+            "sha256": "7fc72c13515d4d103d25689ca1d5be992288810a1169dbad1ec2f71720911987"
+          },
+          "receipt": {
+            "path": "migration/birth_systems/runs/step/human_design/C011/native/receipt.json",
+            "sha256": "65c81d63166b9f0c5c5cf812d59c7144ed04352a6df79dc496c9f9dd843a2ee6"
+          }
+        }
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/registration.json",
+            "sha256": "894a79579bef75e912610b807c35d3510cdaf0e6c1faf629284445344f28ecac"
+          },
+          {
+            "path": "migration/birth_systems/step_independent/registration.json",
+            "sha256": "14bcec81d821e44ec33791c2548602b5297844d964fa8368e94b54557585379c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 1,
+          "completed": 1,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 11,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "modern_life_path": {
       "name": "现代生命灵数",
@@ -673,7 +1429,39 @@
           "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
         }
       },
-      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。"
+      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/step_methods/registration.json",
+            "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 6,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 6,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "modern_cardology": {
       "name": "Cardology 生日牌",
@@ -689,7 +1477,39 @@
           "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
         }
       },
-      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。"
+      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/step_methods/registration.json",
+            "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 6,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 6,
+          "pre_submission_failure": 0
+        }
+      }
     },
     "modern_ladini": {
       "name": "Ladini 命运矩阵",
@@ -705,7 +1525,39 @@
           "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
         }
       },
-      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。"
+      "note": "香港 30 道题、档案 305 道题均沿用原题。已交接 C011 请求。",
+      "completed_cases": [],
+      "execution": {
+        "planned_models": [
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/birth_systems/step_methods/registration.json",
+            "sha256": "f1a8052530cd2826862a528eac92b18b62678b8bd5a577653fe0c4cf60fdc50c"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 6,
+          "submitted": 0,
+          "completed": 0,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 6,
+          "pre_submission_failure": 0
+        }
+      }
     }
   },
   "controls": {
@@ -763,11 +1615,77 @@
             "path": "migration/step-natal-v1/runs/no_chart/C012/native/receipt.json",
             "sha256": "3ae6764b9835eb8c07e065a590d802c2f7e3135888ac71e3901636b720fd7ac4"
           }
+        },
+        {
+          "model": "step-5",
+          "case": "C086",
+          "answer": {
+            "path": "migration/step-natal-v1/runs/no_chart/C086/answer.json",
+            "sha256": "a441ba82840c8bf56d07cbdabef26dfa06fe54fb0be4134d7dc6668ce3af1211"
+          },
+          "receipt": {
+            "path": "migration/step-natal-v1/runs/no_chart/C086/native/receipt.json",
+            "sha256": "7d18ff7920262622172ea1278cd4025ae1bd1279e9aead19353ab543ad897f91"
+          }
         }
-      ]
+      ],
+      "execution": {
+        "planned_models": [
+          "gpt-6.2-astra",
+          "step-5"
+        ],
+        "planned_cases": [
+          "C011",
+          "C012",
+          "C086",
+          "C092",
+          "C110",
+          "C111"
+        ],
+        "registration_proofs": [
+          {
+            "path": "migration/registration.json",
+            "sha256": "80c274450256cfa3c9a373d2290e7b7a53e5cfc378621afd1436f43e4309937c"
+          },
+          {
+            "path": "migration/step-natal-v1/registration.json",
+            "sha256": "9e0759e7f987268ba2702b4df6ff99ad8cc2ea1c36676f1bc44288a2c51c5992"
+          }
+        ],
+        "other_attempts": [],
+        "counts": {
+          "planned": 12,
+          "submitted": 4,
+          "completed": 4,
+          "interrupted": 0,
+          "provider_failure": 0,
+          "in_progress": 0,
+          "unconfirmed": 0,
+          "unsubmitted": 8,
+          "pre_submission_failure": 0
+        }
+      }
     }
   },
-  "receipt_snapshot": "2026-12-11 14:56（北京时间）",
+  "receipt_snapshot": "2026-12-11 15:41:09（北京时间）",
+  "account_stop": {
+    "model": "gpt-6.2-astra",
+    "at": "2026-12-11 15:11:30（北京时间）",
+    "proof": {
+      "path": "migration/results/official-astra-account-stop-20261211.json",
+      "sha256": "eab7fcc4af807c191d90d85fceaf81d2fe431033852df8b836c599d1ea2fc8db"
+    }
+  },
+  "separate_makeup": {
+    "track": "qizheng",
+    "case": "C011",
+    "planned": 1,
+    "submitted": 0,
+    "proof": {
+      "path": "migration/birth_systems/step_technical/registration.json",
+      "sha256": "903a4ffba9c48b38a6262029986e76b7a98cba0c33a038a3743a7d173daadf70"
+    }
+  },
   "source_notes": [
     {
       "subject": "常用姓名数的人格描述",

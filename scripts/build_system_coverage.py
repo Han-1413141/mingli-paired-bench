@@ -21,7 +21,9 @@ REGIONS = {
     "global": "欧洲、中东、非洲、美洲和近现代流派",
 }
 KINDS = {"family": "体系家族", "method": "具体方法", "branch": "分支或地方版本", "collection": "文献或并列条目"}
-STAGES = {"reference": "资料已登记", "frozen": "已有闭卷题包", "handoff": "首盘已交调度", "received": "至少一盘已收完整终答"}
+STAGES = {"reference": "资料已登记", "frozen": "已有闭卷题包", "handoff": "首盘已交调度",
+          "attempted": "提交状态待确认", "technical": "已提交，技术中断", "received": "至少一盘已收完整终答"}
+ATTEMPT_STATES = {"interrupted", "provider_failure", "in_progress", "unconfirmed", "pre_submission_failure"}
 RELATIONS = {"branch_of": "所属传统", "regional_variant": "地方版本所本", "shares_concepts": "共享概念",
              "compare": "参照比较", "associated": "相关", "source_overlap": "来源交叉"}
 CALCULATION = {"documented":"资料已录","specified":"规则已说明","implemented":"已有计算实现","verified":"计算结果已核对"}
@@ -77,6 +79,36 @@ def add_review(row, change, origin):
     for key in ("kind","calculation"):
         if key in change:
             row[key] = change[key]
+
+
+def execution_counts(condition):
+    execution = condition["execution"]
+    models = execution["planned_models"]
+    cases = execution["planned_cases"]
+    planned = {(model,case) for model in models for case in cases}
+    complete = condition["completed_cases"]
+    attempts = execution["other_attempts"]
+    slots = [(r["model"],r["case"]) for r in [*complete,*attempts]]
+    require(len(models)==len(set(models)) and len(cases)==len(set(cases))==6, "香港卷登记模型或命例重复")
+    require(len(slots)==len(set(slots)) and set(slots)<=planned, "收件重复或超出登记范围")
+    states = Counter(r["status"] for r in attempts)
+    require(states.keys()<=ATTEMPT_STATES, "未知的派发状态")
+    sent = len(complete)+states["interrupted"]+states["provider_failure"]+states["in_progress"]
+    unsubmitted = len(planned)-sent-states["unconfirmed"]
+    return {"planned":len(planned), "submitted":sent, "completed":len(complete),
+            "interrupted":states["interrupted"], "provider_failure":states["provider_failure"],
+            "in_progress":states["in_progress"], "unconfirmed":states["unconfirmed"],
+            "unsubmitted":unsubmitted, "pre_submission_failure":states["pre_submission_failure"]}
+
+
+def local_proofs(condition):
+    evidence = list(condition["proofs"].values())
+    for row in condition.get("completed_cases",[]):
+        evidence.extend([row["receipt"],row["answer"]])
+    execution = condition["execution"]
+    evidence.extend(execution["registration_proofs"])
+    evidence.extend(row["evidence"] for row in execution["other_attempts"])
+    return evidence
 
 
 def build():
@@ -170,8 +202,8 @@ def build():
         require(len(slots)==len(set(slots)),f"重复同模型同盘终答 {key}")
         if completions:
             require(stage=="received",f"收件状态不一致 {key}")
-        evidence = list(proofs.values()) + [r[f] for r in completions for f in ("answer","receipt")]
-        for proof in evidence:
+        condition["execution"]["counts"] = execution_counts(condition)
+        for proof in local_proofs(condition):
             path = Path(proof["path"])
             require(not path.is_absolute() and ".." not in path.parts and re.fullmatch("[0-9a-f]{64}",proof["sha256"]),
                     f"证据定位有误 {key}")
@@ -179,6 +211,7 @@ def build():
             "original_rows":sum(sum(map(len,classes.values())) for classes in register["classes"].values()),
             "total_rows":len(rows),"kinds":KINDS,"stages":STAGES,"condition_evidence":conditions,
             "controls":controls,"receipt_snapshot":register.get("receipt_snapshot"),
+            "account_stop":register["account_stop"],"separate_makeup":register["separate_makeup"],
             "source_notes":source_notes,"rows":list(rows.values())}
 
 
@@ -196,6 +229,9 @@ def doc(index):
     counts = Counter(e["kind"] for e in entries)
     received_conditions = [item for item in conditions.values() if item.get("completed_cases")]
     full_answers = sum(len(item["completed_cases"]) for item in received_conditions)
+    totals = Counter()
+    for item in conditions.values():
+        totals.update(item["execution"]["counts"])
     lines=["# 术数普查索引","",
            f"截至 {index['as_of']}，三份地区原表共有 {index['original_rows']} 行，当前索引共 {len(entries)} 行。按每行在原表中的主要用途，分为"+
            "、".join(f"{label} {counts[key]} 行" for key,label in KINDS.items())+"。同一传统可以有多个分支，一行馆藏也可以记录多种实践。条目数不能当作已制成试卷的方法数。",
@@ -209,13 +245,17 @@ def doc(index):
            "想找真实卦例、抽牌记录或起问时刻，可以查[占卜试卷与术数对照](divination-crosswalk.md)。其中列出另一个公开题库收录的原案、可做同案重排的方法，以及能与参赛者直接比较的题目。", "",
            "## 香港闭卷目前测到哪里", "",
            "香港六例沿用同一批 30 道经历题。每个配置分别核对冻结题包、原生完成回执和同盘终答。显式弃答也计为收件。同一人的同一道题在不同卷出现，仍按一道原题统计。", "",
-           f"截至 {index['receipt_snapshot']}，香港卷已准备 {len(conditions)} 种有盘或生日算法的测试条件，其中 {len(received_conditions)} 种已收到模型的完整答复，共 {full_answers} 份，每份五题。无盘对照另计。","",
-           "|具体配置|进度|完整终答盘数|依据|","|---|---|---|---|"]
+           f"截至 {index['receipt_snapshot']}，{len(conditions)} 种有盘或生日算法的条件共登记 {totals['planned']} 个模型与命盘组合，已确认提交 {totals['submitted']} 个。其中 {len(received_conditions)} 种条件已收到完整终答，共 {full_answers} 盘，每盘五题。无盘对照另计。","",
+           f"OpenAI 于 {index['account_stop']['at']} 因账户余额耗尽停止派发。已登记的六例包括需等待首盘验收才可派发的后五例。表中“已提交”包含完整终答、流中断、服务端失败及仍在收件的盘。“提交未确认”另列。已证实在提交前中断的 {totals['pre_submission_failure']} 盘计入“未派”。","",
+           "|具体配置|登记盘次|已提交|完整终答|流中断|服务端失败|在途|提交未确认|未派|依据|","|---|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
     for item in conditions.values():
-        lines.append(f"|{cell(item['name'])}|{STAGES[item['status']]}|{len(item.get('completed_cases',[]))}|{cell(item.get('note',''))} [方法或规约](../{item['public_guide']})|")
+        counts = item["execution"]["counts"]
+        numbers = "|".join(str(counts[key]) for key in ("planned","submitted","completed","interrupted","provider_failure","in_progress","unconfirmed","unsubmitted"))
+        lines.append(f"|{cell(item['name'])}|{numbers}|{cell(item.get('note',''))} [方法或规约](../{item['public_guide']})|")
     for control in index["controls"].values():
         n = len(control.get("completed_cases",[]))
-        lines.extend(["",f"**{cell(control['name'])}** 沿用相同六例和 30 道题，另计 {n} 份完整终答（{5*n} 个作答题位）。[对照设计](../{control['public_guide']})"])
+        count=control["execution"]["counts"]
+        lines.extend(["",f"**{cell(control['name'])}** 沿用相同六例和 30 道题，另登记 {count['planned']} 盘次，已提交 {count['submitted']} 盘，完整终答 {n} 盘（{5*n} 个作答题位），未派 {count['unsubmitted']} 盘。[对照设计](../{control['public_guide']})"])
     lines.extend(["","[七政四余](#sys-east-asia-EA03) 的进度只覆盖上表的 Moira 版本。[人类图](#sys-global-hd) 的双时点盘也已具备独立计算校验。两项的闭卷进度与收件证据分别登记。","",
                   "## 地区条目","","资料已登记表示本次索引只列到文献或方法来源。已有闭卷题包表示已留存成套试题和规则。首盘已交调度与已收完整终答分别登记。",""])
     groups = list(dict.fromkeys(r["register"] for r in entries))
@@ -263,12 +303,11 @@ def main():
     args=parser.parse_args()
     index=build()
     if args.verify_local:
+        evidence = [index["account_stop"]["proof"], index["separate_makeup"]["proof"]]
         for condition in [*index["condition_evidence"].values(),*index["controls"].values()]:
-            evidence = list(condition["proofs"].values())
-            for row in condition.get("completed_cases",[]):
-                evidence.extend([row["receipt"],row["answer"]])
-            for proof in evidence:
-                require(fingerprint(args.verify_local/proof["path"])==proof["sha256"],f"证据指纹不符 {proof['path']}")
+            evidence.extend(local_proofs(condition))
+        for proof in evidence:
+            require(fingerprint(args.verify_local/proof["path"])==proof["sha256"],f"证据指纹不符 {proof['path']}")
     outputs={INDEX:json.dumps(index,ensure_ascii=False,indent=2)+"\n",BROWSER:doc(index)}
     for path,content in outputs.items():
         if args.check:
