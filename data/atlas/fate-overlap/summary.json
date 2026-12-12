@@ -1,0 +1,113 @@
+{
+  "schema": "fate-overlap/1",
+  "git_blob": "a15b75f70be402536b81f5dc03d559d5c9883ce1",
+  "opencc": "opencc-python-reimplemented==0.1.7",
+  "items": 335,
+  "cases": 71,
+  "editions": 11,
+  "flags": {
+    "option_text": 45,
+    "question_text": 84,
+    "unknown_hour": 1,
+    "missing_birth": 5,
+    "birth_date": 1,
+    "gender": 1
+  },
+  "accepted_letter": 335,
+  "aligned_text_and_birth": 225,
+  "whole_case_subset": {
+    "cases": [
+      "C001",
+      "C002",
+      "C005",
+      "C008",
+      "C045",
+      "C046",
+      "C049",
+      "C050",
+      "C051",
+      "C070",
+      "C071",
+      "C074",
+      "C075",
+      "C087",
+      "C089",
+      "C091",
+      "C092",
+      "C093",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C116",
+      "C117"
+    ],
+    "items": 126
+  },
+  "contested": {
+    "C048": [
+      "Q216",
+      "Q217",
+      "Q218",
+      "Q219",
+      "Q220"
+    ],
+    "C097": [
+      "Q451"
+    ]
+  },
+  "reference_2022": {
+    "champion_raw": 19,
+    "champion_trimmed": 16,
+    "highest_published_raw": 21,
+    "highest_raw_trimmed": 15,
+    "highest_raw_rank": 2
+  },
+  "records_sha256": "1842b4dfb081fa8afc02063c5885266f261931095d2f773a9aee88934ec54273",
+  "sources": {
+    "shunshi-tasks": {
+      "url": "https://raw.githubusercontent.com/shunshi-ai/fate-bench/main/data/hkjfma_qa.json",
+      "sha256": "ca3ced96b82cd183f317b1a08ea92e42ee55b9a83e2d75d542434ec66c96f322",
+      "bytes": 489226,
+      "retrieved_utc": "2026-12-12T16:08:36.701584+00:00"
+    },
+    "shunshi-control": {
+      "url": "https://raw.githubusercontent.com/shunshi-ai/fate-bench/main/README_zh.md",
+      "sha256": "3bbbeb40f794c5062f806f457257609629245548f726b6467930cb421456bb43",
+      "bytes": 15227,
+      "retrieved_utc": "2026-12-12T16:06:58.214670+00:00"
+    },
+    "hk-repost18": {
+      "url": "https://www.ziweicn.com/mingpanjiexie/3487.html",
+      "sha256": "156d38497d384ccba6d7d829510baaf200738b3668a1ad84d391c121a8789bc4",
+      "bytes": 55467,
+      "retrieved_utc": "2026-12-12T16:13:16.649559+00:00"
+    },
+    "hk-repost24": {
+      "url": "https://asklingxi.com/zh-tw/mingli-dasai/2024",
+      "sha256": "e0df819e5820c744b8feaceb1fceddd5efc3e78ed8ba0e7cb4a945a099c824bd",
+      "bytes": 436235,
+      "retrieved_utc": "2026-12-12T16:13:17.219523+00:00"
+    },
+    "hk-paper24": {
+      "url": "https://hkjfma.org/2024/05/2024%e5%b9%b4%e7%ac%ac%e5%8d%81%e4%ba%94%e5%b1%86-%e5%85%a8%e7%90%83%e7%ae%97%e5%91%bd%e5%b8%ab%e6%af%94%e8%b3%bd",
+      "sha256": "824b8b35de4a74769410114cd66bb109783b42e42798dc358f9f5ce438e9add1",
+      "bytes": 101416,
+      "retrieved_utc": "2026-12-12T16:13:12.742399+00:00"
+    },
+    "hk24-award": {
+      "url": "https://hkjfma.org/wp-content/uploads/2024/08/2024%E5%B9%B4%E7%AC%AC15%E5%B1%86%E5%85%A8%E7%90%83%E7%AE%97%E5%91%BD%E5%B8%AB%E5%A4%A7%E8%B3%BD%E6%AD%A3%E7%A2%BA%E7%AD%94%E6%A1%88.jpeg",
+      "sha256": "49fde89df7656d805236fb6bee632ef2b9dbfb635687fb27c56a3374eaa196e0",
+      "bytes": 98129,
+      "retrieved_utc": "2026-12-12T16:15:32.668542+00:00"
+    },
+    "award-2022": {
+      "url": "https://hkjfma.org/wp-content/uploads/2022/08/2022%E5%A3%AC%E5%AF%85%E5%B9%B4%E7%AC%AC%E5%8D%81%E4%B8%89%E5%B1%86%E5%85%A8%E7%90%83%E7%AE%97%E5%91%BD%E5%B8%AB%E5%A4%A7%E8%B3%BD%E5%BE%97%E7%8D%8E%E5%90%8D%E5%96%AE.jpg",
+      "sha256": "387ced39fcd9d9481dee61d20db81258690a3f06697a5c9010f751b31c1003c1",
+      "bytes": 250389,
+      "retrieved_utc": "2026-12-12T16:09:46.123647+00:00"
+    }
+  }
+}

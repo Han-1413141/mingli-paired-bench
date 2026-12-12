@@ -1,0 +1,70 @@
+{
+  "revision": "8ab9a54b5cc1a7b4b509074e20408f5ac40c196c",
+  "repository": "Han-1413141/divination-arena-bench",
+  "tag": "v1.8.0",
+  "files_sha256_lf": {
+    "birth_support/__init__.py": "0ab97120e20a669b905e938a82ca2963b3d772b19b29e0e2218cf373b09fb9f9",
+    "birth_support/__main__.py": "972aef7734ff43e0ec9d3431adf31dcbe8f681807da5aa0663a42687eca52768",
+    "birth_support/adapter.py": "66ad32805ddb3f20a9cc2e8a207f159ffb2566f562346401588795f12ded1d1f",
+    "birth_support/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "birth_support/core/birth_minor.py": "53e253a5b38ec263e607cab2a35a1366eab4fcfdde528353dc1991f6f389934e",
+    "birth_support/core/calendar.py": "1e17e5d3f57e0a830fe80c56ec6e534981500f57db2182ebbac2289c40263e71",
+    "birth_support/core/chenggu.py": "9fcb86d6a5665c9dd3b3b758ec968f9936c49d5ffc1a97768c8c949c0e462434",
+    "birth_support/core/hexagrams.py": "d2812fb1ade3a87899281ad625d680b75e9efcd8edaeee79edccae18f55ad158",
+    "birth_support/core/iron_numbers.py": "e4236b1f2c0733ccd6dbf27c40afc20926a4eac4ad21c02eeb0b719e5d499cd5",
+    "birth_support/data/chenggu.json": "b878faf98255c1ea26df9d60ec1b7c304c565347c6d2b160b34eb9fa5e82abd0",
+    "birth_support/methods.json": "ee1ddce7ea4420d7d79db431922af4765f77af11b74d5d7a279295585dd058e4",
+    "birth_support/verify.py": "2e09d07f08015f5aea856f8700a2ec578400d45555790ef5fd7b37392c8e3335",
+    "method_support/catalog.json": "d65d6afbdcfb0c1af0736c1280f63dee9e07f026059cdd59c3157d9ed61969e6",
+    "method_support/indic_charts.py": "691b2f00d5ed837a04186a9e81115075726cd7635858249b92c0e7d25251d25e",
+    "method_support/indic_next.py": "da158e16a5afa051b01e63acab6dd6e98779faa32461af9225c1922accc0b69d",
+    "method_support/world_charts.py": "f16df3a13dc1c0f250e8826ec3ff0786e172c681e654739724879db97c17ccda",
+    "method_support/world_vendor/astronomy_engine.py": "5f3a17c0b14290d084eeb0d29b00b3139cd1703a8d30fa5eb141398a24719261",
+    "shared_pillars.py": "367ee72b7a029c37dc612063252692e0ad474d5dbd1723e58651cda56380bc79"
+  },
+  "base": {
+    "cases.jsonl": "97d17bd0f034338681ab1312577ae9270bdc5f93e88a03cdc346be50079bd370",
+    "items.jsonl": "515cd6f580467cf7845ad645200f922cb077f9398704d3fa5269d62222715177",
+    "keys.jsonl": "b26b8fd85b2d2223cac31f64243ab91c70b598d89f1e14bc57af38ea184a3a8a"
+  },
+  "open": {
+    "atlas/open/career.jsonl": "6fc46b24021ff4ec9b89065b28413e5438c856e7371a9a2f4ff321ce74a9cbff",
+    "atlas/open/manifest.json": "01db69eb0ee80b61f144686ccf41525e5fb8e4bed29a95fdb7efe026b1058cfe",
+    "atlas/open/tour.jsonl": "7df25225bbb496b6383d5773f8df272b8e6b2a8f28e9df93d6b379f899387d8a",
+    "atlas/open/event-holdout.json": "ca71357c77791b64610dc908d4e7acd619d040cac013f510968d72dcd862be19"
+  },
+  "knowledge": {
+    "atlas/knowledge/hko-tables.json": "a80f0b636c7f206036d490bd369047ccf831525f38c0a9320aa98a9ad0a3f349",
+    "atlas/knowledge/manifest.json": "da8a557abb731a49c3a65950784fd68545d8d007109f54acec425b9e42bd4838"
+  },
+  "public": {
+    "atlas/tour/targets.jsonl": "901b4583f6945ba2f8a37a8d8f936bf51855de22614a4843c5c180aa5eb65506",
+    "atlas/tour/report.json": "e9045e83c2096166a87d46d1d8abfbaa41c1ca8d1aa1f5a7c0ff9d0f440324cb",
+    "atlas/fate-overlap/alignment.jsonl": "6e2b141782be9fbf2c30584bad28c0508106c62bfa6246f4fbd94421e8b93556",
+    "atlas/fate-overlap/summary.json": "e2b6b4193091d2987f8a57ec31d0096f8cbebfd4582ae2a3de8511065c3016e5",
+    "atlas/career/targets.jsonl": "ffd216adb08c1b30657672027109ed475cd6899038fd01fa69587b3ec90e2796",
+    "atlas/career/report.json": "8a60517a87d38ab04c35812d379558816015e78e5bfd0a52a1ae5463df895d89",
+    "indices/items.jsonl": "f529f3e3193704844aa6a1eec24200444b3c5372c8acb2ef7eb7c2f0f8225b81",
+    "raw/baziqa/reference_options.jsonl": "9fd6100b06e4af7e444fdef6b70d93126814c713c13835f9b314a9dd9947228b",
+    "raw/archive-and-other-sources/originals/archive-research-key-v1.1.jsonl": "82f07a00df1adfefddd04d2ee6aff5942c6d461409967e3f2020d72ad8f78e37",
+    "human/case_scores.csv": "6930cbd73b222d4e20d1978b0ac472052445508fe807da921cfa232a577ef9e9",
+    "human/editions.csv": "0f25266f59b556abac1e7010320b9e9c1c29ddb406a3cfeb8a71aad8c76297fc",
+    "sources/step-hk30-six-case-results.json": "fa134286b2379fd1cddf10ae63185795e1177de2ace07518c5be1343c8a651f2",
+    "sources/coverage-review-index.json": "d27eb7c9cf3f61baa85ea0aaecb93ce480d92a35ecb94188f9c22828902da1b0"
+  },
+  "archive": {
+    "judge/evidence.jsonl": "2bc1ffbbe3fc985f30d6ff44abfaffd3d63e0e8fcc888d447998dcae21602d09",
+    "participant/no_chart/questions.jsonl": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
+    "judge/key.jsonl": "82f07a00df1adfefddd04d2ee6aff5942c6d461409967e3f2020d72ad8f78e37",
+    "judge/calibration.jsonl": "122649e3dfb85050e1dd06695087997dda962bd7e2e308e81c16a40ff1c40f3a",
+    "baseline/no-clock-answers.jsonl": "595dc2490f199654a026adba6b1319dde18065384741f97c2e2e2e2d0e45c623"
+  },
+  "india": {
+    "atlas/india/rounds.jsonl": "e2d6fd65368457d38864d89c30bd9f78de2d32a264a848b0ab66abacefeca8c3",
+    "atlas/india/summary.json": "9f60134d317e7194b47068fa093c2a3de979f4a5943b124330ea1610d7f206c7"
+  },
+  "world": {
+    "atlas/world/bmkg-days.json": "7b06033fddf737d8e1966ade610ce5b1f742e5e0292f56a263c8de4157c87406",
+    "atlas/world/manifest.json": "b1f26c7a37789074ca1ead1fac1ab085b28056db7ba683adeef19127c0194c8e"
+  }
+}

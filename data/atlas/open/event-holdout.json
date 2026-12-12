@@ -1,0 +1,56 @@
+{
+  "schema": "calendar-holdout/1",
+  "seed": 20261212,
+  "panel": "open_career",
+  "method": "Exclude exact event dates and entire no-chart profiles shared with calibration or full development.",
+  "conventional": {
+    "calibration": 13,
+    "development": 12,
+    "test": 46,
+    "shared_event_dates": 4
+  },
+  "excluded": {
+    "profile_only": 3,
+    "date_only": 16,
+    "both": 3
+  },
+  "strict_case_ids": [
+    "OUT-18c05738a3d8",
+    "OUT-1db18b98f518",
+    "OUT-32d7feb9b9c3",
+    "OUT-3892151cec4c",
+    "OUT-4e9c8c84ea8a",
+    "OUT-541d81520e3a",
+    "OUT-59deef735dec",
+    "OUT-7b25e4a99433",
+    "OUT-8538371b4217",
+    "OUT-a4d1cf6964a3",
+    "OUT-ac01ceede6c4",
+    "OUT-b41de85d1579",
+    "OUT-b6884ed51643",
+    "OUT-c02d8ef3b040",
+    "OUT-c097e45bbad2",
+    "OUT-c260a35306dc",
+    "OUT-d30ab60aec55",
+    "OUT-d99637d05244",
+    "OUT-e4bd16ae7372",
+    "OUT-e61a86dadac2",
+    "OUT-ed3790f713a2",
+    "OUT-edf2a9a2dbe4",
+    "OUT-f7ca4fca206c",
+    "OUT-fc964b046c1e"
+  ],
+  "strict_control_groups": 23,
+  "strict_dates": 24,
+  "strict_by_event": {
+    "nobel": 20,
+    "senate": 4
+  },
+  "strict_after_one_per_control": {
+    "nobel": 19,
+    "senate": 3
+  },
+  "selection_inputs_sha256": "9070a31ed4299e4087234b2809982fd98aa4c439a34d56d569f86a451482d39a",
+  "calibration_sha256": "e2c915bbfb4302078bebb2abbd4985adc208f645fa4e6cdd6643d5cedbc1507a",
+  "people_sha256": "0aa58bc6a1f04eb117321e3973a381553de16dff33b1e45c8a00f93186e3c8e2"
+}

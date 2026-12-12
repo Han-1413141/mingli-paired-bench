@@ -1,0 +1,1732 @@
+[
+  {
+    "uid": "east-asia:EA01",
+    "name": "子平四柱",
+    "kind": "family",
+    "region": "中、日、韩、越",
+    "input": "当地出生年月日时，节气分月，子时换日和起运法随冻结版本。 已给时支者沿用；精确钟时核时区、夏令时；真太阳时另需经度。 本项目有大运，使用题载性别。",
+    "aliases": [
+      "八字",
+      "四柱推命",
+      "사주명리",
+      "Tứ Trụ",
+      "Tử Bình"
+    ],
+    "references": [
+      "https://thesis.lib.nccu.edu.tw/thesis/detail/f55bc057bbdefe8bf032062c9dc542ec/",
+      "https://play.google.com/store/books/details?id=Sbx8EAAAQBAJ",
+      "https://dl.nanet.go.kr/detail/KDMT1201076761",
+      "https://www.kentei-uketsuke.com/sys/sityu-suimei/entry",
+      "https://hkjfma.org/?page_id=9961",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2007.001.0029",
+      "https://service.mof.gov.tw/public/Data/statistic/bulletin/114/%E7%AC%AC24%E8%99%9F_ENG.pdf#page=1",
+      "https://ah.lib.nccu.edu.tw/bitstream/140.119/56995/2/17544750903209010.pdf#page=4"
+    ],
+    "available_views": [
+      "bazi",
+      "birth_pillars"
+    ]
+  },
+  {
+    "uid": "east-asia:EA02",
+    "name": "紫微斗数",
+    "kind": "family",
+    "region": "中、越",
+    "input": "阴历年月日、闰月标记、时支。 从钟时换算需当地日期和时区；香港历与越南历有分日差。 性别及年阴阳影响大限顺逆；个别流派的火铃安置也受影响。",
+    "aliases": [
+      "紫微斗數"
+    ],
+    "references": [
+      "https://iszntw.ezycourse.com/zh/blog/2023-international-purple-micro-society-second-numerologist-competition-exam/",
+      "https://js.vnu.edu.vn/SSH/article/download/2299/2186",
+      "https://nhatnguyet.org/en/tien-ich/tu-vi",
+      "https://honguyenviet.com/amlich/vncal_en.html",
+      "https://tuvilyso.org/forum/index.php?/topic/31879-doan-xem-co-han-lon-xay-ra-trong-3-nam-gan-day/",
+      "https://tuvilyso.org/forum/index.php?/topic/31879-doan-xem-co-han-lon-xay-ra-trong-3-nam-gan-day/page/2/",
+      "https://chinese.ncku.edu.tw/var/file/142/1142/img/4253/7502.pdf#page=38",
+      "https://service.mof.gov.tw/public/Data/statistic/bulletin/114/%E7%AC%AC24%E8%99%9F_ENG.pdf#page=1",
+      "https://ah.lib.nccu.edu.tw/bitstream/140.119/56995/2/17544750903209010.pdf#page=4",
+      "https://publish.sunyata.hk/product/967.html"
+    ],
+    "available_views": [
+      "ziwei"
+    ]
+  },
+  {
+    "uid": "east-asia:EA03",
+    "name": "五星星命与七政四余",
+    "kind": "family",
+    "region": "中国及中古跨地域传播",
+    "input": "出生历日及时辰，历元、宿距、虚曜算法及度制。 要给出升点或地平宫位，须地点及当地时刻解释；仅时支时报告位置范围。 核算天体位置不取性别。",
+    "aliases": [
+      "七政四餘",
+      "七政四馀",
+      "十一曜星命（依传本）"
+    ],
+    "references": [
+      "https://www.jstage.jst.go.jp/article/historiascientiarum/26/3/26_153/_article",
+      "https://zh.wikisource.org/wiki/星學大成_(四庫全書本)/全覽",
+      "https://zh.wikisource.org/zh-hant/%E5%8F%A4%E4%BB%8A%E5%BE%8B%E5%8E%AF%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B764",
+      "https://ctext.org/wiki.pl?chapter=624851&if=gb",
+      "https://zh.wikisource.org/wiki/%E6%98%9F%E5%AD%B8%E5%A4%A7%E6%88%90_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708",
+      "https://chinese.nchu.edu.tw/files/users/189/36-3.pdf#page=36",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c2/NLC511-027032013020028-15178_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E7%B8%BD%E7%9B%AE%E6%8F%90%E8%A6%81_%E7%AC%AC21%E5%8D%B7.pdf#page=88"
+    ],
+    "available_views": [
+      "qizheng_moira"
+    ]
+  },
+  {
+    "uid": "east-asia:EA04",
+    "name": "称骨",
+    "kind": "method",
+    "region": "中国",
+    "input": "阴历年、月、日、时支，指定重量表。 已给历日时支不需地理坐标。 查分量依所录版本；读歌若分男女按该版本。",
+    "aliases": [
+      "袁天罡称骨"
+    ],
+    "references": [
+      "https://taiwanebook.ncl.edu.tw/zh-tw/book/NTUL-9900007270/reader"
+    ],
+    "available_views": [
+      "chenggu"
+    ]
+  },
+  {
+    "uid": "east-asia:EA05",
+    "name": "河洛理数",
+    "kind": "method",
+    "region": "中国",
+    "input": "岁月日时干支，固定取数、起卦及岁运方法。 当地时辰；过节、子时照选本。 规则区分男女时取原题字段。",
+    "aliases": [],
+    "references": [
+      "https://ci.nii.ac.jp/ncid/BA60273537",
+      "https://www.ncc.com.tw/books/goods.php?id=2959&to_cn=1"
+    ],
+    "available_views": [
+      "heluo_lishu"
+    ]
+  },
+  {
+    "uid": "east-asia:EA06",
+    "name": "铁板神数",
+    "kind": "method",
+    "region": "中国",
+    "input": "生辰加指定起数表；所查实现另取父母生肖等考刻。 若要求刻分，通常时辰范围不足；先记录原始精度。 按版本；六亲生辰或已知事件是附加入参。",
+    "aliases": [
+      "铁版神数",
+      "鐵板神數"
+    ],
+    "references": [
+      "https://www.tiebanshenshuapp.com/trial",
+      "https://tpml.ebook.hyread.com.tw/bookDetail.jsp?id=85832&webpacLang=en_US",
+      "https://www.csb.gov.hk/hkgcsb/ol/news/no31/p07_8.pdf#page=1"
+    ],
+    "available_views": [
+      "tieban_tianyuan"
+    ]
+  },
+  {
+    "uid": "east-asia:EA07",
+    "name": "奇门终身局",
+    "kind": "method",
+    "region": "中国",
+    "input": "取出生时点和节气，指定拆补/置闰、排布法及阴阳遁。 核当地时区、夏令时；用太阳时的版本另需经度。 所据软件立出生局可按时间与地点；性别按具体解法记录。",
+    "aliases": [
+      "奇门命理",
+      "奇门出生局"
+    ],
+    "references": [
+      "https://baihuamingli.com/tools/qimen-birth/",
+      "https://chinese.nchu.edu.tw/files/users/189/40-5.pdf",
+      "https://www.taaze.tw/products/12100162662.html"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:EA08",
+    "name": "唐四柱（당사주）",
+    "kind": "method",
+    "region": "韩国",
+    "input": "韩国阴历年支、月、日和出生时支；版本固定顺数及闰月。 本次取出生地标准日时；已有时支直接沿用，未迁移到首尔钟时。 四星顺数男女共式；不取姓名或亲属信息。",
+    "aliases": [
+      "당사주",
+      "唐四柱"
+    ],
+    "references": [
+      "https://encykorea.aks.ac.kr/Article/E0013895",
+      "https://www.hangeul.go.kr/webzine/202111/sub1_2.html",
+      "https://www.yeongnam.com/web/view.php?key=20110811.010260723550001",
+      "https://sajurok.com/column/dangsaju-meaning-how-to-read",
+      "https://pypi.org/project/korean-lunar-calendar/0.3.1/",
+      "https://yeok.kr/dangsaju/"
+    ],
+    "available_views": [
+      "dangsaju"
+    ]
+  },
+  {
+    "uid": "east-asia:EA09",
+    "name": "土亭秘诀（토정비결）",
+    "kind": "method",
+    "region": "韩国",
+    "input": "阴历生日、当年年龄、指定目标年及相关数表，取常见144卦版。 不取出生时；历法用于换日。 所据基本算法不分男女；须外加目标年。",
+    "aliases": [],
+    "references": [
+      "https://encykorea.aks.ac.kr/Article/E0059207",
+      "https://dl.nanet.go.kr/detail/KDMT1201076761"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:EA10",
+    "name": "高尾流算命学",
+    "kind": "method",
+    "region": "日本",
+    "input": "学馆基础星图输入出生年月日。 依该版历日；基础表不取坐标或时分。 基础星图不取性别；追加大运须另定规则。",
+    "aliases": [],
+    "references": [
+      "https://www.sanmei-gaku.com/yourself/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:EA11",
+    "name": "九星气学",
+    "kind": "method",
+    "region": "日本",
+    "input": "出生年、月；临近立春和节入用具体当地钟点。 年、月界先核节气时刻；择方另需出发地、目的地及时点。 基本年月星不取性别。",
+    "aliases": [],
+    "references": [
+      "https://ndlsearch.ndl.go.jp/books/R100000039-I1102174",
+      "https://uranahi.com/kyusei/sources/"
+    ],
+    "available_views": [
+      "kyusei_kigaku"
+    ]
+  },
+  {
+    "uid": "east-asia:EA12",
+    "name": "宿曜道与宿曜历",
+    "kind": "method",
+    "region": "日本；佛教星占东传",
+    "input": "简表用选历阴历月日。中古完整盘需准确出生时点、历元和宫度法。 简表按所选历日；完整盘需要可解释的地方时及地点。 简表不分男女。合宿另需另一人的生日。",
+    "aliases": [],
+    "references": [
+      "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/T/T21n1299.pdf",
+      "https://www.jstor.org/stable/26854471",
+      "https://eco.mtk.nao.ac.jp/koyomi/wiki/C6F3BDBDC8ACBDC9.html"
+    ],
+    "available_views": [
+      "sukuyo_honmei"
+    ]
+  },
+  {
+    "uid": "east-asia:EA13",
+    "name": "六星占术",
+    "kind": "method",
+    "region": "日本",
+    "input": "出生年月日；定期运势加目标日期。 基础生日表无坐标。 配对需另一人的生日；基础运命星用单人生日。",
+    "aliases": [],
+    "references": [
+      "https://www.6sei.net/appli"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:jyotisa",
+    "name": "Jyotiṣa 印度占星与历算",
+    "kind": "family",
+    "region": "南亚",
+    "input": "依 Gaṇita、Horā、Saṃhitā 分科",
+    "aliases": [],
+    "references": [
+      "https://sde.uoc.ac.in/sites/default/files/sde_videos/SKT2C08%28General%29.pdf",
+      "https://icasindia.org/ICAS/JyotishVisharada.html",
+      "https://en.banglapedia.org/index.php?title=Astrology",
+      "https://en.banglapedia.org/index.php/Horoscope",
+      "https://samhitadev.iicdelhi.in/manuscripts/brhajjataka-adhyaya-1-28-ms-coll-390item-1786",
+      "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10153030067961675.pdf#page=51",
+      "https://www.jstage.jst.go.jp/article/ibk/62/3/62_KJ00009323467/_pdf/-char/ja#page=1",
+      "https://www.sciamvs.org/files/SCIAMVS_14_059-148_Mak.pdf#page=1"
+    ],
+    "available_views": [
+      "jyotish",
+      "jyotish_vimshottari"
+    ]
+  },
+  {
+    "uid": "south-asia:parashari",
+    "name": "Parāśarī 本命占星",
+    "kind": "branch",
+    "region": "印度及南亚",
+    "input": "当地生日、钟点、坐标、历史时区、岁差与分盘版本",
+    "aliases": [],
+    "references": [
+      "https://sde.uoc.ac.in/sites/default/files/sde_videos/SKT2C08%28General%29.pdf",
+      "https://icasindia.org/ICAS/JyotishVisharada.html",
+      "https://skepticalinquirer.org/2013/03/an-indian-test-of-indian-astrology/",
+      "https://github.com/sap-bhatt/vedic-kundli-report-pipeline/tree/ede7029d00b6300016f339e4238f61f5285d516c"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:jaimini",
+    "name": "Jaimini Paddhati",
+    "kind": "branch",
+    "region": "印度",
+    "input": "当地出生时地、指标星及运限规则",
+    "aliases": [],
+    "references": [
+      "https://icasindia.org/ICAS/JyotishVisharada.html"
+    ],
+    "available_views": [
+      "jaimini_chara_karaka7"
+    ]
+  },
+  {
+    "uid": "south-asia:kp",
+    "name": "Krishnamurti Paddhati（KP）",
+    "kind": "branch",
+    "region": "印度",
+    "input": "精确出生钟点、经纬度、时区、岁差和宫头",
+    "aliases": [],
+    "references": [
+      "https://jyotishsarathi.com/en/guides/kp-astrology-basics",
+      "https://github.com/L0ad1ing/astro-timing-study/tree/73a021e0080e0634b606c1b1994da04c2adbfe3e"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:tajika",
+    "name": "Tājika 年盘",
+    "kind": "branch",
+    "region": "印度",
+    "input": "原出生时地、目标年、年盘地点口径",
+    "aliases": [],
+    "references": [
+      "https://wellcomecollection.org/works/xtr24m57"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:panchanga",
+    "name": "Pañcāṅga 历算",
+    "kind": "method",
+    "region": "南亚",
+    "input": "日期、地点、时区、日界和历书版本",
+    "aliases": [],
+    "references": [
+      "https://sde.uoc.ac.in/sites/default/files/sde_videos/SKT2C08%28General%29.pdf",
+      "https://mausam.imd.gov.in/responsive/rashtriyPanchang.php",
+      "https://www.ebharatisampat.in/pdfs/ebharati-pdf-1644580379VakyaKarana-LaghuParkasikaVyakhya-Ed-KuppannaSastri-SarmaKV-1962.pdf#page=8",
+      "https://www.epanchang.com/vakya-panchangam-calendar"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:nadi_jataka",
+    "name": "Nāḍī 梵文生盘解释",
+    "kind": "branch",
+    "region": "印度南部",
+    "input": "本命盘、指定文本与校本",
+    "aliases": [],
+    "references": [
+      "https://lup.lub.lu.se/search/publication/9d12b260-b9e8-4a70-87bf-a3a411882279"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:nadi_leaf",
+    "name": "Nāḍī 拇指寻叶",
+    "kind": "branch",
+    "region": "印度南部及斯里兰卡",
+    "input": "拇指索引、书叶及现场核对过程",
+    "aliases": [],
+    "references": [
+      "https://lup.lub.lu.se/search/publication/9d12b260-b9e8-4a70-87bf-a3a411882279"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:nepal_kundali",
+    "name": "尼泊尔 Janma Kuṇḍalī",
+    "kind": "branch",
+    "region": "尼泊尔",
+    "input": "生日、钟点、地点、时区、历别",
+    "aliases": [],
+    "references": [
+      "https://ctevt.org.np/public/uploads/docs/2019-06-11_Prarambhik%20Jyotish%20Curriculum%20L-%201%20Final.pdf",
+      "https://npns.gov.np/content/10/panchanga-publication-20830602/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:lanka_kendara",
+    "name": "斯里兰卡 Kendara",
+    "kind": "branch",
+    "region": "斯里兰卡",
+    "input": "出生日期、当地时刻、地点、历史时区",
+    "aliases": [],
+    "references": [
+      "https://www.natlib.lk/pdf/ich_sri_lanka.pdf",
+      "https://tiikm.com/publication/ICOSS_2017_Abstract_Book.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:lanka_porondam",
+    "name": "Visi Porondam 婚配",
+    "kind": "branch",
+    "region": "斯里兰卡",
+    "input": "双方出生资料或两张生盘",
+    "aliases": [],
+    "references": [
+      "https://www.natlib.lk/pdf/ich_sri_lanka.pdf",
+      "https://tiikm.com/publication/ICOSS_2017_Abstract_Book.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:ashtakoota",
+    "name": "Aṣṭakūṭa 合婚计分",
+    "kind": "method",
+    "region": "印度北部",
+    "input": "有序双方月宿分段，或各自年月日时与时区",
+    "aliases": [],
+    "references": [
+      "https://vedicai.co.in/accuracy/kundli-milan"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:tibetan_calendar",
+    "name": "藏历 Phugpa、Tsurphu 与不丹等变体",
+    "kind": "family",
+    "region": "藏地与喜马拉雅地区",
+    "input": "当地历日、历法版本、闰月、重日与缺日",
+    "aliases": [],
+    "references": [
+      "https://www2.math.uu.se/~svantejs/papers/calendars/tibet.pdf",
+      "https://mentseekhang.org/introduction-to-tibetan-astrology/",
+      "https://www2.math.uu.se/~svantejs/papers/calendars/tibet.pdf#page=40",
+      "https://www.iats.info/wp/wp-content/uploads/2013/07/Abstracts-14-July-pp-152-450.pdf#page=85"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:tibetan_natal",
+    "name": "藏地本命历算与元素占算",
+    "kind": "family",
+    "region": "藏地及流散社区",
+    "input": "性别、出生日时地、历算版本",
+    "aliases": [],
+    "references": [
+      "https://mentseekhang.org/introduction-to-tibetan-astrology/",
+      "https://mentseekhang.org/faq/"
+    ],
+    "available_views": [
+      "tibetan_phugpa_mewa"
+    ]
+  },
+  {
+    "uid": "south-asia:thai_suriyayatra",
+    "name": "泰国 Suriyayātra 星位与上升点盘",
+    "kind": "method",
+    "region": "泰国",
+    "input": "出生时地、当地历法及上升点算法",
+    "aliases": [],
+    "references": [
+      "https://sjst.psu.ac.th/journal/45-3/16.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:thai_phrommachat",
+    "name": "泰国 Phrommachat",
+    "kind": "method",
+    "region": "泰国",
+    "input": "本地十二年位及所属手稿的其他分类",
+    "aliases": [],
+    "references": [
+      "https://searcharchives.bl.uk/catalog/032-001608339"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:myanmar_mahabote",
+    "name": "缅甸 Mahabote",
+    "kind": "method",
+    "region": "缅甸",
+    "input": "当地历日、对应缅历年及星期",
+    "aliases": [],
+    "references": [
+      "https://github.com/yan9a/mmcal/tree/9bd2349f168972daff44be026877080bb55e3a37"
+    ],
+    "available_views": [
+      "mahabote"
+    ]
+  },
+  {
+    "uid": "south-asia:myanmar_eight",
+    "name": "缅甸八日出生分类",
+    "kind": "method",
+    "region": "缅甸",
+    "input": "当地出生星期，星期三另需上下午",
+    "aliases": [],
+    "references": [
+      "https://ndl.ethernet.edu.et/bitstream/123456789/54155/1/61.pdf.pdf",
+      "https://github.com/yan9a/mmcal/tree/9bd2349f168972daff44be026877080bb55e3a37"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:myanmar_zata",
+    "name": "缅甸传统 Zata 生盘",
+    "kind": "method",
+    "region": "缅甸",
+    "input": "按原件确定时地与盘式",
+    "aliases": [],
+    "references": [
+      "https://ndl.ethernet.edu.et/bitstream/123456789/54155/1/61.pdf.pdf",
+      "https://www.alvin-portal.org/alvin/attachment/document/alvin-record%3A467927/ATTACHMENT-0010.pdf#page=1",
+      "https://e-space.mmu.ac.uk/623548/3/Myanmar%20Epigraphy%20EFEO%20final.pdf#page=11"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:bali_pawukon",
+    "name": "巴厘 Pawukon / Wuku",
+    "kind": "method",
+    "region": "印度尼西亚巴厘岛",
+    "input": "当地历日与周期起点",
+    "aliases": [],
+    "references": [
+      "https://repositori.kemendikdasmen.go.id/26958/1/ADAT%20ISTIADAT%20DAERAH%20BALI%201976-1977.pdf"
+    ],
+    "available_views": [
+      "pawukon"
+    ]
+  },
+  {
+    "uid": "south-asia:java_weton",
+    "name": "爪哇 Weton / Neptu",
+    "kind": "method",
+    "region": "印度尼西亚爪哇",
+    "input": "当地生日与周期起点；婚配需两人",
+    "aliases": [],
+    "references": [
+      "https://javanologi.uns.ac.id/2022/10/17/weton-en/"
+    ],
+    "available_views": [
+      "weton"
+    ]
+  },
+  {
+    "uid": "south-asia:laos_lunar",
+    "name": "老挝琅勃拉邦阴历生日占算",
+    "kind": "collection",
+    "region": "老挝",
+    "input": "当地阴历生日与原件算法",
+    "aliases": [],
+    "references": [
+      "https://www.hmmlcloud.org/dreamsea/detail.php?msid=3364",
+      "https://searcharchives.bl.uk/catalog/040-003371070"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:khmer_formula",
+    "name": "高棉占星用表",
+    "kind": "collection",
+    "region": "柬埔寨",
+    "input": "尚需根据手稿识别变量",
+    "aliases": [],
+    "references": [
+      "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004b79171415",
+      "https://www.persee.fr/doc/ephe_0000-0001_1973_num_1_1_5946?pageId=T1_793",
+      "https://www.persee.fr/doc/befeo_0336-1519_1962_num_50_2_1536"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:vietnam_tuvi",
+    "name": "越南 Tử Vi",
+    "kind": "branch",
+    "region": "越南",
+    "input": "出生日期、时辰、性别、当地历法、安星版本",
+    "aliases": [
+      "Tử Vi Đẩu Số"
+    ],
+    "references": [
+      "https://nhatnguyet.org/en/tien-ich/tu-vi"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:vietnam_birth_year",
+    "name": "越南按出生年合婚",
+    "kind": "method",
+    "region": "越南",
+    "input": "双方农历年；人口研究按公历出生年月估算",
+    "aliases": [],
+    "references": [
+      "https://www.econ.cuhk.edu.hk/wp-content/uploads/2025/08/AstroMatrimony-CDN-July2024.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:babylon",
+    "name": "晚期巴比伦个人出生天象记录",
+    "kind": "collection",
+    "region": "两河流域",
+    "input": "出生日期，部分含时段；当地古历、食与月相记录",
+    "aliases": [],
+    "references": [
+      "https://doi.org/10.1515/janeh-2023-0014"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:egypt",
+    "name": "埃及世俗体出生星盘",
+    "kind": "collection",
+    "region": "北非",
+    "input": "埃及历日期、夜间时段、地点、七曜",
+    "aliases": [],
+    "references": [
+      "https://berlpap.smb.museum/horoskop-im-aegyptischen-stil/?lang=en",
+      "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/evidence-of-periodicity-in-ancient-egyptian-calendars-of-lucky-and-unlucky-days/1140C421BF7C4B7DF61C8BCB52ADF2B1"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:hellenic",
+    "name": "希腊化及罗马时代本命占星",
+    "kind": "family",
+    "region": "地中海东部",
+    "input": "出生时间、经纬度、古历换算",
+    "aliases": [],
+    "references": [
+      "https://penelope.uchicago.edu/thayer/e/roman/texts/ptolemy/tetrabiblos/3a%2A.html",
+      "https://sites.dlib.nyu.edu/viewer/books/isaw_aphs000001/1"
+    ],
+    "available_views": [
+      "paulus_seven_lots"
+    ]
+  },
+  {
+    "uid": "global:persian",
+    "name": "伊朗巴列维语文献与萨珊时期星命",
+    "kind": "collection",
+    "region": "伊朗",
+    "input": "生辰、地点，以选定文献的星历和规则计算",
+    "aliases": [],
+    "references": [
+      "https://www.iranicaonline.org/articles/horoscope/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:mawalid",
+    "name": "阿拉伯语及波斯语本命与周年推运",
+    "kind": "family",
+    "region": "中东、中亚、南亚宫廷",
+    "input": "出生时地；判断某年需给出目标年份及回归地点规则",
+    "aliases": [],
+    "references": [
+      "https://www.iranicaonline.org/articles/astrology-and-astronomy-in-iran/astrology-and-astronomy-in-iran-iii-astrology-in-islamic-times/",
+      "https://wellcomecollection.org/works/ua87equq"
+    ],
+    "available_views": [
+      "biruni_firdaria"
+    ]
+  },
+  {
+    "uid": "global:hebrew",
+    "name": "中世纪希伯来语本命与连续推运",
+    "kind": "branch",
+    "region": "地中海犹太传统",
+    "input": "出生时地、指定文本及年份",
+    "aliases": [],
+    "references": [
+      "https://cris.biu.ac.il/en/publications/abraham-ibn-ezra-on-nativities-and-continuous-horoscopy-a-paralle/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:talmud",
+    "name": "拉比文献中的出生日及出生时辰之星",
+    "kind": "method",
+    "region": "西亚犹太传统",
+    "input": "星期或出生时辰所主行星，依原段落的规则",
+    "aliases": [],
+    "references": [
+      "https://www.sefaria.org/Shabbat.156a",
+      "https://www.jewishencyclopedia.com/articles/6571-gematria"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:medieval",
+    "name": "中世纪拉丁文与文艺复兴至近代早期欧洲本命占星",
+    "kind": "family",
+    "region": "欧洲",
+    "input": "出生时地、指定作者的分宫、守护和推运规则",
+    "aliases": [],
+    "references": [
+      "https://doi.org/10.1111/j.1478-0542.2010.00703.x",
+      "https://wellcomecollection.org/works/s7z7c46y",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/143828/ActaCarolinae_046-2005-3_11.pdf#page=4",
+      "https://history.rcp.ac.uk/blog/written-stars-horoscope-rcp-archives"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:psych",
+    "name": "现代热带黄道心理、人本占星",
+    "kind": "family",
+    "region": "欧美",
+    "input": "出生时地、分宫法、允许的行星、相位及容许度",
+    "aliases": [],
+    "references": [
+      "https://cultureandcosmos.org/pdfs/26/26-2_Andrikopoulos_Psychological_Astrology_Legitimisation.pdf",
+      "https://www.clearerthinking.org/post/can-astrologers-use-astrological-charts-to-understand-people-s-character-and-lives-our-new-study-pu"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:sidereal",
+    "name": "西方恒星黄道本命",
+    "kind": "branch",
+    "region": "欧美",
+    "input": "出生时地，明确 Fagan/Bradley 等岁差基准",
+    "aliases": [],
+    "references": [
+      "https://www.astro.com/swisseph/swisseph.htm"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:uranian",
+    "name": "汉堡学派（Uranian Astrology）",
+    "kind": "branch",
+    "region": "德国及其海外传承",
+    "input": "出生时地、所选中点和假设星历、圆盘刻度",
+    "aliases": [],
+    "references": [
+      "https://www.astrax.de/pdf/InstitutAstrologie.pdf",
+      "https://www.astro.com/astrowiki/en/Cosmobiology"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:cosmobiology",
+    "name": "Ebertin 宇宙生物学（Cosmobiology）",
+    "kind": "branch",
+    "region": "德国",
+    "input": "出生时地，中点、相位和容许度",
+    "aliases": [],
+    "references": [
+      "https://www.astro.com/astrowiki/en/Cosmobiology"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:harmonics",
+    "name": "谐波占星",
+    "kind": "method",
+    "region": "欧洲",
+    "input": "出生时地、谐波阶数、行星和相位标准",
+    "aliases": [],
+    "references": [
+      "https://toc.library.ethz.ch/objects/pdf03/z01_010166407_01.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:evolution",
+    "name": "演化占星",
+    "kind": "branch",
+    "region": "欧美",
+    "input": "出生时地、所用学校规则",
+    "aliases": [],
+    "references": [
+      "https://schoolofevolutionaryastrology.com/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:maya",
+    "name": "玛雅 Tzolk’in／K’iche’ Chol Q’ij 圣历",
+    "kind": "method",
+    "region": "中美洲",
+    "input": "当地出生日、地区、语言、历法对照与换日规则",
+    "aliases": [],
+    "references": [
+      "https://maya.nmai.si.edu/calendar/calendar-system",
+      "https://maya.nmai.si.edu/calendar/maya-calendar-converter"
+    ],
+    "available_views": [
+      "maya"
+    ]
+  },
+  {
+    "uid": "global:nahua",
+    "name": "纳瓦／墨西加 tonalpohualli",
+    "kind": "method",
+    "region": "中美洲",
+    "input": "当地出生日、260 日周期、采用的关联日期",
+    "aliases": [],
+    "references": [
+      "https://florentinecodex.getty.edu/en/book/6/folio/168r",
+      "https://repositorio.unam.mx/contenidos/4145055"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:mixtec",
+    "name": "米斯特克历日人名",
+    "kind": "method",
+    "region": "中美洲",
+    "input": "写本纪日、数字和日符",
+    "aliases": [],
+    "references": [
+      "https://research.famsi.org/whos_who/maya_names_calendar.htm"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:dreamspell",
+    "name": "Dreamspell（梦境历）",
+    "kind": "method",
+    "region": "美洲现代传播",
+    "input": "格里历生日、Argüelles 体系的历元与闰日规则",
+    "aliases": [],
+    "references": [
+      "https://lawoftime.org/noos-letter/issue31-Tribute-to-Valum-Votan-Interview.pdf",
+      "https://maya.nmai.si.edu/calendar/calendar-system"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:medicinewheel",
+    "name": "Sun Bear 与 Wabun 的 Earth Astrology",
+    "kind": "method",
+    "region": "北美",
+    "input": "出生日期和指定书中日期表",
+    "aliases": [],
+    "references": [
+      "https://search.worldcat.org/title/36143799"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:colonial",
+    "name": "殖民时代传入美洲的欧洲占星",
+    "kind": "collection",
+    "region": "中南美洲",
+    "input": "出生时地及所依托勒密或其他欧洲体系",
+    "aliases": [],
+    "references": [
+      "https://doi.org/10.1017/S0007087425000159"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:vintana",
+    "name": "马达加斯加 vintana／vintan’andro",
+    "kind": "method",
+    "region": "非洲印度洋沿岸",
+    "input": "出生地、当地历日、传统流派使用的月日与月宿规则",
+    "aliases": [],
+    "references": [
+      "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:ethiopic",
+    "name": "埃塞俄比亚吉兹文生辰与名字母占算",
+    "kind": "collection",
+    "region": "非洲之角",
+    "input": "出生日期、姓名原文字母，历法与拼写需与抄本相符",
+    "aliases": [],
+    "references": [
+      "https://betamasaheft.awhamburg.de/manuscripts/PULet042/main"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:akan",
+    "name": "阿坎星期名",
+    "kind": "method",
+    "region": "西非",
+    "input": "出生日、当地语言和性别命名惯例",
+    "aliases": [],
+    "references": [
+      "https://www.jpanafrican.org/docs/vol8no3/8.3-8-Olatunji.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:hd",
+    "name": "人类图（Human Design）",
+    "kind": "method",
+    "region": "跨国现代体系",
+    "input": "出生时刻、时区；出生时的行星及太阳黄经回溯 88° 时的行星",
+    "aliases": [
+      "Human Design",
+      "人類圖",
+      "BodyGraph（个人图）"
+    ],
+    "references": [
+      "https://jovianarchive.com/pages/human-design-dictionary",
+      "https://jovianarchive.com/pages/terms-and-conditions",
+      "https://github.com/RoxyAPI/astrology-api-benchmark/tree/c2d9c442b9e2057dc34867fb2fe0ae5b7a01ea43",
+      "https://jovianarchive.com/pages/get-your-human-design-chart",
+      "https://www.humandesignsystem.com/archive/charts/HuRaUru.pdf"
+    ],
+    "available_views": [
+      "human_design"
+    ]
+  },
+  {
+    "uid": "global:gene",
+    "name": "Gene Keys 个人图谱",
+    "kind": "method",
+    "region": "跨国现代体系",
+    "input": "出生日期、时刻和地点",
+    "aliases": [
+      "Hologenetic Profile",
+      "Gene Keys Profile"
+    ],
+    "references": [
+      "https://genekeys.com/h/generate-profile/",
+      "https://jovianarchive.com/pages/human-design-dictionary",
+      "https://genekeys.com/how-to-read-your-profile/",
+      "https://genekeys.com/human-design/",
+      "https://www.myhumancode.com/en/gene-keys",
+      "https://books.google.com/books?id=gA9PEAAAQBAJ"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:numeric",
+    "name": "现代西方数字命理（生命数及姓名数）",
+    "kind": "family",
+    "region": "欧美等地",
+    "input": "公历生日；姓名数须给原拼写、字母表、版本",
+    "aliases": [
+      "生命灵数",
+      "生命路径数",
+      "Life Path",
+      "姓名数字",
+      "Expression Number"
+    ],
+    "references": [
+      "https://www.jasnh.com/pdf/Vol13-No2-article2.pdf",
+      "https://www.jewishencyclopedia.com/articles/6571-gematria",
+      "https://dictionary.apa.org/numerology",
+      "https://www.worldnumerology.com/numerology-expression/",
+      "https://www.worldnumerology.com/pdf-sample-reports/PP-sample-for-download.pdf",
+      "https://www.llewellyn.com/journal/article/3243",
+      "https://www.deceptionary.com/ftp/Numerology-Cheiro.pdf#page=71",
+      "https://skepticalinquirer.org/wp-content/uploads/sites/29/2019/03/Issue-03-4.pdf#page=55",
+      "https://www.numerology.com/articles/your-numerology-chart/expression-number/"
+    ],
+    "available_views": [
+      "modern_life_path"
+    ]
+  },
+  {
+    "uid": "global:birthcards",
+    "name": "塔罗生日牌",
+    "kind": "method",
+    "region": "欧美",
+    "input": "公历生日和指定流派的约减及牌号",
+    "aliases": [
+      "Tarot Birth Cards",
+      "塔罗出生牌"
+    ],
+    "references": [
+      "https://www.tarotschool.com/BirthCards2.html",
+      "https://redwheelweiser.com/book/archetypal-tarot-9781578637485/",
+      "https://labyrinthos.co/pages/calculate-your-tarot-birth-card"
+    ],
+    "available_views": [
+      "tarot_school"
+    ]
+  },
+  {
+    "uid": "global:tree",
+    "name": "Graves 树历及其现代生日对照",
+    "kind": "method",
+    "region": "欧洲现代传播",
+    "input": "公历生日和具体作者的日期表",
+    "aliases": [],
+    "references": [
+      "https://robertgravesreview.org/pdfs/essay_447.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:thai_seven_numbers",
+    "name": "泰国七数法",
+    "kind": "method",
+    "region": "泰国",
+    "input": "出生星期、泰历月、生肖年；换历需明确日期和换日规则。",
+    "aliases": [
+      "เลขเจ็ดตัว",
+      "เลข ๗ ตัว",
+      "เลข 7 ตัว 9 ฐาน（九层版）"
+    ],
+    "references": [
+      "https://manuscripts.sac.or.th/article-download.php?id=28#page=1",
+      "https://ir.stou.ac.th/bitstream/123456789/1239/1/fulltext%20%2814%29.pdf#page=66",
+      "https://doi.nrct.go.th/ListDoi/Download/345785?Resolve_DOI=10.14457%2FTU.the.2006.213#page=10",
+      "https://www.payakorn.com/seven_result.php"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:thai_thaksa",
+    "name": "泰国มหาทักษา八曜排法",
+    "kind": "method",
+    "region": "泰国",
+    "input": "出生星期和所用八曜表，星期三区分白昼/夜间按所用表。命名另给泰文字母或姓名；年度题另给年龄。",
+    "aliases": [
+      "มหาทักษา",
+      "ทักษาพยากรณ์",
+      "ทักษาปกรณ์"
+    ],
+    "references": [
+      "https://digital.nlt.go.th/dlib/items/show/3002",
+      "https://doi.nrct.go.th/admin/doc/doc_577838.pdf#page=7",
+      "https://www.finearts.go.th/storage/contents/2021/05/file/Frz02uYwghLKROZJOluJOmsSUohZr7zuXlJfwywh.pdf#page=22"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:nine_luminaries_annual",
+    "name": "东亚九曜逐年配星",
+    "kind": "method",
+    "region": "韩国、日本、越南，参见中国文献",
+    "input": "出生年、目标年和当地计岁规则；韩国及越南版本还区分男女。",
+    "aliases": [
+      "직성보기（韩）",
+      "当年属星・当年星供（日）",
+      "Cửu Diệu / sao chiếu mệnh（越）",
+      "九曜行年",
+      "九曜值年"
+    ],
+    "references": [
+      "https://encykorea.aks.ac.kr/Article/E0054507",
+      "https://jodoshuzensho.jp/daijiten/index.php/%E6%98%9F%E7%A5%AD",
+      "https://adeac.jp/chiba-city/texthtml/d200030/mp000040-300010/ht000100",
+      "https://baochinhphu.vn/dang-sao-giai-han-thuc-trang-dang-lo-102117942.htm",
+      "https://nhatnguyet.org/tien-ich/sao-chieu-menh",
+      "https://authority.dila.edu.tw/catalog/search.php?code=CA0000967",
+      "https://cbetaonline.dila.edu.tw/T1311"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:samjae_tam_tai",
+    "name": "韩国三灾与越南 Tam Tai",
+    "kind": "method",
+    "region": "韩国、越南",
+    "input": "出生年属相、待查年份的地支、本地换年。",
+    "aliases": [
+      "삼재",
+      "들삼재·눌삼재·날삼재",
+      "hạn Tam Tai"
+    ],
+    "references": [
+      "https://folkency.nfm.go.kr/topic/detail/2302",
+      "https://www.brcn.go.kr/download/kor/sub01/9-2.pdf#page=5",
+      "https://cdn.supo.vn/timsach/ebooks/9ecd381fcc7fc6a5abf1062fe950a83d/6b9011ed982c9a2ed136c560229e5f59/phuong-phap-dang-sao-giai-han-cu-sy-tue-ung.pdf#page=33"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:tamil_pancha_pakshi",
+    "name": "泰米尔五鸟法",
+    "kind": "method",
+    "region": "印度泰米尔地区",
+    "input": "本命宿，部分版本另计月相半月；择时另需目标日期、当地昼夜及所取时段。",
+    "aliases": [
+      "பஞ்சபட்சி சாத்திரம்",
+      "Pañcapaṭci Cāttiram",
+      "Pañcapakṣī / Pancha Pakshi"
+    ],
+    "references": [
+      "https://searcharchives.bl.uk/catalog/040-004540275",
+      "https://jatakaveda.com/library/teachers/tamil-siddhars/the-five-birds/",
+      "https://jatakaveda.com/pakshi/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:lal_kitab",
+    "name": "旁遮普《红书》占星",
+    "kind": "branch",
+    "region": "南亚旁遮普文化区",
+    "input": "出生盘各曜落宫或足以起盘的时地。依手相符号判断时另需掌部影像。",
+    "aliases": [
+      "लाल किताब",
+      "لال کتاب",
+      "Lal Kitab / Lal Qitab"
+    ],
+    "references": [
+      "https://himachalpublications.com/our-books/",
+      "https://astroamerica.com/text/lalkitab.html",
+      "https://www.lalqitab.com/downloads/Updated-2025/LalQitab_1952.pdf#page=1",
+      "https://astrostudents.ueuo.com/lalkitabs.html"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:zero_gaku",
+    "name": "日本0学占术",
+    "kind": "method",
+    "region": "日本",
+    "input": "出生年月日，Yahoo历史实现同时取性别，按服务版本记录。",
+    "aliases": [
+      "0学占い",
+      "ゼロ学",
+      "0学占術"
+    ],
+    "references": [
+      "https://www.lycorp.co.jp/news/archive/Y/ja/ja20010205_A.pdf#page=1",
+      "https://d21.co.jp/pdf/mokuroku.pdf#page=80",
+      "https://www.zappallas.com/wp-content/uploads/2006/03/pr_060320.pdf#page=1"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:dobutsu_uranai",
+    "name": "日本动物占卜",
+    "kind": "branch",
+    "region": "日本",
+    "input": "出生年月日。",
+    "aliases": [
+      "動物占い",
+      "動物キャラナビ",
+      "個性心理學"
+    ],
+    "references": [
+      "https://seidoku.shueisha.co.jp/2111/read04.html",
+      "https://www.kodansha.co.jp/book/products/0000198644",
+      "https://www.noa-group.co.jp/uploads/materials/a81c413f24a225ff11b83dc9916e75c7.pdf#page=1",
+      "https://www.noa-group.co.jp/assets/img/branchmanager/tsurumoto.pdf#page=1"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:ashtakavarga",
+    "name": "印度八分点数表",
+    "kind": "branch",
+    "region": "印度",
+    "input": "同一版本的恒星黄道本命七曜及升点星座、计点表。",
+    "aliases": [
+      "अष्टकवर्ग",
+      "Aṣṭakavarga",
+      "Bhinnāṣṭakavarga / Sarvāṣṭakavarga"
+    ],
+    "references": [
+      "https://vistas.ac.in/wp-content/uploads/2024/10/MA-Astrology.pdf#page=14",
+      "https://opac.sanskrit.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=389198",
+      "https://kundli.studio/ashtakavarga"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:bali_palintangan",
+    "name": "巴厘35格出生星图",
+    "kind": "branch",
+    "region": "印度尼西亚巴厘岛",
+    "input": "当地出生日期，按指定历表的五日与七日位置。",
+    "aliases": [
+      "palintangan",
+      "palelintangan",
+      "plintangan"
+    ],
+    "references": [
+      "https://australian.museum/learn/cultures/international-collection/balinese/palintangan-calendar-balinese-painting-e74230/",
+      "https://www.agsa.sa.gov.au/collection-publications/about/asian-art/curators-insight-star-calendar/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:java_pawukon",
+    "name": "爪哇出生周的 Pawukon",
+    "kind": "branch",
+    "region": "印度尼西亚爪哇",
+    "input": "爪哇历当地生日和所用周期起点。",
+    "aliases": [
+      "Pakem Pawukon",
+      "Primbon Pawukon Bayi Lahir",
+      "wuku"
+    ],
+    "references": [
+      "https://repositori.kemendikdasmen.go.id/26791/1/PRIMBON%20PAWUKON%20BAYI%20LAHIR.pdf#page=62",
+      "https://searcharchives.bl.uk/catalog/032-004310840"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "south-asia:bhutan_kyetsi",
+    "name": "不丹出生书",
+    "kind": "branch",
+    "region": "不丹",
+    "input": "当地出生年月日及具体时刻，指定历书。",
+    "aliases": [
+      "སྐྱེ་རྩིས་",
+      "kyetsi / ketsi",
+      "keytak khorlo（出生轮）"
+    ],
+    "references": [
+      "https://texts.mandala.library.virginia.edu/file/941/download?token=SfD8JUS_#page=1",
+      "https://www.dzongkha.gov.bt/uploads/files/articles/Wangdi_A_Grammar_of_Brokpa_PhD_Thesis_JCU_5adbaf24e3973b095a70df240dfe83fa.pdf#page=99"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:mongolia_suudal",
+    "name": "蒙古新年年龄、席位表",
+    "kind": "branch",
+    "region": "蒙古",
+    "input": "目标新年、当地虚岁、性别。",
+    "aliases": [
+      "суудал",
+      "суудлын засал",
+      "зүг мөр гаргах"
+    ],
+    "references": [
+      "https://ikon.mn/visualdata/c/2sky",
+      "https://urlag.mn/post/18423"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:gosei_sanshin",
+    "name": "日本五星三心占卜",
+    "kind": "method",
+    "region": "日本",
+    "input": "出生年月日，年度解读另定年份。",
+    "aliases": [
+      "五星三心占い",
+      "ゲッターズ飯田の五星三心占い"
+    ],
+    "references": [
+      "https://getters-asahi.com/",
+      "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf#page=3"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:lixuzhong",
+    "name": "古法禄命",
+    "kind": "family",
+    "region": "中国，唐宋以来",
+    "input": "按篇章取出生年、月、日；明载时柱部分另取时；所据纳音表",
+    "aliases": [
+      "三命古法",
+      "古法三命"
+    ],
+    "references": [
+      "https://zh.wikisource.org/zh-hant/%E6%9D%8E%E8%99%9B%E4%B8%AD%E5%91%BD%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29",
+      "https://www.shidianguji.com/zh/book/CADAL01036329/chapter/1lb9wyr4nltlz",
+      "https://thesis.lib.nccu.edu.tw/thesis/detail/f55bc057bbdefe8bf032062c9dc542ec/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:taiyi",
+    "name": "太乙人道命法",
+    "kind": "branch",
+    "region": "中国，清代类书所载",
+    "input": "出生年月日时；性别；按选本确定积算、阴阳顺逆",
+    "aliases": [
+      "太乙人道论命"
+    ],
+    "references": [
+      "https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E5%8D%9A%E7%89%A9%E5%BD%99%E7%B7%A8/%E8%97%9D%E8%A1%93%E5%85%B8/%E7%AC%AC698%E5%8D%B7"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:liuren-natal",
+    "name": "大六壬生时课",
+    "kind": "branch",
+    "region": "中国，维扬旧本",
+    "input": "生辰月将、出生日干支、生时；贵神和发传规则固定",
+    "aliases": [
+      "六壬生时课",
+      "《六壬银河棹》身命门生时课"
+    ],
+    "references": [
+      "https://ctext.org/wiki.pl?chapter=507495&if=gb",
+      "https://libokang.com/classics/liuren/the-silver-river-oar-of-liuren/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:yanqin",
+    "name": "演禽禄命",
+    "kind": "method",
+    "region": "中国，明清文献",
+    "input": "生年干支、阴历月日时；历元和闰月规则",
+    "aliases": [
+      "星禽推命"
+    ],
+    "references": [
+      "https://www.shidianguji.com/book/SK1608/chapter/1m1e2d1nibf9m",
+      "https://ctext.org/wiki.pl?chapter=603024&if=en"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:fanwei",
+    "name": "范围数",
+    "kind": "method",
+    "region": "中国，明刊本",
+    "input": "生辰四柱、运法及选本；按所问层次另给岁运",
+    "aliases": [
+      "範圍數"
+    ],
+    "references": [
+      "https://nclfile.ncl.edu.tw/files/201612/96a0e107-e081-4473-96c3-bb02f7fbf47c.pdf#page=70",
+      "https://www.shidianguji.com/zh/book/NCL06587A/chapter/1lystzz82u3ou"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:onepalm",
+    "name": "看命一掌金",
+    "kind": "branch",
+    "region": "汉文佛典及台湾民间传本",
+    "input": "年支、阴历月日和时支；指定星表、顺逆和闰月规则",
+    "aliases": [
+      "看命一掌金（汉文选本）"
+    ],
+    "references": [
+      "https://cbetaonline.dila.edu.tw/zh/X1043_001",
+      "https://collections.culture.tw/Object?RNO=MjAxOC4wMjQuMDI1Mg&SYSUID=11",
+      "https://www.hangeul.go.kr/webzine/202111/sub1_2.html"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:liangtou",
+    "name": "鬼谷两头钳",
+    "kind": "method",
+    "region": "中国，台湾所见现代出版传本",
+    "input": "年干与时干确定百数标目；查标目下的四字评语还需要完整时柱。由出生年月日时换算干支时，须注明历法与换日。",
+    "aliases": [
+      "两头钳",
+      "鬼谷子分定经"
+    ],
+    "references": [
+      "https://reading.udn.com/udnlib/hlslib/B/175170",
+      "https://www.ncc.com.tw/books/goods.php?id=7418"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:ladini",
+    "name": "Ladini 命运矩阵（Матрица судьбы）",
+    "kind": "method",
+    "region": "俄罗斯出版，现有多语种实现",
+    "input": "完整出生日期；不需出生时刻、名字、城市。冻结超22时的化简规则。",
+    "aliases": [
+      "Матрица судьбы",
+      "Matrix of Destiny（Ladini）"
+    ],
+    "references": [
+      "https://bombora.ru/book/175564/",
+      "https://matrixdestiny.io/en/methodology",
+      "https://monikatkaczyk.com/wp-content/uploads/2025/02/example.pdf",
+      "https://api.astroway.info/en/docs/api/operations/destiny-matrix_ladini/"
+    ],
+    "available_views": [
+      "modern_ladini"
+    ]
+  },
+  {
+    "uid": "global:cardology",
+    "name": "Cardology／Destiny Cards 普通扑克牌生日法",
+    "kind": "method",
+    "region": "美国及英语出版传统",
+    "input": "基本出生牌只用公历月、日。选择固定日期表；推年运才另给出生年和目标年龄。",
+    "aliases": [
+      "Cardology",
+      "Destiny Cards（普通扑克牌）"
+    ],
+    "references": [
+      "https://www.loc.gov/item/11014327/",
+      "https://cardology.com/sacred-symbols",
+      "https://cardology.com/cardology-books",
+      "https://www.destinycardsystem.com/what-s-your-card",
+      "https://esoterrier.com/free-chart/cardology"
+    ],
+    "available_views": [
+      "modern_cardology"
+    ]
+  },
+  {
+    "uid": "global:psychomatrix",
+    "name": "Александров 数字心理矩阵（Psychomatrix）",
+    "kind": "branch",
+    "region": "俄罗斯及相关译介",
+    "input": "公历出生日期，加作者版本；不同工具对2000年后日期等有不同约定。",
+    "aliases": [
+      "Психоматрица Александрова",
+      "Pythagorean square（俄语数字命理）"
+    ],
+    "references": [
+      "https://ripol.ru/books/30/1825/",
+      "https://tembrica.com/en/pythagoras-square",
+      "https://luminamur.com/numerology/pythagorean-square/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:loshu",
+    "name": "现代生日洛书九宫格",
+    "kind": "branch",
+    "region": "现代跨国数字命理出版与软件",
+    "input": "出生日期及明确历法；固定是否换历、是否补生命数。仅生日数字版不加辅助数。",
+    "aliases": [
+      "Lo Shu Grid（生日数字）"
+    ],
+    "references": [
+      "https://books.google.com/books/about/Chinese_Numerology.html?hl=en&id=FqN9AAAAMAAJ",
+      "https://apiforastrology.com/tools/lo-shu-grid-calculator",
+      "https://astrobabyname.com/tools/lo-shu-grid-calculator"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:huber",
+    "name": "Huber 占星心理学的年龄点（Age Point）",
+    "kind": "branch",
+    "region": "瑞士 Huber 学派及国际教学",
+    "input": "出生日期、钟时、地点，目标年龄或日期。指定本命图和宫制；Astrodienst 默认 Koch。",
+    "aliases": [
+      "Huber Age Progression",
+      "Age Point",
+      "Life Clock"
+    ],
+    "references": [
+      "https://astrologicalpsychology.org/2022/10/04/the-life-clock-revisited/",
+      "https://astrologicalpsychology.org/2024/08/05/documenting-age-progression/",
+      "https://www.astro.com/faq/fq_fh_owstyle_g.htm?lang=e&nhor=19",
+      "https://astrologicalpsychology.org/about/the-association/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:munich",
+    "name": "慕尼黑节律学派（Münchner Rhythmenlehre）",
+    "kind": "branch",
+    "region": "德国慕尼黑，现代西方本命占星",
+    "input": "精确出生资料、目标年龄、所用节律、方向和宫制。",
+    "aliases": [
+      "Münchner Rhythmenlehre",
+      "Munich Rhythm Method"
+    ],
+    "references": [
+      "https://www.doebereiner.com/schule/",
+      "https://astro-tarot-muenchen.de/go/de/15-268/",
+      "https://www.astro.com/faq/fq_fh_owstyle_g.htm?lang=e&nhor=19"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:draconic",
+    "name": "龙首黄道盘（Draconic chart）",
+    "kind": "branch",
+    "region": "西方本命占星制图技术",
+    "input": "给出生资料或黄经表；固定平均或真交点及坐标约定。",
+    "aliases": [
+      "Draconic chart",
+      "Draconic zodiac"
+    ],
+    "references": [
+      "https://www.astro.com/faq/fq_fh_owtype_e.htm?nho2=2&nhor=3%2C&pa=nmo",
+      "https://astroch.art/draconic-chart"
+    ],
+    "available_views": [
+      "draconic_mean"
+    ]
+  },
+  {
+    "uid": "global:sabian",
+    "name": "萨比恩象征（Sabian Symbols）",
+    "kind": "branch",
+    "region": "美国形成，现代西方占星的度数注释",
+    "input": "指定本命黄经、文本版本、度数边界和取整方式。",
+    "aliases": [
+      "Sabian Symbols",
+      "萨比恩度数象征"
+    ],
+    "references": [
+      "https://sabiansymbols.com/about/the-sabian-symbols-story/",
+      "https://sabiansymbols.com/using-the-sabian-symbols-in-astrology/",
+      "https://books.google.com/books/about/An_Astrological_Mandala.html?id=fwQvAAAAYAAJ"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "east-asia:birth-year-animal",
+    "name": "生肖年命与生肖运程",
+    "kind": "method",
+    "region": "中国民俗及当代中文出版物",
+    "input": "按出生日期和所用历法确定出生年属相。查流年运程还需目标年份及所据刊物。先注明以农历正月初一还是立春换年。",
+    "aliases": [
+      "生肖算命",
+      "属相算命",
+      "十二生肖运程",
+      "生肖流年运势",
+      "本命年运势"
+    ],
+    "references": [
+      "https://www.hko.gov.hk/tc/gts/time/12animals.htm",
+      "https://news.nankai.edu.cn/mtnk/system/2014/02/07/000165214.shtml",
+      "https://hk.on.cc/hk/bkn/cnt/entertainment/20250129/bkn-20250129110028214-0129_00862_001.html",
+      "https://www.journals.uchicago.edu/doi/10.1086/712476",
+      "https://doi.org/10.1287/mnsc.2022.4594"
+    ],
+    "available_views": [
+      "lunar_animal"
+    ]
+  },
+  {
+    "uid": "global:sun-sign-columns",
+    "name": "太阳星座占星与报刊星座运程",
+    "kind": "branch",
+    "region": "近现代英美报刊及西方大众占星",
+    "input": "读者按出生月日对照指定刊物的十二星座日期表，查运程时另取所读期次。精确判定出生时太阳所在的热带黄道宫，换宫日还需出生年份、时刻和时区。",
+    "aliases": [
+      "太阳星座",
+      "报刊星座",
+      "星座运程",
+      "十二星座运势",
+      "sun-sign astrology",
+      "sun sign astrology",
+      "newspaper horoscopes"
+    ],
+    "references": [
+      "https://researchspace.bathspa.ac.uk/1453/1/Nicholas%20Campion%20-%202004.pdf#page=149",
+      "https://www.smithsonianmag.com/history/how-are-horoscopes-still-thing-180957701/",
+      "https://cafeastrology.com/sunsignbornonacusp.html"
+    ],
+    "available_views": [
+      "sun_sign"
+    ]
+  },
+  {
+    "uid": "global:ayook-count",
+    "name": "Ayöök（Mixe）260日历的出生日性格判断",
+    "kind": "method",
+    "region": "美洲·墨西哥瓦哈卡",
+    "input": "当地历日、数词、日名和社区对照；换算公历需有当地连续计日基准",
+    "aliases": [
+      "Mixe",
+      "Ayöök"
+    ],
+    "references": [
+      "https://revistas.inah.gob.mx/index.php/antropologia/article/view/17052",
+      "https://www.scielo.org.mx/scielo.php?pid=S0071-16752022000100175&script=sci_arttext"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:zapotec-count",
+    "name": "萨波特克 piyè／biyè 命名与占日",
+    "kind": "method",
+    "region": "美洲·墨西哥瓦哈卡",
+    "input": "原手稿、所属社区及当日历名；须区分出生当天与后来行占的日期",
+    "aliases": [
+      "piyè",
+      "biyè"
+    ],
+    "references": [
+      "https://www.famsi.org/zapotecwriting/zapotec_text.pdf#page=46",
+      "https://www.famsi.org/reports/02050/section02.htm",
+      "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/eclipse-records-in-a-corpus-of-colonial-zapotec-260day-calendars/C463A73BC274B28B451FACE868459A33"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:hawaii-omen",
+    "name": "夏威夷 kilo hōkū 与出生时的天象征兆",
+    "kind": "collection",
+    "region": "大洋洲·夏威夷",
+    "input": "地点、当地实际观测天象、记述来源与人物传承；单凭现代生日不足",
+    "aliases": [
+      "kilo hōkū"
+    ],
+    "references": [
+      "https://dlnr.hawaii.gov/ecosystems/files/2013/07/Mauna-Kea-Ka-Piko-Kaulana-O-Ka-Aina-Part-II.pdf#page=29",
+      "https://www.nps.gov/puhe/learn/historyculture/kamehameha.htm"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:astrocarto",
+    "name": "Jim Lewis 的 Astro*Carto*Graphy（占星地理图）",
+    "kind": "method",
+    "region": "北美创制·跨国传播",
+    "input": "出生绝对时刻、星历和地理坐标，给定行星、四角定义及目标地点；本地出生钟点另须时区",
+    "aliases": [
+      "Astro*Carto*Graphy",
+      "astrocartography",
+      "Jim Lewis"
+    ],
+    "references": [
+      "https://patents.google.com/patent/US4304554A/en",
+      "https://www.astro.com/faq/fq_fh_ac_trav_e.htm?lang=t&nhor=15&pa=nmo"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:ottoman-yildiz",
+    "name": "Yıldıznâme（星命书）",
+    "kind": "collection",
+    "region": "西亚·奥斯曼土耳其",
+    "input": "抄本、原文字母，依该本提供出生时间、所用时辰或字值等。不能将现代单一网站的母名算法推广到全部抄本",
+    "aliases": [
+      "Yıldıznâme",
+      "yıldızname"
+    ],
+    "references": [
+      "https://islamansiklopedisi.org.tr/yildizname",
+      "https://islamansiklopedisi.org.tr/ebced"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:meso-birth-omens",
+    "name": "Šumma izbu（异常出生征兆集）",
+    "kind": "collection",
+    "region": "西亚·两河流域",
+    "input": "文献编号、新生人或动物的实际征象、相应条文；不是出生时间",
+    "aliases": [
+      "Šumma izbu"
+    ],
+    "references": [
+      "https://www.reproduction.group.cam.ac.uk/features/ominous-births"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:yoruba-birth-names",
+    "name": "约鲁巴按出生情形命名（orúkọ àmútọ̀runwá）",
+    "kind": "method",
+    "region": "非洲·尼日利亚西南部约鲁巴",
+    "input": "分娩实际情形、双生子的出生次序、当地约鲁巴语拼法；生日不能给出该次序",
+    "aliases": [
+      "orúkọ àmútọ̀runwá",
+      "Táíwò",
+      "Kẹ́hìndé"
+    ],
+    "references": [
+      "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-4da5903b-66fd-45ed-a2db-f5dce38a6a42/c/ehineni.pdf#page=7",
+      "https://pubmed.ncbi.nlm.nih.gov/6687030/"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:egyptian-natal-hemerology",
+    "name": "古埃及吉凶历中的出生日断辞",
+    "kind": "method",
+    "region": "非洲·古埃及",
+    "input": "指定时代、写本和埃及民用历的季、月、日；只用有明文的日期，注明缺文。",
+    "aliases": [
+      "Egyptian natal hemerology",
+      "Papyrus Cairo JE 86637",
+      "Papyrus Sallier IV"
+    ],
+    "references": [
+      "https://www.rmo.nl/wp-content/uploads/2025/12/NR_51_1970_I-248_-_Borghouts_-_The_Magical_Texts_of_Papyrus_Leiden_I_348.reduced_Part1.pdf#page=81",
+      "https://cipl-cloud51.segi.ulg.ac.be/wp-content/uploads/2024/03/2_11_3_NKH_London-BM_Final.pdf#page=18"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "global:mesopotamian-birth-month",
+    "name": "古两河的出生月份征兆与月令",
+    "kind": "method",
+    "region": "西亚·巴比伦与亚述文献",
+    "input": "本地古历出生月份和所用文本；同名阴历月不能直接套当代公历月份。",
+    "aliases": [
+      "birth-month omens",
+      "Nisannu",
+      "Nisannu 月出生征兆"
+    ],
+    "references": [
+      "https://mc.dlib.nyu.edu/files/books/brill_awdl000047/brill_awdl000047_lo.pdf#page=109",
+      "https://medecinescuneiformes.fr/wordpress/wp-content/uploads/STADHOUDERS_STEINERT_2018_JMC_32.pdf"
+    ],
+    "available_views": []
+  },
+  {
+    "uid": "cn.dading",
+    "name": "大定数生辰法",
+    "kind": "method",
+    "input": "出生四柱",
+    "aliases": [],
+    "references": [
+      "https://www.shidianguji.com/book/CADAL02094342/chapter/1lb317l13h2y6"
+    ],
+    "source_title": "杨向春《大定新编》卷一",
+    "available_views": [
+      "dading_birth"
+    ]
+  },
+  {
+    "uid": "cn.yizhang",
+    "name": "达摩一掌经",
+    "kind": "method",
+    "input": "当地出生时刻和性别，闰月单列",
+    "aliases": [],
+    "references": [
+      "https://zh.wikisource.org/wiki/神機妙算達摩一掌經"
+    ],
+    "source_title": "《神机妙算达摩一掌经》",
+    "available_views": [
+      "yizhangjing"
+    ]
+  },
+  {
+    "uid": "cn.huangji",
+    "name": "皇极经世纪年",
+    "kind": "method",
+    "input": "出生公历年",
+    "aliases": [],
+    "references": [
+      "https://zh.wikisource.org/wiki/皇極經世/卷六上"
+    ],
+    "source_title": "《皇极经世》卷六上",
+    "available_views": [
+      "huangji_yunshi"
+    ]
+  },
+  {
+    "uid": "western.tropical",
+    "name": "现代西洋热带黄道本命盘",
+    "kind": "method",
+    "input": "出生时地和民用时制",
+    "aliases": [],
+    "references": [
+      "docs/natal-migration.md"
+    ],
+    "source_title": "西洋盘的来源与整宫约定",
+    "available_views": [
+      "western"
+    ]
+  }
+]

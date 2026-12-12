@@ -1,0 +1,123 @@
+{
+  "schema": "astrosage-contest/1",
+  "directory": {
+    "url": "https://www.astrosage.com/quiz/",
+    "sha256": "f55e6c3030348e2a745a1b29ffebbd2331e821dafa341007e4be61d7e4ac4516",
+    "bytes": 144152,
+    "retrieved_utc": "2026-12-12T17:21:20.593059+00:00"
+  },
+  "hall": {
+    "url": "https://www.astrosage.com/quiz/astrosage-astrology-quiz-hall-of-fame.asp",
+    "sha256": "e9ed31405523abd1220a3641119c7dbda2e5305ea29b55c9501077d8176ae54d",
+    "bytes": 144910,
+    "retrieved_utc": "2026-12-12T17:23:46.007587+00:00"
+  },
+  "rounds": 27,
+  "participation_entries": 697,
+  "roles": {
+    "primary": 19,
+    "open_event": 1,
+    "historical_medical_reference_only": 6,
+    "coordinate_conflict": 1
+  },
+  "official_options": 26,
+  "participant_accuracy_available": false,
+  "eligible_champion_denominators": 0,
+  "original_key_counts_main": {
+    "B": 4,
+    "A": 8,
+    "D": 4,
+    "C": 3
+  },
+  "hindi_result_matches": 14,
+  "evidence_sha256": "60ec9f203285406771d288ba64755e08cb0028c57bd04673edf437c9d2300050",
+  "chart_review": {
+    "charts": 21,
+    "position_signs": 189,
+    "navamsa_ascendants": 21,
+    "max_abs_arcsec": 342.2,
+    "chart_readings_sha256": "7f2de7c0bd96a23b4726fc575f4b2644445ef5d505c26548bbe55b34428cf6ee"
+  },
+  "latitude_sensitivity": {
+    "round": 22,
+    "recorded": "25°16′ N",
+    "diagnostic_point": "23°16′ N",
+    "asc_error_original_arcsec": 22.32,
+    "asc_error_diagnostic_arcsec": 2588.55,
+    "change_d1": [],
+    "diagnostic_is_corrected_birthplace": false
+  },
+  "event_winning_entry": {
+    "status": "wrong",
+    "exact": false,
+    "year": true,
+    "month": false,
+    "date": false,
+    "sex": false,
+    "abs_days": 26
+  },
+  "unique_recorded_clocks": 21,
+  "unique_four_pillars": 21,
+  "view_availability": {
+    "bazi": {
+      "cases": 19,
+      "items": 19
+    },
+    "birth_pillars": {
+      "cases": 19,
+      "items": 19
+    },
+    "dading_birth": {
+      "cases": 19,
+      "items": 19
+    },
+    "draconic_mean": {
+      "cases": 19,
+      "items": 19
+    },
+    "heluo_lishu": {
+      "cases": 18,
+      "items": 18
+    },
+    "huangji_yunshi": {
+      "cases": 19,
+      "items": 19
+    },
+    "jaimini_chara_karaka7": {
+      "cases": 19,
+      "items": 19
+    },
+    "jyotish": {
+      "cases": 19,
+      "items": 19
+    },
+    "jyotish_printed": {
+      "cases": 19,
+      "items": 19
+    },
+    "no_chart": {
+      "cases": 19,
+      "items": 19
+    },
+    "sun_sign": {
+      "cases": 19,
+      "items": 19
+    },
+    "tarot_school": {
+      "cases": 19,
+      "items": 19
+    },
+    "tieban_tianyuan": {
+      "cases": 19,
+      "items": 19
+    },
+    "western": {
+      "cases": 19,
+      "items": 19
+    },
+    "ziwei": {
+      "cases": 19,
+      "items": 19
+    }
+  }
+}

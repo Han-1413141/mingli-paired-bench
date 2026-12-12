@@ -1,0 +1,242 @@
+[
+  {
+    "date": "2024-01-07",
+    "pasaran": "Pon",
+    "wuku": 4,
+    "start": "2024-01-07",
+    "period_page": 17,
+    "date_page": 17
+  },
+  {
+    "date": "2024-01-15",
+    "pasaran": "Legi",
+    "wuku": 5,
+    "start": "2024-01-14",
+    "period_page": 17,
+    "date_page": 17
+  },
+  {
+    "date": "2024-01-23",
+    "pasaran": "Wage",
+    "wuku": 6,
+    "start": "2024-01-21",
+    "period_page": 17,
+    "date_page": 17
+  },
+  {
+    "date": "2024-01-31",
+    "pasaran": "Paing",
+    "wuku": 7,
+    "start": "2024-01-28",
+    "period_page": 17,
+    "date_page": 17
+  },
+  {
+    "date": "2024-02-08",
+    "pasaran": "Kliwon",
+    "wuku": 8,
+    "start": "2024-02-04",
+    "period_page": 18,
+    "date_page": 18
+  },
+  {
+    "date": "2024-02-16",
+    "pasaran": "Pon",
+    "wuku": 9,
+    "start": "2024-02-11",
+    "period_page": 18,
+    "date_page": 18
+  },
+  {
+    "date": "2024-02-24",
+    "pasaran": "Legi",
+    "wuku": 10,
+    "start": "2024-02-18",
+    "period_page": 18,
+    "date_page": 18
+  },
+  {
+    "date": "2024-02-25",
+    "pasaran": "Paing",
+    "wuku": 11,
+    "start": "2024-02-25",
+    "period_page": 18,
+    "date_page": 18
+  },
+  {
+    "date": "2024-03-04",
+    "pasaran": "Kliwon",
+    "wuku": 12,
+    "start": "2024-03-03",
+    "period_page": 19,
+    "date_page": 19
+  },
+  {
+    "date": "2024-03-12",
+    "pasaran": "Pon",
+    "wuku": 13,
+    "start": "2024-03-10",
+    "period_page": 19,
+    "date_page": 19
+  },
+  {
+    "date": "2024-03-20",
+    "pasaran": "Legi",
+    "wuku": 14,
+    "start": "2024-03-17",
+    "period_page": 19,
+    "date_page": 19
+  },
+  {
+    "date": "2024-03-28",
+    "pasaran": "Wage",
+    "wuku": 15,
+    "start": "2024-03-24",
+    "period_page": 19,
+    "date_page": 19
+  },
+  {
+    "date": "2024-04-05",
+    "pasaran": "Paing",
+    "wuku": 16,
+    "start": "2024-03-31",
+    "period_page": 19,
+    "date_page": 20
+  },
+  {
+    "date": "2024-04-13",
+    "pasaran": "Kliwon",
+    "wuku": 17,
+    "start": "2024-04-07",
+    "period_page": 20,
+    "date_page": 20
+  },
+  {
+    "date": "2024-04-14",
+    "pasaran": "Legi",
+    "wuku": 18,
+    "start": "2024-04-14",
+    "period_page": 20,
+    "date_page": 20
+  },
+  {
+    "date": "2024-04-22",
+    "pasaran": "Wage",
+    "wuku": 19,
+    "start": "2024-04-21",
+    "period_page": 20,
+    "date_page": 20
+  },
+  {
+    "date": "2024-04-30",
+    "pasaran": "Paing",
+    "wuku": 20,
+    "start": "2024-04-28",
+    "period_page": 20,
+    "date_page": 20
+  },
+  {
+    "date": "2024-05-08",
+    "pasaran": "Kliwon",
+    "wuku": 21,
+    "start": "2024-05-05",
+    "period_page": 21,
+    "date_page": 21
+  },
+  {
+    "date": "2024-05-16",
+    "pasaran": "Pon",
+    "wuku": 22,
+    "start": "2024-05-12",
+    "period_page": 21,
+    "date_page": 21
+  },
+  {
+    "date": "2024-05-24",
+    "pasaran": "Legi",
+    "wuku": 23,
+    "start": "2024-05-19",
+    "period_page": 21,
+    "date_page": 21
+  },
+  {
+    "date": "2024-06-01",
+    "pasaran": "Wage",
+    "wuku": 24,
+    "start": "2024-05-26",
+    "period_page": 21,
+    "date_page": 22
+  },
+  {
+    "date": "2024-06-02",
+    "pasaran": "Kliwon",
+    "wuku": 25,
+    "start": "2024-06-02",
+    "period_page": 22,
+    "date_page": 22
+  },
+  {
+    "date": "2024-06-10",
+    "pasaran": "Pon",
+    "wuku": 26,
+    "start": "2024-06-09",
+    "period_page": 22,
+    "date_page": 22
+  },
+  {
+    "date": "2024-06-18",
+    "pasaran": "Legi",
+    "wuku": 27,
+    "start": "2024-06-16",
+    "period_page": 22,
+    "date_page": 22
+  },
+  {
+    "date": "2024-06-26",
+    "pasaran": "Wage",
+    "wuku": 28,
+    "start": "2024-06-23",
+    "period_page": 22,
+    "date_page": 22
+  },
+  {
+    "date": "2024-07-04",
+    "pasaran": "Paing",
+    "wuku": 29,
+    "start": "2024-06-30",
+    "period_page": 22,
+    "date_page": 23
+  },
+  {
+    "date": "2024-07-12",
+    "pasaran": "Kliwon",
+    "wuku": 30,
+    "start": "2024-07-07",
+    "period_page": 23,
+    "date_page": 23
+  },
+  {
+    "date": "2024-07-20",
+    "pasaran": "Pon",
+    "wuku": 1,
+    "start": "2024-07-14",
+    "period_page": 23,
+    "date_page": 23
+  },
+  {
+    "date": "2024-07-21",
+    "pasaran": "Wage",
+    "wuku": 2,
+    "start": "2024-07-21",
+    "period_page": 23,
+    "date_page": 23
+  },
+  {
+    "date": "2024-07-29",
+    "pasaran": "Paing",
+    "wuku": 3,
+    "start": "2024-07-28",
+    "period_page": 23,
+    "date_page": 23
+  }
+]

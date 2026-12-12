@@ -1,0 +1,94 @@
+{
+  "schema": "hk-extension-step/1",
+  "phase": "supplement",
+  "model": "step-5",
+  "effort": "max",
+  "transport": "SSE",
+  "registration": "d03d80f3433a10820464f79f4d4e690a853beeecc04919326901d0f4238665a4",
+  "data_sha256": "ef4f89b7fb0f28737b8e2d80798ae1dda360e81f2a91788d7bcb2de714111436",
+  "submitted_cases": 5,
+  "terminal": {
+    "stop": 5
+  },
+  "unique_items": 20,
+  "positions": 25,
+  "status": {
+    "abstain": 20,
+    "correct": 2,
+    "wrong": 3
+  },
+  "hash_basis": "native bytes",
+  "conditions": {
+    "birth_pillars": {
+      "name": "十神、纳音和旬空",
+      "items": 5,
+      "clusters": 1,
+      "macro_accuracy": 0.0,
+      "status": {
+        "abstain": 5
+      },
+      "valid": 0,
+      "correct": 0,
+      "coverage": 0.0,
+      "accuracy": 0.0,
+      "conditional_accuracy": null,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 5,
+        "comparable": 0,
+        "excluded": 5,
+        "champion_hits": 0
+      }
+    },
+    "dading_birth": {
+      "name": "大定数·先天元数",
+      "items": 10,
+      "clusters": 2,
+      "macro_accuracy": 0.0,
+      "status": {
+        "abstain": 10
+      },
+      "valid": 0,
+      "correct": 0,
+      "coverage": 0.0,
+      "accuracy": 0.0,
+      "conditional_accuracy": null,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 10,
+        "comparable": 10,
+        "excluded": 0,
+        "champion_hits": 7,
+        "model_hits": 0,
+        "model_valid": 0,
+        "delta_accuracy": -0.7
+      }
+    },
+    "draconic_mean": {
+      "name": "龙首黄道·平均升交点",
+      "items": 10,
+      "clusters": 2,
+      "macro_accuracy": 0.2,
+      "status": {
+        "abstain": 5,
+        "correct": 2,
+        "wrong": 3
+      },
+      "valid": 5,
+      "correct": 2,
+      "coverage": 0.5,
+      "accuracy": 0.2,
+      "conditional_accuracy": 0.4,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 10,
+        "comparable": 5,
+        "excluded": 5,
+        "champion_hits": 3,
+        "model_hits": 0,
+        "model_valid": 0,
+        "delta_accuracy": -0.6
+      }
+    }
+  }
+}

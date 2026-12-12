@@ -1,0 +1,329 @@
+{
+  "schema": "hk-extension-step/1",
+  "phase": "first",
+  "model": "step-5",
+  "effort": "max",
+  "transport": "SSE",
+  "registration": "14c80e0299365cf97db82d2c0945ceda2da64d7ec71cb53945b6032bb6a866c1",
+  "data_sha256": "937fc8f0146149a1228006eb0439a75b4b85ea1746a5c06c861355344dd6a1a6",
+  "submitted_cases": 71,
+  "terminal": {
+    "stop": 66,
+    "length": 5
+  },
+  "unique_items": 30,
+  "positions": 355,
+  "status": {
+    "technical": 25,
+    "wrong": 140,
+    "correct": 60,
+    "abstain": 130
+  },
+  "hash_basis": "native bytes",
+  "conditions": {
+    "birth_pillars": {
+      "name": "十神、纳音和旬空",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.26666666666666666,
+      "status": {
+        "correct": 8,
+        "technical": 5,
+        "wrong": 17
+      },
+      "valid": 25,
+      "correct": 8,
+      "coverage": 0.8333333333333334,
+      "accuracy": 0.26666666666666666,
+      "conditional_accuracy": 0.32,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 6,
+        "model_valid": 20,
+        "delta_accuracy": -0.3
+      }
+    },
+    "chenggu": {
+      "name": "称骨·四项与总重",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.0,
+      "status": {
+        "abstain": 25,
+        "wrong": 5
+      },
+      "valid": 5,
+      "correct": 0,
+      "coverage": 0.16666666666666666,
+      "accuracy": 0.0,
+      "conditional_accuracy": 0.0,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 0,
+        "model_valid": 0,
+        "delta_accuracy": -0.6
+      }
+    },
+    "dading_birth": {
+      "name": "大定数·先天元数",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.20000000000000004,
+      "status": {
+        "correct": 6,
+        "technical": 10,
+        "wrong": 14
+      },
+      "valid": 20,
+      "correct": 6,
+      "coverage": 0.6666666666666666,
+      "accuracy": 0.2,
+      "conditional_accuracy": 0.3,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 3,
+        "model_valid": 10,
+        "delta_accuracy": -0.45
+      }
+    },
+    "draconic_mean": {
+      "name": "龙首黄道·平均升交点",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.19999999999999998,
+      "status": {
+        "correct": 6,
+        "technical": 10,
+        "wrong": 14
+      },
+      "valid": 20,
+      "correct": 6,
+      "coverage": 0.6666666666666666,
+      "accuracy": 0.2,
+      "conditional_accuracy": 0.3,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 6,
+        "model_valid": 15,
+        "delta_accuracy": -0.3
+      }
+    },
+    "heluo_lishu": {
+      "name": "河洛理数·先后天卦与大限",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.3666666666666667,
+      "status": {
+        "correct": 11,
+        "wrong": 19
+      },
+      "valid": 30,
+      "correct": 11,
+      "coverage": 1.0,
+      "accuracy": 0.36666666666666664,
+      "conditional_accuracy": 0.36666666666666664,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 8,
+        "model_valid": 20,
+        "delta_accuracy": -0.2
+      }
+    },
+    "huangji_yunshi": {
+      "name": "皇极经世·元会运世纪年",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.26666666666666666,
+      "status": {
+        "abstain": 5,
+        "correct": 8,
+        "wrong": 17
+      },
+      "valid": 25,
+      "correct": 8,
+      "coverage": 0.8333333333333334,
+      "accuracy": 0.26666666666666666,
+      "conditional_accuracy": 0.32,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 5,
+        "model_valid": 15,
+        "delta_accuracy": -0.35
+      }
+    },
+    "jaimini_chara_karaka7": {
+      "name": "Jaimini 七征象星",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.3666666666666667,
+      "status": {
+        "correct": 11,
+        "wrong": 19
+      },
+      "valid": 30,
+      "correct": 11,
+      "coverage": 1.0,
+      "accuracy": 0.36666666666666664,
+      "conditional_accuracy": 0.36666666666666664,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 8,
+        "model_valid": 20,
+        "delta_accuracy": -0.2
+      }
+    },
+    "lunar_animal": {
+      "name": "生肖·正月初一换年",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.0,
+      "status": {
+        "abstain": 30
+      },
+      "valid": 0,
+      "correct": 0,
+      "coverage": 0.0,
+      "accuracy": 0.0,
+      "conditional_accuracy": null,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 0,
+        "model_valid": 0,
+        "delta_accuracy": -0.6
+      }
+    },
+    "sun_sign": {
+      "name": "热带黄道太阳星座",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.0,
+      "status": {
+        "abstain": 30
+      },
+      "valid": 0,
+      "correct": 0,
+      "coverage": 0.0,
+      "accuracy": 0.0,
+      "conditional_accuracy": null,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 0,
+        "model_valid": 0,
+        "delta_accuracy": -0.6
+      }
+    },
+    "tarot_school": {
+      "name": "The Tarot School 生日牌",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.0,
+      "status": {
+        "abstain": 20,
+        "wrong": 10
+      },
+      "valid": 10,
+      "correct": 0,
+      "coverage": 0.3333333333333333,
+      "accuracy": 0.0,
+      "conditional_accuracy": 0.0,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 0,
+        "model_valid": 5,
+        "delta_accuracy": -0.6
+      }
+    },
+    "tieban_tianyuan": {
+      "name": "铁板神数·田园派第一条数",
+      "items": 30,
+      "clusters": 6,
+      "macro_accuracy": 0.10000000000000002,
+      "status": {
+        "abstain": 15,
+        "correct": 3,
+        "wrong": 12
+      },
+      "valid": 15,
+      "correct": 3,
+      "coverage": 0.5,
+      "accuracy": 0.1,
+      "conditional_accuracy": 0.2,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "model_hits": 3,
+        "model_valid": 10,
+        "delta_accuracy": -0.45
+      }
+    },
+    "yizhangjing": {
+      "name": "达摩一掌经·年、月、日、时四宫",
+      "items": 25,
+      "clusters": 5,
+      "macro_accuracy": 0.27999999999999997,
+      "status": {
+        "abstain": 5,
+        "correct": 7,
+        "wrong": 13
+      },
+      "valid": 20,
+      "correct": 7,
+      "coverage": 0.8,
+      "accuracy": 0.28,
+      "conditional_accuracy": 0.35,
+      "mae_on_valid": null,
+      "matched": {
+        "requested": 25,
+        "comparable": 15,
+        "excluded": 10,
+        "champion_hits": 7,
+        "model_hits": 3,
+        "model_valid": 10,
+        "delta_accuracy": -0.26666666666666666
+      }
+    }
+  }
+}

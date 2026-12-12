@@ -1,0 +1,3256 @@
+{
+  "schema": "mingli-outcomes/1",
+  "role": "practical",
+  "source_commit": "8ab9a54b5cc1a7b4b509074e20408f5ac40c196c",
+  "matrix_sha256": "037d223b9a2722dbb94532c00ecdad1b291905017655152d961a0078700712f4",
+  "distinct_items": 613,
+  "cases": 373,
+  "groups": 372,
+  "views": 33,
+  "topics": 110,
+  "represented_topics": 30,
+  "inventory_sha256": "18ba8d09d2fb0e79abcffb20f78623936b9ac37c8b536d8dbfacd4ef4a6ff888",
+  "panels": {
+    "archive305": {
+      "cases": 305,
+      "groups": 305,
+      "items": 305,
+      "precision": {
+        "whole_hour": 220,
+        "half_hour": 57,
+        "other_minute": 28
+      },
+      "age_baseline": {
+        "exact": 17,
+        "mae": 8.124590163934426
+      },
+      "pairs": {
+        "count": 75,
+        "sha256": "ad7786d773218a319d447a4813435c9202e0e73a992d4bb53cbd8d4c77174b5d"
+      },
+      "clock_evidence": {
+        "unchecked_page": 299,
+        "page_checked": 5,
+        "linked": 1
+      },
+      "views": {
+        "bazi": {
+          "cases": 305,
+          "items": 305
+        },
+        "birth_pillars": {
+          "cases": 305,
+          "items": 305
+        },
+        "biruni_firdaria": {
+          "cases": 305,
+          "items": 305
+        },
+        "dading_birth": {
+          "cases": 305,
+          "items": 305
+        },
+        "dangsaju": {
+          "cases": 305,
+          "items": 305
+        },
+        "draconic_mean": {
+          "cases": 305,
+          "items": 305
+        },
+        "heluo_lishu": {
+          "cases": 267,
+          "items": 267
+        },
+        "huangji_yunshi": {
+          "cases": 305,
+          "items": 305
+        },
+        "human_design": {
+          "cases": 305,
+          "items": 305
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 305,
+          "items": 305
+        },
+        "jyotish": {
+          "cases": 305,
+          "items": 305
+        },
+        "mahabote": {
+          "cases": 305,
+          "items": 305
+        },
+        "maya": {
+          "cases": 305,
+          "items": 305
+        },
+        "modern_cardology": {
+          "cases": 305,
+          "items": 305
+        },
+        "modern_ladini": {
+          "cases": 305,
+          "items": 305
+        },
+        "modern_life_path": {
+          "cases": 305,
+          "items": 305
+        },
+        "no_chart": {
+          "cases": 305,
+          "items": 305
+        },
+        "paulus_seven_lots": {
+          "cases": 305,
+          "items": 305
+        },
+        "pawukon": {
+          "cases": 305,
+          "items": 305
+        },
+        "qizheng_moira": {
+          "cases": 249,
+          "items": 249
+        },
+        "sun_sign": {
+          "cases": 305,
+          "items": 305
+        },
+        "tarot_school": {
+          "cases": 251,
+          "items": 251
+        },
+        "tieban_tianyuan": {
+          "cases": 305,
+          "items": 305
+        },
+        "western": {
+          "cases": 305,
+          "items": 305
+        },
+        "weton": {
+          "cases": 305,
+          "items": 305
+        },
+        "ziwei": {
+          "cases": 305,
+          "items": 305
+        }
+      }
+    },
+    "career100": {
+      "cases": 100,
+      "groups": 100,
+      "items": 100,
+      "precision": {
+        "whole_hour": 78,
+        "half_hour": 15,
+        "other_minute": 7
+      },
+      "age_baseline": {
+        "exact": 9,
+        "mae": 6.87
+      },
+      "pairs": {
+        "count": 13,
+        "sha256": "cb7e0d4bd04700c354f97bbef99809afafa1477a98ba624cf0a6014bbd159667"
+      },
+      "clock_evidence": {
+        "unchecked_page": 95,
+        "page_checked": 4,
+        "linked": 1
+      },
+      "views": {
+        "bazi": {
+          "cases": 100,
+          "items": 100
+        },
+        "birth_pillars": {
+          "cases": 100,
+          "items": 100
+        },
+        "biruni_firdaria": {
+          "cases": 100,
+          "items": 100
+        },
+        "dading_birth": {
+          "cases": 100,
+          "items": 100
+        },
+        "dangsaju": {
+          "cases": 100,
+          "items": 100
+        },
+        "draconic_mean": {
+          "cases": 100,
+          "items": 100
+        },
+        "heluo_lishu": {
+          "cases": 84,
+          "items": 84
+        },
+        "huangji_yunshi": {
+          "cases": 100,
+          "items": 100
+        },
+        "human_design": {
+          "cases": 100,
+          "items": 100
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 100,
+          "items": 100
+        },
+        "jyotish": {
+          "cases": 100,
+          "items": 100
+        },
+        "mahabote": {
+          "cases": 100,
+          "items": 100
+        },
+        "maya": {
+          "cases": 100,
+          "items": 100
+        },
+        "modern_cardology": {
+          "cases": 100,
+          "items": 100
+        },
+        "modern_ladini": {
+          "cases": 100,
+          "items": 100
+        },
+        "modern_life_path": {
+          "cases": 100,
+          "items": 100
+        },
+        "no_chart": {
+          "cases": 100,
+          "items": 100
+        },
+        "paulus_seven_lots": {
+          "cases": 100,
+          "items": 100
+        },
+        "pawukon": {
+          "cases": 100,
+          "items": 100
+        },
+        "qizheng_moira": {
+          "cases": 56,
+          "items": 56
+        },
+        "sun_sign": {
+          "cases": 100,
+          "items": 100
+        },
+        "tarot_school": {
+          "cases": 58,
+          "items": 58
+        },
+        "tieban_tianyuan": {
+          "cases": 100,
+          "items": 100
+        },
+        "western": {
+          "cases": 100,
+          "items": 100
+        },
+        "weton": {
+          "cases": 100,
+          "items": 100
+        },
+        "ziwei": {
+          "cases": 100,
+          "items": 100
+        }
+      }
+    },
+    "clock105": {
+      "cases": 22,
+      "groups": 22,
+      "items": 105,
+      "precision": {
+        "civil_minute": 22
+      },
+      "options": {
+        "items": 105,
+        "uniform_expected_hits": 26.25,
+        "uniform_expected_accuracy": 0.25,
+        "uniform_expected_fraction": "1/4",
+        "fixed_letter_hits": {
+          "A": 20,
+          "B": 35,
+          "C": 25,
+          "D": 25
+        }
+      },
+      "locked_items": 1,
+      "human": {
+        "requested": 105,
+        "comparable": 45,
+        "excluded": 60,
+        "champion_hits": 31,
+        "blocks": [
+          {
+            "level": "group",
+            "key": "2015-G6",
+            "year": 2015,
+            "item_ids": [
+              "Q116",
+              "Q117",
+              "Q118",
+              "Q119",
+              "Q120"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G1",
+            "year": 2023,
+            "item_ids": [
+              "Q396",
+              "Q397",
+              "Q398",
+              "Q399",
+              "Q400"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 1,
+              "2023-R03": 2,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 3,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G3",
+            "year": 2023,
+            "item_ids": [
+              "Q406",
+              "Q407",
+              "Q408",
+              "Q409",
+              "Q410"
+            ],
+            "entrant": "2023-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2023-R01": 4,
+              "2023-R02": 3,
+              "2023-R03": 2,
+              "2023-R04": 0,
+              "2023-R05": 0,
+              "2023-R06": 0,
+              "2023-R07": 0
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G7",
+            "year": 2023,
+            "item_ids": [
+              "Q426",
+              "Q427",
+              "Q428",
+              "Q429",
+              "Q430"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G1",
+            "year": 2024,
+            "item_ids": [
+              "Q436",
+              "Q437",
+              "Q438",
+              "Q439",
+              "Q440"
+            ],
+            "entrant": "2024-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2024-R01": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G7",
+            "year": 2024,
+            "item_ids": [
+              "Q466",
+              "Q467",
+              "Q468",
+              "Q469",
+              "Q470"
+            ],
+            "entrant": "2024-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2024-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G8",
+            "year": 2024,
+            "item_ids": [
+              "Q471",
+              "Q472",
+              "Q473",
+              "Q474",
+              "Q475"
+            ],
+            "entrant": "2024-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2024-R01": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G1",
+            "year": 2026,
+            "item_ids": [
+              "Q516",
+              "Q517",
+              "Q518",
+              "Q519",
+              "Q520"
+            ],
+            "entrant": "2026-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2026-R01": 5,
+              "2026-R02": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G2",
+            "year": 2026,
+            "item_ids": [
+              "Q521",
+              "Q522",
+              "Q523",
+              "Q524",
+              "Q525"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          }
+        ]
+      },
+      "views": {
+        "bazi": {
+          "cases": 22,
+          "items": 105
+        },
+        "birth_pillars": {
+          "cases": 22,
+          "items": 105
+        },
+        "biruni_firdaria": {
+          "cases": 6,
+          "items": 30
+        },
+        "chenggu": {
+          "cases": 19,
+          "items": 91
+        },
+        "dading_birth": {
+          "cases": 22,
+          "items": 105
+        },
+        "dangsaju": {
+          "cases": 6,
+          "items": 30
+        },
+        "draconic_mean": {
+          "cases": 6,
+          "items": 30
+        },
+        "heluo_lishu": {
+          "cases": 22,
+          "items": 105
+        },
+        "huangji_yunshi": {
+          "cases": 22,
+          "items": 105
+        },
+        "human_design": {
+          "cases": 6,
+          "items": 30
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 6,
+          "items": 30
+        },
+        "jyotish": {
+          "cases": 6,
+          "items": 30
+        },
+        "jyotish_vimshottari": {
+          "cases": 6,
+          "items": 30
+        },
+        "kyusei_kigaku": {
+          "cases": 6,
+          "items": 30
+        },
+        "lunar_animal": {
+          "cases": 19,
+          "items": 91
+        },
+        "mahabote": {
+          "cases": 6,
+          "items": 30
+        },
+        "maya": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_cardology": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_ladini": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_life_path": {
+          "cases": 6,
+          "items": 30
+        },
+        "no_chart": {
+          "cases": 22,
+          "items": 105
+        },
+        "paulus_seven_lots": {
+          "cases": 6,
+          "items": 30
+        },
+        "pawukon": {
+          "cases": 6,
+          "items": 30
+        },
+        "qizheng_moira": {
+          "cases": 6,
+          "items": 30
+        },
+        "sukuyo_honmei": {
+          "cases": 6,
+          "items": 30
+        },
+        "sun_sign": {
+          "cases": 6,
+          "items": 30
+        },
+        "tarot_school": {
+          "cases": 22,
+          "items": 105
+        },
+        "tibetan_phugpa_mewa": {
+          "cases": 6,
+          "items": 30
+        },
+        "tieban_tianyuan": {
+          "cases": 22,
+          "items": 105
+        },
+        "western": {
+          "cases": 6,
+          "items": 30
+        },
+        "weton": {
+          "cases": 6,
+          "items": 30
+        },
+        "yizhangjing": {
+          "cases": 18,
+          "items": 86
+        },
+        "ziwei": {
+          "cases": 22,
+          "items": 105
+        }
+      }
+    },
+    "hk30": {
+      "cases": 6,
+      "groups": 6,
+      "items": 30,
+      "precision": {
+        "civil_minute": 6
+      },
+      "options": {
+        "items": 30,
+        "uniform_expected_hits": 7.5,
+        "uniform_expected_accuracy": 0.25,
+        "uniform_expected_fraction": "1/4",
+        "fixed_letter_hits": {
+          "A": 7,
+          "B": 11,
+          "C": 8,
+          "D": 4
+        }
+      },
+      "locked_items": 1,
+      "human": {
+        "requested": 30,
+        "comparable": 20,
+        "excluded": 10,
+        "champion_hits": 12,
+        "blocks": [
+          {
+            "level": "group",
+            "key": "2023-G1",
+            "year": 2023,
+            "item_ids": [
+              "Q396",
+              "Q397",
+              "Q398",
+              "Q399",
+              "Q400"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 1,
+              "2023-R03": 2,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 3,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G7",
+            "year": 2023,
+            "item_ids": [
+              "Q426",
+              "Q427",
+              "Q428",
+              "Q429",
+              "Q430"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G1",
+            "year": 2026,
+            "item_ids": [
+              "Q516",
+              "Q517",
+              "Q518",
+              "Q519",
+              "Q520"
+            ],
+            "entrant": "2026-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2026-R01": 5,
+              "2026-R02": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G2",
+            "year": 2026,
+            "item_ids": [
+              "Q521",
+              "Q522",
+              "Q523",
+              "Q524",
+              "Q525"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          }
+        ]
+      },
+      "views": {
+        "bazi": {
+          "cases": 6,
+          "items": 30
+        },
+        "birth_pillars": {
+          "cases": 6,
+          "items": 30
+        },
+        "biruni_firdaria": {
+          "cases": 6,
+          "items": 30
+        },
+        "chenggu": {
+          "cases": 6,
+          "items": 30
+        },
+        "dading_birth": {
+          "cases": 6,
+          "items": 30
+        },
+        "dangsaju": {
+          "cases": 6,
+          "items": 30
+        },
+        "draconic_mean": {
+          "cases": 6,
+          "items": 30
+        },
+        "heluo_lishu": {
+          "cases": 6,
+          "items": 30
+        },
+        "huangji_yunshi": {
+          "cases": 6,
+          "items": 30
+        },
+        "human_design": {
+          "cases": 6,
+          "items": 30
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 6,
+          "items": 30
+        },
+        "jyotish": {
+          "cases": 6,
+          "items": 30
+        },
+        "jyotish_vimshottari": {
+          "cases": 6,
+          "items": 30
+        },
+        "kyusei_kigaku": {
+          "cases": 6,
+          "items": 30
+        },
+        "lunar_animal": {
+          "cases": 6,
+          "items": 30
+        },
+        "mahabote": {
+          "cases": 6,
+          "items": 30
+        },
+        "maya": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_cardology": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_ladini": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_life_path": {
+          "cases": 6,
+          "items": 30
+        },
+        "no_chart": {
+          "cases": 6,
+          "items": 30
+        },
+        "paulus_seven_lots": {
+          "cases": 6,
+          "items": 30
+        },
+        "pawukon": {
+          "cases": 6,
+          "items": 30
+        },
+        "qizheng_moira": {
+          "cases": 6,
+          "items": 30
+        },
+        "sukuyo_honmei": {
+          "cases": 6,
+          "items": 30
+        },
+        "sun_sign": {
+          "cases": 6,
+          "items": 30
+        },
+        "tarot_school": {
+          "cases": 6,
+          "items": 30
+        },
+        "tibetan_phugpa_mewa": {
+          "cases": 6,
+          "items": 30
+        },
+        "tieban_tianyuan": {
+          "cases": 6,
+          "items": 30
+        },
+        "western": {
+          "cases": 6,
+          "items": 30
+        },
+        "weton": {
+          "cases": 6,
+          "items": 30
+        },
+        "yizhangjing": {
+          "cases": 5,
+          "items": 25
+        },
+        "ziwei": {
+          "cases": 6,
+          "items": 30
+        }
+      }
+    },
+    "lifespan205": {
+      "cases": 205,
+      "groups": 205,
+      "items": 205,
+      "precision": {
+        "whole_hour": 142,
+        "half_hour": 42,
+        "other_minute": 21
+      },
+      "age_baseline": {
+        "exact": 8,
+        "mae": 8.736585365853658
+      },
+      "pairs": {
+        "count": 62,
+        "sha256": "fa6accf77b908098c3d7f0a3f477532ad8334480ca4ab4590f4135fb3f7dfd60"
+      },
+      "clock_evidence": {
+        "unchecked_page": 204,
+        "page_checked": 1
+      },
+      "views": {
+        "bazi": {
+          "cases": 205,
+          "items": 205
+        },
+        "birth_pillars": {
+          "cases": 205,
+          "items": 205
+        },
+        "biruni_firdaria": {
+          "cases": 205,
+          "items": 205
+        },
+        "dading_birth": {
+          "cases": 205,
+          "items": 205
+        },
+        "dangsaju": {
+          "cases": 205,
+          "items": 205
+        },
+        "draconic_mean": {
+          "cases": 205,
+          "items": 205
+        },
+        "heluo_lishu": {
+          "cases": 183,
+          "items": 183
+        },
+        "huangji_yunshi": {
+          "cases": 205,
+          "items": 205
+        },
+        "human_design": {
+          "cases": 205,
+          "items": 205
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 205,
+          "items": 205
+        },
+        "jyotish": {
+          "cases": 205,
+          "items": 205
+        },
+        "mahabote": {
+          "cases": 205,
+          "items": 205
+        },
+        "maya": {
+          "cases": 205,
+          "items": 205
+        },
+        "modern_cardology": {
+          "cases": 205,
+          "items": 205
+        },
+        "modern_ladini": {
+          "cases": 205,
+          "items": 205
+        },
+        "modern_life_path": {
+          "cases": 205,
+          "items": 205
+        },
+        "no_chart": {
+          "cases": 205,
+          "items": 205
+        },
+        "paulus_seven_lots": {
+          "cases": 205,
+          "items": 205
+        },
+        "pawukon": {
+          "cases": 205,
+          "items": 205
+        },
+        "qizheng_moira": {
+          "cases": 193,
+          "items": 193
+        },
+        "sun_sign": {
+          "cases": 205,
+          "items": 205
+        },
+        "tarot_school": {
+          "cases": 193,
+          "items": 193
+        },
+        "tieban_tianyuan": {
+          "cases": 205,
+          "items": 205
+        },
+        "western": {
+          "cases": 205,
+          "items": 205
+        },
+        "weton": {
+          "cases": 205,
+          "items": 205
+        },
+        "ziwei": {
+          "cases": 205,
+          "items": 205
+        }
+      }
+    },
+    "quality308": {
+      "cases": 68,
+      "groups": 67,
+      "items": 308,
+      "precision": {
+        "branch": 46,
+        "civil_minute": 22
+      },
+      "options": {
+        "items": 308,
+        "uniform_expected_hits": 76.2,
+        "uniform_expected_accuracy": 0.2474025974025974,
+        "uniform_expected_fraction": "381/1540",
+        "fixed_letter_hits": {
+          "A": 65,
+          "B": 93,
+          "C": 76,
+          "D": 70
+        }
+      },
+      "locked_items": 1,
+      "human": {
+        "requested": 308,
+        "comparable": 135,
+        "excluded": 173,
+        "champion_hits": 81,
+        "blocks": [
+          {
+            "level": "group",
+            "key": "2015-G1",
+            "year": 2015,
+            "item_ids": [
+              "Q091",
+              "Q092",
+              "Q093",
+              "Q094",
+              "Q095"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G2",
+            "year": 2015,
+            "item_ids": [
+              "Q096",
+              "Q097",
+              "Q098",
+              "Q099",
+              "Q100"
+            ],
+            "entrant": "2015-R01",
+            "hits": 1,
+            "co_winner_hits": {
+              "2015-R01": 1
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G6",
+            "year": 2015,
+            "item_ids": [
+              "Q116",
+              "Q117",
+              "Q118",
+              "Q119",
+              "Q120"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G7",
+            "year": 2015,
+            "item_ids": [
+              "Q121",
+              "Q122",
+              "Q123",
+              "Q124",
+              "Q125"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G1",
+            "year": 2023,
+            "item_ids": [
+              "Q396",
+              "Q397",
+              "Q398",
+              "Q399",
+              "Q400"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 1,
+              "2023-R03": 2,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 3,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G2",
+            "year": 2023,
+            "item_ids": [
+              "Q401",
+              "Q402",
+              "Q403",
+              "Q404",
+              "Q405"
+            ],
+            "entrant": "2023-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2023-R01": 3,
+              "2023-R02": 2,
+              "2023-R03": 2,
+              "2023-R04": 3,
+              "2023-R05": 2,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G3",
+            "year": 2023,
+            "item_ids": [
+              "Q406",
+              "Q407",
+              "Q408",
+              "Q409",
+              "Q410"
+            ],
+            "entrant": "2023-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2023-R01": 4,
+              "2023-R02": 3,
+              "2023-R03": 2,
+              "2023-R04": 0,
+              "2023-R05": 0,
+              "2023-R06": 0,
+              "2023-R07": 0
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G4",
+            "year": 2023,
+            "item_ids": [
+              "Q411",
+              "Q412",
+              "Q413",
+              "Q414",
+              "Q415"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 3,
+              "2023-R03": 1,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 2,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G5",
+            "year": 2023,
+            "item_ids": [
+              "Q416",
+              "Q417",
+              "Q418",
+              "Q419",
+              "Q420"
+            ],
+            "entrant": "2023-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2023-R01": 3,
+              "2023-R02": 1,
+              "2023-R03": 3,
+              "2023-R04": 4,
+              "2023-R05": 3,
+              "2023-R06": 2,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G6",
+            "year": 2023,
+            "item_ids": [
+              "Q421",
+              "Q422",
+              "Q423",
+              "Q424",
+              "Q425"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 2,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G7",
+            "year": 2023,
+            "item_ids": [
+              "Q426",
+              "Q427",
+              "Q428",
+              "Q429",
+              "Q430"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G1",
+            "year": 2024,
+            "item_ids": [
+              "Q436",
+              "Q437",
+              "Q438",
+              "Q439",
+              "Q440"
+            ],
+            "entrant": "2024-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2024-R01": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G2",
+            "year": 2024,
+            "item_ids": [
+              "Q441",
+              "Q442",
+              "Q443",
+              "Q444",
+              "Q445"
+            ],
+            "entrant": "2024-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2024-R01": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G4",
+            "year": 2024,
+            "item_ids": [
+              "Q451",
+              "Q452",
+              "Q453",
+              "Q454",
+              "Q455"
+            ],
+            "entrant": "2024-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2024-R01": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G5",
+            "year": 2024,
+            "item_ids": [
+              "Q456",
+              "Q457",
+              "Q458",
+              "Q459",
+              "Q460"
+            ],
+            "entrant": "2024-R01",
+            "hits": 1,
+            "co_winner_hits": {
+              "2024-R01": 1
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G6",
+            "year": 2024,
+            "item_ids": [
+              "Q461",
+              "Q462",
+              "Q463",
+              "Q464",
+              "Q465"
+            ],
+            "entrant": "2024-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2024-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G7",
+            "year": 2024,
+            "item_ids": [
+              "Q466",
+              "Q467",
+              "Q468",
+              "Q469",
+              "Q470"
+            ],
+            "entrant": "2024-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2024-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G8",
+            "year": 2024,
+            "item_ids": [
+              "Q471",
+              "Q472",
+              "Q473",
+              "Q474",
+              "Q475"
+            ],
+            "entrant": "2024-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2024-R01": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G1",
+            "year": 2026,
+            "item_ids": [
+              "Q516",
+              "Q517",
+              "Q518",
+              "Q519",
+              "Q520"
+            ],
+            "entrant": "2026-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2026-R01": 5,
+              "2026-R02": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G2",
+            "year": 2026,
+            "item_ids": [
+              "Q521",
+              "Q522",
+              "Q523",
+              "Q524",
+              "Q525"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G3",
+            "year": 2026,
+            "item_ids": [
+              "Q526",
+              "Q527",
+              "Q528",
+              "Q529",
+              "Q530"
+            ],
+            "entrant": "2026-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2026-R01": 4,
+              "2026-R02": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G4",
+            "year": 2026,
+            "item_ids": [
+              "Q531",
+              "Q532",
+              "Q533",
+              "Q534",
+              "Q535"
+            ],
+            "entrant": "2026-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2026-R01": 4,
+              "2026-R02": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G5",
+            "year": 2026,
+            "item_ids": [
+              "Q536",
+              "Q537",
+              "Q538",
+              "Q539",
+              "Q540"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G6",
+            "year": 2026,
+            "item_ids": [
+              "Q541",
+              "Q542",
+              "Q543",
+              "Q544",
+              "Q545"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "year",
+            "key": "2011",
+            "year": 2011,
+            "item_ids": [
+              "Q010",
+              "Q011",
+              "Q012",
+              "Q013",
+              "Q014",
+              "Q015",
+              "Q016",
+              "Q017",
+              "Q018",
+              "Q019",
+              "Q020",
+              "Q021",
+              "Q022",
+              "Q023",
+              "Q024"
+            ],
+            "entrant": null,
+            "hits": 8,
+            "source": "award-2011"
+          }
+        ]
+      },
+      "views": {
+        "bazi": {
+          "cases": 68,
+          "items": 308
+        },
+        "birth_pillars": {
+          "cases": 68,
+          "items": 308
+        },
+        "biruni_firdaria": {
+          "cases": 6,
+          "items": 30
+        },
+        "chenggu": {
+          "cases": 19,
+          "items": 91
+        },
+        "dading_birth": {
+          "cases": 68,
+          "items": 308
+        },
+        "dangsaju": {
+          "cases": 6,
+          "items": 30
+        },
+        "draconic_mean": {
+          "cases": 6,
+          "items": 30
+        },
+        "heluo_lishu": {
+          "cases": 64,
+          "items": 291
+        },
+        "huangji_yunshi": {
+          "cases": 68,
+          "items": 308
+        },
+        "human_design": {
+          "cases": 6,
+          "items": 30
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 6,
+          "items": 30
+        },
+        "jyotish": {
+          "cases": 6,
+          "items": 30
+        },
+        "jyotish_vimshottari": {
+          "cases": 6,
+          "items": 30
+        },
+        "kyusei_kigaku": {
+          "cases": 6,
+          "items": 30
+        },
+        "lunar_animal": {
+          "cases": 19,
+          "items": 91
+        },
+        "mahabote": {
+          "cases": 6,
+          "items": 30
+        },
+        "maya": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_cardology": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_ladini": {
+          "cases": 6,
+          "items": 30
+        },
+        "modern_life_path": {
+          "cases": 6,
+          "items": 30
+        },
+        "no_chart": {
+          "cases": 68,
+          "items": 308
+        },
+        "paulus_seven_lots": {
+          "cases": 6,
+          "items": 30
+        },
+        "pawukon": {
+          "cases": 6,
+          "items": 30
+        },
+        "qizheng_moira": {
+          "cases": 6,
+          "items": 30
+        },
+        "sukuyo_honmei": {
+          "cases": 6,
+          "items": 30
+        },
+        "sun_sign": {
+          "cases": 6,
+          "items": 30
+        },
+        "tarot_school": {
+          "cases": 68,
+          "items": 308
+        },
+        "tibetan_phugpa_mewa": {
+          "cases": 6,
+          "items": 30
+        },
+        "tieban_tianyuan": {
+          "cases": 68,
+          "items": 308
+        },
+        "western": {
+          "cases": 6,
+          "items": 30
+        },
+        "weton": {
+          "cases": 6,
+          "items": 30
+        },
+        "yizhangjing": {
+          "cases": 18,
+          "items": 86
+        },
+        "ziwei": {
+          "cases": 68,
+          "items": 308
+        }
+      }
+    },
+    "champion_groups": {
+      "cases": 24,
+      "groups": 24,
+      "items": 120,
+      "precision": {
+        "branch": 15,
+        "civil_minute": 9
+      },
+      "options": {
+        "items": 120,
+        "uniform_expected_hits": 30.0,
+        "uniform_expected_accuracy": 0.25,
+        "uniform_expected_fraction": "1/4",
+        "fixed_letter_hits": {
+          "A": 23,
+          "B": 38,
+          "C": 31,
+          "D": 28
+        }
+      },
+      "locked_items": 1,
+      "human": {
+        "requested": 120,
+        "comparable": 120,
+        "excluded": 0,
+        "champion_hits": 73,
+        "blocks": [
+          {
+            "level": "group",
+            "key": "2015-G1",
+            "year": 2015,
+            "item_ids": [
+              "Q091",
+              "Q092",
+              "Q093",
+              "Q094",
+              "Q095"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G2",
+            "year": 2015,
+            "item_ids": [
+              "Q096",
+              "Q097",
+              "Q098",
+              "Q099",
+              "Q100"
+            ],
+            "entrant": "2015-R01",
+            "hits": 1,
+            "co_winner_hits": {
+              "2015-R01": 1
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G6",
+            "year": 2015,
+            "item_ids": [
+              "Q116",
+              "Q117",
+              "Q118",
+              "Q119",
+              "Q120"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G7",
+            "year": 2015,
+            "item_ids": [
+              "Q121",
+              "Q122",
+              "Q123",
+              "Q124",
+              "Q125"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G1",
+            "year": 2023,
+            "item_ids": [
+              "Q396",
+              "Q397",
+              "Q398",
+              "Q399",
+              "Q400"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 1,
+              "2023-R03": 2,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 3,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G2",
+            "year": 2023,
+            "item_ids": [
+              "Q401",
+              "Q402",
+              "Q403",
+              "Q404",
+              "Q405"
+            ],
+            "entrant": "2023-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2023-R01": 3,
+              "2023-R02": 2,
+              "2023-R03": 2,
+              "2023-R04": 3,
+              "2023-R05": 2,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G3",
+            "year": 2023,
+            "item_ids": [
+              "Q406",
+              "Q407",
+              "Q408",
+              "Q409",
+              "Q410"
+            ],
+            "entrant": "2023-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2023-R01": 4,
+              "2023-R02": 3,
+              "2023-R03": 2,
+              "2023-R04": 0,
+              "2023-R05": 0,
+              "2023-R06": 0,
+              "2023-R07": 0
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G4",
+            "year": 2023,
+            "item_ids": [
+              "Q411",
+              "Q412",
+              "Q413",
+              "Q414",
+              "Q415"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 3,
+              "2023-R03": 1,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 2,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G5",
+            "year": 2023,
+            "item_ids": [
+              "Q416",
+              "Q417",
+              "Q418",
+              "Q419",
+              "Q420"
+            ],
+            "entrant": "2023-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2023-R01": 3,
+              "2023-R02": 1,
+              "2023-R03": 3,
+              "2023-R04": 4,
+              "2023-R05": 3,
+              "2023-R06": 2,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G6",
+            "year": 2023,
+            "item_ids": [
+              "Q421",
+              "Q422",
+              "Q423",
+              "Q424",
+              "Q425"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 2,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G7",
+            "year": 2023,
+            "item_ids": [
+              "Q426",
+              "Q427",
+              "Q428",
+              "Q429",
+              "Q430"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G1",
+            "year": 2024,
+            "item_ids": [
+              "Q436",
+              "Q437",
+              "Q438",
+              "Q439",
+              "Q440"
+            ],
+            "entrant": "2024-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2024-R01": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G2",
+            "year": 2024,
+            "item_ids": [
+              "Q441",
+              "Q442",
+              "Q443",
+              "Q444",
+              "Q445"
+            ],
+            "entrant": "2024-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2024-R01": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G4",
+            "year": 2024,
+            "item_ids": [
+              "Q451",
+              "Q452",
+              "Q453",
+              "Q454",
+              "Q455"
+            ],
+            "entrant": "2024-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2024-R01": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G5",
+            "year": 2024,
+            "item_ids": [
+              "Q456",
+              "Q457",
+              "Q458",
+              "Q459",
+              "Q460"
+            ],
+            "entrant": "2024-R01",
+            "hits": 1,
+            "co_winner_hits": {
+              "2024-R01": 1
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G6",
+            "year": 2024,
+            "item_ids": [
+              "Q461",
+              "Q462",
+              "Q463",
+              "Q464",
+              "Q465"
+            ],
+            "entrant": "2024-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2024-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G7",
+            "year": 2024,
+            "item_ids": [
+              "Q466",
+              "Q467",
+              "Q468",
+              "Q469",
+              "Q470"
+            ],
+            "entrant": "2024-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2024-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G8",
+            "year": 2024,
+            "item_ids": [
+              "Q471",
+              "Q472",
+              "Q473",
+              "Q474",
+              "Q475"
+            ],
+            "entrant": "2024-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2024-R01": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G1",
+            "year": 2026,
+            "item_ids": [
+              "Q516",
+              "Q517",
+              "Q518",
+              "Q519",
+              "Q520"
+            ],
+            "entrant": "2026-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2026-R01": 5,
+              "2026-R02": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G2",
+            "year": 2026,
+            "item_ids": [
+              "Q521",
+              "Q522",
+              "Q523",
+              "Q524",
+              "Q525"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G3",
+            "year": 2026,
+            "item_ids": [
+              "Q526",
+              "Q527",
+              "Q528",
+              "Q529",
+              "Q530"
+            ],
+            "entrant": "2026-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2026-R01": 4,
+              "2026-R02": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G4",
+            "year": 2026,
+            "item_ids": [
+              "Q531",
+              "Q532",
+              "Q533",
+              "Q534",
+              "Q535"
+            ],
+            "entrant": "2026-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2026-R01": 4,
+              "2026-R02": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G5",
+            "year": 2026,
+            "item_ids": [
+              "Q536",
+              "Q537",
+              "Q538",
+              "Q539",
+              "Q540"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G6",
+            "year": 2026,
+            "item_ids": [
+              "Q541",
+              "Q542",
+              "Q543",
+              "Q544",
+              "Q545"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          }
+        ]
+      },
+      "views": {
+        "bazi": {
+          "cases": 24,
+          "items": 120
+        },
+        "birth_pillars": {
+          "cases": 24,
+          "items": 120
+        },
+        "biruni_firdaria": {
+          "cases": 4,
+          "items": 20
+        },
+        "chenggu": {
+          "cases": 8,
+          "items": 40
+        },
+        "dading_birth": {
+          "cases": 24,
+          "items": 120
+        },
+        "dangsaju": {
+          "cases": 4,
+          "items": 20
+        },
+        "draconic_mean": {
+          "cases": 4,
+          "items": 20
+        },
+        "heluo_lishu": {
+          "cases": 23,
+          "items": 115
+        },
+        "huangji_yunshi": {
+          "cases": 24,
+          "items": 120
+        },
+        "human_design": {
+          "cases": 4,
+          "items": 20
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 4,
+          "items": 20
+        },
+        "jyotish": {
+          "cases": 4,
+          "items": 20
+        },
+        "jyotish_vimshottari": {
+          "cases": 4,
+          "items": 20
+        },
+        "kyusei_kigaku": {
+          "cases": 4,
+          "items": 20
+        },
+        "lunar_animal": {
+          "cases": 8,
+          "items": 40
+        },
+        "mahabote": {
+          "cases": 4,
+          "items": 20
+        },
+        "maya": {
+          "cases": 4,
+          "items": 20
+        },
+        "modern_cardology": {
+          "cases": 4,
+          "items": 20
+        },
+        "modern_ladini": {
+          "cases": 4,
+          "items": 20
+        },
+        "modern_life_path": {
+          "cases": 4,
+          "items": 20
+        },
+        "no_chart": {
+          "cases": 24,
+          "items": 120
+        },
+        "paulus_seven_lots": {
+          "cases": 4,
+          "items": 20
+        },
+        "pawukon": {
+          "cases": 4,
+          "items": 20
+        },
+        "qizheng_moira": {
+          "cases": 4,
+          "items": 20
+        },
+        "sukuyo_honmei": {
+          "cases": 4,
+          "items": 20
+        },
+        "sun_sign": {
+          "cases": 4,
+          "items": 20
+        },
+        "tarot_school": {
+          "cases": 24,
+          "items": 120
+        },
+        "tibetan_phugpa_mewa": {
+          "cases": 4,
+          "items": 20
+        },
+        "tieban_tianyuan": {
+          "cases": 24,
+          "items": 120
+        },
+        "western": {
+          "cases": 4,
+          "items": 20
+        },
+        "weton": {
+          "cases": 4,
+          "items": 20
+        },
+        "yizhangjing": {
+          "cases": 7,
+          "items": 35
+        },
+        "ziwei": {
+          "cases": 24,
+          "items": 120
+        }
+      }
+    },
+    "champion_any": {
+      "cases": 27,
+      "groups": 27,
+      "items": 135,
+      "precision": {
+        "branch": 18,
+        "civil_minute": 9
+      },
+      "options": {
+        "items": 135,
+        "uniform_expected_hits": 33.0,
+        "uniform_expected_accuracy": 0.24444444444444444,
+        "uniform_expected_fraction": "11/45",
+        "fixed_letter_hits": {
+          "A": 26,
+          "B": 42,
+          "C": 34,
+          "D": 30
+        }
+      },
+      "locked_items": 1,
+      "human": {
+        "requested": 135,
+        "comparable": 135,
+        "excluded": 0,
+        "champion_hits": 81,
+        "blocks": [
+          {
+            "level": "group",
+            "key": "2015-G1",
+            "year": 2015,
+            "item_ids": [
+              "Q091",
+              "Q092",
+              "Q093",
+              "Q094",
+              "Q095"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G2",
+            "year": 2015,
+            "item_ids": [
+              "Q096",
+              "Q097",
+              "Q098",
+              "Q099",
+              "Q100"
+            ],
+            "entrant": "2015-R01",
+            "hits": 1,
+            "co_winner_hits": {
+              "2015-R01": 1
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G6",
+            "year": 2015,
+            "item_ids": [
+              "Q116",
+              "Q117",
+              "Q118",
+              "Q119",
+              "Q120"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2015-G7",
+            "year": 2015,
+            "item_ids": [
+              "Q121",
+              "Q122",
+              "Q123",
+              "Q124",
+              "Q125"
+            ],
+            "entrant": "2015-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2015-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G1",
+            "year": 2023,
+            "item_ids": [
+              "Q396",
+              "Q397",
+              "Q398",
+              "Q399",
+              "Q400"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 1,
+              "2023-R03": 2,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 3,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G2",
+            "year": 2023,
+            "item_ids": [
+              "Q401",
+              "Q402",
+              "Q403",
+              "Q404",
+              "Q405"
+            ],
+            "entrant": "2023-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2023-R01": 3,
+              "2023-R02": 2,
+              "2023-R03": 2,
+              "2023-R04": 3,
+              "2023-R05": 2,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G3",
+            "year": 2023,
+            "item_ids": [
+              "Q406",
+              "Q407",
+              "Q408",
+              "Q409",
+              "Q410"
+            ],
+            "entrant": "2023-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2023-R01": 4,
+              "2023-R02": 3,
+              "2023-R03": 2,
+              "2023-R04": 0,
+              "2023-R05": 0,
+              "2023-R06": 0,
+              "2023-R07": 0
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G4",
+            "year": 2023,
+            "item_ids": [
+              "Q411",
+              "Q412",
+              "Q413",
+              "Q414",
+              "Q415"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 3,
+              "2023-R03": 1,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 2,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G5",
+            "year": 2023,
+            "item_ids": [
+              "Q416",
+              "Q417",
+              "Q418",
+              "Q419",
+              "Q420"
+            ],
+            "entrant": "2023-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2023-R01": 3,
+              "2023-R02": 1,
+              "2023-R03": 3,
+              "2023-R04": 4,
+              "2023-R05": 3,
+              "2023-R06": 2,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G6",
+            "year": 2023,
+            "item_ids": [
+              "Q421",
+              "Q422",
+              "Q423",
+              "Q424",
+              "Q425"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 2,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G7",
+            "year": 2023,
+            "item_ids": [
+              "Q426",
+              "Q427",
+              "Q428",
+              "Q429",
+              "Q430"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G1",
+            "year": 2024,
+            "item_ids": [
+              "Q436",
+              "Q437",
+              "Q438",
+              "Q439",
+              "Q440"
+            ],
+            "entrant": "2024-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2024-R01": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G2",
+            "year": 2024,
+            "item_ids": [
+              "Q441",
+              "Q442",
+              "Q443",
+              "Q444",
+              "Q445"
+            ],
+            "entrant": "2024-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2024-R01": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G4",
+            "year": 2024,
+            "item_ids": [
+              "Q451",
+              "Q452",
+              "Q453",
+              "Q454",
+              "Q455"
+            ],
+            "entrant": "2024-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2024-R01": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G5",
+            "year": 2024,
+            "item_ids": [
+              "Q456",
+              "Q457",
+              "Q458",
+              "Q459",
+              "Q460"
+            ],
+            "entrant": "2024-R01",
+            "hits": 1,
+            "co_winner_hits": {
+              "2024-R01": 1
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G6",
+            "year": 2024,
+            "item_ids": [
+              "Q461",
+              "Q462",
+              "Q463",
+              "Q464",
+              "Q465"
+            ],
+            "entrant": "2024-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2024-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G7",
+            "year": 2024,
+            "item_ids": [
+              "Q466",
+              "Q467",
+              "Q468",
+              "Q469",
+              "Q470"
+            ],
+            "entrant": "2024-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2024-R01": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2024-G8",
+            "year": 2024,
+            "item_ids": [
+              "Q471",
+              "Q472",
+              "Q473",
+              "Q474",
+              "Q475"
+            ],
+            "entrant": "2024-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2024-R01": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G1",
+            "year": 2026,
+            "item_ids": [
+              "Q516",
+              "Q517",
+              "Q518",
+              "Q519",
+              "Q520"
+            ],
+            "entrant": "2026-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2026-R01": 5,
+              "2026-R02": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G2",
+            "year": 2026,
+            "item_ids": [
+              "Q521",
+              "Q522",
+              "Q523",
+              "Q524",
+              "Q525"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G3",
+            "year": 2026,
+            "item_ids": [
+              "Q526",
+              "Q527",
+              "Q528",
+              "Q529",
+              "Q530"
+            ],
+            "entrant": "2026-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2026-R01": 4,
+              "2026-R02": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G4",
+            "year": 2026,
+            "item_ids": [
+              "Q531",
+              "Q532",
+              "Q533",
+              "Q534",
+              "Q535"
+            ],
+            "entrant": "2026-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2026-R01": 4,
+              "2026-R02": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G5",
+            "year": 2026,
+            "item_ids": [
+              "Q536",
+              "Q537",
+              "Q538",
+              "Q539",
+              "Q540"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G6",
+            "year": 2026,
+            "item_ids": [
+              "Q541",
+              "Q542",
+              "Q543",
+              "Q544",
+              "Q545"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "year",
+            "key": "2011",
+            "year": 2011,
+            "item_ids": [
+              "Q010",
+              "Q011",
+              "Q012",
+              "Q013",
+              "Q014",
+              "Q015",
+              "Q016",
+              "Q017",
+              "Q018",
+              "Q019",
+              "Q020",
+              "Q021",
+              "Q022",
+              "Q023",
+              "Q024"
+            ],
+            "entrant": null,
+            "hits": 8,
+            "source": "award-2011"
+          }
+        ]
+      },
+      "views": {
+        "bazi": {
+          "cases": 27,
+          "items": 135
+        },
+        "birth_pillars": {
+          "cases": 27,
+          "items": 135
+        },
+        "biruni_firdaria": {
+          "cases": 4,
+          "items": 20
+        },
+        "chenggu": {
+          "cases": 8,
+          "items": 40
+        },
+        "dading_birth": {
+          "cases": 27,
+          "items": 135
+        },
+        "dangsaju": {
+          "cases": 4,
+          "items": 20
+        },
+        "draconic_mean": {
+          "cases": 4,
+          "items": 20
+        },
+        "heluo_lishu": {
+          "cases": 26,
+          "items": 130
+        },
+        "huangji_yunshi": {
+          "cases": 27,
+          "items": 135
+        },
+        "human_design": {
+          "cases": 4,
+          "items": 20
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 4,
+          "items": 20
+        },
+        "jyotish": {
+          "cases": 4,
+          "items": 20
+        },
+        "jyotish_vimshottari": {
+          "cases": 4,
+          "items": 20
+        },
+        "kyusei_kigaku": {
+          "cases": 4,
+          "items": 20
+        },
+        "lunar_animal": {
+          "cases": 8,
+          "items": 40
+        },
+        "mahabote": {
+          "cases": 4,
+          "items": 20
+        },
+        "maya": {
+          "cases": 4,
+          "items": 20
+        },
+        "modern_cardology": {
+          "cases": 4,
+          "items": 20
+        },
+        "modern_ladini": {
+          "cases": 4,
+          "items": 20
+        },
+        "modern_life_path": {
+          "cases": 4,
+          "items": 20
+        },
+        "no_chart": {
+          "cases": 27,
+          "items": 135
+        },
+        "paulus_seven_lots": {
+          "cases": 4,
+          "items": 20
+        },
+        "pawukon": {
+          "cases": 4,
+          "items": 20
+        },
+        "qizheng_moira": {
+          "cases": 4,
+          "items": 20
+        },
+        "sukuyo_honmei": {
+          "cases": 4,
+          "items": 20
+        },
+        "sun_sign": {
+          "cases": 4,
+          "items": 20
+        },
+        "tarot_school": {
+          "cases": 27,
+          "items": 135
+        },
+        "tibetan_phugpa_mewa": {
+          "cases": 4,
+          "items": 20
+        },
+        "tieban_tianyuan": {
+          "cases": 27,
+          "items": 135
+        },
+        "western": {
+          "cases": 4,
+          "items": 20
+        },
+        "weton": {
+          "cases": 4,
+          "items": 20
+        },
+        "yizhangjing": {
+          "cases": 7,
+          "items": 35
+        },
+        "ziwei": {
+          "cases": 27,
+          "items": 135
+        }
+      }
+    },
+    "fate_whole": {
+      "cases": 17,
+      "groups": 17,
+      "items": 81,
+      "precision": {
+        "branch": 13,
+        "civil_minute": 4
+      },
+      "options": {
+        "items": 81,
+        "uniform_expected_hits": 19.7,
+        "uniform_expected_accuracy": 0.24320987654320989,
+        "uniform_expected_fraction": "197/810",
+        "fixed_letter_hits": {
+          "A": 21,
+          "B": 20,
+          "C": 19,
+          "D": 18
+        }
+      },
+      "locked_items": 1,
+      "human": {
+        "requested": 81,
+        "comparable": 50,
+        "excluded": 31,
+        "champion_hits": 31,
+        "blocks": [
+          {
+            "level": "group",
+            "key": "2023-G2",
+            "year": 2023,
+            "item_ids": [
+              "Q401",
+              "Q402",
+              "Q403",
+              "Q404",
+              "Q405"
+            ],
+            "entrant": "2023-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2023-R01": 3,
+              "2023-R02": 2,
+              "2023-R03": 2,
+              "2023-R04": 3,
+              "2023-R05": 2,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G4",
+            "year": 2023,
+            "item_ids": [
+              "Q411",
+              "Q412",
+              "Q413",
+              "Q414",
+              "Q415"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 3,
+              "2023-R03": 1,
+              "2023-R04": 1,
+              "2023-R05": 1,
+              "2023-R06": 2,
+              "2023-R07": 2
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G6",
+            "year": 2023,
+            "item_ids": [
+              "Q421",
+              "Q422",
+              "Q423",
+              "Q424",
+              "Q425"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 2,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2023-G7",
+            "year": 2023,
+            "item_ids": [
+              "Q426",
+              "Q427",
+              "Q428",
+              "Q429",
+              "Q430"
+            ],
+            "entrant": "2023-R01",
+            "hits": 2,
+            "co_winner_hits": {
+              "2023-R01": 2,
+              "2023-R02": 4,
+              "2023-R03": 3,
+              "2023-R04": 3,
+              "2023-R05": 4,
+              "2023-R06": 3,
+              "2023-R07": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G1",
+            "year": 2026,
+            "item_ids": [
+              "Q516",
+              "Q517",
+              "Q518",
+              "Q519",
+              "Q520"
+            ],
+            "entrant": "2026-R01",
+            "hits": 5,
+            "co_winner_hits": {
+              "2026-R01": 5,
+              "2026-R02": 5
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G2",
+            "year": 2026,
+            "item_ids": [
+              "Q521",
+              "Q522",
+              "Q523",
+              "Q524",
+              "Q525"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G3",
+            "year": 2026,
+            "item_ids": [
+              "Q526",
+              "Q527",
+              "Q528",
+              "Q529",
+              "Q530"
+            ],
+            "entrant": "2026-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2026-R01": 4,
+              "2026-R02": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G4",
+            "year": 2026,
+            "item_ids": [
+              "Q531",
+              "Q532",
+              "Q533",
+              "Q534",
+              "Q535"
+            ],
+            "entrant": "2026-R01",
+            "hits": 4,
+            "co_winner_hits": {
+              "2026-R01": 4,
+              "2026-R02": 4
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G5",
+            "year": 2026,
+            "item_ids": [
+              "Q536",
+              "Q537",
+              "Q538",
+              "Q539",
+              "Q540"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          },
+          {
+            "level": "group",
+            "key": "2026-G6",
+            "year": 2026,
+            "item_ids": [
+              "Q541",
+              "Q542",
+              "Q543",
+              "Q544",
+              "Q545"
+            ],
+            "entrant": "2026-R01",
+            "hits": 3,
+            "co_winner_hits": {
+              "2026-R01": 3,
+              "2026-R02": 3
+            }
+          }
+        ]
+      },
+      "views": {
+        "bazi": {
+          "cases": 17,
+          "items": 81
+        },
+        "birth_pillars": {
+          "cases": 17,
+          "items": 81
+        },
+        "biruni_firdaria": {
+          "cases": 3,
+          "items": 15
+        },
+        "chenggu": {
+          "cases": 4,
+          "items": 20
+        },
+        "dading_birth": {
+          "cases": 17,
+          "items": 81
+        },
+        "dangsaju": {
+          "cases": 3,
+          "items": 15
+        },
+        "draconic_mean": {
+          "cases": 3,
+          "items": 15
+        },
+        "heluo_lishu": {
+          "cases": 16,
+          "items": 78
+        },
+        "huangji_yunshi": {
+          "cases": 17,
+          "items": 81
+        },
+        "human_design": {
+          "cases": 3,
+          "items": 15
+        },
+        "jaimini_chara_karaka7": {
+          "cases": 3,
+          "items": 15
+        },
+        "jyotish": {
+          "cases": 3,
+          "items": 15
+        },
+        "jyotish_vimshottari": {
+          "cases": 3,
+          "items": 15
+        },
+        "kyusei_kigaku": {
+          "cases": 3,
+          "items": 15
+        },
+        "lunar_animal": {
+          "cases": 4,
+          "items": 20
+        },
+        "mahabote": {
+          "cases": 3,
+          "items": 15
+        },
+        "maya": {
+          "cases": 3,
+          "items": 15
+        },
+        "modern_cardology": {
+          "cases": 3,
+          "items": 15
+        },
+        "modern_ladini": {
+          "cases": 3,
+          "items": 15
+        },
+        "modern_life_path": {
+          "cases": 3,
+          "items": 15
+        },
+        "no_chart": {
+          "cases": 17,
+          "items": 81
+        },
+        "paulus_seven_lots": {
+          "cases": 3,
+          "items": 15
+        },
+        "pawukon": {
+          "cases": 3,
+          "items": 15
+        },
+        "qizheng_moira": {
+          "cases": 3,
+          "items": 15
+        },
+        "sukuyo_honmei": {
+          "cases": 3,
+          "items": 15
+        },
+        "sun_sign": {
+          "cases": 3,
+          "items": 15
+        },
+        "tarot_school": {
+          "cases": 17,
+          "items": 81
+        },
+        "tibetan_phugpa_mewa": {
+          "cases": 3,
+          "items": 15
+        },
+        "tieban_tianyuan": {
+          "cases": 17,
+          "items": 81
+        },
+        "western": {
+          "cases": 3,
+          "items": 15
+        },
+        "weton": {
+          "cases": 3,
+          "items": 15
+        },
+        "yizhangjing": {
+          "cases": 3,
+          "items": 15
+        },
+        "ziwei": {
+          "cases": 17,
+          "items": 81
+        }
+      }
+    }
+  }
+}

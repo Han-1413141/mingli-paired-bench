@@ -1,0 +1,167 @@
+{
+  "bazi": {
+    "name": "子平八字盘",
+    "topic": "east-asia:EA01",
+    "role": "original_input"
+  },
+  "birth_pillars": {
+    "name": "十神、纳音和旬空",
+    "topic": "east-asia:EA01",
+    "role": "representation"
+  },
+  "biruni_firdaria": {
+    "name": "比鲁尼法达",
+    "topic": "global:mawalid",
+    "role": "original_input"
+  },
+  "chenggu": {
+    "name": "称骨·四项与总重",
+    "topic": "east-asia:EA04",
+    "role": "method"
+  },
+  "dading_birth": {
+    "name": "大定数·先天元数",
+    "topic": "cn.dading",
+    "role": "partial"
+  },
+  "dangsaju": {
+    "name": "韩国唐四柱四星",
+    "topic": "east-asia:EA08",
+    "role": "original_input"
+  },
+  "draconic_mean": {
+    "name": "龙首黄道·平均升交点",
+    "topic": "global:draconic",
+    "role": "representation"
+  },
+  "heluo_lishu": {
+    "name": "河洛理数·先后天卦与大限",
+    "topic": "east-asia:EA05",
+    "role": "partial"
+  },
+  "huangji_yunshi": {
+    "name": "皇极经世·元会运世纪年",
+    "topic": "cn.huangji",
+    "role": "year_control"
+  },
+  "human_design": {
+    "name": "人类图双时点闸门及爻位",
+    "topic": "global:hd",
+    "role": "original_input"
+  },
+  "jaimini_chara_karaka7": {
+    "name": "Jaimini 七征象星",
+    "topic": "south-asia:jaimini",
+    "role": "partial"
+  },
+  "jyotish": {
+    "name": "印度 Lahiri 本命盘",
+    "topic": "south-asia:jyotisa",
+    "role": "original_input"
+  },
+  "jyotish_vimshottari": {
+    "name": "印度 Vimśottarī 大运与分运",
+    "topic": "south-asia:jyotisa",
+    "role": "original_input"
+  },
+  "kyusei_kigaku": {
+    "name": "日本九星气学本命星和月命星",
+    "topic": "east-asia:EA11",
+    "role": "original_input"
+  },
+  "lunar_animal": {
+    "name": "生肖·正月初一换年",
+    "topic": "east-asia:birth-year-animal",
+    "role": "coarse_control"
+  },
+  "mahabote": {
+    "name": "缅甸 Mahabote 七类生日",
+    "topic": "south-asia:myanmar_mahabote",
+    "role": "original_input"
+  },
+  "maya": {
+    "name": "玛雅历日",
+    "topic": "global:maya",
+    "role": "original_input"
+  },
+  "modern_cardology": {
+    "name": "Cardology 生日牌",
+    "topic": "global:cardology",
+    "role": "original_input"
+  },
+  "modern_ladini": {
+    "name": "Ladini 命运矩阵",
+    "topic": "global:ladini",
+    "role": "original_input"
+  },
+  "modern_life_path": {
+    "name": "现代生命灵数",
+    "topic": "global:numeric",
+    "role": "original_input"
+  },
+  "no_chart": {
+    "name": "无盘对照",
+    "topic": null,
+    "role": "no_chart"
+  },
+  "paulus_seven_lots": {
+    "name": "保罗七点",
+    "topic": "global:hellenic",
+    "role": "original_input"
+  },
+  "pawukon": {
+    "name": "巴厘 Pawukon 日出换日",
+    "topic": "south-asia:bali_pawukon",
+    "role": "original_input"
+  },
+  "qizheng_moira": {
+    "name": "七政四余 Moira 回归黄道 360 度制",
+    "topic": "east-asia:EA03",
+    "role": "original_input"
+  },
+  "sukuyo_honmei": {
+    "name": "日本宿曜二十七宿本命宿",
+    "topic": "east-asia:EA12",
+    "role": "original_input"
+  },
+  "sun_sign": {
+    "name": "热带黄道太阳星座",
+    "topic": "global:sun-sign-columns",
+    "role": "coarse_control"
+  },
+  "tarot_school": {
+    "name": "The Tarot School 生日牌",
+    "topic": "global:birthcards",
+    "role": "method"
+  },
+  "tibetan_phugpa_mewa": {
+    "name": "藏式年属与年九宫数",
+    "topic": "south-asia:tibetan_natal",
+    "role": "original_input"
+  },
+  "tieban_tianyuan": {
+    "name": "铁板神数·田园派第一条数",
+    "topic": "east-asia:EA06",
+    "role": "partial"
+  },
+  "western": {
+    "name": "西洋回归黄道整宫盘",
+    "topic": "western.tropical",
+    "role": "original_input"
+  },
+  "weton": {
+    "name": "爪哇 Weton 日落换日",
+    "topic": "south-asia:java_weton",
+    "role": "original_input"
+  },
+  "yizhangjing": {
+    "name": "达摩一掌经·年、月、日、时四宫",
+    "topic": "cn.yizhang",
+    "role": "method"
+  },
+  "ziwei": {
+    "name": "紫微斗数盘",
+    "topic": "east-asia:EA02",
+    "role": "original_input"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "program": "always_A",
+  "direct_model_calls": 0,
+  "panels": [
+    {
+      "design": "original",
+      "paper": {
+        "plan_sha256": "9d0e971fec4f4c8e5cf72f38ea6c0daee2bc81069382600261a02aed345d1a63",
+        "files": 114,
+        "cases": 19,
+        "groups": 19,
+        "unique_items": 19,
+        "modes": [
+          "no_chart",
+          "jyotish_printed",
+          "jyotish",
+          "bazi",
+          "ziwei",
+          "western"
+        ],
+        "units_per_condition": {
+          "bazi": 19,
+          "jyotish": 19,
+          "jyotish_printed": 19,
+          "no_chart": 19,
+          "western": 19,
+          "ziwei": 19
+        },
+        "excluded": 0
+      },
+      "position_baseline": {
+        "items": 19,
+        "uniform_expected_hits": 4.75,
+        "uniform_expected_accuracy": 0.25,
+        "uniform_expected_fraction": "1/4",
+        "fixed_letter_hits": {
+          "A": 8,
+          "B": 4,
+          "C": 3,
+          "D": 4
+        }
+      },
+      "order": null,
+      "first": {
+        "items": 19,
+        "clusters": 19,
+        "macro_accuracy": 0.42105263157894735,
+        "status": {
+          "correct": 8,
+          "wrong": 11
+        },
+        "valid": 19,
+        "correct": 8,
+        "coverage": 1.0,
+        "accuracy": 0.42105263157894735,
+        "conditional_accuracy": 0.42105263157894735,
+        "mae_on_valid": null
+      }
+    },
+    {
+      "design": "cyclic",
+      "paper": {
+        "plan_sha256": "a196445b002378e49cff5d168db09fbe675a7a065fe84fdcac406d8e112655bf",
+        "files": 456,
+        "cases": 19,
+        "groups": 19,
+        "unique_items": 19,
+        "modes": [
+          "no_chart",
+          "jyotish_printed",
+          "jyotish",
+          "bazi",
+          "ziwei",
+          "western"
+        ],
+        "units_per_condition": {
+          "bazi": 76,
+          "jyotish": 76,
+          "jyotish_printed": 76,
+          "no_chart": 76,
+          "western": 76,
+          "ziwei": 76
+        },
+        "excluded": 0
+      },
+      "position_baseline": {
+        "items": 19,
+        "uniform_expected_hits": 4.75,
+        "uniform_expected_accuracy": 0.25,
+        "uniform_expected_fraction": "1/4",
+        "fixed_letter_hits": {
+          "A": 7,
+          "B": 4,
+          "C": 5,
+          "D": 3
+        }
+      },
+      "order": {
+        "rotatable_items": 19,
+        "all_positions_valid": 19,
+        "mean_accuracy_over_positions": 0.25,
+        "position_consistent_accuracy": 0.0,
+        "valid_coverage_all_positions": 1.0,
+        "same_content": 0,
+        "same_letter": 19,
+        "every_position_correct": 0
+      },
+      "first": {
+        "items": 19,
+        "clusters": 19,
+        "macro_accuracy": 0.3684210526315789,
+        "status": {
+          "correct": 7,
+          "wrong": 12
+        },
+        "valid": 19,
+        "correct": 7,
+        "coverage": 1.0,
+        "accuracy": 0.3684210526315789,
+        "conditional_accuracy": 0.3684210526315789,
+        "mae_on_valid": null
+      }
+    }
+  ]
+}

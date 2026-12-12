@@ -1,0 +1,241 @@
+{
+  "track": "knowledge-world",
+  "version": 1,
+  "bank_sha256": "53af228a3cdab14e87cc3ef84921cd0cbd7811a251c2b0b6e65e3835f3de90f9",
+  "counts": {
+    "all": {
+      "items": 184,
+      "by_topic": {
+        "唐四柱": 22,
+        "日本九星": 38,
+        "宿曜": 24,
+        "爪哇历": 24,
+        "Pawukon 历序": 30,
+        "缅甸 Mahabote": 14,
+        "波斯法达": 26,
+        "生日牌": 6
+      },
+      "by_rule": {
+        "world_dangsaju_year": 12,
+        "world_dangsaju_stages": 4,
+        "world_dangsaju_month": 6,
+        "world_monthly_ki": 36,
+        "world_new_year": 1,
+        "world_showa_year": 1,
+        "world_mansions_start": 12,
+        "world_mansions_worked": 3,
+        "world_nine_relations": 9,
+        "world_weekday_names": 12,
+        "world_windu_years": 8,
+        "world_windu_interpretation": 4,
+        "world_almanac_day": 30,
+        "world_mahabote_seating": 7,
+        "world_mahabote_reverse": 7,
+        "world_firdaria_bounds": 18,
+        "world_planetary_years": 7,
+        "world_firdaria_subdivision": 1,
+        "world_birth_card_worked": 2,
+        "world_birth_card_sum": 3,
+        "world_birth_card_exception": 1
+      },
+      "by_source": {
+        "korea": 22,
+        "ndl1915": 36,
+        "ndl1934": 2,
+        "nda27": 14,
+        "ntusuku": 10,
+        "jawa": 24,
+        "bmkg": 30,
+        "maha2": 7,
+        "maha1": 7,
+        "biruni": 26,
+        "datecard": 6
+      },
+      "by_task": {
+        "table_application": 105,
+        "interpretation": 7,
+        "inverse": 13,
+        "worked_example": 18,
+        "direct": 12,
+        "rule_application": 29
+      },
+      "sha256": "53af228a3cdab14e87cc3ef84921cd0cbd7811a251c2b0b6e65e3835f3de90f9"
+    },
+    "dev": {
+      "items": 30,
+      "by_topic": {
+        "爪哇历": 24,
+        "生日牌": 6
+      },
+      "by_rule": {
+        "world_weekday_names": 12,
+        "world_windu_years": 8,
+        "world_windu_interpretation": 4,
+        "world_birth_card_worked": 2,
+        "world_birth_card_sum": 3,
+        "world_birth_card_exception": 1
+      },
+      "by_source": {
+        "jawa": 24,
+        "datecard": 6
+      },
+      "by_task": {
+        "direct": 12,
+        "table_application": 8,
+        "rule_application": 4,
+        "worked_example": 5,
+        "interpretation": 1
+      },
+      "sha256": "6997f119698107377121a4e67fb9363f8974054d2dfc350a738b34db6a12b3d9"
+    },
+    "test": {
+      "items": 154,
+      "by_topic": {
+        "唐四柱": 22,
+        "日本九星": 38,
+        "宿曜": 24,
+        "Pawukon 历序": 30,
+        "缅甸 Mahabote": 14,
+        "波斯法达": 26
+      },
+      "by_rule": {
+        "world_dangsaju_year": 12,
+        "world_dangsaju_stages": 4,
+        "world_dangsaju_month": 6,
+        "world_monthly_ki": 36,
+        "world_new_year": 1,
+        "world_showa_year": 1,
+        "world_mansions_start": 12,
+        "world_mansions_worked": 3,
+        "world_nine_relations": 9,
+        "world_almanac_day": 30,
+        "world_mahabote_seating": 7,
+        "world_mahabote_reverse": 7,
+        "world_firdaria_bounds": 18,
+        "world_planetary_years": 7,
+        "world_firdaria_subdivision": 1
+      },
+      "by_source": {
+        "korea": 22,
+        "ndl1915": 36,
+        "ndl1934": 2,
+        "nda27": 14,
+        "ntusuku": 10,
+        "bmkg": 30,
+        "maha2": 7,
+        "maha1": 7,
+        "biruni": 26
+      },
+      "by_task": {
+        "table_application": 97,
+        "interpretation": 6,
+        "inverse": 13,
+        "worked_example": 13,
+        "rule_application": 25
+      },
+      "sha256": "ca9fd5cc7cbd55b4c34432e2391364142df6d6ee030509a04ed2bae19e494358"
+    }
+  },
+  "sources": {
+    "korea": {
+      "title": "韩国学中央研究院《韩国民族文化大百科事典》당사주，E0013895",
+      "url": "https://encykorea.aks.ac.kr/Article/E0013895",
+      "category": "institutional_encyclopedia",
+      "retrieved_url": "https://encykorea.aks.ac.kr/Article/E0013895",
+      "sha256": "063851a3c3dae3f17cca7906b4d72ba15910d235872ae5b2b2c61c12a5bc17ae",
+      "bytes": 100732,
+      "retrieved": "2026-12-12T16:39:34.693480+00:00"
+    },
+    "ndl1915": {
+      "title": "无位真人《九星学と人生》，1915 年，第 86–87 页",
+      "url": "https://dl.ndl.go.jp/pid/953835/1/55",
+      "category": "library_scan",
+      "retrieved_url": "https://dl.ndl.go.jp/api/iiif/953835/R0000055/full/1600,/0/default.jpg",
+      "sha256": "d35c6465ed76b232393a81c88066b4ca73a07669b57625a0b748ad4f5011503f",
+      "bytes": 384646,
+      "retrieved": "2026-12-12T17:55:36.570805+00:00"
+    },
+    "ndl1934": {
+      "title": "园田真次郎编《改正方位明鉴》，1934 年，第 8 页",
+      "url": "https://dl.ndl.go.jp/pid/1102174/1/10",
+      "category": "library_scan",
+      "retrieved_url": "https://dl.ndl.go.jp/api/iiif/1102174/R0000010/full/1400,/0/default.jpg",
+      "sha256": "f70dee6098cb6fa0cced43871a29a52a3bc5bc7b3fba134b67480fbab63b5083",
+      "bytes": 541232,
+      "retrieved": "2026-12-12T17:55:33.523987+00:00"
+    },
+    "nda27": {
+      "title": "日本国立天文台历计算室，二十八宿，二十七宿小节",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C6F3BDBDC8ACBDC9.html",
+      "category": "observatory",
+      "retrieved_url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C6F3BDBDC8ACBDC9.html",
+      "sha256": "8d150d6853fb030bbe82a567339044780e2518744990c148216ac7634ab2b7ed",
+      "bytes": 8526,
+      "retrieved": "2026-12-12T17:54:10.985067+00:00"
+    },
+    "ntusuku": {
+      "title": "《宿曜经》卷上，大正藏 T1299，序三九秘宿品第三",
+      "url": "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/T/T21n1299.pdf#page=12",
+      "category": "edition",
+      "retrieved_url": "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/T/T21n1299.pdf",
+      "sha256": "9bd422736acf121fbbccda3f588026fccb536ca312ffd7195f496de87122e4de",
+      "bytes": 1024404,
+      "retrieved": "2026-12-12T17:55:42.238615+00:00"
+    },
+    "jawa": {
+      "title": "日惹王宫，Kalender Jawa Sultan Agungan",
+      "url": "https://www.kratonjogja.id/en/ragam/21-kalender-jawa-sultan-agungan/",
+      "category": "royal_institution",
+      "retrieved_url": "https://www.kratonjogja.id/en/ragam/21-kalender-jawa-sultan-agungan/",
+      "sha256": "9be11c35061a2f683e237d60a28ef5035da93b75327aec0794786b89693ead31",
+      "bytes": 70887,
+      "retrieved": "2026-12-12T16:39:36.678192+00:00"
+    },
+    "bmkg": {
+      "title": "印度尼西亚气象、气候与地球物理局，Almanak 2024，印页 5–6 及 12–19",
+      "url": "https://content.bmkg.go.id/wp-content/uploads/Almanak_2024_web.pdf#page=10",
+      "category": "official_almanac",
+      "retrieved_url": "https://content.bmkg.go.id/wp-content/uploads/Almanak_2024_web.pdf",
+      "sha256": "d9cc0af39050a376660d1078d1772ff28b4a9217a84af7fb1454c491d7a7df94",
+      "bytes": 2286460,
+      "retrieved": "2026-12-12T17:54:10.046658+00:00"
+    },
+    "maha1": {
+      "title": "Sage Asita，MaHaBote Part One",
+      "url": "https://www.sageasita.com/mahabote-part-one.html",
+      "category": "school_definition",
+      "retrieved_url": "https://www.sageasita.com/mahabote-part-one.html",
+      "sha256": "d70745a0ba55cef5bc73153f50beebe3b944507f75305c6dd253994a09fc425b",
+      "bytes": 65540,
+      "retrieved": "2026-12-12T16:39:43.547803+00:00"
+    },
+    "maha2": {
+      "title": "Dirah，Burmese astrology，Mahabote 七曜排法",
+      "url": "https://www.dirah.org/mahabote.htm",
+      "category": "school_definition",
+      "retrieved_url": "https://www.dirah.org/mahabote.htm",
+      "sha256": "ef582b3c5cead88e11f2e0b79a91304f608d183ec19549e05610d63382b6fd3d",
+      "bytes": 24349,
+      "retrieved": "2026-12-12T16:39:46.759084+00:00"
+    },
+    "biruni": {
+      "title": "比鲁尼，Wright 译，The Book of Instruction，§395、§§436–439",
+      "url": "https://www.skyscript.co.uk/pdf/pubs/texts/albiruni/docs/albiruni.pdf#page=49",
+      "category": "facsimile",
+      "retrieved_url": "https://www.skyscript.co.uk/pdf/pubs/texts/albiruni/docs/albiruni.pdf",
+      "sha256": "b5b15d3a25842072d680dd6e6d341c992bff0c2a43141d36b47e6a7e2cc761d2",
+      "bytes": 34377417,
+      "retrieved": "2026-12-12T16:39:26.955400+00:00"
+    },
+    "datecard": {
+      "title": "The Tarot School，Determining Your Birth Cards",
+      "url": "https://tarotschool.com/BirthCards2.html",
+      "category": "school_definition",
+      "retrieved_url": "https://ww.tarotschool.com/BirthCards2.html",
+      "sha256": "248393e1c03b23734ee315a25d35dce63d4fa3aee04bdacb7ba4ab34f0b1763b",
+      "bytes": 28712,
+      "retrieved": "2026-12-12T15:11:13.743564+00:00"
+    }
+  },
+  "published_tables_sha256": "b79abb88cd16633166c8d92ab593db8dbe82ccdbc0079223e282e9fcc02faacf"
+}
