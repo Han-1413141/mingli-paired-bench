@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mingli-paired-bench"
 version = "0.1.0"
-description = "Reproducible BaZi and Zi Wei Dou Shu comparisons with contest-specific human references"
+description = "全种类 AI 命理基准集 · Compare language models across natal charts on matched contest questions and documented life events"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{name = "Mingli Paired Bench contributors"}]
 license = {file = "LICENSE"}
-keywords = ["benchmark", "evaluation", "bazi", "ziwei"]
+keywords = ["ai-benchmark", "llm-evaluation", "bazi", "ziwei", "astrology", "human-design"]
 classifiers = ["Programming Language :: Python :: 3", "Topic :: Scientific/Engineering"]
 
 [project.optional-dependencies]
