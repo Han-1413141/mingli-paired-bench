@@ -10,7 +10,7 @@ import tempfile
 from pathlib import Path
 
 from .charts import build_chart_directory, read_view
-from .views import (canonical_hash, labels, option_orders, read_json, read_rows,
+from .views import (canonical_hash, form_keys_sha256, labels, option_orders, read_json, read_rows,
                     shared_facts, unique_index, write_json)
 
 DATA = Path(__file__).resolve().parents[2] / "data"
@@ -19,6 +19,12 @@ NEUTRAL_STEMS = {
     "Q103": "命主的父亲在哪一段年份去世？",
     "Q208": "命主的父亲在哪一段年份去世？",
     "Q547": "命主的母亲在哪一年去世？",
+}
+# Keep the contest year and age cues, but omit the personal form of address.
+ANONYMIZED_STEMS = {
+    "Q336": "这位 1970 年出生的命主，他的婚姻状况与学历高低如何？",
+    "Q339": "这位 1970 年出生的命主，去年 2020 年发生的事项中哪一项是正确的？",
+    "Q340": "这位 1970 年出生的命主，目前虚岁 52 岁，自身健康状况如何？",
 }
 NEUTRAL_OPTIONS = {
     "Q143": ["1999 年", "2000 年", "2003 年立秋前", "2004 年"],
@@ -83,7 +89,7 @@ def selected(root, paper, book):
 def common_input(case, item):
     qid = item["item_id"]
     b = case["profile"]["birth"]
-    stem = NEUTRAL_STEMS.get(qid, item["question"])
+    stem = ANONYMIZED_STEMS.get(qid) or NEUTRAL_STEMS.get(qid, item["question"])
     options = item["options"]
     if qid in NEUTRAL_OPTIONS:
         options = dict(zip(labels(item), NEUTRAL_OPTIONS[qid], strict=True))
@@ -120,10 +126,12 @@ def render(out, paper, cases, items, keys, charts_dir, spec, order="balanced", s
         plan.append(dict(item_id=qid, case_id=cid, year=item["year"], official_group=item["official_group"],
                          bootstrap_cluster=by_case[cid]["split_cluster"], order_locked=item["option_order_locked"],
                          points=1, display_to_option_id={k: f"{qid}.{v}" for k, v in mapping.items()}))
+    key_rows = unique_index(keys, "item_id")
+    keys_sha256 = form_keys_sha256(plan, key_rows)
     out.mkdir(parents=True, exist_ok=False)
     (out / "judge").mkdir()
     with (out / "judge/keys.jsonl").open("x", encoding="utf-8", newline="\n") as fh:
-        for row in keys:
+        for row in key_rows.values():
             print(json.dumps(row, ensure_ascii=False), file=fh)
     for track in ("bazi", "ziwei"):
         folder = out / track
@@ -136,7 +144,7 @@ def render(out, paper, cases, items, keys, charts_dir, spec, order="balanced", s
             digests[qid] = canonical_hash(task)
         form = dict(schema="mingli-paired-form/2", subset="china_time_" + paper, track=track,
                     engine=engine, form=order, seed=seed, rotation=rotation, items=plan,
-                    source_questions_sha256=canonical_hash(original),
+                    keys_sha256=keys_sha256, source_questions_sha256=canonical_hash(original),
                     ordered_questions_sha256=canonical_hash(shown), packet_sha256=digests,
                     chart_sha256={cid: canonical_hash(pair[track]) for cid, pair in views.items()},
                     unit="one_question", calendar_anchor="birth-year", edition="china-time-1")

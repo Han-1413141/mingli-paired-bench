@@ -1,8 +1,10 @@
 # 多来源原题目录
 
-下表清点来源原件。经过逐题审查，本版使用其中 [289 道实测题](contest-review.md)。
+从 **7 个来源、10 批资料** 中登记了 149 个命例记录和 716 道原题。可自动评分的有 690 道单选题、5 道双字段题。其余 21 题中，18 题为开放题，1 道多选题缺少评分规则，2 道单选题的选项或答案有歧义。
 
-七个来源分十批登记，共有 **716 道原题**。可自动评分的有 **690 道单选题和 5 道双字段题**。另有 18 道开放题、1 道尚无自动评分规则的多选题。2 道单选因选项或答案无法唯一确定而排除。共登记 149 个案例记录。这里按原题计数，同一道题换八字盘、紫微盘或选项顺序，题数均保持不变。
+按[逐题审查表](../data/protocols/contest-review.csv)筛选后，现行试卷使用 **289 道题**。其中 206 题取自香港赛事，可分别生成八字卷与紫微卷。另 83 题沿用其他赛事的原始盘面。同一题更换盘面或选项顺序仍计一道原题。
+
+[逐题取舍](contest-review.md) · [公开答卷与来源](../data/README.md) · [本地重建](#本地复算) · [生成原盘卷](china-time.md#其他赛事原盘卷)
 
 | 来源与答案依据 | 案例 | 原题 | 可评分单选 | 可评分双字段题 | 开放题 | 无自动指标 | 排除 | 计分口径 |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -18,7 +20,7 @@
 | 台湾国际紫微学会 2023 年第二届（赛后公布题解） | 13 | 40 | 40 | 0 | 0 | 0 | 0 | 四选项按原图位置判分。159 条表内成绩最高 67.5 分，赛事未公布满分和逐题分值 |
 | **合计** | **149** | **716** | **690** | **5** | **18** | **1** | **2** | 各赛分别报告分数 |
 
-716 道原题中，665 道有本地规范化文字，40 道以题图保存，另有 11 道只登记题号、归属和评分信息。香港 555 道选择题中，365 道采用赛事官方答案，190 道采用二手来源答案。香港严格双盘子集有 511 题。需要同题的人类成绩时，按[具体试卷](../data/protocols/tracks.json)或[外部赛事说明](additional-sources.md)选取对应分母。
+716 道原题中，665 道有本地规范化文字，40 道以题图保存，另有 11 道只登记题号、归属和评分信息。香港 555 道选择题中，365 道采用赛事官方答案，190 道采用二手来源答案。旧版按出生资料筛选的严格双盘子集有 511 题。比较历届参赛者成绩时，按[原赛试卷](../data/protocols/tracks.json)或[外部赛事说明](additional-sources.md)选取对应分母。
 
 [机器可读计数](../data/sources/catalog-counts.json)按来源和届次列出原题数、各类准入数、选择题权重和原赛满分。香港 2013 年原赛分母未知，字段保留为 `null`。来源证据可查[香港逐届记录](../data/human/editions.csv)、[紫微学堂七期索引](../data/sources/ziweicn-lock.json)、[紫微学堂两期录像的逐题时间](../data/sources/ziweicn-lectures.json)、[術數縱橫第一、四期原帖](../data/sources/shusquare-series.json)、[煮茶论命原帖与原分](../data/sources/other-contests.json)、[台湾国际紫微学会赛后原图索引](../data/sources/iszn-evidence.json)和[独立赛事原帖索引](../data/sources/external-audit.json)。
 
@@ -28,15 +30,30 @@
 
 ## 本地复算
 
-先按[主库说明](../README.md)和[其他赛事说明](additional-sources.md)重建各来源。将香港来源的 `items.jsonl`、`cases.jsonl`、`keys.jsonl` 放在同一工作目录下，其他包在该目录中的相对位置见[来源配置](../data/sources/catalog-spec.json)。在已安装本项目的环境中运行以下命令。路径按实际目录替换。
+只查题号、参考答案和成绩，可以直接读[香港 555 道题的参考选项](../data/raw/baziqa/reference_options.jsonl)、[两场论坛赛的逐题选择和答案](../data/raw/domestic-contests/forum-responses.csv)及[模型答卷](../data/raw/model-runs/README.md)。这些材料用于核对成绩，请与受试模型隔离。
+
+只做香港双盘卷时，按[安装与取题](quickstart.md#安装与取题)执行即可。以下步骤用于重建完整目录或生成另外 83 道原盘题。
+
+先用 `mingli_paired.build` 在 `../mingli-local/work` 生成香港赛事的 `items.jsonl`、`cases.jsonl` 和 `keys.jsonl`。在仓库根目录运行 `python -m pip install -e ".[sources]"` 安装其他题源所需的依赖。各来源的说明页分别演示单独重建方法。合并目录时，请把其中的输出路径换成下表所列的[配置路径](../data/sources/catalog-spec.json)，所有相对位置均以 `../mingli-local/work` 为起点。
+
+| 来源与重建说明 | 资料所在目录 | 要准备的内容 |
+| --- | --- | --- |
+| [紫微斗数学堂书面卷与乾易](additional-sources.md) | `external/built` | 使用 `tools/build_ziweicn.py`，将 `--cache` 指向 `../mingli-local/work/external`。无需用 `--core` 做跨库比对 |
+| [学堂两期录像](additional-sources.md#两份使用官方讲解录像的试卷) | `external/lecture-built` | 同一缓存目录下，先按时间戳核对录像并填写转录表，再生成本地题键 |
+| [術數縱橫第一、四期](shusquare-series.md) | `external/shusquare-2009-round1`、`external/shusquare-2009-round4` | 两期分目录重建，保留原题号和同盘依赖 |
+| [術數縱橫第三期与乾网](external-evidence.md#在本地重建) | `external/shusquare-2009-round3`、`external/qian64-2015-round1` | 各自保留 `bazi-packet.json` 和题目、答案文件 |
+| [煮茶论命](other-contests.md#本地重建与计分) | `external/rebuilt-zhucha-2002` | 保留双字段题与分项评分依据 |
+| [台湾国际紫微学会](iszn.md#在本地重建与计分) | `external/iszn/bundle` | 用主办方题解图生成 `candidate/` 和 `judge/`，核对图片、选项位置和答案摘要 |
+
+准备好各来源后，生成全库统计和逐题索引。
 
 ```shell
 python -m mingli_paired.catalog --root ../mingli-local/work --spec data/sources/catalog-spec.json --summary ../mingli-local/source-counts.json --local-index ../mingli-local/joined-index.json
 ```
 
-台湾图像卷请按[重建说明](iszn.md)生成 `candidate/items.json`、盘图、题图和独立答案行。脚本从答案行读出选项位置（1 至 4），与已复核的整卷摘要比对后写入 `judge/key.json`。目录会核对各图文件、题号与案例关系、位置范围及整套位置键指纹。
+`source-counts.json` 列出题量、原赛计分方式和疑似重复的组数，可与[公开统计](../data/sources/catalog-counts.json)逐项对照。`joined-index.json` 保存命例与题号的对应关系，[原盘卷导出命令](china-time.md#其他赛事原盘卷)直接读取它。完整题面、命盘和逐行索引保留在本地，按[来源和使用条件](provenance-and-rights.md)管理。
 
-`--summary` 只输出计数、原赛口径和候选组数。案例与题号的逐行对应关系由 `--local-index` 单独输出。本仓库不发布真实题文、选项、答案、出生时间或本地逐行索引。可设置环境变量 `MINGLI_CATALOG_ROOT` 指向重建目录，再运行 `python -m unittest discover -s tests -p test_catalog.py`，逐项比较本地计数与公开快照。
+若需核对各项计数，将环境变量 `MINGLI_CATALOG_ROOT` 指向 `../mingli-local/work`，运行 `python -m unittest discover -s tests -p test_catalog.py`。
 
 ## 添加来源与识别同题
 

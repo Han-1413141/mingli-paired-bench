@@ -1,46 +1,55 @@
-# 全种类 AI 命理基准集
+# 命理赛事双盘对照 AI 基准集
 
-给同一个 AI 看八字和紫微斗数两种命盘，它会在哪些题上改变判断？哪一份答案更接近比赛公布的结果？
+**同一位命主，同一道题，把八字盘换成紫微斗数盘，模型会改选哪一项？**
 
-这里有 **289 道实测题**，另有 **588 道知识题**。实测要求模型判断命主的经历，知识题考历法、排盘和文献规则。两类成绩分开报告。
+![Step-5 在香港六例的 30 道题上，两种盘各答对 9 题，21 题改选。3 题都对、各有 6 题只在一组答对、15 题都错](assets/overview.svg)
 
-**[生成第一份试卷](docs/quickstart.md) · [查看 716 道赛事原题的取舍](docs/contest-review.md) · [命理体系目录](docs/coverage-index.md) · [历次实验](docs/benchmark-guide.md)**
+[生成第一份双盘试卷](docs/quickstart.md) · [逐题答卷](data/sources/step-hk30-six-case-items.csv) · [716 道原题的取舍](docs/contest-review.md) · [排盘工具](docs/six-native-products.md) · [历次实验](docs/benchmark-guide.md)
 
-## 一道题怎么考
+在[香港六例的历史实验](docs/step-hk30-six-case-results.md)里，每个命例的五题一起作答。Step-5/max 看两种盘都答对了 **9/30**。逐题配对后，只有 3 题两次都对，6 题只在八字组答对，6 题只在紫微组答对。两次都错的 15 题里，还有 9 题选了不同的错误答案。
 
-2011 年的比赛里，一位男命主出生于 1972 年。原题问他在哪一年结婚。模型每次会看到一份完整的八字盘或紫微盘，以及下面这些选项。这里按公历年份列出，正式出卷时可调整顺序。
+拿 2013 年的学历题 `Q047` 来看。八字组选择了 B「预科毕业」，紫微组选择了 C「大学以上」，比赛认可 C。两次首答的题干、背景、选项顺序和推理档位一致。可以在[原始逐题表](data/sources/step-hk30-six-case-items.csv)中按题号查到这两行，也可以[用一段 Python 代码复核 21 道改选题](docs/benchmark-guide.md#同样答对-9-题换盘后改选了-21-题)。
 
-| 候选年份 | 1992 | 1995 | 1996 | 1997 | 1999 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 当年可能的周岁 | 19–20 | 22–23 | 23–24 | 24–25 | 26–27 |
+## 从一份 94 题的主卷开始
 
-同一年里，生日之前和之后差一岁。题面保留这个范围。答题时模型只选一个选项，程序按[当届比赛](https://hkjfma.org/?p=124)公布的答案计分。可在本地查看这道题的完整输入 `bazi/packets/Q012.json` 和 `ziwei/packets/Q012.json`。
+[国内主卷](docs/china-time.md)取自 11 届比赛的 34 个命例。每题独立出两份输入。性别、出生年、比赛年份、必要背景和选项保持相同，八字组看到四柱、大运和起运资料，紫微组看到十二宫、星曜和大限。两组用同一套赛事认可答案评分。
 
-## 先选一份卷
+> **2011 年赛事 · Q012**　命主生于 1972 年，在哪一年结婚？
+>
+> 候选年份为 1992、1995、1996、1997、1999。两组都能看到相应的周岁范围。例如 1992 年生日前后分别为 19 和 20 岁。[查看当届比赛](https://hkjfma.org/?p=124)
 
-| 试卷 | 题数 | 适合比较什么 |
-| --- | ---: | --- |
-| [国内主卷](docs/china-time.md) | **94** | 34 个命例，使用比赛官方答案。相同题目分别配八字和紫微斗数，比较同一模型的表现。 |
-| [原报时辰卷](docs/china-time.md#原报时辰卷) | 35 | 直接采用原题给出的地支时辰。历史时制或地点精度有别于主卷，成绩单列。 |
-| [二手答案卷](docs/china-time.md#二手答案卷) | 77 | 检查换盘对其他届赛题的影响。参考答案来自转载资料。 |
-| [其他赛事原盘卷](docs/china-time.md#其他赛事原盘卷) | 83 | 保留主办方盘图、四柱或原始盘面。含图像选择题和双字段题。 |
+按[安装与取题步骤](docs/quickstart.md)准备好固定版本的赛事资料和排盘依赖后，在仓库根目录运行以下命令。
 
-四份卷合计 289 道，按原题去重。只想考事件发生的时间，可以用[人生事件定年专项](https://github.com/Han-1413141/life-event-age-bench)。这 26 题取自主卷，已经算在 94 题里。
+```sh
+python -m mingli_paired.china_time --root ../mingli-local/work --out ../mingli-local/main
+```
 
-## 可以比较哪些命理体系
+进入 `../mingli-local/main`，分别打开 `bazi/packets/Q012.json` 和 `ziwei/packets/Q012.json`，分两次独立会话作答。每次只发一个题包。`form.json` 记录选项映射，`judge` 存放答案，均留给评分端。[答卷格式与配对计分命令](docs/quickstart.md#怎样比较两种盘)
 
-八字和紫微斗数有同题试卷。七政四余、人类图、西洋占星、印度占星、韩国唐四柱、日本九星气学与宿曜等，另有[按体系整理的排盘和实验记录](docs/systems-and-tests.md)。[资料目录](docs/coverage-index.md)共 159 项，分别列明体系、分支、算法和文献，能查到每一项需要什么资料、有没有实测结果。
+## 289 道赛事题怎样组成
 
-[自研命理 CLI 与六款排盘工具](docs/six-native-products.md)比较同一模型使用不同工具时的答题结果。[18 组命盘与算法实验](docs/step-hk30-six-case-results.md)保留了香港 6 个命例、30 道原题的逐题回答，可以看哪些判断因换盘而改变。
+| 试卷 | 原题 | 命例 | 用什么核对 |
+| --- | ---: | ---: | --- |
+| [国内主卷](docs/china-time.md#主卷) | **94** | 34 | 比赛官方答案。出生时制和盘面通过核对 |
+| [原报时辰卷](docs/china-time.md#原报时辰卷) | 35 | 12 | 官方答案。按原报时辰排盘，另列有历史时制或地点精度差异的记录 |
+| [二手答案卷](docs/china-time.md#二手答案卷) | 77 | 25 | 转载资料中的参考答案，成绩单列 |
+| [其他赛事原盘卷](docs/china-time.md#其他赛事原盘卷) | 83 | 30 | 沿用原赛盘图、四柱或盘面，含图片选择和双字段题 |
 
-## 怎样读成绩
+前三卷合计 **206 道双盘对照题**。只测迁居、婚育等事件的发生时间，可以使用[人生事件定年专项](https://github.com/Han-1413141/life-event-timing-bench)。这 26 题已经计入主卷。
 
-旧版四届百题卷中，GPT-6.2 Astra 在 max 档使用紫微斗数答对 50 题，四届冠军在对应题目上共答对 54 题。[原卷成绩与答卷](docs/ziwei-100.md)仍按原来的 100 题公布。新版筛过出生地、时辰、题意和选项，旧成绩不能直接写成新版成绩。
+[独立知识卷](docs/atlas-knowledge.md)共 **588 题**，考历法、排盘和文献规则。基础卷 405 题，[跨地区卷](docs/atlas-world.md) 183 题，共 117 道开发题和 471 道测试题。知识成绩与赛事答题成绩分别报告。
 
-知识卷另分[基础卷 405 题](docs/atlas-knowledge.md)和[跨地区历法与术数 183 题](docs/atlas-world.md)。合计 117 道开发题、471 道测试题。[排盘程序核对](docs/ai-chart-comparison.md)单列。
+## 还能做哪些比较
 
-## 题源与复核
+| 比较对象 | 可查证的材料 |
+| --- | --- |
+| 模型与历届冠军 | [旧版紫微百题](docs/ziwei-100.md)中，GPT-6.2 Astra/max 答对 50 题，四届冠军在对应原题合计答对 54 题。该成绩只对应旧版 100 题 |
+| 命盘与算法 | [香港六例](docs/step-hk30-six-case-results.md)有 18 组配置收齐答卷，其中 12 组收齐首答、6 组包含技术补测。另列无盘对照 |
+| 自研 CLI 与公开产品 | [六款排盘工具](docs/six-native-products.md)与[排盘程序核对](docs/ai-chart-comparison.md)分别记录作答和排盘差异 |
+| 七政四余、人类图、印度占星等 | [按体系查实验](docs/systems-and-tests.md)。[159 项资料目录](docs/coverage-index.md)区分体系、分支、算法和文献，并标明哪些有实测 |
 
-本次审查覆盖 [BaziQA](https://github.com/ChenJiangxi/BaziQA) 整理的 555 道香港赛事题和 161 道其他赛事题。每道题都能在[审查表](data/protocols/contest-review.csv)查到去向。比赛揭晓的选项是评分依据，试题与答案已公开，成绩也可能受到模型见过原题的影响。
+## 题源与引用
 
-[为什么没有采用名人卷](docs/celebrity50.md) · [原始资料](data/raw/README.md) · [数据卡](DATA_CARD.md) · [引用和许可](docs/provenance-and-rights.md) · [五术 AI 基准集](https://github.com/Han-1413141/five-arts-bench)
+从 [BaziQA](https://github.com/ChenJiangxi/BaziQA) 整理的 555 道香港赛事题及其他 161 道赛事题中逐题筛选。[审查表](data/protocols/contest-review.csv)保留每道题的去向。各卷按表中所列来源核对。原盘卷的双字段题须两项都对才得分。已公开的赛题和答案可能被模型读过，报告成绩时请同时注明试卷、排盘引擎和检索条件。
+
+[数据卡](DATA_CARD.md) · [原始资料](data/raw/README.md) · [名人卷的取舍](docs/celebrity50.md) · [引用与许可](docs/provenance-and-rights.md) · [五术 AI 基准集](https://github.com/Han-1413141/five-arts-bench)

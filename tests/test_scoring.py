@@ -9,8 +9,8 @@ from unittest.mock import patch
 from collections import Counter
 from pathlib import Path
 
-from mingli_paired.scoring import (comparison, opportunity_baseline, order_comparison, read_answers, score_rows,
-                                   summary, technical_followup)
+from mingli_paired.scoring import (comparison, main, opportunity_baseline, order_comparison, paired_contrast,
+                                   read_answers, score_rows, summary, technical_followup)
 from mingli_paired.views import (option_orders, prepare, read_json, read_rows, register_source, shared_facts, split_cases,
                                  unique_index, write_json)
 
@@ -108,6 +108,30 @@ class EvaluationTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             score_rows(self.form, self.keys, [dict(item_id="extra", status="missing")])
 
+    def test_duplicate_fields_in_json_and_jsonl_answers(self):
+        form_id = json.dumps(self.form["form_id"])
+        row = ('{"form_id":' + form_id + ',"item_id":"T01","status":"answered",'
+               '"choice":"B","choice":"A"}')
+        for suffix, body in [("json", '{"form_id":' + form_id + ',"rows":[' + row + ']}'),
+                             ("jsonl", row)]:
+            with self.subTest(suffix=suffix):
+                path = self.path / f"answers.{suffix}"
+                path.write_text(body, encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "Duplicate.*choice"):
+                    read_answers(path, self.form)
+
+    def test_cli_checks_historical_case_packets_without_a_key_digest(self):
+        self.assertNotIn("keys_sha256", self.form)
+        answers = self.path / "answers.json"
+        write_json(answers, dict(form_id=self.form["form_id"], rows=[]))
+        args = ["score", "--form", str(self.path / "ba/form.json"), "--keys", str(ROOT / "keys.jsonl"),
+                "--answers", str(answers), "--out", str(self.path / "score.json")]
+        main(args)
+        self.assertEqual(read_json(self.path / "score.json")["first_attempt"]["planned"], 6)
+        (self.path / "ba/packets/C901.json").unlink()
+        with self.assertRaisesRegex(ValueError, "packet.*C901"):
+            main(args)
+
     def test_position_balance_content_ids_and_block(self):
         items = read_rows(ROOT / "items.jsonl")
         for size in (4, 5):
@@ -150,7 +174,10 @@ class EvaluationTest(unittest.TestCase):
         left = score_rows(self.form, self.keys, [dict(item_id="T01", status="answered", choice="A")])
         other = score_rows(right, self.keys, [dict(item_id="T01", status="answered", choice="C"),
                                                dict(item_id="T04", status="answered", choice="A")])
-        paired = comparison(self.form, left, right, other, seed=1, draws=100)
+        paired = comparison(dict(self.form, engine="demo-a"), left, dict(right, engine="demo-b"), other,
+                            seed=1, draws=100)
+        self.assertEqual((paired["left_engine"], paired["right_engine"], paired["engine_mismatch"]),
+                         ("demo-a", "demo-b", True))
         all_rows = paired["all_planned"]
         self.assertEqual((all_rows["left_only"], all_rows["right_only"], all_rows["neither_correct"]),
                          (1, 1, 4))
@@ -168,6 +195,24 @@ class EvaluationTest(unittest.TestCase):
         result = comparison(linked, left, linked, left)["all_planned"]
         self.assertEqual((result["planned_cases"], result["sampling_groups"]), (2, 1))
         self.assertIsNone(result["case_bootstrap_95_pp"])
+
+    def test_content_changes_among_joint_answers(self):
+        def score_choices(choices):
+            return score_rows(self.form, self.keys, [
+                dict(item_id=f"T{i:02d}", status="answered", choice=choice)
+                for i, choice in enumerate(choices, 1)])
+
+        left = score_choices(["A", "A", "D", "B", "X"])
+        right = score_choices(["B", "C", "D", "B", "B", "C"])
+        for both_valid in (True, False):
+            report = paired_contrast(left, right[::-1], both_valid, seed=1, draws=2)
+            self.assertEqual(report["valid_pairs"], 4)
+            self.assertEqual(report["option_changes"], dict(count=2, item_ids=["T01", "T02"],
+                             both_wrong_count=1, both_wrong_item_ids=["T02"]))
+        historical = [{k: v for k, v in row.items() if k != "option_id"} for row in left]
+        report = paired_contrast(historical, right, True, seed=1, draws=2)
+        self.assertEqual(report["valid_pairs"], 4)
+        self.assertIsNone(report["option_changes"])
 
     def test_followup_requires_failure_and_keeps_first_attempt(self):
         form = self.form

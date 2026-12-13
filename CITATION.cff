@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Cite this software and the original source dataset or contest for the track used."
-title: "全种类 AI 命理基准集 · Mingli Paired Bench"
+title: "命理赛事双盘对照 AI 基准集 · Mingli Paired Bench"
 type: software
 authors:
   - name: "Mingli Paired Bench contributors"

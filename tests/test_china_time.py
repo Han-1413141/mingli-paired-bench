@@ -1,9 +1,15 @@
 """Offline checks of the public catalog plus exact-input tests on the pinned source CI job."""
+import base64
 import copy
+from contextlib import redirect_stdout
+import hashlib
+import io
+import json
 import os
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from mingli_paired import china_time as ct
 from mingli_paired import scoring, source_charts
@@ -22,12 +28,101 @@ class ReviewedPapers(unittest.TestCase):
         self.assertTrue(set(ct.NEUTRAL_STEMS) | set(ct.NEUTRAL_OPTIONS) <=
                         set(book["papers"]["timing"]["item_ids"]))
 
+    def test_secondary_stems_do_not_expose_the_original_salutation(self):
+        spec = ct.registry()["papers"]["secondary"]
+        self.assertEqual(set(ct.ANONYMIZED_STEMS), {"Q336", "Q339", "Q340"})
+        self.assertTrue(set(ct.ANONYMIZED_STEMS) <= set(spec["item_ids"]))
+        case = {"profile": {"birth": {"year": 1970}, "gender": "male"}}
+        for qid in ct.ANONYMIZED_STEMS:
+            item = {"item_id": qid, "year": 2021, "question": "原称谓", "options": {"A": "甲", "B": "乙"}}
+            with patch.object(ct, "shared_facts", return_value=[]):
+                task, options = ct.common_input(case, item)
+            self.assertIn("1970 年出生的命主", task["问题"])
+            self.assertNotIn("原称谓", task["问题"])
+            self.assertEqual(options, item["options"])
+
     def test_source_response_types(self):
         self.assertTrue(source_charts.correct({"format": "position", "accepted": [1]}, 1))
         self.assertFalse(source_charts.correct({"format": "position", "accepted": [1]}, True))
         example = {"format": "fields", "fields": {"one": "a", "two": "b"}}
         self.assertFalse(source_charts.correct(example, {"one": "a"}))
         self.assertTrue(source_charts.correct(example, example["fields"]))
+
+    def test_source_chart_score_reads_the_referenced_image(self):
+        png = base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0l"
+                               "EQVR42mP8/x8AAwMCAO+j6XkAAAAASUVORK5CYII=")
+        filename = f"assets/{hashlib.sha256(png).hexdigest()}.png"
+        item = dict(item_id="X1", case_id="C1", images=[dict(path=filename)])
+        key = dict(item_id="X1", source="demo", format="position", accepted=[1])
+        spec = dict(item_ids=["X1"], source_sha256=ct.canonical_hash([[item], [key]]))
+        with tempfile.TemporaryDirectory() as tmp, patch.object(source_charts, "registry",
+                return_value={"source_charts": spec}):
+            root = Path(tmp)
+            (root / "assets").mkdir()
+            (root / filename).write_bytes(png)
+            for name, row in [("items", item), ("keys", key)]:
+                (root / f"{name}.jsonl").write_text(json.dumps(row) + "\n", encoding="utf-8")
+            out = root / "bundle"
+            source_charts.prepare(root, out)
+            answers = dict(form_id=ct.read_json(out / "form.json")["form_id"],
+                           rows=[dict(id="S001", answer=1)])
+            self.assertEqual(source_charts.score(out, answers)["all"], dict(planned=1, submitted=1, hits=1))
+            image = out / "packets" / filename
+            image.write_bytes(png + b"changed")
+            with self.assertRaisesRegex(ValueError, "题图与登记内容不同"):
+                source_charts.score(out, answers)
+            image.unlink()
+            with self.assertRaisesRegex(ValueError, "缺少题图"):
+                source_charts.score(out, answers)
+
+    def test_scoring_commands_verify_question_packets_and_protected_keys(self):
+        demo = Path(__file__).resolve().parents[1] / "examples/synthetic"
+        case = ct.read_rows(demo / "cases.jsonl")[0]
+        case["profile"]["gender"] = "male"
+        item, key = [ct.read_rows(demo / name)[1] for name in ("items.jsonl", "keys.jsonl")]
+        cid, qid = case["case_id"], item["item_id"]
+        charts = demo / "charts"
+        engine = ct.read_json(charts / "index.json")["engine"]
+        views = {cid: {t: ct.read_view(charts, cid, t) for t in ("bazi", "ziwei")}}
+        spec = dict(chart_sha256={engine: ct.canonical_hash(views)})
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "bundle"
+            ct.render(out, "main", [case], [item], [key], charts, spec, order="original")
+            keys = out / "judge/keys.jsonl"
+            for track in ("bazi", "ziwei"):
+                folder = out / track
+                form = scoring.load_form(folder / "form.json")
+                self.assertEqual(form["keys_sha256"], ct.canonical_hash([key]))
+                packet = ct.read_json(folder / "packets" / f"{qid}.json")
+                self.assertEqual(set(packet), {"命盘", "性别", "公历出生年", "比赛年份", "问题", "选项"})
+                receipt = dict(item_id=qid, status="answered", choice=key["accepted_answers"][0])
+                ct.write_json(folder / "answers.json", dict(form_id=form["form_id"], rows=[receipt]))
+
+            def run(command, track):
+                target = out / track
+                if command == "score":
+                    args = ["--form", target / "form.json", "--answers", target / "answers.json"]
+                else:
+                    args = ["--left-form", out / "bazi/form.json", "--left-answers", out / "bazi/answers.json",
+                            "--right-form", target / "form.json", "--right-answers", target / "answers.json"]
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    scoring.main(list(map(str, [command, "--keys", keys, *args])))
+                return json.loads(buf.getvalue())
+
+            self.assertEqual(run("score", "ziwei")["first_attempt"]["hits"], 1)
+            self.assertFalse(run("compare", "ziwei")["engine_mismatch"])
+            self.assertEqual(run("order", "bazi")["planned"], 1)
+            original = keys.read_bytes()
+            keys.write_text(json.dumps(dict(key, accepted_answers=["A"])), encoding="utf-8")
+            for command in ("score", "compare", "order"):
+                with self.subTest(command=command), self.assertRaisesRegex(ValueError, "Scoring keys"):
+                    run(command, "bazi")
+            keys.write_bytes(original)
+            (out / "ziwei/packets" / f"{qid}.json").write_text("{}", encoding="utf-8")
+            for command in ("score", "compare", "order"):
+                with self.subTest(command=command), self.assertRaisesRegex(ValueError, f"packet.*{qid}"):
+                    run(command, "ziwei")
 
     @unittest.skipUnless(os.environ.get("MINGLI_LOCAL_DATA"), "requires locally reconstructed questions")
     def test_local_papers(self):

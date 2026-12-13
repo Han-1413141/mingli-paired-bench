@@ -9,7 +9,8 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from .views import LETTERS, canonical_hash, points, read_json, read_rows, unique_index, write_json
+from .views import (LETTERS, canonical_hash, form_keys_sha256, points, read_json, read_rows,
+                    unique_index, write_json)
 
 STATUSES = ("answered", "abstain", "refused", "invalid", "missing", "not_submitted",
             "technical_failure", "unconfirmed")
@@ -21,6 +22,25 @@ def load_form(path):
             or form.get("form_id") != canonical_hash({k: v for k, v in form.items() if k != "form_id"})):
         raise ValueError("Invalid form or changed form digest")
     return form
+
+
+def verify_form_inputs(form, folder, keys):
+    if "keys_sha256" in form and form_keys_sha256(form["items"], keys) != form["keys_sha256"]:
+        raise ValueError("Scoring keys differ from the form digest")
+    if "packet_sha256" not in form and "keys_sha256" not in form:
+        return
+    digests = form.get("packet_sha256")
+    if form["track"] == "source" and digests == {}:
+        return
+    field = "item_id" if form.get("unit") == "one_question" else "case_id"
+    if not isinstance(digests, dict) or set(digests) != {row[field] for row in form["items"]}:
+        raise ValueError("Packet digests do not cover the planned units")
+    for unit, digest in digests.items():
+        if not re.fullmatch(r"[A-Za-z0-9_-]+", unit):
+            raise ValueError(f"Invalid packet ID: {unit!r}")
+        path = folder / "packets" / f"{unit}.json"
+        if not path.is_file() or canonical_hash(read_json(path)) != digest:
+            raise ValueError(f"Missing or changed packet: {unit}")
 
 
 def read_answers(path, form):
@@ -156,6 +176,7 @@ def technical_followup(form, keys, original, answers_file, eligibility, followup
 
 
 def paired_contrast(left, right, both_valid, seed, draws):
+    """Compare hits and count original option changes among jointly answered items."""
     indexed = unique_index(right, "item_id")
     if set(unique_index(left, "item_id")) != indexed.keys():
         raise ValueError("Different planned units")
@@ -165,6 +186,9 @@ def paired_contrast(left, right, both_valid, seed, draws):
     groups = defaultdict(lambda: [0, 0])
     statuses, cells = Counter(), Counter()
     planned_cases, contributing_cases = set(), set()
+    valid_pairs = 0
+    options_known = True
+    changed, both_wrong_changed = [], []
     for a in left:
         b = indexed[a["item_id"]]
         if a["case_id"] != b["case_id"]:
@@ -174,7 +198,15 @@ def paired_contrast(left, right, both_valid, seed, draws):
         group = groups[a["bootstrap_cluster"]]
         planned_cases.add(a["case_id"])
         statuses[(a["status"], b["status"])] += 1
-        if both_valid and (a["status"], b["status"]) != ("answered", "answered"):
+        if a["status"] == b["status"] == "answered":
+            valid_pairs += 1
+            if a.get("option_id") is None or b.get("option_id") is None:
+                options_known = False  # Some historical callers supply only hit/miss.
+            elif a["option_id"] != b["option_id"]:
+                changed.append(a["item_id"])
+                if not a["hit"] and not b["hit"]:
+                    both_wrong_changed.append(a["item_id"])
+        elif both_valid:
             continue
         cells[(a["hit"], b["hit"])] += 1
         contributing_cases.add(a["case_id"])
@@ -198,7 +230,12 @@ def paired_contrast(left, right, both_valid, seed, draws):
         idx = int(pos)
         frac = pos - idx
         return (1 - frac) * distribution[idx] + frac * distribution[min(idx + 1, len(distribution) - 1)]
-    return dict(planned=len(left), included=n, planned_cases=len(planned_cases),
+    option_changes = None
+    if options_known:
+        option_changes = dict(count=len(changed), item_ids=changed, both_wrong_count=len(both_wrong_changed),
+                              both_wrong_item_ids=both_wrong_changed)
+    return dict(planned=len(left), included=n, valid_pairs=valid_pairs, option_changes=option_changes,
+                planned_cases=len(planned_cases),
                 contributing_cases=len(contributing_cases), sampling_groups=len(groups),
                 contributing_groups=effective_groups,
                 both_correct=cells[True, True], left_only=cells[True, False],
@@ -209,13 +246,20 @@ def paired_contrast(left, right, both_valid, seed, draws):
                 status_pairs={f"{a}/{b}": count for (a, b), count in sorted(statuses.items())})
 
 
+def engine_comparison(left_form, right_form):
+    left, right = left_form.get("engine"), right_form.get("engine")
+    return dict(left_engine=left, right_engine=right,
+                engine_mismatch=left != right if left is not None and right is not None else None)
+
+
 def comparison(left_form, left, right_form, right, seed=20261210, draws=4000):
     if "source" in (left_form["track"], right_form["track"]):
         raise ValueError("Source-only registration does not bind independent chart inputs")
     if (left_form["ordered_questions_sha256"] != right_form["ordered_questions_sha256"]
             or left_form["items"] != right_form["items"]):
         raise ValueError("Paired chart comparison requires identical tasks, order, and option IDs")
-    return dict(left=dict(track=left_form["track"], form_id=left_form["form_id"], **summary(left)),
+    return dict(**engine_comparison(left_form, right_form),
+                left=dict(track=left_form["track"], form_id=left_form["form_id"], **summary(left)),
                 right=dict(track=right_form["track"], form_id=right_form["form_id"], **summary(right)),
                 all_planned=paired_contrast(left, right, False, seed, draws),
                 both_valid=paired_contrast(left, right, True, seed, draws))
@@ -260,10 +304,14 @@ def order_comparison(first_form, first, second_form, second):
     """Separate position sensitivity from between-chart comparisons."""
     if "source" in (first_form["track"], second_form["track"]):
         raise ValueError("Source-only registration does not verify chart equivalence")
+    engines = engine_comparison(first_form, second_form)
     if (first_form["track"] != second_form["track"]
             or first_form["source_questions_sha256"] != second_form["source_questions_sha256"]
             or first_form["chart_sha256"] != second_form["chart_sha256"]):
-        raise ValueError("Order analysis requires identical source questions and charts on one track")
+        reason = "Order analysis requires identical source questions and charts on one track"
+        if engines["engine_mismatch"]:
+            reason += f"; different engines: {engines['left_engine']} and {engines['right_engine']}"
+        raise ValueError(reason)
     first_items = unique_index(first_form["items"], "item_id")
     second_items = unique_index(second_form["items"], "item_id")
     later = unique_index(second, "item_id")
@@ -286,7 +334,7 @@ def order_comparison(first_form, first, second_form, second):
             counts["both_valid"] += 1
             counts["same_content"] += a["option_id"] == b["option_id"]
             counts["both_correct"] += a["hit"] and b["hit"]
-    return dict(track=first_form["track"], first_form_id=first_form["form_id"],
+    return dict(**engines, track=first_form["track"], first_form_id=first_form["form_id"],
                 second_form_id=second_form["form_id"], planned=len(first), **{
                     k: counts[k] for k in ("changed_order", "unchanged_order", "both_valid",
                                            "correct_before", "correct_after", "same_content", "both_correct")
@@ -328,6 +376,7 @@ def main(argv=None):
     keys = unique_index(read_rows(args.keys), "item_id")
     def load(form_path, answers_path):
         form = load_form(form_path)
+        verify_form_inputs(form, form_path.parent, keys)
         rows = score_rows(form, keys, read_answers(answers_path, form))
         return form, rows
     if args.command == "score":

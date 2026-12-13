@@ -11,13 +11,22 @@ from pathlib import Path
 LETTERS = "ABCDE"
 
 
+def _unique_fields(pairs):
+    obj = {}
+    for field, value in pairs:
+        if field in obj:
+            raise ValueError(f"Duplicate JSON field: {field!r}")
+        obj[field] = value
+    return obj
+
+
 def read_json(path):
-    return json.loads(Path(path).read_text(encoding="utf-8-sig"))
+    return json.loads(Path(path).read_text(encoding="utf-8-sig"), object_pairs_hook=_unique_fields)
 
 
 def read_rows(path):
     with Path(path).open(encoding="utf-8-sig") as stream:
-        return [json.loads(line) for line in stream if line.strip()]
+        return [json.loads(line, object_pairs_hook=_unique_fields) for line in stream if line.strip()]
 
 
 def canonical_hash(value):
@@ -40,6 +49,15 @@ def unique_index(rows, field):
             raise ValueError(f"Missing or repeated {field}: {key!r}")
         index[key] = row
     return index
+
+
+def form_keys_sha256(items, keys):
+    """Hash the complete protected key rows for the planned items in form order."""
+    try:
+        rows = [keys[item["item_id"]] for item in items]
+    except KeyError as exc:
+        raise ValueError(f"Missing scoring key: {exc}") from exc
+    return canonical_hash(rows)
 
 
 def select_items(root, subset):

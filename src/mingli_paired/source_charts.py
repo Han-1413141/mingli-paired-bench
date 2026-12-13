@@ -23,6 +23,15 @@ def assets(value):
         yield value
 
 
+def read_asset(root, filename):
+    check(re.fullmatch(r"assets/[0-9a-f]{64}\.(png|jpg|jpeg|webp)", filename), "题图路径无效")
+    path = root / filename
+    check(path.is_file(), f"缺少题图：{filename}")
+    raw = path.read_bytes()
+    check(hashlib.sha256(raw).hexdigest() == path.stem, f"题图与登记内容不同：{filename}")
+    return raw
+
+
 def collect(root):
     spec = registry()["source_charts"]
     ids = spec["item_ids"]
@@ -43,10 +52,7 @@ def prepare(root, out):
     for number, item in enumerate(items, 1):
         task = {k: v for k, v in item.items() if k not in ("item_id", "case_id")}
         for filename in set(assets(task)):
-            check(re.fullmatch(r"assets/[0-9a-f]{64}\.(png|jpg|jpeg|webp)", filename), "题图路径无效")
-            raw = (root / filename).read_bytes()
-            check(hashlib.sha256(raw).hexdigest() == Path(filename).stem, "题图与登记内容不同")
-            (packets / filename).write_bytes(raw)
+            (packets / filename).write_bytes(read_asset(root, filename))
         name = f"S{number:03d}"
         write_json(packets / (name + ".json"), task)
         manifest.append(dict(id=name, item_id=item["item_id"], case_id=item["case_id"],
@@ -76,12 +82,16 @@ def score(bundle, answers):
     attempts = unique_index(answers["rows"], "id")
     check(set(attempts) <= {r["id"] for r in rows}, "存在卷外作答")
     supplied = []
+    verified_assets = set()
     report = defaultdict(lambda: dict(planned=0, submitted=0, hits=0))
     for n, (row, key) in enumerate(zip(rows, keys, strict=True), 1):
         iid = row["id"]
         check(iid == f"S{n:03d}" and row["item_id"] == key["item_id"], "题号不一致")
         task = read_json(bundle / "packets" / (iid + ".json"))
         check(canonical_hash(task) == row["input_sha256"], "题面有变动")
+        for filename in set(assets(task)) - verified_assets:
+            read_asset(bundle / "packets", filename)
+            verified_assets.add(filename)
         supplied.append(dict(item_id=row["item_id"], case_id=row["case_id"], **task))
         answer = attempts.get(iid, {}).get("answer")
         for part in (key["source"], "all"):
