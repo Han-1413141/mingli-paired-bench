@@ -1,0 +1,241 @@
+{
+  "schema": "mingli-atlas-report/1",
+  "panel": "open_career",
+  "design": "original",
+  "plan_sha256": "ac96558e07f80e6776e95cd19a9a18c335e56c74ba93c0d9857630b2b0887a57",
+  "scheduled_units": 16,
+  "received_records": 3,
+  "primary": "original",
+  "conditions": {
+    "no_chart": {
+      "items": 8,
+      "clusters": 8,
+      "macro_accuracy": 0.0,
+      "status": {
+        "missing": 7,
+        "technical": 1
+      },
+      "valid": 0,
+      "correct": 0,
+      "coverage": 0.0,
+      "accuracy": 0.0,
+      "conditional_accuracy": null,
+      "mae_on_valid": null
+    },
+    "life_path_only": {
+      "items": 8,
+      "clusters": 8,
+      "macro_accuracy": 0.0,
+      "status": {
+        "abstain": 1,
+        "missing": 6,
+        "technical": 1
+      },
+      "valid": 0,
+      "correct": 0,
+      "coverage": 0.0,
+      "accuracy": 0.0,
+      "conditional_accuracy": null,
+      "mae_on_valid": null
+    }
+  },
+  "reference": "no_chart",
+  "differences": {
+    "life_path_only": {
+      "n": 8,
+      "clusters": 8,
+      "joint_valid": 0,
+      "only_b_correct_both_valid": 0,
+      "only_a_correct_both_valid": 0,
+      "delta_accuracy": 0.0,
+      "delta_on_joint_valid": null,
+      "delta_mae_joint_valid": null,
+      "mae_clusters": 0,
+      "mae_joint_valid_items": 0,
+      "delta_mae_bootstrap_95": null,
+      "cluster_bootstrap_95": null,
+      "replicates": 0,
+      "seed": 20261212
+    }
+  },
+  "age_reference": {
+    "no_chart": {
+      "by_event": {
+        "nobel": {
+          "model": {
+            "items": 3,
+            "clusters": 3,
+            "macro_accuracy": 0.0,
+            "status": {
+              "missing": 2,
+              "technical": 1
+            },
+            "valid": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "accuracy": 0.0,
+            "conditional_accuracy": null,
+            "mae_on_valid": null
+          },
+          "calibration_baseline": {
+            "items": 3,
+            "clusters": 3,
+            "macro_accuracy": 0.3333333333333333,
+            "status": {
+              "correct": 1,
+              "wrong": 2
+            },
+            "valid": 3,
+            "correct": 1,
+            "coverage": 1.0,
+            "accuracy": 0.3333333333333333,
+            "conditional_accuracy": 0.3333333333333333,
+            "mae_on_valid": 14.0
+          },
+          "mae_gain_on_valid": null
+        },
+        "senate": {
+          "model": {
+            "items": 5,
+            "clusters": 5,
+            "macro_accuracy": 0.0,
+            "status": {
+              "missing": 5
+            },
+            "valid": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "accuracy": 0.0,
+            "conditional_accuracy": null,
+            "mae_on_valid": null
+          },
+          "calibration_baseline": {
+            "items": 5,
+            "clusters": 5,
+            "macro_accuracy": 0.0,
+            "status": {
+              "wrong": 5
+            },
+            "valid": 5,
+            "correct": 0,
+            "coverage": 1.0,
+            "accuracy": 0.0,
+            "conditional_accuracy": 0.0,
+            "mae_on_valid": 9.8
+          },
+          "mae_gain_on_valid": null
+        }
+      },
+      "matched_swap": {
+        "planned_pairs": 0,
+        "both_valid_pairs": 0,
+        "missing_pairs": 0,
+        "actual_better": 0,
+        "swapped_better": 0,
+        "tied": 0,
+        "actual_mae": null,
+        "swapped_mae": null,
+        "swap_minus_actual_mae": null
+      }
+    },
+    "life_path_only": {
+      "by_event": {
+        "nobel": {
+          "model": {
+            "items": 3,
+            "clusters": 3,
+            "macro_accuracy": 0.0,
+            "status": {
+              "missing": 2,
+              "technical": 1
+            },
+            "valid": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "accuracy": 0.0,
+            "conditional_accuracy": null,
+            "mae_on_valid": null
+          },
+          "calibration_baseline": {
+            "items": 3,
+            "clusters": 3,
+            "macro_accuracy": 0.3333333333333333,
+            "status": {
+              "correct": 1,
+              "wrong": 2
+            },
+            "valid": 3,
+            "correct": 1,
+            "coverage": 1.0,
+            "accuracy": 0.3333333333333333,
+            "conditional_accuracy": 0.3333333333333333,
+            "mae_on_valid": 14.0
+          },
+          "mae_gain_on_valid": null
+        },
+        "senate": {
+          "model": {
+            "items": 5,
+            "clusters": 5,
+            "macro_accuracy": 0.0,
+            "status": {
+              "abstain": 1,
+              "missing": 4
+            },
+            "valid": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "accuracy": 0.0,
+            "conditional_accuracy": null,
+            "mae_on_valid": null
+          },
+          "calibration_baseline": {
+            "items": 5,
+            "clusters": 5,
+            "macro_accuracy": 0.0,
+            "status": {
+              "wrong": 5
+            },
+            "valid": 5,
+            "correct": 0,
+            "coverage": 1.0,
+            "accuracy": 0.0,
+            "conditional_accuracy": 0.0,
+            "mae_on_valid": 9.8
+          },
+          "mae_gain_on_valid": null
+        }
+      },
+      "matched_swap": {
+        "planned_pairs": 0,
+        "both_valid_pairs": 0,
+        "missing_pairs": 0,
+        "actual_better": 0,
+        "swapped_better": 0,
+        "tied": 0,
+        "actual_mae": null,
+        "swapped_mae": null,
+        "swap_minus_actual_mae": null
+      }
+    }
+  },
+  "pair_list_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "result_set": "development",
+  "registration": "468c596c715212aaf1e519ec77764de3b997ffeb5e5f5b00f4f7636f53c4b135",
+  "model": "step-5",
+  "effort": "max",
+  "stream": true,
+  "tools": [],
+  "terminal": {
+    "stop": 1,
+    "content_filter": 2
+  },
+  "recruitment": {
+    "registered": 16,
+    "issued": 3,
+    "unissued": 13,
+    "stage": "held_at_pilot"
+  },
+  "test_eligible": false,
+  "responses_sha256": "96cf83b58666b1bdb7599d7c4dfe39a0790f5e95ea97dd5f948750840612d8ce"
+}

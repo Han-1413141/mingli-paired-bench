@@ -2,14 +2,17 @@
 from __future__ import annotations
 
 from collections import Counter, defaultdict
+import hashlib
 import json
 from pathlib import Path
 import re
 import sys
+import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from mingli_paired.atlas_build import DATA, indexed
-from mingli_paired.atlas_eval import gold, strict_json, summary
+from mingli_paired.atlas_eval import check_packets, gold, load_plan, report, strict_json, summary
+from mingli_paired.atlas_open import prepare
 from mingli_paired.atlas_methods import METHODS, check
 from mingli_paired.atlas_reference import contest_reference
 from mingli_paired.views import canonical_hash, unique_index
@@ -97,9 +100,55 @@ def check_phase(phase, folder, original=None):
     return parents, dict(status)
 
 
+def check_age_pilot():
+    """Verify the halted development pilot against the public data and preselected units."""
+    folder = DATA / "atlas/step-age/dev"
+    published = strict_json((folder / "scores.json").read_text("utf-8-sig"))
+    responses = stream(folder / "responses.jsonl")
+    pilot = {"ce55d3616fcc408b64bcaac1", "331ed7d281062bd95ed61c13", "9e726e22af5db359c852497d"}
+    check(unique_index(responses, "unit").keys() == pilot, "Different pilot assignments")
+    with tempfile.TemporaryDirectory() as tmp:
+        bundle = Path(tmp) / "dev"
+        prepare("career", bundle, "dev", one_per_control=True)
+        plan = load_plan(bundle)
+        check_packets(bundle, plan)
+    tasks = unique_index(plan["units"], "unit")
+    replies = []
+    for row in responses:
+        task = tasks[row["unit"]]
+        fields = ("track", "case", "form", "common_sha256", "payload_sha256")
+        check(all(task[k] == row[k] for k in fields), "Pilot prompt or condition changed")
+        reply = {"unit": task["unit"], "payload_sha256": task["payload_sha256"]}
+        if row["finish"] == "content_filter":
+            check(row["ledger"] == "unknown_held" and row["submitted"] is None, "Filtered answer changed")
+            reply["failure"] = "content_filter_no_final"
+        else:
+            check(row["finish"] == "stop" and row["ledger"] == "completed", "Unexpected pilot status")
+            reply["output"] = json.dumps({"age": row["submitted"]}, separators=(",", ":"))
+        output = reply.get("output", "").encode("utf-8")
+        check(hashlib.sha256(output).hexdigest() == row["answer_sha256"], "Pilot answer changed")
+        replies.append(reply)
+    expected, items = report(plan, replies)
+    states = {item["unit"]: item["state"] for item in items}
+    check(all(row["state"] == states[row["unit"]] for row in responses), "Inconsistent pilot classification")
+    terminal = Counter(row["finish"] for row in responses)
+    check(terminal["stop"] < 2, "Pilot should have progressed")
+    expected.update(
+        result_set="development",
+        registration="468c596c715212aaf1e519ec77764de3b997ffeb5e5f5b00f4f7636f53c4b135",
+        model="step-5", effort="max", stream=True, tools=[], terminal=dict(terminal),
+        recruitment=dict(registered=len(tasks), issued=len(replies), unissued=len(tasks) - len(replies),
+                         stage="held_at_pilot"),
+        test_eligible=False, responses_sha256=canonical_hash(responses),
+    )
+    check(expected == published, "Pilot report differs from the published responses")
+    return dict(Counter(states.values()))
+
+
 if __name__ == "__main__":
     first, stats = check_phase("first", BASE / "first")
     print("first", json.dumps(stats))
     if (BASE / "supplement").exists():
         _, stats = check_phase("supplement", BASE / "supplement", first)
         print("supplement", json.dumps(stats))
+    print("age development pilot", json.dumps(check_age_pilot()))

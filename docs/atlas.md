@@ -66,6 +66,14 @@ python -m mingli_paired.atlas_open prepare --paper career --split test --disjoin
 
 这些档案只包含曾获奖、获选或完赛的人。模型已知事件发生，问题集中在事件时间或名次。公开人物也可能被模型记住。读成绩时要同时看无盘条件、不同来源和未参与开发的分组。
 
+### STEP 周岁题试跑
+
+开发卷的 8 人各有两种题面，共登记 16 份。首批发出 3 份，`step-5` 在最高推理档 `max` 下交回 1 份明确弃答 `X`。另两份收到服务端 `content_filter` 回执，终答为空。三次请求均为独立的流式直连，工具清单为空。
+
+开跑前规定，首批至少要有两份格式完整的答卷才能继续。实际只有一份，因此其余 13 份停在发卷前。进入 39 人留出卷还要求开发卷至少有 4 人在两种条件下都交回整数。本次有效周岁估计为 0，平均绝对误差和两组差值均无从计算。
+
+[逐份回执摘要](../data/atlas/step-age/dev/responses.jsonl) · [开发卷状态](../data/atlas/step-age/dev/scores.json) · [离线核对脚本](../scripts/check_atlas_step.py)
+
 ## 赛事同题对照
 
 除下表的香港赛事外，另有一套[印度 AstroSage 比赛卷](atlas-india.md)。它有 19 期可做换序实测，另有一道能核对获奖者答文的开放题。两项赛事分开计分。
