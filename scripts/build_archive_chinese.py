@@ -1,4 +1,4 @@
-"""Add Chinese charts to the frozen French archival form without reading its answer key."""
+"""Recompute private Four Pillars and Zi Wei charts from historical records."""
 
 from __future__ import annotations
 
@@ -18,7 +18,6 @@ import sxtwl
 
 from mingli_paired.charts import ordered_palaces
 from mingli_paired.views import (
-    canonical_hash,
     read_json,
     read_rows,
     unique_index,
@@ -192,6 +191,9 @@ def ziwei_batch(inputs, node_adapter):
 
 
 def build(archive, out):
+    out = out.resolve()
+    if out.is_relative_to(Path(__file__).resolve().parents[1]):
+        raise ValueError("Keep historical chart data outside the public repository")
     if out.exists():
         raise FileExistsError(out)
     for package, expected in PACKAGES.items():
@@ -262,13 +264,14 @@ def build(archive, out):
             raise ValueError("Incomplete twelve-palace chart")
         chart["十二宫"] = palaces
         charts["ziwei"][qid] = chart
+    out.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=out.parent) as temporary:
         stage = Path(temporary) / "pack"
         for track in TRACKS:
             write_rows(
-                stage / "participant" / track / "questions.jsonl",
+                stage / "private" / "charts" / f"{track}.jsonl",
                 (
-                    {**forms[qid], "chart": charts[track][qid]}
+                    {"item_id": qid, "chart": charts[track][qid]}
                     for qid in forms
                     if qid in charts[track]
                 ),
@@ -279,7 +282,7 @@ def build(archive, out):
         )
         write_json(stage / "private" / "unavailable.json", excluded)
         manifest = dict(
-            schema="archive-chinese-charts/1",
+            schema="archive-chinese-chart-audit/1",
             parent_summary_sha256=digest(summary_file),
             parent_no_chart_sha256=digest(archive / FORM),
             parent_evidence_sha256=digest(archive / EVIDENCE),
@@ -315,10 +318,7 @@ def build(archive, out):
             },
             audit_files_sha256={
                 p.name: digest(p) for p in sorted((stage / "private").iterdir())
-            },
-            shared_fields_sha256={
-                t: canonical_hash([forms[k] for k in forms if k in charts[t]])
-                for t in TRACKS
+                if p.is_file()
             },
         )
         write_json(stage / "summary.json", manifest)

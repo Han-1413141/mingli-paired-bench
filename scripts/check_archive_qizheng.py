@@ -1,8 +1,7 @@
-"""Check source clock precision for the Moira and Human Design archive intersection."""
+"""Check historical birth clock precision for the Moira and Human Design charts."""
 from __future__ import annotations
 
 import argparse
-from collections import Counter
 from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 import os
@@ -12,7 +11,7 @@ from zipfile import ZipFile
 import astronomy as astro
 import swisseph as sw
 
-from build_archive_qizheng import (HUMAN, HD_PRECISION, SLOTS, check_inputs, save_rows, time_parameters)
+from build_archive_qizheng import HD_PRECISION, check_inputs, save_rows, time_parameters
 from mingli_paired.qizheng import ARCHIVE_SHA, MANSIONS, NAMES, angle_difference, file_hash, purple
 from mingli_paired.qizheng_verify import CATALOG_SHA
 from mingli_paired.views import read_json, read_rows, write_json
@@ -113,9 +112,8 @@ def run(local,pack,archive,catalog):
         raise ValueError("Unexpected independent data")
     parent,clocks=check_inputs(local)
     by_id={r["item_id"]:r for r in clocks}
-    expected={r["item_id"]:r for r in parent}
-    packet_path=pack/"participant/questions.jsonl"
-    if file_hash(packet_path)!=read_json(pack/"manifest.json")["questions_sha256"]:
+    packet_path=pack/"private/qizheng-charts.jsonl"
+    if file_hash(packet_path)!=read_json(pack/"manifest.json")["charts_sha256"]:
         raise ValueError("Chart set has changed")
     rows=list(read_rows(packet_path))
     with ZipFile(archive) as z:
@@ -132,8 +130,8 @@ def run(local,pack,archive,catalog):
         sw.set_ephe_path(".")
         for r in rows:
             qid=r["item_id"]
-            if {k:v for k,v in r.items() if k!="chart"}!=expected[qid]:
-                raise ValueError("Question and common fields changed")
+            if set(r) != {"item_id", "chart"} or qid not in by_id:
+                raise ValueError("Unexpected chart record")
             v=scan_case(by_id[qid],r["chart"],diagnostics[qid],star_ids,rules)
             v.update(human_design_nominal_disputed=bool(hd_audit[qid]["disputed"]),
                      human_design_changed_fields=hd[qid]["changed_fields"],
@@ -155,33 +153,14 @@ def run(local,pack,archive,catalog):
     subsets["both_discrete_structure_stable"]=strict
     subsets["both_including_all_human_design_activations_stable"]=high
     retain_rows(pack/"private/clock-sensitivity.jsonl",reports)
-    retain_json(pack/"private/paired-subsets.json",subsets)
-    human_rows={q["item_id"]:q for q in read_rows(local/HUMAN)}
-    issued={}
-    for title,members in subsets.items():
-        keep=set(members)
-        paired=[q for q in rows if q["item_id"] in keep]
-        if [q["item_id"] for q in paired]!=members:
-            raise ValueError("Paired subset must retain original question order")
-        issued[title]={}
-        for track,qs in (("qizheng_moira",paired),("human_design",[human_rows[q] for q in members])):
-            dest=pack/"paired"/title/track/"questions.jsonl"
-            dest.parent.mkdir(parents=True,exist_ok=True)
-            retain_rows(dest,qs)
-            issued[title][track]=file_hash(dest)
+    retain_json(pack/"private/stable-chart-subsets.json",subsets)
     stats={}
     for k in MARGINS:
         s=[r for r in reports if r["clock_class"]==k]
         stats[k]=dict(items=len(s),margin_minutes=MARGINS[k],changed_any=sum(bool(r["changed_fields"]) for r in s),
                       changed_by_field={f:sum(f in r["changed_fields"] for r in s) for f in LABELS},
                       joint_stable=sum(r["item_id"] in strict for r in s))
-    strata_file=local/"archive-integers-v1.1/slot-index.jsonl"
-    if file_hash(strata_file)!="9ef66f1dff3e3c491c196f829e10fea7c44d31646b36e212a77c56a4c528bc0b":
-        raise ValueError("Unregistered event categories")
-    events={q["item_id"]:q["stratum"] for q in read_rows(strata_file)}
-    event_totals={title:dict(Counter(events[q] for q in members)) for title,members in subsets.items()}
-    report=dict(schema="mingli-qizheng-archive-precision/1",eligible=len(rows),excluded=len(parent)-len(rows),
-                shared_question_bytes="same decoded base question and common fields per ID, original order",
+    report=dict(schema="mingli-qizheng-archive-clock-audit/1",eligible=len(rows),excluded=len(parent)-len(rows),
                 represented_exactly=sum(r["engine_ut_offset_error_seconds"]==0 for r in reports),
                 seconds_rounded=sum(r["engine_ut_offset_error_seconds"]!=0 for r in reports),
                 represented_nominal_disagreement=sum(bool(r["nominal_disagreement"]) for r in reports),
@@ -194,8 +173,8 @@ def run(local,pack,archive,catalog):
                 human_design_nominal_disputed=sum(r["human_design_nominal_disputed"] for r in reports),
                 human_design_any_structure_changes=sum(bool(r["human_design_changed_fields"]) for r in reports),
                 human_design_any_activation_changes=sum(r["human_design_changed_activations"] for r in reports),
-                paired_count={k:len(v) for k,v in subsets.items()},clock_groups=stats,
-                human_design_nominal_audit_sha256=HD_AUDIT_SHA,paired_files_sha256=issued,events=event_totals)
+                chart_subset_counts={k:len(v) for k,v in subsets.items()},clock_groups=stats,
+                human_design_nominal_audit_sha256=HD_AUDIT_SHA)
     retain_json(pack/"comparison.json",report)
     return report
 

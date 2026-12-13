@@ -1,5 +1,9 @@
 {
   "schema": "archive-dangsaju-maya/1.1",
+  "status": "retired",
+  "metadata_role": "historical_verification",
+  "eligible_for_official_benchmark": false,
+  "official_contest_guide": "docs/china-time.md",
   "source_people": 305,
   "eligible_rows": {
     "dangsaju": 305,

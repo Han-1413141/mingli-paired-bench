@@ -104,8 +104,8 @@ def japanese():
         yield fact("宿曜", ref, "mansions_worked", locator,
                    f"依《宿曜经》系统的二十七宿月日表，旧历 {m} 月 {d} 日值哪一宿？写带“宿”字的宿名。",
                    observed+"宿", alternatives=[variant(observed)+"宿"], mode="worked_example")
-    # The source illustrates the whole first sequence for a single two-month, fifth-day example.
-    for role, result in zip("命 荣 衰 安 危 成 坏 友 亲".split(), "毕觜参井鬼柳星张翼", strict=True):
+    # The birth mansion itself is already tested in the 2nd-month, 5th-day example.
+    for role, result in zip("荣 衰 安 危 成 坏 友 亲".split(), "觜参井鬼柳星张翼", strict=True):
         value = result+"宿"
         yield fact("宿曜", "ntusuku", "nine_relations", "第三品，景风注二月五日生人",
                    f"《宿曜经》卷上景风注以二月初五生人为例。第一组九宿中，哪一宿承担“{role}”这一关系？写带“宿”字的宿名。",

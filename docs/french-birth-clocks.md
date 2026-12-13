@@ -1,5 +1,7 @@
 # 法国历史出生钟点的换算
 
+法国档案年龄题已从正式题库撤出。下文保留历史民用时换算、市镇坐标和来源核验记录。[现行命理主卷](china-time.md)
+
 258 份首次当选议员档案中，66 份可以确定本组采用的民用时制和市镇坐标。其中 21 人出生于 1891 年法国统一时间以前。431 份寿命档案中可确定 420 份。出生钟点来自 Open Gauquelin 的登记，出生市镇由国民议会履历或法国统计部门死亡档案交叉核对。时制通过后仍保留钟点的原始粒度。职业组这 66 人中有 54 人记为整点、8 人记为半点、4 人记为其他分钟。65 人的出生资料在原库列为 5 级、待核出生证，1 人列为 2 级、已关联出生证。寿命组 420 人均为原库 5 级。[Open Gauquelin 字段与数据](https://opengauquelin.org/downloads)
 
 ## 钟面指哪一种时间
@@ -38,7 +40,7 @@
 
 波尔多在 1889 年 5 月 1 日采用巴黎平时，鲁昂自 1880 年起收到巴黎天文台传来的时号。按两地采用巴黎授时前的地方平时补录，并逐条核对原档格林尼治时及市镇位置，可在原表之外增收议会 3 份、学院 1 份、诺奖 2 份。计入补录后，三类事件分别有 69、40、13 份可以换算。不同事件可属于同一个人。里尔市议会 1899 年仍讨论过大广场钟相对车站提前五分钟的军方安排；这些记载未给出早年民用出生登记采用的基准。[Dastre 的同期记述](https://fr.wikisource.org/wiki/Questions_scientifiques_-_L%E2%80%99Heure_l%C3%A9gale/01) · [波尔多市镇钟史研究](https://www.persee.fr/doc/anami_0003-4398_2022_num_134_319_9129) · [Baillaud 的法国授时史研究](https://journals.openedition.org/rhcf/pdf/416#page=5) · [里尔市议会原件，第 31 页](https://archives.lille.fr/media/f7c367a2-ca0b-43f9-887b-0ac57c019afe.pdf#page=31)
 
-## 按冻结输入复现
+## 复现历史钟时核验
 
 以单独的 Python 环境从仓库根目录运行。前两个参数指本机已经重建的职业事件与寿命候选文件。`OUTPUT` 是仓库之外的新目录。程序按实际使用的字段及顺序核验两批输入，再对两份输出逐字节比对冻结的摘要。[职业事件构建器](../scripts/build_french_deputies.py) · [法国寿命档案构建器](../scripts/match_french_deaths.py) · [规约与来源锁](../data/protocols/french-birth-clocks.json)
 
@@ -51,6 +53,6 @@ python scripts/check_french_event_clocks.py --cohort nobel --input AWARDS/nobel-
 python scripts/check_french_municipal_additions.py --input NOBEL_OUTPUT/nobel.private.jsonl --output NOBEL_ADDITIONS
 ```
 
-各批次分别生成同名逐人文件和 `summary.json`，市镇补录生成 `municipal-additions.private.jsonl`。最后一条命令也接受议会和学院的原始换算文件。选择 `clock_supported=true` 的记录，按 `ogid` 关联原档，使用 `nominal_utc`、`chart_lon` 和 `chart_lat` 排盘。逐人文件只在本地生成。
+各批次分别生成同名逐人文件和 `summary.json`，市镇补录生成 `municipal-additions.private.jsonl`。最后一条命令也接受议会和学院的原始换算文件。历史核验用 `ogid` 关联原档，记录核定的 UT 和市镇坐标。逐人文件只在本地生成。
 
 随代码提供的独立地理快照仅含 34,969 个市镇的名称、代码、省份和中心坐标。档案提取自 data.gouv.fr / Etalab 的行政地理 API，原始行政名称和代码来自 INSEE 等，适用 Licence Ouverte 2.0；坐标数据库随法国官方几何数据按 ODbL 1.0 标明来源，其全国资料还含供应方列明的 OpenStreetMap 贡献者海外几何数据。快照取得日期为 2026 年 12 月 11 日。复用个人档案时同时遵守 Open Gauquelin 的 CC BY-SA 4.0 和相关原始档案条件。[行政字段来源及许可](https://www.data.gouv.fr/datasets/decoupage-administratif-1) · [几何数据及 ODbL 许可](https://www.data.gouv.fr/datasets/contours-administratifs) · [ODbL 1.0 原文](https://opendatacommons.org/licenses/odbl/1-0/) · [Open Gauquelin 许可](https://opengauquelin.org/about)

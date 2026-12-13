@@ -16,7 +16,7 @@ import build_tieban_pilot as pilot
 from mingli_paired import atlas_eval as ev, atlas_knowledge as kb
 from mingli_paired.atlas_build import DATA, LOCK, verify, write
 from mingli_paired.atlas_methods import check
-from mingli_paired.views import canonical_hash, read_json, read_rows
+from mingli_paired.views import canonical_hash, read_json
 
 
 def submission(task, values):
@@ -71,49 +71,26 @@ def nearest_knowledge(folder, dev, test, track="knowledge"):
                 input_digest=canonical_hash(papers), question_digest=scores["question_digest"])
 
 
-def controls(bundle, out, calibration=None):
+def controls(bundle, out):
     plan = ev.load_plan(bundle)
     ev.check_packets(bundle, plan)
     replies = []
-    medians = {}
-    if calibration:
-        samples = read_rows(calibration / "judge/calibration.jsonl")
-        for event in set(x["event"] for x in samples):
-            ages = sorted(x["age"] for x in samples if x["event"] == event)
-            medians[event] = ages[(len(ages) - 1) // 2]
     for task in plan["units"]:
         body = ev.read_strict(bundle / "participant" / (task["unit"] + ".json"))["user"]
-        if task["kind"] == "rank":
-            method = "published_range_midpoint_lower"
-            answer = {"rank": (body["common_facts"]["公布名次最大值"] + 1) // 2}
-        elif task["kind"] == "age":
-            method = "event_calibration_lower_median"
-            event = "nobel" if "诺贝尔奖" in body["question"] else "senate"
-            check(event == "nobel" or "参议院" in body["question"], "Unregistered event")
-            answer = {"age": medians[event]}
-        else:
-            method = "first_displayed"
-            answer = {q["item_id"]: next(iter(q["options"])) for q in body["questions"]}
+        answer = {q["item_id"]: next(iter(q["options"])) for q in body["questions"]}
         replies.append(submission(task, answer))
     scores, detail = ev.report(plan, replies)
     store(out, replies, scores, detail)
     base = plan["tracks"][0]
     check(all(s == scores["conditions"][base] for s in scores["conditions"].values()),
           "A chart-blind control changed across conditions")
-    record = dict(role="program", method=method, panel=plan["panel"], groups=plan["group_count"],
+    record = dict(role="program", method="first_displayed", panel=plan["panel"], groups=plan["group_count"],
                   opportunity=plan["item_count"], forms=len(replies), score=scores["conditions"][base],
                   plan_sha256=scores["plan_sha256"], response_digest=canonical_hash(replies))
-    if "rank_reference" in scores:
-        record["rank"] = scores["rank_reference"][base]
-    elif "age_reference" in scores:
-        record["age"] = scores["age_reference"][base]
-        for event in record["age"]["by_event"].values():
-            event["program"] = event.pop("model")
-    else:
-        record["position"] = scores["position_baseline"]
-        ref = scores["official_content_reference"][base]
-        record["paired_reference"] = {k.replace("model_", "program_"): v
-                                      for k, v in ref.items() if k != "blocks"}
+    record["position"] = scores["position_baseline"]
+    ref = scores["official_content_reference"][base]
+    record["paired_reference"] = {k.replace("model_", "program_"): v
+                                  for k, v in ref.items() if k != "blocks"}
     return record
 
 
@@ -148,15 +125,12 @@ def main():
     check(not args.out.resolve().is_relative_to(ROOT), "Keep underlying forms private")
     args.out.mkdir(parents=True, exist_ok=False)
     findings = {"schema": "offline-controls/1", "model_calls": 0}
-    for panel in ("career", "tour", "fate"):
-        findings[panel] = controls(args.work / f"{panel}-forms", args.out / panel,
-                                   args.work / "career-r2" if panel == "career" else None)
+    findings["fate"] = controls(args.work / "fate-forms", args.out / "fate")
     findings["forum"] = forum(args.forum_source, args.work / "tieban-forms", args.out / "forum")
     findings["knowledge"] = knowledge(args.out / "knowledge")
     write(args.out / "controls.json", findings)
-    for key in ("career", "tour", "fate"):
-        record = findings[key]["score"]
-        print(key, record["items"], record["correct"], record["mae_on_valid"])
+    record = findings["fate"]["score"]
+    print("fate", record["items"], record["correct"])
     print("knowledge", findings["knowledge"]["test"])
 
 

@@ -7,12 +7,10 @@ import json
 from pathlib import Path
 import re
 import sys
-import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from mingli_paired.atlas_build import DATA, indexed
-from mingli_paired.atlas_eval import check_packets, gold, load_plan, report, strict_json, summary
-from mingli_paired.atlas_open import prepare
+from mingli_paired.atlas_build import DATA, LOCK, indexed, verify
+from mingli_paired.atlas_eval import gold, strict_json, summary
 from mingli_paired.atlas_methods import METHODS, check
 from mingli_paired.atlas_reference import contest_reference
 from mingli_paired.views import canonical_hash, unique_index
@@ -101,48 +99,44 @@ def check_phase(phase, folder, original=None):
 
 
 def check_age_pilot():
-    """Verify the halted development pilot against the public data and preselected units."""
+    """Verify historical receipts without preparing the retired development paper."""
+    verify(DATA, strict_json(LOCK.read_text("utf-8"))["historical_step_age"])
     folder = DATA / "atlas/step-age/dev"
     published = strict_json((folder / "scores.json").read_text("utf-8-sig"))
     responses = stream(folder / "responses.jsonl")
-    pilot = {"ce55d3616fcc408b64bcaac1", "331ed7d281062bd95ed61c13", "9e726e22af5db359c852497d"}
-    check(unique_index(responses, "unit").keys() == pilot, "Different pilot assignments")
-    with tempfile.TemporaryDirectory() as tmp:
-        bundle = Path(tmp) / "dev"
-        prepare("career", bundle, "dev", one_per_control=True)
-        plan = load_plan(bundle)
-        check_packets(bundle, plan)
-    tasks = unique_index(plan["units"], "unit")
-    replies = []
+    unique_index(responses, "unit")
+    check(canonical_hash(responses) == published["responses_sha256"], "Changed historical responses")
+    by_track = defaultdict(Counter)
     for row in responses:
-        task = tasks[row["unit"]]
-        fields = ("track", "case", "form", "common_sha256", "payload_sha256")
-        check(all(task[k] == row[k] for k in fields), "Pilot prompt or condition changed")
-        reply = {"unit": task["unit"], "payload_sha256": task["payload_sha256"]}
+        for key in ("request_sha256", "stream_sha256", "answer_sha256", "receipt_sha256",
+                    "common_sha256", "payload_sha256"):
+            check(re.fullmatch("[0-9a-f]{64}", row[key]), "Expected SHA-256")
         if row["finish"] == "content_filter":
-            check(row["ledger"] == "unknown_held" and row["submitted"] is None, "Filtered answer changed")
-            reply["failure"] = "content_filter_no_final"
+            check(row["ledger"] == "unknown_held" and row["submitted"] is None
+                  and row["state"] == "technical", "Filtered answer changed")
+            answer = b""
         else:
-            check(row["finish"] == "stop" and row["ledger"] == "completed", "Unexpected pilot status")
-            reply["output"] = json.dumps({"age": row["submitted"]}, separators=(",", ":"))
-        output = reply.get("output", "").encode("utf-8")
-        check(hashlib.sha256(output).hexdigest() == row["answer_sha256"], "Pilot answer changed")
-        replies.append(reply)
-    expected, items = report(plan, replies)
-    states = {item["unit"]: item["state"] for item in items}
-    check(all(row["state"] == states[row["unit"]] for row in responses), "Inconsistent pilot classification")
+            check(row["finish"] == "stop" and row["ledger"] == "completed"
+                  and row["submitted"] == "X" and row["state"] == "abstain", "Unexpected pilot status")
+            answer = json.dumps({"age": row["submitted"]}, separators=(",", ":")).encode("utf-8")
+        check(hashlib.sha256(answer).hexdigest() == row["answer_sha256"], "Pilot answer changed")
+        by_track[row["track"]][row["state"]] += 1
+    conditions = published["conditions"]
+    check(set(by_track) <= conditions.keys(), "Unexpected pilot condition")
+    states = Counter()
+    for track, condition in conditions.items():
+        counts = by_track[track]
+        counts["missing"] = condition["items"] - counts.total()
+        check(dict(counts) == condition["status"] and condition["valid"] == 0,
+              "Historical condition counts changed")
+        states.update(counts)
     terminal = Counter(row["finish"] for row in responses)
-    check(terminal["stop"] < 2, "Pilot should have progressed")
-    expected.update(
-        result_set="development",
-        registration="468c596c715212aaf1e519ec77764de3b997ffeb5e5f5b00f4f7636f53c4b135",
-        model="step-5", effort="max", stream=True, tools=[], terminal=dict(terminal),
-        recruitment=dict(registered=len(tasks), issued=len(replies), unissued=len(tasks) - len(replies),
-                         stage="held_at_pilot"),
-        test_eligible=False, responses_sha256=canonical_hash(responses),
-    )
-    check(expected == published, "Pilot report differs from the published responses")
-    return dict(Counter(states.values()))
+    check(dict(terminal) == published["terminal"] and terminal["stop"] < 2, "Wrong pilot termination counts")
+    check(published["received_records"] == len(responses) and not published["test_eligible"]
+          and published["scheduled_units"] == states.total(), "Historical pilot counts changed")
+    check(published["recruitment"] == dict(registered=states.total(), issued=len(responses),
+          unissued=states["missing"], stage="held_at_pilot"), "Unexpected pilot recruitment")
+    return dict(states)
 
 
 if __name__ == "__main__":

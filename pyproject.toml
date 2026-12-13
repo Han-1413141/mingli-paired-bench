@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mingli-paired-bench"
-version = "0.1.0"
+version = "0.2.0"
 description = "全种类 AI 命理基准集 · Compare language models across natal charts on matched contest questions and documented life events"
 readme = "README.md"
 requires-python = ">=3.10"

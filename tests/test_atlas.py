@@ -18,7 +18,7 @@ ATLAS = DATA / "atlas"
 
 
 def projection(row):
-    return dict(case_id=row["case"], group=row["cluster"], scopes=row["panels"], items=row["items"],
+    return dict(case_id=row["case"], kind="choice", group=row["cluster"], scopes=row["panels"], items=row["items"],
                 charts_sha256=dict.fromkeys(row["views"]))
 
 
@@ -33,7 +33,7 @@ class AtlasTest(unittest.TestCase):
     def test_unique_outcomes_and_clusters(self):
         verify(DATA, read_json(LOCK)["public"])
         self.assertEqual(self.registry["inventory_sha256"], canonical_hash(self.rows))
-        self.assertEqual((373, 372, 613), (len(self.rows), len({r["cluster"] for r in self.rows}),
+        self.assertEqual((68, 67, 308), (len(self.rows), len({r["cluster"] for r in self.rows}),
                                          len({q for r in self.rows for q in r["items"]})))
         groups = collections.defaultdict(set)
         for row in self.rows:
@@ -48,9 +48,16 @@ class AtlasTest(unittest.TestCase):
         self.assertEqual(["C110"], missing)
         with self.assertRaises(ValueError):
             ev.choose(self.refs, "hk30", ["bazi", "bazi"])
-        for panel, size in (("quality308", 308), ("archive305", 305), ("fate_whole", 81)):
+        for panel, size in (("quality308", 308), ("fate_whole", 81)):
             rows, _ = ev.choose(self.refs, panel, ["no_chart"])
             self.assertEqual(size, sum(len(row["items"]) for row in rows))
+
+    def test_historical_age_matrix_cannot_create_current_papers(self):
+        old_rows = [dict(case_id="ARCH-0001", kind="age", group="ARCH-0001",
+                         scopes=["archive305"], charts_sha256={"no_chart": "0" * 64},
+                         items={"ARCH-0001": {}})]
+        with self.assertRaisesRegex(ValueError, "No such panel"):
+            ev.choose(old_rows, "archive305", ["no_chart"])
 
     def test_champion_alignment_requires_complete_blocks(self):
         for panel, expected in [("champion_groups", (120, 73)), ("champion_any", (135, 81)),
@@ -99,21 +106,6 @@ class AtlasTest(unittest.TestCase):
         body, _ = ev.packet(fixture, "no_chart", form=2, seed=1234)
         self.assertEqual(labels, body["questions"][0]["options"])
 
-    def test_age_and_rank_are_typed(self):
-        for kind, good, bad in [("age", 0, [-1, 131, False, 0.0, "0"]), ("rank", 15, [0, 16, True, 1.5, "1"])]:
-            task = dict(unit="u", group="g", case="q", form="original", track="no_chart", kind=kind,
-                        precision="fixture", response_map={kind: dict(id="q", maximum=15)})
-            def status(reply):
-                return next(ev.score_task(task, reply, {"q": {good}}))["state"]
-            self.assertEqual("missing", status(None))
-            self.assertEqual("technical", status(dict(failure="connection")))
-            self.assertEqual("correct", status(dict(output=json.dumps({kind: good}))))
-            self.assertEqual("abstain", status(dict(output=json.dumps({kind: "X"}))))
-            for value in bad:
-                self.assertEqual("invalid_value", status(dict(output=json.dumps({kind: value}))))
-            for output in ['{"age":0,"age":1}', '{"rank":0,"rank":15}', '{"age":NaN}', "[]", "{}"]:
-                self.assertEqual("invalid_format", status(dict(output=output)))
-
     def test_receipt_binding(self):
         plan = dict(units=[dict(unit="u", payload_sha256="p")])
         good = dict(unit="u", payload_sha256="p", output="{}")
@@ -127,34 +119,9 @@ class AtlasTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 ev.read_strict(f)
 
-    def test_matched_pairs_and_coverage(self):
-        self.assertEqual(75, self.registry["panels"]["archive305"]["pairs"]["count"])
-        one = dict(case="a", chosen=31)
-        two = dict(case="b", chosen=60)
-        answers = {"a": {30}, "b": {61}}
-        score = ref.swap_diagnostic([("a", "b")], [one, two], answers)
-        self.assertEqual((1, 30), (score["actual_mae"], score["swapped_mae"]))
-        empty = ref.swap_diagnostic([("a", "b")], [one, dict(two, chosen=None)], answers)
-        self.assertEqual(1, empty["missing_pairs"])
-        self.assertIsNone(empty["actual_mae"])
+    def test_group_interval_requires_enough_clusters(self):
         self.assertIsNone(ev.cluster_interval({"g": [1] * 30}, 40, 5000))
         self.assertEqual([0, 0], ev.cluster_interval({i: [0] for i in range(10)}, 40, 100))
-
-    def test_tour_is_an_independent_rank_form(self):
-        targets = ref.tour_targets()
-        self.assertEqual(64, len(targets))
-        self.assertEqual(34, len({row["edition"] for row in targets.values()}))
-        self.assertEqual(30, sum(row["corrob"] for row in targets.values()))
-        self.assertEqual(36, sum(row["regular"] for row in targets.values()))
-        self.assertEqual(363, len(ref.age_targets()))
-        self.assertEqual(set(ref.age_targets()), set(ref.archive_baseline()))
-        self.assertFalse(set(targets) & set(ref.age_targets()))
-        values = [dict(item_id=q, error=None) for q in targets]
-        scored = ev.rank_diagnostics(values, targets, 42)
-        self.assertEqual(1, scored["normalized_loss_all"])
-        self.assertEqual(0, scored["valid"])
-        self.assertIsNone(scored["normalized_mae_valid"])
-        self.assertLess(scored["uniform_exact_expectation"], .02)
 
     def test_knowledge_isolation_and_key_semantics(self):
         verify(DATA, read_json(LOCK)["knowledge"])

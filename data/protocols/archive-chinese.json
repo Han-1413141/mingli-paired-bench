@@ -1,5 +1,9 @@
 {
   "schema": "archive-chinese-protocol/1",
+  "status": "retired",
+  "metadata_role": "historical_verification",
+  "eligible_for_official_benchmark": false,
+  "official_contest_guide": "docs/china-time.md",
   "parent": "mingli-archive-integers/1",
   "parent_summary_sha256": "f18f2bc472ff21e8c8ac4090cbb8acbf484a8adad6cfc169d5fb348d08af4a88",
   "parent_no_chart_sha256": "16c4328ec6d359427d60b2af4d04a35ba5f0602037050d573be301c988ba495c",

@@ -80,7 +80,7 @@ def build(root):
                              by_task=dict(Counter(r["mode"] for r in rows)), sha256=canonical_hash(rows))
     for group in ("by_topic","by_rule","by_source"):
         check(counts["dev"][group].keys().isdisjoint(counts["test"][group].keys()), "Split overlap")
-    return tables, dict(track="knowledge-world", version=1, bank_sha256=canonical_hash(bank), counts=counts,
+    return tables, dict(track="knowledge-world", version=2, bank_sha256=canonical_hash(bank), counts=counts,
                         sources=witnesses, published_tables_sha256=canonical_hash(tables))
 
 

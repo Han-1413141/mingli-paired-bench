@@ -1,14 +1,14 @@
 {
   "track": "knowledge-world",
-  "version": 1,
-  "bank_sha256": "53af228a3cdab14e87cc3ef84921cd0cbd7811a251c2b0b6e65e3835f3de90f9",
+  "version": 2,
+  "bank_sha256": "e7cf53b95c966e450c6e6593fe08749f364ebcc395438f8f1df801ca8a5818b9",
   "counts": {
     "all": {
-      "items": 184,
+      "items": 183,
       "by_topic": {
         "唐四柱": 22,
         "日本九星": 38,
-        "宿曜": 24,
+        "宿曜": 23,
         "爪哇历": 24,
         "Pawukon 历序": 30,
         "缅甸 Mahabote": 14,
@@ -24,7 +24,7 @@
         "world_showa_year": 1,
         "world_mansions_start": 12,
         "world_mansions_worked": 3,
-        "world_nine_relations": 9,
+        "world_nine_relations": 8,
         "world_weekday_names": 12,
         "world_windu_years": 8,
         "world_windu_interpretation": 4,
@@ -43,7 +43,7 @@
         "ndl1915": 36,
         "ndl1934": 2,
         "nda27": 14,
-        "ntusuku": 10,
+        "ntusuku": 9,
         "jawa": 24,
         "bmkg": 30,
         "maha2": 7,
@@ -55,11 +55,11 @@
         "table_application": 105,
         "interpretation": 7,
         "inverse": 13,
-        "worked_example": 18,
+        "worked_example": 17,
         "direct": 12,
         "rule_application": 29
       },
-      "sha256": "53af228a3cdab14e87cc3ef84921cd0cbd7811a251c2b0b6e65e3835f3de90f9"
+      "sha256": "e7cf53b95c966e450c6e6593fe08749f364ebcc395438f8f1df801ca8a5818b9"
     },
     "dev": {
       "items": 30,
@@ -89,11 +89,11 @@
       "sha256": "6997f119698107377121a4e67fb9363f8974054d2dfc350a738b34db6a12b3d9"
     },
     "test": {
-      "items": 154,
+      "items": 153,
       "by_topic": {
         "唐四柱": 22,
         "日本九星": 38,
-        "宿曜": 24,
+        "宿曜": 23,
         "Pawukon 历序": 30,
         "缅甸 Mahabote": 14,
         "波斯法达": 26
@@ -107,7 +107,7 @@
         "world_showa_year": 1,
         "world_mansions_start": 12,
         "world_mansions_worked": 3,
-        "world_nine_relations": 9,
+        "world_nine_relations": 8,
         "world_almanac_day": 30,
         "world_mahabote_seating": 7,
         "world_mahabote_reverse": 7,
@@ -120,7 +120,7 @@
         "ndl1915": 36,
         "ndl1934": 2,
         "nda27": 14,
-        "ntusuku": 10,
+        "ntusuku": 9,
         "bmkg": 30,
         "maha2": 7,
         "maha1": 7,
@@ -130,10 +130,10 @@
         "table_application": 97,
         "interpretation": 6,
         "inverse": 13,
-        "worked_example": 13,
+        "worked_example": 12,
         "rule_application": 25
       },
-      "sha256": "ca9fd5cc7cbd55b4c34432e2391364142df6d6ee030509a04ed2bae19e494358"
+      "sha256": "e55efe92400153105fddc0a29204b487c6f067b87e5ad57dc0ecb74f35d9a064"
     }
   },
   "sources": {

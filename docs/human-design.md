@@ -1,6 +1,6 @@
 # 人类图同题试卷
 
-香港卷用六个有钟时的原命例出 30 道选择题。法国卷用千题 v1.1 的 305 份档案问同一项年龄，题型和共同已知事实沿用原卷。人类图组只增加一张结构化的盘，含两组星体的闸门与爻位、已定义通道与中心、类型和人生角色。[香港原卷和题源](./natal-migration.md) · [计算核对数据](../data/sources/human-design.json)
+香港卷用六个有钟时的原命例出 30 道选择题。人类图组增加一张结构化盘面，含两组星体的闸门与爻位、已定义通道与中心、类型和人生角色。旧法国档案年龄题已从正式题库撤出，本页保留其历史计算结果。[香港原卷和题源](natal-migration.md) · [现行命理主卷](china-time.md) · [计算核对数据](../data/sources/human-design.json)
 
 ## 两个计算时点
 
@@ -32,19 +32,18 @@ RoxyAPI 的公开核对集以 NASA JPL Horizons 太阳地心视黄经为数值�
 
 ## 本地重建与试测
 
-项目的香港六盘构建器和法国档案 v1.1 构建器提供源材料，完整题包与逐例诊断写入仓库外的目录。程序逐一校验已登记的输入摘要。用 Python 3.11 在本地环境安装 `astronomy-engine==2.1.19` 与 `pyswisseph==2.10.3.2` ，运行下列命令。
+项目的香港六盘构建器提供源材料，完整题包与逐例诊断写到仓库外。程序逐一校验已登记的输入摘要。用 Python 3.11 在本地环境安装 `astronomy-engine==2.1.19` 和 `pyswisseph==2.10.3.2`，运行下列命令。
 
 ~~~sh
-python scripts/build_bodygraph.py --local-root LOCAL --out LOCAL/human-design-v1 --scope all
+python scripts/build_bodygraph.py --local-root LOCAL --out LOCAL/human-design-hk
 ~~~
 
-香港题包在 `hong-kong/packets/`，法国卷在 `archive/participant/questions.jsonl`。逐例分歧和钟时敏感性记录在 `private/`。单独核对太阳参照时，从上述固定版本将 `data/charts.csv` 和 `domains/human-design/references.json` 保存到同一个本地目录，用下列命令比对。Swiss Ephemeris 的使用及分发须遵循其许可条款。[Swiss Ephemeris 许可](https://www.astro.com/swisseph/swephinfo_e.htm) · [香港及法国题卷构建器](../scripts/build_bodygraph.py)
+香港题包在 `hong-kong/packets/`，逐例分歧和钟时敏感性记录在 `private/`。单独核对太阳参照时，从上述固定版本将 `data/charts.csv` 和 `domains/human-design/references.json` 保存到同一个本地目录，再运行下列命令。旧档案钟时敏感性可使用 `--scope clock-sensitivity` 单独复算，输出为诊断记录。[Swiss Ephemeris 许可](https://www.astro.com/swisseph/swephinfo_e.htm) · [香港题卷构建器](../scripts/build_bodygraph.py)
 
 ~~~sh
 python scripts/check_bodygraph_horizons.py --references LOCAL/roxy-human-design
 ~~~
 
-香港 C011 首盘五题已交唯一调度入口试测。交卷时这两组均无已核实的人类图同题真人成绩；模型得分以之后封存的受试原件和判卷结果为准。
 ## 香港首盘的模型成绩
 
 2026 年 12 月 11 日，阶跃的 `step-5` 在 `max` 档位下完成 C011。模型只收到预排的人类图、各组共有的事实和原赛的五道题，五题均给出有效选项，答对 **1/5**。官方流返回了模型名称、终止标记和完整答卷。独立的六盘计划在首个请求发送前已登记，这五题是其中的第一盘。

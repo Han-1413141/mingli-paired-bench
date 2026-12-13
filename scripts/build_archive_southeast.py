@@ -1,4 +1,4 @@
-"""Attach Weton, Pawukon and Mahabote charts to the frozen v1.1 archive questions."""
+"""Recompute private Southeast Asian calendar charts and clock sensitivity."""
 from __future__ import annotations
 
 import argparse
@@ -227,7 +227,6 @@ def main():
     for filename, expected in protocol["parent_files"].items():
         if digest(archive / filename) != expected:
             raise ValueError("Archive input differs from the frozen v1.1 file: " + filename)
-    summary = read_json(archive / "summary.json")
     form = read_rows(archive / FORM)
     evidence = unique_index(read_rows(archive / EVIDENCE), "item_id")
     if len(form) != 305 or list(unique_index(form, "item_id")) != list(evidence):
@@ -245,35 +244,29 @@ def main():
         charts, audit = assess(row, shapes.get(municipality(row["clock_validation"])), tracks)
         detail[item] = audit
         for track in tracks:
-            outputs[track].append({**original, "chart":{"schema": track+"/1", **charts[track]}})
+            outputs[track].append({"item_id": item, "chart": {"schema": f"{track}/1", **charts[track]}})
     out.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=out.parent) as tmp:
         staged = Path(tmp) / "build"
         paired = {n:[item for item, r in detail.items() if all(r["stable"][n].values())] for n in WINDOWS}
-        paired_set = set(paired[30])
         counts = {}
         file_hashes = {}
         for track in tracks:
-            all_rows = outputs[track]
-            forms = [
-                ("participant", all_rows),
-                ("stable/participant", [r for r in all_rows if detail[r["item_id"]]["stable"][30][track]]),
-            ]
-            if len(tracks) > 1:
-                forms.append(("paired/participant", [r for r in all_rows if r["item_id"] in paired_set]))
-            for family, rows in forms:
-                relative = f"{family}/{track}/questions.jsonl"
-                write_rows(staged / relative, rows)
-                file_hashes[relative] = digest(staged / relative)
-            counts[track] = {n:sum(r["stable"][n][track] for r in detail.values()) for n in WINDOWS}
+            relative = f"private/charts/{track}.jsonl"
+            write_rows(staged / relative, outputs[track])
+            file_hashes[relative] = digest(staged / relative)
+            counts[track] = {
+                n: sum(row["stable"][n][track] for row in detail.values())
+                for n in WINDOWS
+            }
         write_rows(staged / "private/boundaries.jsonl", ({"item_id":item, **r} for item,r in detail.items()))
         write_json(staged / "private/paired-ids.json", paired)
-        totals = {"schema":"archive-southeast/1.1", "base_questions":len(form),
+        totals = {"schema":"archive-southeast-chart-audit/1", "source_records":len(form),
                   "nominal_per_track": len(form), "stable_per_track": counts,
                   "intersection":{n:len(ids) for n,ids in paired.items()},
                   "minute_classes":dict(Counter(r["record_minute_class"] for r in detail.values())),
                   "missing_municipal_outline":sum(not r["has_municipal_outline"] for r in detail.values()),
-                  "source_key_sha256":summary["files_sha256"]["judge/key.jsonl"], "parent_files":protocol["parent_files"],
+                  "parent_files":protocol["parent_files"],
                   "file_sha256":file_hashes}
         if len(tracks) == 1:
             totals["single_track"] = tracks[0]

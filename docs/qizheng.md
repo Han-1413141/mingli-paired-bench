@@ -67,11 +67,11 @@ python -m mingli_paired.qizheng_verify --source-zip SOURCE.zip --matched-pack HO
 | 奇门命盘 | [《兴大中文学报》对遁甲与九宫的研究](https://chinese.nchu.edu.tw/files/users/189/40-5.pdf)梳理了三奇六仪、阴阳遁、九宫八门以及超神接气、置闰等差异。 | 固定以出生时刻起局的命盘规则、节气、定局、置闰或拆补、转盘或飞盘。选用可追到版本和原时刻的例盘，核对局数、值符、值使与各宫。即时占问盘、择日盘和比赛原标为奇门的题目都不能代替出生时命盘实排。本轮未排盘。 |
 
 
-## 千题 v1.1 的档案同题卷
+## 旧法国档案的排盘核验
 
-305 道档案题均有核定 UT、出生地坐标和[人类图](human-design.md)。固定版 Moira 公开的适用范围为 1901—2099 年、南北纬 65° 以内。其中 249 人出生于 1901—1940 年，全部生成了十一曜本命盘。另 56 人出生于 1839—1900 年，未用这个版本外推。此次没有新增考题、补写出生时刻或发起模型作答。每个纳入题号均保留原题、共同事实、整数作答格式及原有题序。
+本节记录原 v1.1 年龄题撤出正式题库前的排盘结果。旧档案 305 例各有名义 UT、出生地坐标和[人类图](human-design.md)。固定版 Moira 的适用范围为 1901—2099 年、南北纬 65° 以内。249 人出生于 1901—1940 年，均生成十一曜本命盘；其余 56 人出生于 1839—1900 年，超出该版本年代范围。[现行命理主卷](china-time.md)
 
-七政与人类图可以在以下三个分母上逐题比较。题目中“年龄”沿用父卷的事件定义，分母按每题对应的档案统计。
+旧研究在下列三个范围内逐题比较七政四余和人类图，年龄沿用当时的事件定义。
 
 | 同题集合 | 项数 | 寿数 | 首次下院任期 | 当选法兰西学术院 | 首次代表法国参加奥运田径 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -93,16 +93,10 @@ python -m mingli_paired.qizheng_verify --source-zip SOURCE.zip --matched-pack HO
 
 本扩展沿用前述 Moira 历元、宿界、日出起命和四余定义。早期资料所用的赤道古度、交点命名或其他安命法没有混进档案卷。249 例和 126 例分别回答“按原钟面可取得多少同题盘”及“哪些题的主要结构对所测钟时波动稳定”。
 
-### 在本地重建
+### 历史材料
 
-先生成[千题 v1.1](thousand-archive-v1.1.md)、[档案钟时核验表](archive-chinese.md)与[人类图档案卷及其钟时检查](human-design.md)。使用上文同一份离线源包、核对用星表和 Python 环境，在仓库根目录运行以下命令。
+原核验使用固定版 Moira、核对用星表和已冻结的档案钟时。逐题钟时记录、盘面和子集编号表保存在本地。[历史汇总与文件指纹](../data/protocols/archive-qizheng-v1.1.json)
 
-```shell
-python scripts/build_archive_qizheng.py --local-root LOCAL --source-zip SOURCE.zip --out LOCAL/archive-qizheng-v1.1
-python scripts/check_archive_qizheng.py --local-root LOCAL --output-pack LOCAL/archive-qizheng-v1.1 --source-zip SOURCE.zip --catalog sefstars.txt
-```
-
-同一集合的两份卷面分别存放在 `paired/集合名/qizheng_moira/questions.jsonl` 和 `paired/集合名/human_design/questions.jsonl`。三个集合名为 `matched_nominal`、`both_discrete_structure_stable`、`both_including_all_human_design_activations_stable`。[公开汇总与文件指纹](../data/protocols/archive-qizheng-v1.1.json)只含数量、方法和摘要。逐题钟时记录、实际盘面及子集编号表保留在本地。
 ## 模型在香港首盘答对几题
 
 阶跃 Step-5（max）读 C011 七政四余盘时，首次请求取得 HTTP 200 并收到了 2,631,204 字节的流式响应，连接在模型交出答案前中断。技术补测沿用相同请求，2026 年 12 月 11 日 16:07 收齐五个有效选项，答对 **1/5**。首次请求仍登记为技术失收。

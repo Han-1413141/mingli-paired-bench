@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "track": "knowledge",
-  "bank_sha256": "7d3e38b1ddf91ca89ae5e0944330f6c761f05971d4d31aeed17fdf50e49ca92a",
+  "bank_sha256": "24be9b0bf0d334d18255de777910b1ab241f6265ee1c876dabe64a78730f85b1",
   "tables_sha256": "54c13bba3a9e40dd90a2f0409266765adc0059f30b25fe9f92d0225a00bef544",
   "counts": {
     "all": {
@@ -33,7 +33,7 @@
         "trimsamsa": 10,
         "drekkana": 24
       },
-      "sha256": "7d3e38b1ddf91ca89ae5e0944330f6c761f05971d4d31aeed17fdf50e49ca92a"
+      "sha256": "24be9b0bf0d334d18255de777910b1ab241f6265ee1c876dabe64a78730f85b1"
     },
     "dev": {
       "items": 87,
@@ -76,7 +76,7 @@
         "trimsamsa": 10,
         "drekkana": 24
       },
-      "sha256": "edeeebbe75832c1e4354163587c7f8e9919bd9db489dbc8bf4f2c926f7f80170"
+      "sha256": "2dd0e729059785dd876eb590a02d0589d52a3ce0d42887626e598745d38e8df2"
     }
   },
   "sources": {

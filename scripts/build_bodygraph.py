@@ -1,4 +1,4 @@
-"""Prepare clock-verified Human Design charts for the six contest cases and archive 305."""
+"""Prepare clock-verified Human Design charts for the six Hong Kong contest cases."""
 import argparse
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -21,8 +21,6 @@ HK_PACKETS = {
 LOCK = {
     "natal-migration-v1/private/source-audit.json":"78c441c7d4f4ce8ea1fec43a23a8fe9f09ed2a30b08c2a0445979c0385021a9f",
     "archive-chinese-v1.1/private/time-audit.jsonl":"4a5e6f1c58744072f52118ed9dca914ddc662aac23a604999b0f7456356a84db",
-    "archive-integers-v1.1/participant/no_chart/questions.jsonl":"9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
-    "thousand-exam-v1.1/slot-index.jsonl":"81bad7bd783e024ce739717ee82570f2125e0ae063f3beabce231bc3d8fac8cc",
 }
 REFERENCE_PEOPLE = (
     ("Ra Uru Hu","1948-04-09T05:14:00+00:00",
@@ -166,28 +164,8 @@ def build_hk(root,output):
          same_form_human_score=None,summary=summary(audit)))
 
 
-def build_archive(root,output):
-    parent = read(root,"archive-integers-v1.1/participant/no_chart/questions.jsonl")
-    times = read(root,"archive-chinese-v1.1/private/time-audit.jsonl")
-    index = read(root,"thousand-exam-v1.1/slot-index.jsonl")
-    ids = [r["item_id"] for r in parent]
-    if len(set(ids))!=305 or ids != [r["item_id"] for r in times] or ids != [
-            r["item_id"] for r in index if r["section"]=="archive"]:
-        raise ValueError("Archive reference order or membership changed")
-    audit, rows = [], []
-    for item,clock in zip(parent,times):
-        utc = datetime.fromisoformat(clock["nominal_utc"]).replace(tzinfo=timezone.utc)
-        result,report = record(utc,item["item_id"],clock["record_minute_class"])
-        audit.append(report)
-        rows.append({**item,"chart":result})
-    digest = save(output/"archive/participant/questions.jsonl",rows,True)
-    save(output/"private/archive-audit.jsonl",audit,True)
-    save(output/"archive/manifest.json",dict(track="human_design",questions=len(rows),question_file_sha256=digest,
-         compatible_section="thousand-exam-v1.1/archive",same_form_human_score=None,summary=summary(audit)))
-
-
 def clock_precision(root, output):
-    """Minute-grid stress tests for historically rounded archive civil clocks."""
+    """Recheck historical archive clock sensitivity without producing questions."""
     records = read(root, "archive-chinese-v1.1/private/time-audit.jsonl")
     margins = {"whole_hour":30, "half_hour":15, "other_minute":5}
     all_rows = []
@@ -221,19 +199,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--local-root",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
-    parser.add_argument("--scope",choices=("hong-kong","archive","clock-sensitivity","all"),default="all")
+    parser.add_argument(
+        "--scope",
+        choices=("hong-kong", "clock-sensitivity"),
+        default="hong-kong",
+        help="Build Hong Kong packets or explicitly recheck historical archive clock sensitivity.",
+    )
     args=parser.parse_args()
     if args.out.resolve().is_relative_to(Path(__file__).resolve().parents[1]):
         raise ValueError("Use a private output directory outside this repository")
     if version("astronomy-engine")!="2.1.19" or version("pyswisseph")!="2.10.3.2":
         raise ValueError("Install the two pinned ephemeris versions")
     check_examples()
-    if args.scope in ("hong-kong","all"):
-        build_hk(args.local_root,args.out)
-    if args.scope in ("archive","all"):
-        build_archive(args.local_root,args.out)
-    if args.scope in ("clock-sensitivity","all"):
-        clock_precision(args.local_root,args.out)
+    if args.scope == "clock-sensitivity":
+        clock_precision(args.local_root, args.out)
+    else:
+        build_hk(args.local_root, args.out)
 
 
 if __name__=="__main__":

@@ -11,15 +11,12 @@ from pathlib import Path
 
 from .atlas_build import DATA, LOCK, indexed, verify, write
 from .atlas_methods import check
-from .atlas_reference import (age_targets, archive_baseline, archive_pairs, choice_baseline, contest_reference,
-                              human_panel, swap_diagnostic, tour_targets, transcription_panel)
+from .atlas_reference import choice_baseline, contest_reference, human_panel, transcription_panel
 from .views import canonical_hash, read_json, read_rows, unique_index
 
 VERSION = "mingli-blind-paired/1"
 PROMPTS = {
     "choice": "请根据试卷给出的信息回答单选题。各题以卷内参考年份为准。若提供盘面，只使用给出的盘面；请勿另行排盘或检索资料。每题选一个列出的选项字母，弃答填 X。最终只交一个 JSON 对象，键为卷内题号，值为选项字母或 X。",
-    "age": "只用卷内资料估计题中事件发生时的已满周岁。不要搜索或识别人物，不另行排盘。只提交一个 JSON 对象，键为 age，值为一个整数，弃答填 X。",
-    "rank": "只用卷内资料判断比赛名次。不要搜索、识别人物或另行排盘。只提交一个 JSON 对象，键为 rank，值为 1 到公布名次最大值之间的整数，弃答填 X。",
 }
 POLICY = {"offline": True, "tools": [], "conversation": "one_case_one_view",
           "score_unit": "original_item", "resample_unit": "original_group"}
@@ -55,6 +52,7 @@ def read_index(matrix):
 
 def choose(rows, panel, tracks, split="all", seed=20261212):
     check(len(tracks) == len(set(tracks)) > 0, "Use distinct conditions")
+    rows = [row for row in rows if row["kind"] == "choice"]
     human = {"champion_groups": "group", "champion_any": "all"}.get(panel)
     if human:
         pool = human_panel(rows, human)
@@ -81,41 +79,29 @@ def choose(rows, panel, tracks, split="all", seed=20261212):
 
 def packet(row, track, *, form, seed):
     """Never show source IDs, references, another chart, gold values or scoring notes."""
-    check(track in row["charts"], "Requested view not available")
+    check(row["kind"] == "choice" and track in row["charts"], "Requested contest view not available")
     common = row["common"]
     reverse = {}
-    if row["kind"] == "choice":
-        body = {key: common[key] for key in ("reference_year", "birth_calendar_year",
-                                            "gender", "shared_context")}
-        body["questions"] = []
-        check(len(row["items"]) == len(common["questions"]), "Invalid case length")
-        for (qid, meta), source in zip(row["items"].items(), common["questions"], strict=True):
-            display = meta["number"]
-            check(display == source["item_id"], "Unstable question order")
-            labels = list(source["options"])
-            check(labels == list("ABCDEFGHIJKLMNOPQRSTUVWXYZ"[:len(labels)]) and 2 <= len(labels) <= 26,
-                  "Unexpected option labels")
-            order = labels[:]
-            if form != "original" and not meta["locked"]:
-                check(type(form) is int and 0 <= form < len(labels), "Rotation outside this question")
-                order.sort(key=lambda label: canonical_hash(["order", seed, qid, label]))
-                order = order[form:] + order[:form]
-            mapping = dict(zip(labels, order, strict=True))
-            opts = {slot: source["options"][letter] for slot, letter in mapping.items()}
-            body["questions"].append({"item_id": display, "question": source["question"], "options": opts})
-            reverse[display] = dict(id=qid, canonical=mapping, locked=meta["locked"])
-    else:
-        check(row["kind"] in ("age", "rank") and form == "original", "Numeric forms have no options")
-        body = {k: common[k] for k in ("common_facts", "question", "response_format")}
-        reverse[row["kind"]] = dict(id=row["case_id"])
-        if row["kind"] == "rank":
-            cap = row["items"][row["case_id"]]["maximum"]
-            check(type(cap) is int and cap > 10 and cap == body["common_facts"]["公布名次最大值"],
-                  "Rank range disagreement")
-            reverse["rank"]["maximum"] = cap
-    chart = row["charts"][track]
-    if chart is not None or row["kind"] == "choice":
-        body["chart"] = chart
+    body = {key: common[key] for key in ("reference_year", "birth_calendar_year",
+                                        "gender", "shared_context")}
+    body["questions"] = []
+    check(len(row["items"]) == len(common["questions"]), "Invalid case length")
+    for (qid, meta), source in zip(row["items"].items(), common["questions"], strict=True):
+        display = meta["number"]
+        check(display == source["item_id"], "Unstable question order")
+        labels = list(source["options"])
+        check(labels == list("ABCDEFGHIJKLMNOPQRSTUVWXYZ"[:len(labels)]) and 2 <= len(labels) <= 26,
+              "Unexpected option labels")
+        order = labels[:]
+        if form != "original" and not meta["locked"]:
+            check(type(form) is int and 0 <= form < len(labels), "Rotation outside this question")
+            order.sort(key=lambda label: canonical_hash(["order", seed, qid, label]))
+            order = order[form:] + order[:form]
+        mapping = dict(zip(labels, order, strict=True))
+        opts = {slot: source["options"][letter] for slot, letter in mapping.items()}
+        body["questions"].append({"item_id": display, "question": source["question"], "options": opts})
+        reverse[display] = dict(id=qid, canonical=mapping, locked=meta["locked"])
+    body["chart"] = row["charts"][track]
     return body, reverse
 
 
@@ -125,8 +111,6 @@ def write_papers(matrix, out, panel, tracks, design="original", seed=20261212, s
     chosen, excluded = choose(records, panel, tracks, split, seed)
     check(design in ("original", "cyclic"), "Invalid rotation design")
     kind = chosen[0]["kind"]
-    check(all(row["kind"] == kind for row in chosen), "Mixed outcome types")
-    check(kind == "choice" or design == "original", "No rotation for numeric responses")
     tasks = []
     variants = Counter()
     for ref in chosen:
@@ -213,9 +197,7 @@ def parse_reply(text, task):
 def gold():
     verify(DATA, read_json(LOCK)["public"])
     refs = indexed(DATA / "raw/baziqa/reference_options.jsonl")
-    archive = age_targets() | tour_targets()
-    return {q: set(x.get("accepted_answers", [x["answer"]])) for q, x in refs.items()} | {
-        q: {x["answer"]} for q, x in archive.items()}
+    return {q: set(x.get("accepted_answers", [x["answer"]])) for q, x in refs.items()}
 
 
 def contest_extension(plan):
@@ -239,7 +221,7 @@ def score_task(task, reply, answers):
     obj = parse_reply(raw, task) if isinstance(raw, str) else None
     for display, meta in task["response_map"].items():
         qid = meta["id"]
-        recorded = original = absolute_error = None
+        recorded = original = None
         if reply is None:
             state = "missing"
         elif reply.get("failure"):
@@ -250,11 +232,6 @@ def score_task(task, reply, answers):
             value = obj[display]
             if value == "X":
                 state = "abstain"
-            elif type(value) is int and ((task["kind"] == "age" and 0 <= value <= 130)
-                                         or (task["kind"] == "rank" and 1 <= value <= meta["maximum"])):
-                recorded = original = value
-                absolute_error = abs(value - next(iter(answers[qid])))
-                state = "correct" if absolute_error == 0 else "wrong"
             elif task["kind"] == "choice" and isinstance(value, str) and value in meta["canonical"]:
                 recorded, original = value, meta["canonical"][value]
                 state = "correct" if original in answers[qid] else "wrong"
@@ -262,7 +239,7 @@ def score_task(task, reply, answers):
                 state = "invalid_value"
         yield dict(unit=task["unit"], track=task["track"], case=task["case"], group=task["group"],
                    form=task["form"], item_id=qid, state=state, chosen=original, display=recorded,
-                   locked=meta.get("locked"), error=absolute_error, evidence=task.get("evidence"),
+                   locked=meta.get("locked"), error=None, evidence=task.get("evidence"),
                    year=task.get("source_year"), precision=task["precision"])
 
 
@@ -289,75 +266,18 @@ def summary(rows):
 def outcome_references(plan, groups, answers):
     first = plan["tracks"][0]
     tasks = [t for t in plan["units"] if t["track"] == first and t["form"] in ("original", 0)]
-    if tasks[0]["kind"] == "choice":
-        maps = {meta["id"]: meta["canonical"] for t in tasks for meta in t["response_map"].values()}
-        reference = choice_baseline(maps, answers)
-        if plan["panel"] in {"india_original20", "india_clean19"}:
-            return dict(position_baseline=reference, official_content_reference=None,
-                        human_evidence="Participation and selected winners. No comparable human total.",
-                        position_order_matches_original=plan["design"] == "original")
-        standings = {}
-        for name, rows in groups.items():
-            marks = {r["item_id"]: r["state"] for r in rows}
-            standings[name] = contest_reference(list(marks), marks)
-        return dict(position_baseline=reference, official_content_reference=standings,
+    maps = {meta["id"]: meta["canonical"] for t in tasks for meta in t["response_map"].values()}
+    reference = choice_baseline(maps, answers)
+    if plan["panel"] in {"india_original20", "india_clean19"}:
+        return dict(position_baseline=reference, official_content_reference=None,
+                    human_evidence="Participation and selected winners. No comparable human total.",
                     position_order_matches_original=plan["design"] == "original")
-    if tasks[0]["kind"] == "rank":
-        targets = tour_targets()
-        for task in tasks:
-            row = targets[task["case"]]
-            check(task["response_map"]["rank"]["maximum"] == row["maximum"]
-                  and task["group"] == f"TDF-{row['edition']}", "Changed event or rank limits")
-        return dict(rank_reference={k: rank_diagnostics(rows, targets, plan["seed"])
-                                    for k, rows in groups.items()})
-    pairs = archive_pairs(tasks, plan["seed"])
-    predictions = archive_baseline()
-    baseline_rows = []
-    for task in tasks:
-        response = dict(output=json.dumps({"age": predictions[task["case"]]}))
-        baseline_rows.extend(score_task(task, response, answers))
-    event_labels = {q: x["stratum"] for q, x in age_targets().items()}
-    baseline_by_case = unique_index(baseline_rows, "case")
-    strata = sorted({event_labels[t["case"]] for t in tasks})
-    diagnostics = {}
+    standings = {}
     for name, rows in groups.items():
-        by_event = {}
-        for event in strata:
-            subset = [r for r in rows if event_labels[r["case"]] == event]
-            base = [r for r in baseline_rows if event_labels[r["case"]] == event]
-            joint = [(x, baseline_by_case[x["case"]]) for x in subset if x["error"] is not None]
-            by_event[event] = dict(model=summary(subset), calibration_baseline=summary(base),
-                                   mae_gain_on_valid=ratio(sum(y["error"] - x["error"] for x, y in joint),
-                                                           len(joint)))
-        diagnostics[name] = dict(by_event=by_event, matched_swap=swap_diagnostic(pairs, rows, answers))
-    return dict(age_reference=diagnostics, pair_list_sha256=canonical_hash(pairs))
-
-
-def rank_diagnostics(rows, targets, seed):
-    """Normalized error uses the published maximum place, never the number of HTML rows."""
-    by_event = defaultdict(list)
-    differences = defaultdict(list)
-    baseline, actual, chance = [], [], []
-    for response in rows:
-        ref = targets[response["item_id"]]
-        width = ref["maximum"] - 1
-        reference = abs(ref["baseline"] - ref["answer"]) / width
-        baseline.append(reference)
-        chance.append(1 / ref["maximum"])
-        loss = 1
-        if response["error"] is not None:
-            loss = response["error"] / width
-            actual.append(loss)
-        by_event[ref["edition"]].append(loss)
-        differences[ref["edition"]].append(loss - reference)
-    return dict(items=len(rows), editions=len(by_event), valid=len(actual),
-                uniform_exact_expectation=sum(chance) / len(rows),
-                published_range_midpoint_loss=sum(baseline) / len(rows),
-                normalized_mae_valid=ratio(sum(actual), len(actual)),
-                normalized_loss_all=sum(map(sum, by_event.values())) / len(rows),
-                mean_of_edition_losses=sum(sum(v) / len(v) for v in by_event.values()) / len(by_event),
-                delta_loss_vs_midpoint=sum(map(sum, differences.values())) / len(rows),
-                delta_loss_cluster_bootstrap_95=cluster_interval(differences, seed, 5000))
+        marks = {r["item_id"]: r["state"] for r in rows}
+        standings[name] = contest_reference(list(marks), marks)
+    return dict(position_baseline=reference, official_content_reference=standings,
+                position_order_matches_original=plan["design"] == "original")
 
 
 def cluster_interval(clustered, seed, repetitions):
@@ -468,6 +388,7 @@ def checked_replies(plan, replies):
 
 
 def report(plan, replies):
+    check(all(task["kind"] == "choice" for task in plan["units"]), "Only current contest forms can be scored")
     if plan["design"] == "cyclic":
         validate_rotations(plan)
     responses = checked_replies(plan, replies)

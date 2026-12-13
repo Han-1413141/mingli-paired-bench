@@ -3,18 +3,18 @@
   "method": "nearest_dev_character_1_2_3_gram_cosine",
   "dev": 30,
   "test": {
-    "items": 154,
+    "items": 153,
     "hits": 0,
     "accuracy": 0.0,
     "coverage": 1.0,
     "accuracy_valid": 0.0,
     "status": {
-      "wrong": 154
+      "wrong": 153
     }
   },
   "macro_rules": 0.0,
   "macro_topics": 0.0,
-  "response_digest": "14e8c3b2f5aaf717eb491e9805bff12ef8e3c8c278d6ec3d0ee6cbe351402db5",
-  "input_digest": "f560fffcb1191c2a1138a912fb3feb13835c772670ed23cc49e77d868e6b3b1f",
-  "question_digest": "ca9fd5cc7cbd55b4c34432e2391364142df6d6ee030509a04ed2bae19e494358"
+  "response_digest": "0d75c47d167df86ecce2ea38db09a972c620f46027c7b47f6750b4a21c08ccb3",
+  "input_digest": "a9270408e6ba0a25be45f1d45c06554ae6e4a2cd413f3828535b8eafd960b72d",
+  "question_digest": "e55efe92400153105fddc0a29204b487c6f067b87e5ad57dc0ecb74f35d9a064"
 }

@@ -6,12 +6,11 @@ import argparse
 from bisect import bisect_right
 from datetime import date, datetime, timedelta, timezone
 from importlib.metadata import version
-import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import astronomy
-from .views import canonical_hash, read_json, read_rows, unique_index, write_json
+from .views import canonical_hash, read_json, write_json
 from .dangsaju import file_hash, matched_baselines
 
 KYUSEI = "kyusei_kigaku"
@@ -89,15 +88,6 @@ def readings(calendar, civil, utc):
     return chart, audit
 
 
-def write_lines(path, rows):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("x", encoding="utf-8", newline="\n") as stream:
-        for row in rows:
-            stream.write(
-                json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n"
-            )
-
-
 def hong_kong(calendar, base, stage, protocol):
     cases = matched_baselines(base)
     sources = read_json(base / "private/source-audit.json")
@@ -130,49 +120,7 @@ def hong_kong(calendar, base, stage, protocol):
     return results, diagnostics
 
 
-def archived_forms(calendar, archive, directory, protocol):
-    form, evidence = "participant/no_chart/questions.jsonl", "judge/evidence.jsonl"
-    parent = read_json(archive / "summary.json")
-    if parent["schema"] not in protocol["archives"]:
-        raise ValueError("Unregistered archive")
-    expected = protocol["archives"][parent["schema"]]
-    for filename in (form, evidence):
-        if (
-            file_hash(archive / filename) != expected[filename]
-            or parent["files_sha256"][filename] != expected[filename]
-        ):
-            raise ValueError("Archive differs from registered birth data or questions")
-    questions = unique_index(read_rows(archive / form), "item_id")
-    entries = unique_index(read_rows(archive / evidence), "item_id")
-    if list(questions) != list(entries):
-        raise ValueError("Archive questions and evidence do not correspond")
-    forms, diagnostics = {track: [] for track in TRACKS}, {}
-    for qid, shared in questions.items():
-        row = entries[qid]
-        clock, source = row["clock_validation"], row["record"]["birth_source"]
-        civil = datetime.fromisoformat(clock["local_clock"])
-        utc = datetime.fromisoformat(clock["nominal_utc"]).replace(tzinfo=timezone.utc)
-        if (
-            not clock["clock_supported"]
-            or clock["ogid"] != row["record"]["ogid"]
-            or civil != datetime.fromisoformat(source["DATE"])
-            or clock["country"] != source["CY"]
-            or civil - timedelta(seconds=clock["offset_seconds"])
-            != utc.replace(tzinfo=None)
-        ):
-            raise ValueError(f"Unverified archival clock: {qid}")
-        charts, diagnostics[qid] = readings(calendar, civil, utc)
-        for track in TRACKS:
-            forms[track].append({**shared, "chart": charts[track]})
-    result = {}
-    for track, rows in forms.items():
-        path = directory / "participant" / track / "questions.jsonl"
-        write_lines(path, rows)
-        result[track] = dict(items=len(rows), questions_sha256=file_hash(path))
-    return result, diagnostics
-
-
-def build(base, archives, calendar_path, protocol_path, out):
+def build(base, calendar_path, protocol_path, out):
     if out.exists():
         raise FileExistsError(out)
     p = read_json(protocol_path)
@@ -182,30 +130,18 @@ def build(base, archives, calendar_path, protocol_path, out):
     with TemporaryDirectory(dir=out.parent) as temporary:
         stage = Path(temporary) / "staged"
         cases, hk_diag = hong_kong(calendar, base, stage, p)
-        stats, audit = {}, {"hong_kong": hk_diag}
-        for archive in archives:
-            release = read_json(archive / "summary.json")["schema"].rsplit("/", 1)[-1]
-            if release in stats:
-                raise ValueError("Repeated archive revision")
-            stats[release], audit[release] = archived_forms(
-                calendar, archive, stage / f"archive-{release}", p
-            )
         private = stage / "private"
         private.mkdir()
-        write_json(private / "sensitivity.json", audit)
+        write_json(private / "sensitivity.json", {"hong_kong": hk_diag})
         metrics = {
-            group: {
-                key: sum(x[key] for x in values.values())
-                for key in next(iter(values.values()))
-            }
-            for group, values in audit.items()
+            key: sum(values[key] for values in hk_diag.values())
+            for key in next(iter(hk_diag.values()))
         }
         handoff = dict(
-            schema="japanese-natal/1",
+            schema="japanese-natal/hong-kong-1",
             protocol_sha256=file_hash(protocol_path),
             hong_kong=cases,
-            archives=stats,
-            sensitivity=metrics,
+            sensitivity={"hong_kong": metrics},
         )
         write_json(stage / "handoff.json", handoff)
         stage.rename(out)
@@ -215,17 +151,11 @@ def build(base, archives, calendar_path, protocol_path, out):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--matched-pack", type=Path, required=True)
-    parser.add_argument("--archive", type=Path, action="append", default=[])
     parser.add_argument("--calendar", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument(
         "--protocol", type=Path, default=Path("data/protocols/japanese-natal.json")
     )
     args = parser.parse_args()
-    handoff = build(
-        args.matched_pack, args.archive, args.calendar, args.protocol, args.out
-    )
-    print(
-        {track: len(cases) for track, cases in handoff["hong_kong"].items()},
-        handoff["archives"],
-    )
+    handoff = build(args.matched_pack, args.calendar, args.protocol, args.out)
+    print({track: len(cases) for track, cases in handoff["hong_kong"].items()})

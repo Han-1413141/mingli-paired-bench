@@ -7,7 +7,7 @@
 | [香港赛事与 BaziQA](baziqa/) | 香港青年術數家協會命题，BaziQA 整理转写。[555 道题的参考选项](baziqa/reference_options.jsonl)按年度和题号定位。[四届百题的原作者三轮作答](baziqa/champion100_gpt6_bazi_thick.csv)可直接逐题比较。上游编号含有生辰的记录换用本库题号。 |
 | [香港获奖记录、術數縱橫和乾网答卷](domestic-contests/) | [43 条获奖记录](domestic-contests/hong-kong-2023-awards.csv)保留香港 2023 年的总分和赛事分。[两场论坛的逐题表](domestic-contests/forum-responses.csv)含 59 份答卷的 579 条真实选择，保留一处字母和文字冲突。选手用匿名编号表示。 |
 | [伦敦占星学会读者赛](london-reader-contests/) | 1930–1938 年原刊的 [7 张题图](london-reader-contests/questions/)和 [15 张揭晓、成绩图](london-reader-contests/answers/)。取自 IAPSOP 收藏的 11 份期刊，附刊期、页码、裁取范围及原 PDF 指纹。|
-| [人物档案与其他赛事](archive-and-other-sources/) | 千题卷 v1.1 中的 305 道档案题，包括职业事件和寿命，另列紫微斗数学堂、台湾 ISZN 和煮茶论命的赛事资料。来源等级、原赛计分和档案整数题分别记录。 |
+| [历史观测与其他赛事](archive-and-other-sources/) | 已撤卷的 305 条年龄记录保留原始证据，另列紫微斗数学堂、台湾 ISZN 和煮茶论命的赛事材料。 |
 | [本项目的主要模型答卷](model-runs/) | 冠军百题的模型选择、术数盘面实验和 STEP 的宿主答卷。可沿模型、输入条件、题号和补测标志查到对应记录。 |
 | [扩展文字、音频与实时模型](extended-model-runs/) | 逐题标记已作答、弃答、已派失收或未派。文字模型实际收回 115 个选项。跨模态模型实际收回 75 个题位，其中 63 个给出了有效选择。 |
 | [国内两盘 STEP 初测](domestic-cli-pilot/) | 两份只含选项的[原始终答](domestic-cli-pilot/answers/)、19 道题的[模型与真人对照](domestic-cli-pilot/question-comparison.csv)，以及自研 CLI 起运年龄和比赛原帖之间的差异。 |

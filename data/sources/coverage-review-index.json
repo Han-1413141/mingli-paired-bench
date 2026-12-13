@@ -5,7 +5,7 @@
     "systems-east-asia.json": "76ec7f0653724a385ec9d4d17b3121c060e92496f250dd44c2a506f78db44806",
     "systems-south-asia.json": "e2011c6339c8786f1d50909bfa70bc783045c69c1b77245767372cdb6665f749",
     "systems-global.json": "424cd95cd43227871d00511b0834e972d08c086fad0130743cc60a741d177c61",
-    "coverage-review-register.json": "e050a73e1e8bc844a05ba6df010a91e484e05fd6c150032fdecae996cc9f1fb6",
+    "coverage-review-register.json": "cef1df3b46f78664539b2d710376419f0b970c7cf1ae6f1f49d88b26098a1c7b",
     "coverage-review-decisions-asia.json": "d62c67731c2521b8d044fb4a61cf1230c49655587cd2b7438349973b623c1b67",
     "coverage-review-decisions-china.json": "6ef6e7a8a01070fbe97cba0b295ec5de4b0cd30f31e3824cf6a3ee4877b136ef",
     "coverage-review-decisions-liuren.json": "5f5e6a707d1524f8845ee07e3b4bf55d2bdbcd22c6ebd9e6d8443344c3086f75",
@@ -1275,7 +1275,7 @@
           "sha256": "8b4b55e9c8b3456ae805b9a21d71ee25339c6974bf454f608ae702c1df11e0b8"
         }
       },
-      "note": "另制 305 个档案例。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1338,7 +1338,7 @@
           "sha256": "38ecbf2ee1cf0a6c2b9d29b99f741dab5d83e7d3e3e83ca6adc763dc19211d6a"
         }
       },
-      "note": "另制 305 个档案例。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1405,7 +1405,7 @@
           "sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45"
         }
       },
-      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。",
+      "note": "香港六例共 30 题，法国档案题已撤卷。已生成 C011 单盘试测请求。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1460,7 +1460,7 @@
           "sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45"
         }
       },
-      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。",
+      "note": "香港六例共 30 题，法国档案题已撤卷。已生成 C011 单盘试测请求。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1611,7 +1611,7 @@
           "sha256": "7fc72c13515d4d103d25689ca1d5be992288810a1169dbad1ec2f71720911987"
         }
       },
-      "note": "香港六例的 156 个激活位置经两套计算核对一致。法国 305 盘中的 12 项边界结果降低精度或留空。Step-5 的 C011 于北京时间 15:37:53 完整回收，五题均有合法选项。",
+      "note": "香港六例的 156 个激活位置经两套计算核对一致。法国历史盘面仅供算法核对。Step-5 的 C011 于北京时间 15:37:53 完整回收，五题均有合法选项。",
       "completed_cases": [
         {
           "model": "step-5",
@@ -1688,7 +1688,7 @@
           "sha256": "b3aff6a2fea0754f8e2ea82d0fb2ba8769aae05d2dad59ee26787345887ad24b"
         }
       },
-      "note": "档案卷另有 305 道原题。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [
         {
           "model": "step-5",
@@ -1760,7 +1760,7 @@
           "sha256": "bce616b0aea4adbc0da2a616b65331fa6d17a8567e73d2a2c3a4f575aca26422"
         }
       },
-      "note": "档案卷另有 305 道原题。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [
         {
           "model": "step-5",
@@ -1824,7 +1824,7 @@
           "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
         }
       },
-      "note": "档案卷另有 305 道原题。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [],
       "execution": {
         "planned_models": [

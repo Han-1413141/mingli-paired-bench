@@ -1,4 +1,4 @@
-"""Build three birth-date views of the frozen Hong Kong and civil-register questions."""
+"""Build three birth-date views of the frozen Hong Kong contest questions."""
 import argparse
 import calendar
 from collections import Counter
@@ -21,10 +21,6 @@ def read_json(path):
     return json.loads(path.read_bytes())
 
 
-def read_lines(path):
-    return [json.loads(line) for line in path.read_bytes().splitlines() if line]
-
-
 def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
@@ -37,12 +33,6 @@ def demand(condition, message):
 def write_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes((json.dumps(value, indent=2, ensure_ascii=False) + "\n").encode("utf-8"))
-
-
-def write_lines(path, rows):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    text = "".join(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n" for row in rows)
-    path.write_bytes(text.encode("utf-8"))
 
 
 def digits(value):
@@ -139,29 +129,6 @@ def hk_input(hong_kong, lock):
         yield cid, civil, packet
 
 
-def archive_input(archive, lock):
-    forms = archive / "participant/no_chart/questions.jsonl"
-    evidence = archive / "judge/evidence.jsonl"
-    demand(digest(forms) == lock["archive_no_chart_sha256"] and digest(evidence) == lock["archive_evidence_sha256"],
-           "The frozen archive form or source-clock roster changed")
-    rows, clocks = read_lines(forms), read_lines(evidence)
-    ids = [row["item_id"] for row in rows]
-    demand(len(rows) == len(set(ids)) == 305 and ids == [row["item_id"] for row in clocks],
-           "Archive selection has changed")
-    people = set()
-    for row, record in zip(rows, clocks):
-        demand(set(row) == {"item_id", "question", "common_facts", "response_format"} and row["response_format"] == "integer",
-               "Unexpected archive participant field")
-        clock = record["clock_validation"]
-        civil = datetime.fromisoformat(clock["local_clock"])
-        utc = datetime.fromisoformat(clock["nominal_utc"])
-        demand(clock["clock_supported"] is True and civil - utc == timedelta(seconds=clock["offset_seconds"])
-               and civil.year == row["common_facts"]["出生年"] and clock["ogid"] and clock["ogid"] not in people,
-               "Archive clock or source identity is inconsistent")
-        people.add(clock["ogid"])
-        yield row["item_id"], civil, row
-
-
 def sensitivity(civil, counters):
     day = civil.date()
     baseline = charts(day)
@@ -180,20 +147,18 @@ def sensitivity(civil, counters):
     counters.setdefault("life_path_versions", Counter())["differs_from_1_to_9"] += life_path(day) != classic
 
 
-def build(hong_kong, archive, output):
+def build(hong_kong, output):
     reference_checks()
     lock = read_json(LOCK)
     output = output.resolve()
     demand(not output.is_relative_to(ROOT) and not output.exists(), "Select a fresh directory outside the public repository")
     output.parent.mkdir(parents=True, exist_ok=True)
-    manifests, stats = {}, {"hong_kong": {}, "archive": {}}
+    manifests, stats = {}, {"hong_kong": {}}
     with TemporaryDirectory(dir=output.parent) as temporary:
         stage = Path(temporary) / "bundle"
         hks = list(hk_input(hong_kong, lock))
-        arcs = list(archive_input(archive, lock))
-        for group, people in (("hong_kong", hks), ("archive", arcs)):
-            for _, clock, _ in people:
-                sensitivity(clock, stats[group])
+        for _, civil, _ in hks:
+            sensitivity(civil, stats["hong_kong"])
         handoffs = []
         for track in TRACKS:
             packets = {}
@@ -206,15 +171,9 @@ def build(hong_kong, archive, output):
                 if cid == "C011":
                     handoffs.append({"track": track, "case_id": cid, "packet_path": path.relative_to(stage).as_posix(),
                                      "packet_sha256": packets[cid], "item_ids": [q["item_id"] for q in base["questions"]]})
-            path = stage / "archive/participant" / track / "questions.jsonl"
-            write_lines(path, [{**base, "chart": charts(civil.date())[track]} for _, civil, base in arcs])
-            serialized = read_lines(path)
-            demand([{k:v for k,v in r.items() if k != "chart"} for r in serialized] == [r for _,_,r in arcs],
-                   "Archive integer question or shared fact changed")
-            manifests[track] = {"hong_kong_packet_sha256": packets, "archive_sha256": digest(path),
-                                "archive_items": len(serialized)}
-        summary = {"schema":"modern-birth-methods/1", "hong_kong_people":len(hks), "hong_kong_questions":30,
-                   "archive_people_and_questions":len(arcs), "source_lock_sha256":digest(LOCK),
+            manifests[track] = {"hong_kong_packet_sha256": packets}
+        summary = {"schema":"modern-birth-methods/hong-kong-1", "hong_kong_people":len(hks), "hong_kong_questions":30,
+                   "source_lock_sha256":digest(LOCK),
                    "track_manifests":manifests, "sensitivity":stats,
                    "reference_checks":{"decoz_published_dates":4, "camp_calendar_days":366,
                                        "camp_normalized_table_sha256":CAMP_366, "ladini_published_dates":3}}
@@ -226,7 +185,7 @@ def build(hong_kong, archive, output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    for flag in ("hong-kong", "archive", "out"):
+    for flag in ("hong-kong", "out"):
         parser.add_argument("--" + flag, type=Path, required=True)
     args = parser.parse_args()
-    print(json.dumps(build(args.hong_kong, args.archive, args.out), indent=2, ensure_ascii=False))
+    print(json.dumps(build(args.hong_kong, args.out), indent=2, ensure_ascii=False))

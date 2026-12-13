@@ -1,4 +1,4 @@
-"""Build comparable, answer-free views from frozen contest and archival material."""
+"""Build comparable, answer-free views from frozen contest material."""
 from __future__ import annotations
 
 import argparse
@@ -18,24 +18,6 @@ from .views import canonical_hash, read_json, read_rows, shared_facts, unique_in
 DATA = Path(__file__).resolve().parents[2] / "data"
 LOCK = DATA / "atlas/sources.lock.json"
 HK_CASES = ("C011", "C012", "C086", "C092", "C110", "C111")
-ARCHIVE_INPUTS = {
-    "no_chart": "archive-integers-v1.1/participant/no_chart",
-    "western": "archive-integers-v1.1/participant/western",
-    "jyotish": "archive-integers-v1.1/participant/jyotish",
-    "bazi": "archive-chinese-v1.1/participant/bazi",
-    "ziwei": "archive-chinese-v1.1/participant/ziwei",
-    "mahabote": "archive-southeast-v1.1/participant/mahabote",
-    "pawukon": "archive-southeast-v1.1/participant/pawukon",
-    "weton": "archive-southeast-v1.1/participant/weton",
-    "dangsaju": "archive-dangsaju-maya-v1.1/participant/dangsaju",
-    "maya": "archive-dangsaju-maya-v1.1/participant/maya_calendar",
-    "human_design": "human-design-v1/archive/participant",
-    "qizheng_moira": "archive-qizheng-v1.1/participant",
-    "paulus_seven_lots": "paulus-seven-lots-v1/archive/participant/paulus_seven_lots",
-    "biruni_firdaria": "biruni-firdaria-v1/archive/participant/biruni_firdaria",
-    **{m: f"modern-birth-methods-v1/archive/participant/{m}"
-       for m in ("modern_life_path", "modern_cardology", "modern_ladini")},
-}
 
 
 def normalized_digest(path):
@@ -189,58 +171,6 @@ def extend(cid, inputs, methods, charts, companion):
     return excluded
 
 
-def archive_sources(root, companion):
-    base = root / "archive-integers-v1.1"
-    verify(base, read_json(LOCK)["archive"])
-    views = {k: indexed(root / folder / "questions.jsonl") for k, folder in ARCHIVE_INPUTS.items()}
-    truth = indexed(base / "judge/key.jsonl")
-    evidence = indexed(base / "judge/evidence.jsonl")
-    control = views["no_chart"]
-    check(len(control) == 305 and truth.keys() == control.keys() == evidence.keys(), "Archive drift")
-    verified = {row["item_id"] for row in read_json(DATA / "birth-registers/records.json")["records"]}
-    subjects = {r["ogid"] for r in read_rows(base / "judge/calibration.jsonl")}
-    check(len(subjects) == 128, "Repeated calibration identity")
-    for method, records in views.items():
-        check(set(records) <= set(control), "Unmatched archive case")
-        check(len(records) == (249 if method == "qizheng_moira" else 305), "Unexpected archive size")
-    for cid, row in control.items():
-        data = evidence[cid]
-        identity = data["record"]["ogid"]
-        check(identity not in subjects, "Person repeated or present in calibration")
-        subjects.add(identity)
-        clock = data["clock_validation"]
-        check(clock["clock_supported"] is True, "Unverified clock basis")
-        raw_date = date.fromisoformat(clock["local_clock"][:10])
-        check(raw_date.year == row["common_facts"]["出生年"], "Mismatched birth year")
-        check(set(row) == {"question", "common_facts", "response_format", "item_id"}
-              and row["response_format"] == "integer", "Unexpected archive fields")
-        common = {k: row[k] for k in ("common_facts", "question", "response_format")}
-        charts = {}
-        for method, records in views.items():
-            if cid not in records:
-                continue
-            packet = dict(records[cid])
-            charts[method] = packet.pop("chart", None)
-            check(packet == row, f"Different facts in {method} for {cid}")
-            check((charts[method] is None) == (method == "no_chart"), "Missing archive chart")
-        # No forced conversion of French civil time to Chinese UTC+8. These projections use
-        # only existing local-clock pillars, the recorded civil date, or the frozen sky chart.
-        info = dict(bazi=charts["bazi"], western=charts["western"], jyotish=charts["jyotish"],
-                    gender={"男": "male", "女": "female"}[common["common_facts"]["性别"]],
-                    year=raw_date.year, date=raw_date)
-        excluded = extend(cid, info, PILLAR_METHODS + SKY_METHODS + DATE_METHODS, charts, companion)
-        if "qizheng_moira" not in charts:
-            excluded["qizheng_moira"] = "not_in_frozen_249"
-        event = truth[cid]["stratum"]
-        scopes = ["archive305", "lifespan205" if event == "completed_age_at_death" else "career100"]
-        grade = truth[cid]["ogd_birth_grade"]
-        support = "page_checked" if cid in verified else "linked" if grade == 2 else "unchecked_page"
-        yield dict(case_id=cid, kind="age", group=cid, scopes=scopes, common=common, charts=charts,
-                   excluded=excluded, items={cid: {"number": "1", "coordinate": event}},
-                   precision=clock["record_minute_class"], birth_evidence=support,
-                   source_digest=canonical_hash(data))
-
-
 def freeze(records, destination, *, expected=None):
     destination.mkdir(exist_ok=False, parents=True)
     rows = []
@@ -267,7 +197,7 @@ def freeze(records, destination, *, expected=None):
         counts[scope] = dict(cases=len(chosen), groups=len({r["group"] for r in chosen}),
                              items=sum(len(r["items"]) for r in chosen), views=availability)
     if expected is None:
-        expected = dict(quality308=308, clock105=105, hk30=30, archive305=305, career100=100, lifespan205=205)
+        expected = dict(quality308=308, clock105=105, hk30=30)
     check(counts and set(counts) <= set(expected), "Unexpected panels")
     check(all(v["items"] == expected[k] for k, v in counts.items()), "Wrong denominator")
     manifest = dict(schema="mingli-atlas/1", reference_version="0.2.0",
@@ -287,18 +217,14 @@ def main():
     parser.add_argument("--natal", type=Path)
     parser.add_argument("--no-sky", action="store_true", help="Use only the rebuilt Hong Kong base")
     parser.add_argument("--legacy-hk", action="store_true", help="Add the 16 original local Hong Kong views")
-    parser.add_argument("--archives", action="store_true", help="Include the private v1.1 archive release")
     args = parser.parse_args()
     if args.no_sky and args.legacy_hk:
         parser.error("--legacy-hk needs the frozen sky inputs")
     engine = load_companion(args.companion)
 
-    def records():
-        yield from contest_sources(args.root, engine, with_legacy=args.legacy_hk,
-                                   natal_dir=args.natal, no_sky=args.no_sky)
-        if args.archives:
-            yield from archive_sources(args.root, engine)
-    summary = freeze(records(), args.out)
+    records = contest_sources(args.root, engine, with_legacy=args.legacy_hk,
+                              natal_dir=args.natal, no_sky=args.no_sky)
+    summary = freeze(records, args.out)
     print(json.dumps({k: (v["cases"], v["items"], len(v["views"])) for k, v in summary["panels"].items()}))
 
 

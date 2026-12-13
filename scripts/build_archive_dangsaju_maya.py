@@ -1,4 +1,4 @@
-"""Add Korean Dang Saju and Maya civil-day fields to the v1.1 French archive exam."""
+"""Recompute private Korean and Maya calendar charts from historical records."""
 from __future__ import annotations
 
 import argparse
@@ -12,14 +12,13 @@ from tempfile import TemporaryDirectory
 
 from mingli_paired.dangsaju import chart_for_birth
 from mingli_paired.maya_calendar import civil_day_chart
-from mingli_paired.views import canonical_hash, read_json, read_rows, unique_index, write_json
+from mingli_paired.views import read_json, read_rows, unique_index, write_json
 
 
 PROJECT = Path(__file__).resolve().parents[1]
 TRACKS = ("dangsaju", "maya_calendar")
 FORM = "participant/no_chart/questions.jsonl"
 EVIDENCE = "judge/evidence.jsonl"
-THOUSAND = "participant/questions.jsonl"
 SUMMER_OFFSETS = {"WEST": 3600, "CEST": 7200}
 STANDARD_OFFSETS = {"PMT": 561, "municipal_PMT": 561, "WET": 0, "CET": 3600}
 REQUIRED_FORM_FIELDS = {"item_id", "question", "common_facts", "response_format"}
@@ -66,12 +65,6 @@ def make_charts(civil, dst):
     return {"dangsaju": chart_for_birth(birth), "maya_calendar": civil_day_chart(civil.date())}
 
 
-def strip_chart(row):
-    if "chart" not in row:
-        raise ValueError("Expected a chart on the comparison form")
-    return {key: value for key, value in row.items() if key != "chart"}
-
-
 def write_rows(path, rows):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("x", encoding="utf-8", newline="\n") as stream:
@@ -79,10 +72,11 @@ def write_rows(path, rows):
             stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 
-def build(archive, exam, output):
-    archive, exam, output = map(lambda path: Path(path).resolve(), (archive, exam, output))
+def build(archive, output):
+    archive = archive.resolve()
+    output = output.resolve()
     if output.is_relative_to(PROJECT):
-        raise ValueError("Keep real participant packets outside the public repository")
+        raise ValueError("Keep historical chart data outside the public repository")
     if output.exists():
         raise FileExistsError(output)
     protocols = PROJECT / "data/protocols"
@@ -94,15 +88,11 @@ def build(archive, exam, output):
     require_file(archive / "summary.json", parent["input_sha256"]["archive"])
     require_file(archive / FORM, clocks["parent_no_chart_sha256"])
     require_file(archive / EVIDENCE, clocks["parent_evidence_sha256"])
-    require_file(exam / THOUSAND, parent["form_sha256"])
     forms = read_rows(archive / FORM)
     ids = unique_index(forms, "item_id")
     evidence = unique_index(read_rows(archive / EVIDENCE), "item_id")
     if len(ids) != 305 or list(ids) != list(evidence):
         raise ValueError("Missing, repeated or misordered source records")
-    bundled = [strip_chart(row) for row in read_rows(exam / THOUSAND) if row["item_id"] in ids]
-    if bundled != forms:
-        raise ValueError("The archived part of the thousand-question exam differs from the no-chart form")
     people, dates, bases, countries = set(), Counter(), Counter(), Counter()
     packets = {track: [] for track in TRACKS}
     for row in forms:
@@ -121,29 +111,27 @@ def build(archive, exam, output):
         dates["dst_changed_civil_date"] += standard.date() != civil.date()
         dates["late_zi_on_same_korean_date"] += standard.hour == 23
         for track, chart in make_charts(civil, dst).items():
-            packets[track].append({**row, "chart": chart})
+            packets[track].append({"item_id": qid, "chart": chart})
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=output.parent) as directory:
         stage = Path(directory) / "pack"
-        track_hashes, shared_hashes, counts = {}, {}, {}
+        track_hashes, counts = {}, {}
         for track, rows in packets.items():
-            file = stage / "participant" / track / "questions.jsonl"
+            file = stage / "private" / "charts" / f"{track}.jsonl"
             write_rows(file, rows)
             materialized = read_rows(file)
-            if [strip_chart(row) for row in materialized] != forms or materialized != rows:
-                raise ValueError(f"Serialized {track} rows no longer match the frozen forms")
+            if materialized != rows:
+                raise ValueError(f"Serialized {track} charts changed")
             track_hashes[track] = digest(file)
-            shared_hashes[track] = canonical_hash([strip_chart(row) for row in materialized])
             counts[track] = len(materialized)
         manifest = {
-            "schema": "archive-dangsaju-maya/1.1", "source_people": len(people),
-            "eligible_rows": counts, "same_question_intersection": len(forms),
-            "archive_strata": parent["archive_strata"], "birth_country": dict(countries),
+            "schema": "archive-dangsaju-maya-chart-audit/1", "source_people": len(people),
+            "chart_counts": counts,
+            "birth_country": dict(countries),
             "time_basis_counts": dict(bases), "clock_effect_counts": dict(dates),
-            "thousand_exam_sha256": parent["form_sha256"],
             "archive_no_chart_sha256": clocks["parent_no_chart_sha256"],
             "archive_evidence_sha256": clocks["parent_evidence_sha256"],
-            "participant_sha256": track_hashes, "common_fields_sha256": shared_hashes,
+            "chart_sha256": track_hashes,
             "korean_lunar_calendar_version": required_version,
         }
         write_json(stage / "summary.json", manifest)
@@ -154,10 +142,9 @@ def build(archive, exam, output):
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--archive", required=True, type=Path)
-    cli.add_argument("--exam", required=True, type=Path)
     cli.add_argument("--out", required=True, type=Path)
     args = cli.parse_args()
-    summary = build(args.archive, args.exam, args.out)
+    summary = build(args.archive, args.out)
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 
 

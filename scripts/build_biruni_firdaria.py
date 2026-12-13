@@ -1,4 +1,4 @@
-"""Generate al-Biruni's natal firdar periods on the same seven-planet data as the paired cases."""
+"""Generate al-Biruni's natal firdar periods on the seven-planet data from the Hong Kong contest cases."""
 
 import argparse
 import json
@@ -8,12 +8,12 @@ from build_paulus_lots import (
     BODIES,
     TRACK as PARENT_TRACK,
     hashed,
-    lines,
     load,
     output_json,
 )
 
 TRACK = "biruni_firdaria"
+EVIDENCE = Path(__file__).resolve().parents[1] / "data/sources/classical-natal-evidence.json"
 SPHERES = ("土星", "木星", "火星", "太阳", "金星", "水星", "月亮")
 DURATIONS = {
     "太阳": 10,
@@ -78,10 +78,14 @@ def main():
         raise ValueError("Choose a fresh private output directory")
     lock = load(args.lock)
     s = load(args.parent / "summary.json")
-    if hashed(args.parent / "summary.json") != lock["parent_summary_sha256"]:
-        raise ValueError(
-            "Parent frame does not match the registered Hong Kong and archive inputs"
-        )
+    registered = next(
+        track for track in load(EVIDENCE)["tracks"] if track["track"] == PARENT_TRACK
+    )
+    expected_packets = registered["hong_kong_packet_hashes"]
+    if registered["summary_sha256"] != lock["parent_summary_sha256"]:
+        raise ValueError("The locked parent differs from the registered Paulus edition")
+    if s["hong_kong_packets_sha256"] != expected_packets:
+        raise ValueError("Parent frame does not match the registered Hong Kong packets")
     for day, expected in (
         (True, [0, 10, 18, 31, 40, 51, 63, 70, 73]),
         (False, [0, 9, 20, 32, 39, 49, 57, 70, 73]),
@@ -94,7 +98,7 @@ def main():
                 "Natal chronological tables differ from the registered durations"
             )
     members = {}
-    for cid, digest in s["hong_kong_packets_sha256"].items():
+    for cid, digest in expected_packets.items():
         src = (
             args.parent / "hong-kong/forms" / PARENT_TRACK / "packets" / (cid + ".json")
         )
@@ -103,18 +107,6 @@ def main():
         dest = args.out / "hong-kong/forms" / TRACK / "packets" / (cid + ".json")
         output_json(dest, view(load(src)))
         members[cid] = hashed(dest)
-    arc = args.parent / "archive/participant" / PARENT_TRACK / "questions.jsonl"
-    if hashed(arc) != s["archive_questions_sha256"]:
-        raise ValueError("Archive source packet changed")
-    rows = [view(r) for r in lines(arc)]
-    target = args.out / "archive/participant" / TRACK / "questions.jsonl"
-    target.parent.mkdir(parents=True)
-    target.write_bytes(
-        "".join(
-            json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n"
-            for r in rows
-        ).encode()
-    )
     first = load(args.parent / "first-case-handoff.json")
     cid = first["case_id"]
     first.update(
@@ -124,14 +116,13 @@ def main():
     )
     output_json(args.out / "first-case-handoff.json", first)
     summary = {
+        "schema": "biruni-firdaria/hong-kong-1",
         "track": TRACK,
         "hong_kong_cases": len(members),
-        "archive_items": len(rows),
         "hong_kong_packets_sha256": members,
-        "archive_questions_sha256": hashed(target),
         "unique_period_sequences": 2,
         "birth_clock_sect_changes_with_15min_shift": {
-            k: s[k]["sect_changes_at_15min"] for k in ("hong_kong", "archive")
+            "hong_kong": s["hong_kong"]["sect_changes_at_15min"]
         },
     }
     output_json(args.out / "summary.json", summary)

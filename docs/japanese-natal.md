@@ -1,6 +1,6 @@
 # 日本九星气学与宿曜本命宿
 
-香港六个命例的 30 道原题，以及法国档案 v1、v1.1 各自的 305 道题，都有两份可配对的新卷。一份只给九星气学的本命星和月命星，另一份只给宿曜本命宿。两套盘的题号、题目顺序和共同资料均沿用无盘卷。宿曜卷仅有一个出生特征；v1.1 档案 305 人中出现了全部 27 个宿。九星卷在同一批人中出现了 76 种实际的年、月星组合。以上为卷面覆盖数。[机器登记](../data/protocols/japanese-natal.json) · [卷面与单盘试测摘要](../data/protocols/japanese-natal-release.json)
+香港六个命例的 30 道原题各有两种可配对的卷面。九星气学卷只给本命星和月命星，宿曜卷只给本命宿，题号、题序和共同资料均沿用无盘卷。旧法国档案卷已从正式题库撤出。旧 v1.1 版的 305 盘出现了全部 27 个宿和 76 种年、月星组合。[现行命理主卷](china-time.md) · [计算规约](../data/protocols/japanese-natal.json) · [历史卷面与单盘试测摘要](../data/protocols/japanese-natal-release.json)
 
 ## 九星气学的年星与月星
 
@@ -14,21 +14,21 @@
 
 以**出生地登记的公历日**查同名日期的日本历表，换日点为出生地民用午夜。1872 年底以前取 HuTime 的日本历史历表（据内田正男《日本历日原典》）；1873 年起取 HuTime 的明治以后旧历，依据官历、神宫历及其注明的历史重建。每个公历月固定取 1 日、16 日，从转回的旧历日数推算朔日，得到 2,189 个月首。相邻两朔相距 29 或 30 日，完整月份覆盖 1829-12-26 至 2006-11-20。下载只使用固定的公共日期序列。[历史日本历](https://www.hutime.org/basicdata/calendar/calendars/Japanese.html) · [明治以后旧历及各时期的原始依据](https://www.hutime.jp/basicdata/calendar/calendars/OldJapanese.html) · [HuTime API](https://ap.hutime.org/cal/index_en.html)
 
-跨国使用本命宿，要说明取哪一天。若将同一出生瞬间统一投影到固定 UTC+9 的日期，再查相同日本历表，香港 6 人中有 1 人换宿，档案 v1 的 305 人中有 106 人换宿，v1.1 有 100 人换宿。主卷采用出生地登记日；UTC+9 仅用于报告日期选择的影响。香港、档案 v1、档案 v1.1 的闰月出生数分别为 1、10、11。
+若将出生瞬间改按固定 UTC+9 取日期，再查相同日本历表，香港六人中有一人换宿。旧档案 v1 有 106 人换宿，v1.1 有 100 人换宿。香港卷采用出生地登记日。香港、旧档案 v1、旧档案 v1.1 的闰月出生数分别为 1、10、11。
 
 ## 复现与试测
 
-在仓库根目录使用已有香港公开重建包和档案私有目录。首次联网下载通用月首表，随后可离线生成各卷。下载返回的原始 JSON 和转换后的月首表都保存在指定的历表目录。可重复提供 `--archive`，每个档案版本有独立的输出。原始出生资料、题文和逐盘试测请求仅保存在本地。
+在仓库根目录使用已有香港公开重建包。首次联网下载通用月首表，随后可离线生成香港卷。原始 JSON 和转换后的月首表都保存在指定历表目录。原始出生资料、题文和逐盘试测请求保存在本地。
 
 ```powershell
 python -m pip install -e ".[migration]"
 python scripts/fetch_japanese_calendar.py --out ../japanese-calendar
-python -m mingli_paired.japanese_natal --matched-pack ../hong-kong-public-pack --archive ../archive-integers-v1 --archive ../archive-integers-v1.1 --calendar ../japanese-calendar/month-starts.json --out ../japanese-natal-v1
+python -m mingli_paired.japanese_natal --matched-pack ../hong-kong-public-pack --calendar ../japanese-calendar/month-starts.json --out ../japanese-natal-hk
 ```
 
 原协议的试测用两个独立的 C011 请求，每个请求只给一个盘种，沿用五题的顺序和匿名编号 1–5。研究负责人持有冻结的本地派发目录时可用以下命令生成原格式请求。交接清单登记 `gpt-6.2-astra/max`、每轨一盘、原请求格式程序和两个实际请求的 SHA-256。试测成绩由收件负责人按有效回执另行登记。
 
 ```powershell
-python scripts/prepare_japanese_pilot.py --pack ../japanese-natal-v1 --migration ../migration --out ../japanese-pilot-v1
+python scripts/prepare_japanese_pilot.py --pack ../japanese-natal-hk --migration ../migration --out ../japanese-pilot-v1
 ```
 

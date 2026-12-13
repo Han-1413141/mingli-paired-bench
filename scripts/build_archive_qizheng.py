@@ -1,4 +1,4 @@
-"""Prepare Moira natal charts for the same numbered items as the 305 archival questions."""
+"""Recompute private Moira natal charts and record historical clock diagnostics."""
 from __future__ import annotations
 
 import argparse
@@ -59,41 +59,53 @@ def check_inputs(root):
 
 def build(root,archive,out):
     parent,clocks=check_inputs(root)
+    out = out.resolve()
+    if out.is_relative_to(Path(__file__).resolve().parents[1]):
+        raise ValueError("Keep historical chart data outside the public repository")
     if out.exists():
         raise FileExistsError(out)
-    (out/"participant").mkdir(parents=True)
-    (out/"private").mkdir()
     todo,excluded=[],[]
-    for question,clock in zip(parent,clocks):
+    for clock in clocks:
         local,utc,offset,approx=time_parameters(clock)
         if not (1901<=local.year<=2099 and abs(clock["latitude"])<=65):
-            excluded.append(dict(item_id=question["item_id"],reason="outside_registered_year_or_latitude"))
+            excluded.append(dict(item_id=clock["item_id"],reason="outside_registered_year_or_latitude"))
             continue
-        todo.append((question,clock,local,utc,offset,approx))
+        todo.append((clock,local,utc,offset,approx))
     with TemporaryDirectory() as working:
         engine=compile_archive(archive.resolve(),Path(working))
         def prepare(entry):
-            question,clock,local,utc,offset,engine_utc=entry
+            clock,local,utc,offset,engine_utc=entry
             native=run_engine(engine,local,offset,{"男":"male","女":"female"}[clock["sex_for_chart"]],
                               clock["longitude"],clock["latitude"])
             chart=project(native,engine_utc)
-            diagnostics=dict(item_id=question["item_id"], engine_minus_registered_ut_seconds=(engine_utc-utc).total_seconds(),
+            diagnostics=dict(item_id=clock["item_id"], engine_minus_registered_ut_seconds=(engine_utc-utc).total_seconds(),
                              clock_class=clock["record_minute_class"],source_clock=local.isoformat(),
                              utc=utc.isoformat(),longitude=clock["longitude"],latitude=clock["latitude"],
                              mansion_starts=[v["longitude"] for v in native["mansions"]],
                              reference=canonical_hash(chart))
-            return dict(**question,chart=chart),diagnostics
+            return {"item_id": clock["item_id"], "chart": chart}, diagnostics
         with ThreadPoolExecutor(max_workers=2) as workers:
             results=list(workers.map(prepare,todo))
-    questions,diag=zip(*results)
-    target=out/"participant/questions.jsonl"
-    save_rows(target,questions)
-    save_rows(out/"private/time-audit.jsonl",diag)
-    save_rows(out/"private/exclusions.jsonl",excluded)
-    result=dict(schema="mingli-archive-qizheng-moira/1",track="qizheng_moira",parent_items=len(parent),
-                charts=len(results),excluded=len(excluded),same_form_human_score=None,
-                source_archive_sha256=ARCHIVE_SHA,inputs_sha256=FILES,questions_sha256=file_hash(target))
-    write_json(out/"manifest.json",result)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=out.parent) as temporary:
+        stage = Path(temporary) / "pack"
+        private = stage / "private"
+        private.mkdir(parents=True)
+        target = private / "qizheng-charts.jsonl"
+        save_rows(target, (chart for chart, _ in results))
+        save_rows(private / "time-audit.jsonl", (diag for _, diag in results))
+        save_rows(private / "exclusions.jsonl", excluded)
+        result = {
+            "schema": "mingli-archive-qizheng-chart-audit/1",
+            "source_records": len(parent),
+            "charts": len(results),
+            "excluded": len(excluded),
+            "source_archive_sha256": ARCHIVE_SHA,
+            "inputs_sha256": FILES,
+            "charts_sha256": file_hash(target),
+        }
+        write_json(stage / "manifest.json", result)
+        stage.rename(out)
     return result
 
 

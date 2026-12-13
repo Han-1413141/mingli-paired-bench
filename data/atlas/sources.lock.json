@@ -27,37 +27,19 @@
     "items.jsonl": "515cd6f580467cf7845ad645200f922cb077f9398704d3fa5269d62222715177",
     "keys.jsonl": "b26b8fd85b2d2223cac31f64243ab91c70b598d89f1e14bc57af38ea184a3a8a"
   },
-  "open": {
-    "atlas/open/career.jsonl": "6fc46b24021ff4ec9b89065b28413e5438c856e7371a9a2f4ff321ce74a9cbff",
-    "atlas/open/manifest.json": "01db69eb0ee80b61f144686ccf41525e5fb8e4bed29a95fdb7efe026b1058cfe",
-    "atlas/open/tour.jsonl": "7df25225bbb496b6383d5773f8df272b8e6b2a8f28e9df93d6b379f899387d8a",
-    "atlas/open/event-holdout.json": "ca71357c77791b64610dc908d4e7acd619d040cac013f510968d72dcd862be19"
-  },
   "knowledge": {
     "atlas/knowledge/hko-tables.json": "a80f0b636c7f206036d490bd369047ccf831525f38c0a9320aa98a9ad0a3f349",
-    "atlas/knowledge/manifest.json": "da8a557abb731a49c3a65950784fd68545d8d007109f54acec425b9e42bd4838"
+    "atlas/knowledge/manifest.json": "3bf0cc0e1b93d49d879e7fa94fa6d3efb58e0e289eb7b9f87f01d954fa289c62"
   },
   "public": {
-    "atlas/tour/targets.jsonl": "901b4583f6945ba2f8a37a8d8f936bf51855de22614a4843c5c180aa5eb65506",
-    "atlas/tour/report.json": "e9045e83c2096166a87d46d1d8abfbaa41c1ca8d1aa1f5a7c0ff9d0f440324cb",
     "atlas/fate-overlap/alignment.jsonl": "6e2b141782be9fbf2c30584bad28c0508106c62bfa6246f4fbd94421e8b93556",
     "atlas/fate-overlap/summary.json": "e2b6b4193091d2987f8a57ec31d0096f8cbebfd4582ae2a3de8511065c3016e5",
-    "atlas/career/targets.jsonl": "ffd216adb08c1b30657672027109ed475cd6899038fd01fa69587b3ec90e2796",
-    "atlas/career/report.json": "8a60517a87d38ab04c35812d379558816015e78e5bfd0a52a1ae5463df895d89",
     "indices/items.jsonl": "f529f3e3193704844aa6a1eec24200444b3c5372c8acb2ef7eb7c2f0f8225b81",
     "raw/baziqa/reference_options.jsonl": "9fd6100b06e4af7e444fdef6b70d93126814c713c13835f9b314a9dd9947228b",
-    "raw/archive-and-other-sources/originals/archive-research-key-v1.1.jsonl": "82f07a00df1adfefddd04d2ee6aff5942c6d461409967e3f2020d72ad8f78e37",
     "human/case_scores.csv": "6930cbd73b222d4e20d1978b0ac472052445508fe807da921cfa232a577ef9e9",
     "human/editions.csv": "0f25266f59b556abac1e7010320b9e9c1c29ddb406a3cfeb8a71aad8c76297fc",
     "sources/step-hk30-six-case-results.json": "fa134286b2379fd1cddf10ae63185795e1177de2ace07518c5be1343c8a651f2",
-    "sources/coverage-review-index.json": "d27eb7c9cf3f61baa85ea0aaecb93ce480d92a35ecb94188f9c22828902da1b0"
-  },
-  "archive": {
-    "judge/evidence.jsonl": "2bc1ffbbe3fc985f30d6ff44abfaffd3d63e0e8fcc888d447998dcae21602d09",
-    "participant/no_chart/questions.jsonl": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
-    "judge/key.jsonl": "82f07a00df1adfefddd04d2ee6aff5942c6d461409967e3f2020d72ad8f78e37",
-    "judge/calibration.jsonl": "122649e3dfb85050e1dd06695087997dda962bd7e2e308e81c16a40ff1c40f3a",
-    "baseline/no-clock-answers.jsonl": "595dc2490f199654a026adba6b1319dde18065384741f97c2e2e2e2d0e45c623"
+    "sources/coverage-review-index.json": "72dfda7aa5935f580f92ea33970982e9ca4d3522f03574c9099d5d5eda4ef0d5"
   },
   "india": {
     "atlas/india/rounds.jsonl": "e2d6fd65368457d38864d89c30bd9f78de2d32a264a848b0ab66abacefeca8c3",
@@ -65,6 +47,10 @@
   },
   "world": {
     "atlas/world/bmkg-days.json": "7b06033fddf737d8e1966ade610ce5b1f742e5e0292f56a263c8de4157c87406",
-    "atlas/world/manifest.json": "b1f26c7a37789074ca1ead1fac1ab085b28056db7ba683adeef19127c0194c8e"
+    "atlas/world/manifest.json": "650372bb5b20892e49b99ed8d7d931d4bebbef16e9504d809c57c84ad5327d97"
+  },
+  "historical_step_age": {
+    "atlas/step-age/dev/responses.jsonl": "fea68225f0db8037ad4a431b6e06c603985f0a837a32ea876debe680bdb849f3",
+    "atlas/step-age/dev/scores.json": "4be676d9e6a1b51a379735783e88b1891d435e8362712844453c7d72d56882d4"
   }
 }

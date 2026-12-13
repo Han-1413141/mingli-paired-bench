@@ -1,6 +1,6 @@
 # 保罗七点与比鲁尼法达本命盘
 
-同一批香港赛事的 6 个命例、30 道选择题，以及 v1.1 档案卷的 305 人、305 道年龄题，各有两份新增盘面。第一份按公元四世纪亚历山大里亚的保罗计算七个黄道点，第二份按十一世纪比鲁尼所载的波斯法达表列出从出生到 75 岁前的主限和子限。每种盘面都能与原来的无盘卷逐题配对。去掉盘面后，六份香港题包及 305 条档案题逐条等同各自的无盘原件。换盘产生的是同题的另一种输入，原卷仍为 30 道和 305 道。[香港赛事、命例与答案来源](natal-migration.md) · [档案 v1.1 事件与钟时来源](thousand-archive-v1.1.md) · [文件摘要和原典索引](../data/sources/classical-natal-evidence.json)
+香港赛事的 6 个命例、30 道选择题有两种可与无盘原卷配对的盘面。保罗七点法计算七个黄道点，比鲁尼法达表列出从出生到 75 岁前的主限和子限。去掉盘面后，六份香港题包逐份等同无盘原件。法国档案卷已从正式题库撤出，本页保留其历史核验数据。[香港赛事、命例与答案来源](natal-migration.md) · [现行命理主卷](china-time.md) · [历史文件摘要和原典索引](../data/sources/classical-natal-evidence.json)
 
 ## 亚历山大里亚的保罗《占星导论》第 23 章
 
@@ -33,23 +33,23 @@
 
 ## 出生时刻与读数
 
-两组共同以当地地平线为界，用无大气折射的站心太阳中心高度判昼夜，高度达到 0° 即取昼。以名义时刻前后各移 15 分钟，分别与原盘比较。表中人数指任一端发生该变化。档案题的 OGD 原评级为 1 人「2 – Birth Certificate」、304 人「5 – To check」。后者的钟点来自待与证书核对的历史转录。香港卷为赛事所载钟点。15 分钟是敏感性试算的幅度，记录缺少逐人误差分布。[档案的时制和等级](thousand-archive-v1.1.md)
+两组共同以当地地平线为界，用无大气折射的站心太阳中心高度判昼夜，高度达到 0° 即取昼。以名义时刻前后各移 15 分钟，分别与原盘比较。表中人数指任一端发生该变化。香港卷采用赛事所载钟点。旧档案卷的 OGD 原评级为 1 人「2 – Birth Certificate」、304 人「5 – To check」，后者来自待核证书的历史转录。15 分钟是敏感性试算的幅度。[旧档案的时制和等级](french-birth-clocks.md)
 
 | 卷 | 昼生／夜生 | 前后移时后昼夜改变 | 保罗七点至少一点换星座 |
 |---|---:|---:|---:|
 | 香港 6 人 | 2／4 | 0／6 | 5／6 |
-| 档案 305 人 | 162／143 | 12／305 | 278／305 |
+| 历史档案 305 人 | 162／143 | 12／305 | 278／305 |
 
 ## 本地重建和交卷
 
-按[香港卷构建步骤](natal-migration.md)准备香港母包 `HK`，按[档案卷 v1.1 构建步骤](thousand-archive-v1.1.md)准备档案母包 `ARCHIVE`。使用香港母包的 Python 环境，其中 Astronomy Engine 为 2.1.19、PyERFA 为 2.0.1.5。下列两个输出目录应为各自的新目录。
+按[香港卷构建步骤](natal-migration.md)准备香港母包 `HK`。使用香港母包的 Python 环境，其中 Astronomy Engine 为 2.1.19、PyERFA 为 2.0.1.5。两个输出均使用新目录。法达构建器逐份核对已登记的保罗香港题包指纹。
 
 ```powershell
-python scripts/build_paulus_lots.py --hong-kong HK --archive ARCHIVE --lock data/protocols/paulus-seven-lots.json --out PAULUS
+python scripts/build_paulus_lots.py --hong-kong HK --lock data/protocols/paulus-seven-lots.json --out PAULUS
 python scripts/build_biruni_firdaria.py --parent PAULUS --lock data/protocols/biruni-firdaria.json --out BIRUNI
 ```
 
-香港首盘均为 C011，五题使用原赛事选项。各输出目录的 `first-case-handoff.json` 指向其受试文件和 SHA-256。香港卷按 `hong-kong/forms/<体系>/packets/` 逐人交卷；档案卷按 `archive/participant/<体系>/questions.jsonl` 逐题交卷。两种盘共用对应原卷的答案和评分规则。公开仓库保留程序和摘要，原赛题、个人出生与事件明细保存在仓库外。[保罗构建器](../scripts/build_paulus_lots.py) · [比鲁尼构建器](../scripts/build_biruni_firdaria.py)
+香港首盘均为 C011，五题使用原赛事选项。各输出目录的 `first-case-handoff.json` 指向首盘文件和 SHA-256。题包位于 `hong-kong/forms/<体系>/packets/`，共用原卷的答案和评分规则。原赛题和个人出生资料保存在仓库外。[保罗构建器](../scripts/build_paulus_lots.py) · [比鲁尼构建器](../scripts/build_biruni_firdaria.py)
 
 ## 需要起问或其他原始记录的资料
 

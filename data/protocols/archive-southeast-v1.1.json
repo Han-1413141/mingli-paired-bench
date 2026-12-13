@@ -1,5 +1,9 @@
 {
   "schema": "archive-southeast/1.1",
+  "status": "retired",
+  "metadata_role": "historical_verification",
+  "eligible_for_official_benchmark": false,
+  "official_contest_guide": "docs/china-time.md",
   "rules": "docs/archive-southeast.md",
   "base_protocol_sha256": "4df620ae3ff01b409e7232ca8c34027469a89b75520916db4f66758b7b2e6594",
   "tzdata_version": "2025.2",

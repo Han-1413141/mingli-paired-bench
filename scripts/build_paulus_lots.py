@@ -1,4 +1,4 @@
-"""Compile Paulus Alexandrinus' seven lots onto frozen Hong Kong and archive questions."""
+"""Compile Paulus Alexandrinus' seven lots onto the frozen Hong Kong contest questions."""
 
 import argparse
 from collections import Counter
@@ -134,12 +134,6 @@ def load(path):
     return json.loads(path.read_bytes())
 
 
-def lines(path):
-    return [
-        json.loads(v) for v in path.read_text("utf-8-sig").splitlines() if v.strip()
-    ]
-
-
 def output_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes((json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode())
@@ -156,7 +150,7 @@ def stats(audit):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    for name in ("hong-kong", "archive", "lock", "out"):
+    for name in ("hong-kong", "lock", "out"):
         p.add_argument("--" + name, type=Path, required=True)
     args = p.parse_args()
     if args.out.exists():
@@ -197,47 +191,15 @@ def main():
             }
     if set(packets) != set(lock["hong_kong_source"]):
         raise ValueError("Incomplete Hong Kong selection")
-    arc = args.archive
-    no_chart = arc / "participant/no_chart/questions.jsonl"
-    evidence = arc / "judge/evidence.jsonl"
-    if (
-        hashed(no_chart) != lock["archive_no_chart_sha256"]
-        or hashed(evidence) != lock["archive_evidence_sha256"]
-    ):
-        raise ValueError("Archive input differs from the registered edition")
-    ev = {r["item_id"]: r for r in lines(evidence)}
-    archive_packets, audits = [], []
-    for base in lines(no_chart):
-        item = base["item_id"]
-        clock = ev.pop(item)["clock_validation"]
-        if "chart" in base or clock["clock_supported"] is not True:
-            raise ValueError("Unverified archive input")
-        chart, marker = calculate(
-            clock["nominal_utc"], clock["chart_lat"], clock["chart_lon"]
-        )
-        archive_packets.append({**base, "chart": chart})
-        audits.append({"item_id": item, **marker})
-    if ev or len(archive_packets) != 305:
-        raise ValueError("Archive membership mismatch")
-    target = args.out / "archive/participant" / TRACK / "questions.jsonl"
-    target.parent.mkdir(parents=True)
-    target.write_bytes(
-        "".join(
-            json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n"
-            for r in archive_packets
-        ).encode()
-    )
     output_json(
         args.out / "private/clock-sensitivity.json",
-        {"hong_kong": hka, "archive": audits},
+        {"hong_kong": hka},
     )
     summary = {
-        "schema": "paulus-seven-lots/1",
+        "schema": "paulus-seven-lots/hong-kong-1",
         "track": TRACK,
         "hong_kong": stats(hka),
-        "archive": stats(audits),
         "hong_kong_packets_sha256": packets,
-        "archive_questions_sha256": hashed(target),
         "ancient_calculation_checks": {
             "P.Berl.9825_night_lots": 7,
             "Paulus_ch23_day_fortune": 1,

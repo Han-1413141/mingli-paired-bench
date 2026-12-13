@@ -59,7 +59,11 @@ def stems_and_branches(tables):
     for first, values in (("甲", "比肩 劫财 食神 伤官 偏财 正财 七杀 正官 偏印 正印"),
                           ("乙", "劫财 比肩 伤官 食神 正财 偏财 正官 七杀 正印 偏印")):
         for other, answer in zip(STEMS, values.split(), strict=True):
-            aliases = {"正印": ["印绶"], "七杀": ["偏官", "七煞"], "偏印": ["枭神", "枭印"]}.get(answer, [])
+            aliases = {
+                "正印": ["印绶"],
+                "七杀": ["偏官", "七煞"],
+                "偏印": ["枭神", "枭印", "倒食"],
+            }.get(answer, [])
             source = "smth05" if answer == "正官" else "zzt"
             locator = "论正官" if answer == "正官" else f"以{first}为例，见{other}"
             yield fact("四柱", source, "ten_relations", locator,

@@ -72,8 +72,11 @@ def verify_ten_gods(root, bank):
         entries = re.findall(r"见([甲乙丙丁戊己庚辛壬癸])：为([^。]+)", source_lines)[:10]
         check("".join(x[0] for x in entries) == STEMS, "Missing source lines")
         for (_, text), item in zip(entries, cases[i * 10:(i + 1) * 10], strict=True):
-            check(any(normalize(v) in normalize(text) for v in item["accepted"]),
+            witness = normalize(text)
+            check(any(normalize(v) in witness for v in item["accepted"]),
                   f"Edition conflict for {item['item_id']}")
+            if "倒食" in item["accepted"]:
+                check("倒食" in witness, f"Missing synonym for {item['item_id']}")
 
 
 def build(evidence):
@@ -92,7 +95,7 @@ def build(evidence):
                              by_rule=dict(Counter(r["rule"] for r in subset)),
                              sha256=canonical_hash(subset))
     check(not (counts["dev"]["by_rule"].keys() & counts["test"]["by_rule"].keys()), "Leaked rule family")
-    return tables, dict(version=1, track="knowledge", bank_sha256=canonical_hash(bank),
+    return tables, dict(version=2, track="knowledge", bank_sha256=canonical_hash(bank),
                         tables_sha256=canonical_hash(tables), counts=counts, sources=sources)
 
 

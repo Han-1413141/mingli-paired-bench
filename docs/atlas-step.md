@@ -52,3 +52,7 @@ python scripts/check_atlas_step.py
 本地档案保留实际请求、原生响应流、终答、网络状态、用量、工具清单和失败回执。公开表提供选项和原件的 SHA-256。摘要便于持有相应原件的人核对，公开表本身无法还原服务端过程。
 
 [此前的八字、紫微斗数等同题记录](step-hk30-six-case-results.md) · [试卷、分组与计分方法](atlas.md) · [题源与勘误](atlas-sources.md)
+
+## 已结束的周岁题试跑
+
+历史开发试跑登记 16 份题面，实际发出 3 份。Step-5 在 `max` 档交回 1 份明确弃答，另 2 份收到 `content_filter` 回执。没有交回可评分的年龄，试跑随即结束。当前出题程序已移除这类试卷。上面的脚本仍能核对原答摘要、回执分类和汇总计数。[历史收件记录](../data/atlas/step-age/dev/responses.jsonl) · [冻结报告](../data/atlas/step-age/dev/scores.json)

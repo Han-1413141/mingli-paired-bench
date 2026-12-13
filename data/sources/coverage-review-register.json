@@ -1466,7 +1466,7 @@
           "sha256": "8b4b55e9c8b3456ae805b9a21d71ee25339c6974bf454f608ae702c1df11e0b8"
         }
       },
-      "note": "另制 305 个档案例。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1516,7 +1516,7 @@
           "sha256": "38ecbf2ee1cf0a6c2b9d29b99f741dab5d83e7d3e3e83ca6adc763dc19211d6a"
         }
       },
-      "note": "另制 305 个档案例。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1570,7 +1570,7 @@
           "sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45"
         }
       },
-      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。",
+      "note": "香港六例共 30 题，法国档案题已撤卷。已生成 C011 单盘试测请求。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1612,7 +1612,7 @@
           "sha256": "faf8c1fed4ddd2d7300605dda0faddcdfb54f5409502bb5655141cf55e78cd45"
         }
       },
-      "note": "香港六例共 30 题，法国两版各 305 道。已生成 C011 单盘试测请求。",
+      "note": "香港六例共 30 题，法国档案题已撤卷。已生成 C011 单盘试测请求。",
       "completed_cases": [],
       "execution": {
         "planned_models": [
@@ -1724,7 +1724,7 @@
           "sha256": "7fc72c13515d4d103d25689ca1d5be992288810a1169dbad1ec2f71720911987"
         }
       },
-      "note": "香港六例的 156 个激活位置经两套计算核对一致。法国 305 盘中的 12 项边界结果降低精度或留空。Step-5 的 C011 于北京时间 15:37:53 完整回收，五题均有合法选项。",
+      "note": "香港六例的 156 个激活位置经两套计算核对一致。法国历史盘面仅供算法核对。Step-5 的 C011 于北京时间 15:37:53 完整回收，五题均有合法选项。",
       "completed_cases": [
         {
           "model": "step-5",
@@ -1788,7 +1788,7 @@
           "sha256": "b3aff6a2fea0754f8e2ea82d0fb2ba8769aae05d2dad59ee26787345887ad24b"
         }
       },
-      "note": "档案卷另有 305 道原题。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [
         {
           "model": "step-5",
@@ -1847,7 +1847,7 @@
           "sha256": "bce616b0aea4adbc0da2a616b65331fa6d17a8567e73d2a2c3a4f575aca26422"
         }
       },
-      "note": "档案卷另有 305 道原题。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [
         {
           "model": "step-5",
@@ -1898,7 +1898,7 @@
           "sha256": "f71e6c889856a8eb47fb3ca516c5cf1add05fe402c2356dd2910ba602fbda29e"
         }
       },
-      "note": "档案卷另有 305 道原题。",
+      "note": "旧档案题已撤卷。",
       "completed_cases": [],
       "execution": {
         "planned_models": [

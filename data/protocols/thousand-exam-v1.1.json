@@ -1,5 +1,9 @@
 {
   "schema": "mingli-thousand-offline/1.1",
+  "status": "retired",
+  "metadata_role": "historical_verification",
+  "eligible_for_official_benchmark": false,
+  "official_contest_guide": "docs/china-time.md",
   "archive": {
     "schema": "mingli-archive-integers/1.1",
     "parent_sha256": "f18f2bc472ff21e8c8ac4090cbb8acbf484a8adad6cfc169d5fb348d08af4a88",

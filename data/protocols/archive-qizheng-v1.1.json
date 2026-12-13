@@ -1,5 +1,9 @@
 {
   "schema": "mingli-qizheng-human-design-paired-archive/1",
+  "status": "retired",
+  "metadata_role": "historical_verification",
+  "eligible_for_official_benchmark": false,
+  "official_contest_guide": "docs/china-time.md",
   "dataset": "thousand-exam-v1.1/archive",
   "added_items": 0,
   "source_clock": "Verified civil time and historical legal UTC offset; all coordinates are local archival reference coordinates.",

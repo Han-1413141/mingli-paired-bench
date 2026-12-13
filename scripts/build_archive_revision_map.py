@@ -1,4 +1,4 @@
-"""Produce a private, content-hashed concordance for the two frozen 1000-item forms."""
+"""Verify the two retired forms by producing a private historical concordance."""
 
 import argparse
 from collections import Counter
@@ -91,11 +91,12 @@ def main():
     totals = Counter(r["relation"] for r in records)
     manifest = dict(
         schema="mingli-thousand-concordance/1",
+        status="retired",
         old_form="v1",
         new_form="v1.1",
         slots=len(records),
         categories=dict(totals),
-        eligible_same_question_pairs=totals["unchanged"],
+        historically_unchanged_rows=totals["unchanged"],
         per_row_digest="UTF-8 canonical JSON, sorted object keys, compact separators, no trailing newline",
         private_concordance_sha256=sha256(dest.read_bytes()).hexdigest(),
     )

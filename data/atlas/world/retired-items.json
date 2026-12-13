@@ -1,0 +1,43 @@
+{
+  "track": "knowledge-world",
+  "previous_version": 1,
+  "previous_bank_sha256": "53af228a3cdab14e87cc3ef84921cd0cbd7811a251c2b0b6e65e3835f3de90f9",
+  "retired_in_version": 2,
+  "items": [
+    {
+      "item_id": "K-160898568117015398e5",
+      "topic": "宿曜",
+      "source": "ntusuku",
+      "rule": "world_nine_relations",
+      "locator": "第三品，景风注二月五日生人",
+      "mode": "worked_example",
+      "task": "《宿曜经》卷上景风注以二月初五生人为例。第一组九宿中，哪一宿承担“命”这一关系？写带“宿”字的宿名。",
+      "accepted": [
+        "毕宿",
+        "畢宿"
+      ],
+      "retained_item_id": "K-8d51f75f220c2f5f440f",
+      "reason": "两题使用同一处景风注二月初五例。出生日值宿在此例就是命宿，两题均判毕宿。"
+    }
+  ],
+  "previous_nearest_control": {
+    "role": "program",
+    "method": "nearest_dev_character_1_2_3_gram_cosine",
+    "dev": 30,
+    "test": {
+      "items": 154,
+      "hits": 0,
+      "accuracy": 0.0,
+      "coverage": 1.0,
+      "accuracy_valid": 0.0,
+      "status": {
+        "wrong": 154
+      }
+    },
+    "macro_rules": 0.0,
+    "macro_topics": 0.0,
+    "response_digest": "14e8c3b2f5aaf717eb491e9805bff12ef8e3c8c278d6ec3d0ee6cbe351402db5",
+    "input_digest": "f560fffcb1191c2a1138a912fb3feb13835c772670ed23cc49e77d868e6b3b1f",
+    "question_digest": "ca9fd5cc7cbd55b4c34432e2391364142df6d6ee030509a04ed2bae19e494358"
+  }
+}

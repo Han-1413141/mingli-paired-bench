@@ -5,7 +5,7 @@ from collections import defaultdict
 from functools import lru_cache
 from fractions import Fraction
 
-from .atlas_build import DATA, LOCK, indexed, normalized_digest
+from .atlas_build import DATA, indexed
 from .atlas_methods import check
 from .humans import build_direct_sets, read_csv
 from .views import canonical_hash, read_json, read_rows, unique_index
@@ -124,79 +124,3 @@ def transcription_panel(rows):
     check(set(eligible) == set(report["whole_case_subset"]["cases"]), "Aligned case list changed")
     return [r for r in rows if "quality308" in r["scopes"] and r["case_id"] in eligible
             and set(r["items"]) == eligible[r["case_id"]]]
-
-
-def archive_pairs(tasks, seed):
-    """The matching key contains only pre-outcome information shared by both people."""
-    buckets = defaultdict(list)
-    for task in tasks:
-        control = "CONTROL-" + task["common_sha256"][:18]
-        check(task["kind"] == "age" and task["group"] in (task["case"], control),
-              "Unexpected archival grouping")
-        case = task["case"]
-        development = int(canonical_hash(["fold", seed, task["group"]])[:12], 16) % 5 == 0
-        bucket = (task["common_sha256"], task["precision"], task["evidence"], development)
-        buckets[bucket].append(case)
-    check(sum(map(len, buckets.values())) == len({t["case"] for t in tasks}), "Duplicate matched case")
-    pairs = []
-    for _, cases in sorted(buckets.items()):
-        cases.sort(key=lambda cid: canonical_hash(["age_swap", seed, cid]))
-        pairs.extend(zip(cases[::2], cases[1::2]))
-    return pairs
-
-
-def swap_diagnostic(pairs, records, answers):
-    """Offline swap. The model never sees a mismatched chart or a second participant."""
-    by_case = unique_index(records, "case")
-    correct_pair = swapped_pair = better = worse = valid = 0
-    for left, right in pairs:
-        first, second = by_case[left]["chosen"], by_case[right]["chosen"]
-        if first is None or second is None:
-            continue
-        a, = answers[left]
-        b, = answers[right]
-        actual = abs(first - a) + abs(second - b)
-        swapped = abs(second - a) + abs(first - b)
-        correct_pair += actual
-        swapped_pair += swapped
-        better += int(actual < swapped)
-        worse += int(actual > swapped)
-        valid += 1
-    return dict(planned_pairs=len(pairs), both_valid_pairs=valid, missing_pairs=len(pairs) - valid,
-                actual_better=better, swapped_better=worse, tied=valid - better - worse,
-                actual_mae=correct_pair / (2 * valid) if valid else None,
-                swapped_mae=swapped_pair / (2 * valid) if valid else None,
-                swap_minus_actual_mae=(swapped_pair - correct_pair) / (2 * valid) if valid else None)
-
-
-@lru_cache(maxsize=1)
-def age_targets():
-    base = indexed(DATA / "raw/archive-and-other-sources/originals/archive-research-key-v1.1.jsonl")
-    career = indexed(DATA / "atlas/career/targets.jsonl")
-    check(base.keys().isdisjoint(career) and len(career) == read_json(DATA / "atlas/career/report.json")["test"],
-          "Invalid career supplement")
-    return base | career
-
-
-@lru_cache(maxsize=1)
-def tour_targets():
-    pool = indexed(DATA / "atlas/tour/targets.jsonl")
-    meta = read_json(DATA / "atlas/tour/report.json")
-    check(len(pool) == meta["panels"]["tour"]["cases"] and pool.keys().isdisjoint(age_targets()),
-          "Invalid rank panel")
-    for key, row in pool.items():
-        check(key.startswith("TOUR-") and type(row["answer"]) is int
-              and 1 <= row["answer"] <= row["maximum"] and row["maximum"] > 10,
-              "Invalid official place")
-    return pool
-
-
-@lru_cache(maxsize=1)
-def archive_baseline():
-    path = DATA / "atlas/no-clock-answers.jsonl"
-    check(normalized_digest(path) == read_json(LOCK)["archive"]["baseline/no-clock-answers.jsonl"],
-          "Calibration predictions changed")
-    result = indexed(path)
-    check(len(result) == 305, "Incomplete calibration baseline")
-    return {k: v["answer"] for k, v in result.items()} | {
-        k: v["baseline"] for k, v in age_targets().items() if "baseline" in v}

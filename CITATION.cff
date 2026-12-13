@@ -4,7 +4,7 @@ title: "全种类 AI 命理基准集 · Mingli Paired Bench"
 type: software
 authors:
   - name: "Mingli Paired Bench contributors"
-version: "0.1.0"
-date-released: 2026-12-11
+version: "0.2.0"
+date-released: 2026-12-13
 repository-code: "https://github.com/Han-1413141/mingli-paired-bench"
 url: "https://github.com/Han-1413141/mingli-paired-bench"

@@ -10,8 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from mingli_paired.atlas_build import DATA, LOCK, write
 from mingli_paired.atlas_eval import choose, gold, read_index
 from mingli_paired.atlas_methods import METHODS, check
-from mingli_paired.atlas_reference import (archive_baseline, archive_pairs, choice_baseline,
-                                           contest_reference, contest_tables, human_panel)
+from mingli_paired.atlas_reference import choice_baseline, contest_reference, contest_tables, human_panel
 from mingli_paired.views import canonical_hash, read_json, unique_index
 
 CHART_KEYS = {
@@ -72,21 +71,11 @@ def describe(panel_rows, answers, index):
     check(len(all_questions) == len(set(all_questions)), "Repeated originals")
     count = dict(cases=len(panel_rows), groups=len({r["group"] for r in panel_rows}),
                  items=len(all_questions), precision=dict(Counter(r["precision"] for r in panel_rows)))
-    if panel_rows[0]["kind"] == "choice":
-        maps = {q: {letter: letter for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"[:index[q]["option_count"]]}
-                for q in all_questions}
-        count["options"] = choice_baseline(maps, answers)
-        count["locked_items"] = sum(index[q]["option_order_locked"] for q in all_questions)
-        count["human"] = contest_reference(all_questions)
-    else:
-        baseline = archive_baseline()
-        errors = [abs(baseline[q] - next(iter(answers[q]))) for q in all_questions]
-        count["age_baseline"] = dict(exact=errors.count(0), mae=sum(errors) / len(errors))
-        tasks = [dict(case=r["case_id"], group=r["group"], kind=r["kind"], precision=r["precision"],
-                      evidence=r["birth_evidence"], common_sha256=r["common_sha256"]) for r in panel_rows]
-        pairs = archive_pairs(tasks, 20261212)
-        count["pairs"] = dict(count=len(pairs), sha256=canonical_hash(pairs))
-        count["clock_evidence"] = dict(Counter(r["birth_evidence"] for r in panel_rows))
+    maps = {q: {letter: letter for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"[:index[q]["option_count"]]}
+            for q in all_questions}
+    count["options"] = choice_baseline(maps, answers)
+    count["locked_items"] = sum(index[q]["option_order_locked"] for q in all_questions)
+    count["human"] = contest_reference(all_questions)
     return count
 
 
@@ -97,7 +86,7 @@ def publish(matrix, out):
     index, _ = contest_tables()
     registered = set(views)
     actual = {name for r in rows for name in r["charts_sha256"]}
-    check(actual <= registered and all(r["kind"] in {"choice", "age"} for r in rows), "Unknown material")
+    check(actual <= registered and all(r["kind"] == "choice" for r in rows), "Unknown material")
     panels = {}
     for panel in [*manifest["panels"], "champion_groups", "champion_any", "fate_whole"]:
         selected, _ = choose(rows, panel, ["no_chart"])
@@ -121,7 +110,7 @@ def publish(matrix, out):
     unique_index(public_rows, "case")
     keys = {name: views[name] for name in sorted(actual)}
     summary = dict(schema="mingli-outcomes/1", role="practical", source_commit=read_json(LOCK)["revision"],
-                   matrix_sha256=manifest["index_sha256"], distinct_items=manifest["distinct_items"],
+                   distinct_items=manifest["distinct_items"],
                    cases=len(rows), groups=len({r["group"] for r in rows}), views=len(keys),
                    topics=len(topics), represented_topics=len({v["topic"] for v in keys.values()} - {None}),
                    inventory_sha256=canonical_hash(public_rows), panels=panels)

@@ -1,66 +1,11 @@
 """Independent public extensions require no private birth records, network, NumPy or API tokens."""
 import json
-from pathlib import Path
-from tempfile import TemporaryDirectory
 import unittest
 
 from mingli_paired import atlas_eval as ev, atlas_india as india, atlas_knowledge as kb
-from mingli_paired import atlas_open as forms, atlas_world as world
+from mingli_paired import atlas_world as world
 from mingli_paired.atlas_build import DATA, LOCK, verify
 from mingli_paired.views import canonical_hash, read_json, read_rows
-
-
-class PublicForms(unittest.TestCase):
-    def test_control_is_distinct_without_using_answers(self):
-        for paper, count in [("career",47), ("tour",57)]:
-            rows = forms.read_public(paper)
-            grouped = forms.distinct_controls(rows, 20261212)
-            self.assertEqual(len({canonical_hash(x["common"]) for x in rows}), len(grouped))
-            altered = [dict(x,life_path=5) for x in reversed(rows)]
-            self.assertEqual({x["case_id"] for x in grouped},
-                             {x["case_id"] for x in forms.distinct_controls(altered, 20261212)})
-            self.assertEqual(count,len(grouped))
-
-    def test_disjoint_forms_and_missingness(self):
-        with TemporaryDirectory() as tmp:
-            ids = set()
-            for split, size in (("dev",8), ("test",22)):
-                folder = Path(tmp)/split
-                commit = forms.prepare("career",folder,split,one_per_control=True,disjoint_events=split=="test")
-                self.assertEqual(commit["cases"], size)
-                plan=ev.load_plan(folder)
-                ev.check_packets(folder,plan)
-                self.assertEqual(len({u["payload_sha256"] for u in plan["units"]}),size*2)
-                groups={t["group"] for t in plan["units"]}
-                self.assertTrue(ids.isdisjoint(groups))
-                ids.update(groups)
-                score, details = ev.report(plan,[])
-                self.assertEqual(len(details),2*size)
-                self.assertEqual(score["conditions"]["life_path_only"]["status"],{"missing":size})
-            with self.assertRaises(ValueError):
-                forms.prepare("tour", Path(tmp)/"wrong","test",disjoint_events=True)
-
-    def test_projection_schema_and_age_ceiling(self):
-        rows = forms.read_public("career")
-        rows[0]["common"]["common_facts"]["source"] = "not allowed"
-        with self.assertRaises(ValueError):
-            forms.validate(rows,"career")
-        rules = read_json(forms.HOME/"event-holdout.json")
-        self.assertEqual(len(rules["strict_case_ids"]),rules["strict_dates"])
-        self.assertEqual(len(rules["strict_case_ids"]) + sum(rules["excluded"].values()),
-                         rules["conventional"]["test"])
-
-    def test_tour_editions_do_not_cross_splits(self):
-        with TemporaryDirectory() as tmp:
-            editions=set()
-            for split in ("dev","test"):
-                path=Path(tmp)/split
-                forms.prepare("tour",path,split)
-                plan=ev.load_plan(path)
-                now={u["source_year"] for u in plan["units"]}
-                self.assertTrue(now.isdisjoint(editions))
-                editions.update(now)
-            self.assertEqual(34,len(editions))
 
 
 class IndiaCompetition(unittest.TestCase):
@@ -123,7 +68,7 @@ class WorldSources(unittest.TestCase):
         meta=read_json(world.HOME/"manifest.json")
         self.assertEqual(meta["bank_sha256"],canonical_hash(rows))
         dev,test=[world.select(rows,split) for split in ("dev","test")]
-        self.assertEqual((30,154),(len(dev),len(test)))
+        self.assertEqual((30,153),(len(dev),len(test)))
         for group in ("source","rule","topic","item_id","task"):
             self.assertTrue({r[group]for r in dev}.isdisjoint(r[group] for r in test))
         for row in rows:
@@ -139,7 +84,7 @@ class WorldSources(unittest.TestCase):
         first=kb.materialize(rows)[0]
         reply={"unit":first["unit"],"payload_sha256":first["payload_sha256"],"output":'{"answer":"X"}'}
         scores,_=kb.report(rows,[reply])
-        self.assertEqual({"abstain":1,"missing":153},scores["breakdown"]["all"]["status"])
+        self.assertEqual({"abstain":1,"missing":152},scores["breakdown"]["all"]["status"])
         with self.assertRaises(ValueError):
             kb.report(rows,[reply,reply])
         with self.assertRaises(ValueError):
